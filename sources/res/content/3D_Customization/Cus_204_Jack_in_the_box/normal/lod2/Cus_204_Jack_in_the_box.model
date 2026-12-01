@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_204_Jack_in_the_box/normal/lod3/Cus_204_Jack_in_the_box</parent>
+	<extent>96.000000</extent>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-0.212399 -0.100000 -0.150934</min>
+		<max>0.212399 0.665760 0.110725</max>
+	</visibilityBox>
+	<nodefullVisual>content/3D_Customization/Cus_204_Jack_in_the_box/normal/lod2/Cus_204_Jack_in_the_box</nodefullVisual>
+</root>

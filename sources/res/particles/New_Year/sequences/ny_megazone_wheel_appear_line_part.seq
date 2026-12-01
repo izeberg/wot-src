@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>2.000000</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Garland2</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_slot_appear.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>2.893020 21.856600 0.186203</value>
+				<inTangent>-45.881592 4.393980 1.570920</inTangent>
+				<outTangent>0.000000 8.289168 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>2.893021 38.434937 0.186203</value>
+				<inTangent>0.000000 8.289168 -0.000000</inTangent>
+				<outTangent>-0.000000 17.076914 -0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.000000 0.000000 -90.000008</value>
+				<inTangent>-0.000000 -0.000000 -103.846153</inTangent>
+				<outTangent>-0.000000 -0.000000 -103.846153</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Garland3</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_slot_appear.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>2.893020 21.856600 0.186203</value>
+				<inTangent>-45.881592 4.393980 1.570920</inTangent>
+				<outTangent>0.115582 3.322240 -7.903253</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>3.124184 28.501080 -15.620302</value>
+				<inTangent>0.115582 3.322240 -7.903253</inTangent>
+				<outTangent>-0.000000 17.076914 -0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000006 -90.000137 -22.343405</value>
+				<inTangent>0.000013 -192.857437 -47.878723</inTangent>
+				<outTangent>0.000013 -192.857437 -47.878723</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Garland4</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_slot_appear.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>2.893020 21.856600 0.186203</value>
+				<inTangent>-45.881592 4.393980 1.570920</inTangent>
+				<outTangent>0.075356 -5.928303 -6.453558</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>3.043732 9.999994 -12.720914</value>
+				<inTangent>0.075356 -5.928303 -6.453558</inTangent>
+				<outTangent>-0.000000 17.076914 -0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.000111 -90.000320 43.413963</value>
+				<inTangent>-0.000107 -87.097076 42.013508</inTangent>
+				<outTangent>-0.000107 -87.097076 42.013508</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Garland5</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_slot_appear.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>2.893020 21.856600 0.186203</value>
+				<inTangent>-45.881592 4.393980 1.570920</inTangent>
+				<outTangent>0.145600 -5.683934 5.843212</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>3.184219 10.488731 11.872626</value>
+				<inTangent>0.145600 -5.683934 5.843212</inTangent>
+				<outTangent>-0.000000 17.076914 -0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000022 90.000084 43.628506</value>
+				<inTangent>0.000021 87.096848 42.221130</inTangent>
+				<outTangent>0.000021 87.096848 42.221130</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Garland6</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_slot_appear.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>2.893021 21.856586 0.186203</value>
+				<inTangent>-45.881592 4.393980 1.570920</inTangent>
+				<outTangent>0.106102 3.036554 7.769703</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>3.105225 27.929695 15.725610</value>
+				<inTangent>0.106102 3.036554 7.769703</inTangent>
+				<outTangent>-0.000000 17.076914 -0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000002 90.000023 -21.023212</value>
+				<inTangent>0.000004 225.000031 -52.558025</inTangent>
+				<outTangent>0.000004 225.000031 -52.558025</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

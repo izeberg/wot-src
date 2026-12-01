@@ -1,0 +1,3844 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: World Of Tanks\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2010-06-01 10:00+0300\n"
+"PO-Revision-Date: 2010-06-01 10:00+0300\n"
+"Last-Translator: WoT Translator <noreply@wargaming.net>\n"
+"Language-Team: WoT Team <noreply@wargaming.net>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "The guest will do something with the item you have brought."
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "A beautiful decoration for your festive Village."
+
+msgid "activityReward/tooltip/body/story"
+msgstr "An amazing story Steve is excited to share with you."
+
+msgid "activityReward/tooltip/header/action"
+msgstr "Action"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "Village Decoration"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "Story"
+
+msgid "allTown/defaultHangar"
+msgstr ""
+"Use resources to increase your Christmas Tree, Fair, and Installation "
+"Levels."
+
+msgid "allTown/hello"
+msgstr "Welcome!"
+
+msgid "allTown/maxLevel"
+msgstr ""
+"Your Village has been upgraded to the maximum. Enjoy the pure beauty on your"
+" screen!"
+
+msgid "applyDiscountWindow/infoText"
+msgstr ""
+"Select a Tier %(level)s vehicle to apply a %(discount)s%% credit discount "
+"to. The list does not display vehicles that already have the same or a "
+"larger discount applied."
+
+msgid "applyDiscountWindow/title"
+msgstr "Select a Tier %(level)s Vehicle"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "TO MISSIONS"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "TO MISSIONS"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "TO YOUR FRIEND'S SQUARE"
+
+msgid "backButton/NyFriendsView"
+msgstr "TO FRIENDS"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "TO TERMINAL"
+
+msgid "backButton/NyGladeView"
+msgstr "TO SQUARE"
+
+msgid "backButton/NyInfoView"
+msgstr "TO EVENT"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "TO STORE"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "TO REWARDS"
+
+msgid "backButton/capitalizedLabel"
+msgstr "Back"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value)%"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr ""
+"The customization set for Ferdinand will only be available for less than 1 "
+"d, but the inscriptions are yours to keep!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr ""
+"The customization set for Ferdinand will only be available for less than 1 "
+"d, but the decals are yours to keep!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr ""
+"The customization set for Chaffee will only be available for less than 1 d, "
+"but the 2D style is yours to keep!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr ""
+"The customization set for Ferdinand will only be available for less than 1 "
+"d, but the other goodies are yours to keep!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] ""
+"The customization set for Ferdinand will only be available for {{daysCount}}"
+" day, but the inscriptions are yours to keep!"
+msgstr[1] ""
+"The customization set for Ferdinand will only be available for {{daysCount}}"
+" days, but the inscriptions are yours to keep!"
+msgstr[2] ""
+"The customization set for Ferdinand will only be available for {{daysCount}}"
+" days, but the inscriptions are yours to keep!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] ""
+"The customization set for Ferdinand will only be available for {{daysCount}}"
+" day, but the decals are yours to keep!"
+msgstr[1] ""
+"The customization set for Ferdinand will only be available for {{daysCount}}"
+" days, but the decals are yours to keep!"
+msgstr[2] ""
+"The customization set for Ferdinand will only be available for {{daysCount}}"
+" days, but the decals are yours to keep!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] ""
+"The customization set for Ferdinand will only be available for {{daysCount}}"
+" day, but the 2D style is yours to keep!"
+msgstr[1] ""
+"The customization set for Ferdinand will only be available for {{daysCount}}"
+" days, but the 2D style is yours to keep!"
+msgstr[2] ""
+"The customization set for Ferdinand will only be available for {{daysCount}}"
+" days, but the 2D style is yours to keep!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] ""
+"The customization set for Ferdinand will only be available for {{daysCount}}"
+" day, but the other goodies are yours to keep!"
+msgstr[1] ""
+"The customization set for Ferdinand will only be available for {{daysCount}}"
+" days, but the other goodies are yours to keep!"
+msgstr[2] ""
+"The customization set for Ferdinand will only be available for {{daysCount}}"
+" days, but the other goodies are yours to keep!"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "Enhanced customization set and {{amount}} inscriptions"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "Excellent customization set and {{amount}} decals"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "Awesome customization set and 2D style"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "Amazing customization set, 3D attachment set, 2D style, and more!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "This Sack is active."
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "The Basic Sack will drop one of the following items:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "Each Enhanced Sack will drop one of the following items:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "Each Excellent Sack will drop one of the following items:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "Each Awesome Sack will drop one of the following items:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "Each Amazing Sack will drop one of the following items:"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "Basic Bundle"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "Enhanced Bundle"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "Excellent Bundle"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "Awesome Bundle"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "Amazing Bundle"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "Purchase the Enhanced Bundle to unlock the Excellent Bundle."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "Purchase the Excellent Bundle to unlock the Awesome Bundle."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "Purchase the Awesome Bundle to unlock the Amazing Bundle."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "Purchase Enhanced Bundle"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "Purchase Excellent Bundle"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "Purchase Awesome Bundle"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "TO ASSIGNMENTS"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "Purchase"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "Cancel"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "Purchase the %(questId)s item?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "Price:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "To Assignments"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "Apply"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "Cancel"
+
+msgid "challenge/dialogs/discount/text"
+msgstr ""
+"Apply {{@ style (color $color)}}{{percent}} % credit discount{{/}} for the "
+"{{vehicleIcon}} {{vehicleName}}?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr ""
+"Awarded for completing {{@ style (color $color)}}both{{/}} missions in a "
+"Holiday Ops Challenge Stage."
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr ""
+"Awarded for completing {{@ style (color $color)}}one{{/}} of two missions in"
+" the Holiday Ops Challenge."
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "Collect {{missionsAmount}} to master the Holiday Ops Challenge!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "Collect to advance through the Holiday Ops Challenge."
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "Mastery Seal"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "Challenge Seal"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "Affirmative!"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "To Style"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "Rewards received for collecting resources from Best Friends"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr ""
+"Reward received for collecting resources from Best Friends "
+"%(whiteSpanish_Open)s%(numberOfRewards)s times%(whiteSpanish_Close)s"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "CONGRATULATIONS!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "TO REWARDS"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s resource"
+msgstr[1] "%(amount)s resources"
+msgstr[2] "%(amount)s resources"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "and"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr ""
+"Required for {{@ style (color $color)}} Level {{level}}{{/}}: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "You have reached the maximum Fair Level."
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "You have reached the maximum Christmas Tree Level."
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "You have reached the maximum Installation Level."
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr ""
+"Enter the Headquarters, complete missions and Steve's Assignments, and receive rewards.\n"
+"\n"
+"You will get economic bonuses for completing Steve's Assignments."
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr ""
+"Improve the Fair to increase the Festive Atmosphere Level. For each new Fair"
+" Level you reach, you will unlock new Fair slots and receive decorations in "
+"each of them."
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr ""
+"Improve the Christmas Tree to increase the Festive Atmosphere Level. For "
+"each new Christmas Tree Level you reach, you will unlock new Christmas Tree "
+"slots and receive decorations in each of them (except for Color slots)."
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr ""
+"Improve the Installation to increase the Festive Atmosphere Level. For each "
+"new Installation Level you reach, you will unlock new Installation slots and"
+" receive decorations in each of them."
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr ""
+"Use resources to complete Assignments, increase the Christmas Tree, "
+"Installation, and Fair Levels, and perform other actions.{{br}}You can "
+"collect {{@ style (color $color)}} {{collectAmount}} resources {{/}}of each "
+"type once per day.{{br}}If you miss one or more days, you will be able to "
+"collect {{@ style (color $color)}} {{collectAmountExtra}} resources{{/}} of "
+"each type. Resources are compensated for {{@ style (color $color)}}one "
+"{{/}}missed day only."
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr ""
+"You have collected all resources available in the Village this "
+"year!{{br}}Check out the other ways to get more resources."
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "Fair"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "Christmas Tree"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "Installation"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "Resources"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "HQ"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "Steve's residence"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "Level not reached."
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "Level %(currentLvl)s of %(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "Available for collection"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "Collected"
+
+msgid "customizations/inscription"
+msgstr "%(name)s inscription"
+
+msgid "customizations/projectionDecal"
+msgstr "%(name)s decal"
+
+msgid "customizations/style"
+msgstr "%(name)s 2D style"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "Affirmative!"
+
+msgid "dailyQuests/info/description"
+msgstr ""
+"During Holiday Ops, you will receive {{@ style (color $color)}}random "
+"{{/}}{{@ style (color $color)}}event {{/}}{{@ style (color "
+"$color)}}resources {{/}} for completing standard and bonus daily missions, "
+"on top of other rewards. One standard mission will be fixed and available "
+"for completion every day."
+
+msgid "dailyQuests/info/title"
+msgstr "Random Resources for Daily Missions"
+
+msgid "decorationTypes/air_balloon"
+msgstr "Hot-Air Balloons"
+
+msgid "decorationTypes/attraction"
+msgstr "Ride"
+
+msgid "decorationTypes/ball"
+msgstr "Pendant"
+
+msgid "decorationTypes/bridge"
+msgstr "Grand Viaduct"
+
+msgid "decorationTypes/castle"
+msgstr "Nebelburg"
+
+msgid "decorationTypes/color_fir"
+msgstr "Color"
+
+msgid "decorationTypes/exposition"
+msgstr "Science and Tech"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "Ferris Wheel"
+
+msgid "decorationTypes/floor"
+msgstr "Gift"
+
+msgid "decorationTypes/garland_fair"
+msgstr "Garland: Fair"
+
+msgid "decorationTypes/garland_fir"
+msgstr "Garland: Christmas Tree"
+
+msgid "decorationTypes/garland_installation"
+msgstr "Garland: Installation"
+
+msgid "decorationTypes/gift"
+msgstr "Tree Skirt"
+
+msgid "decorationTypes/ground_light"
+msgstr "Small Illumination"
+
+msgid "decorationTypes/hanging"
+msgstr "Pendant"
+
+msgid "decorationTypes/house_decoration"
+msgstr "House"
+
+msgid "decorationTypes/house_lamp"
+msgstr "Small Illumination"
+
+msgid "decorationTypes/kiosk"
+msgstr "Stand"
+
+msgid "decorationTypes/kitchen"
+msgstr "Kitchen"
+
+msgid "decorationTypes/pavilion"
+msgstr "Gazebo"
+
+msgid "decorationTypes/pyro"
+msgstr "Pyrotechnics"
+
+msgid "decorationTypes/random"
+msgstr "Random Decoration Type"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "Cat Bowl"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "Cat Hat"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "Cat Bed"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "Cat Toy"
+
+msgid "decorationTypes/sculpture"
+msgstr "Sculpture"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "Sculpture Lighting"
+
+msgid "decorationTypes/snow_item"
+msgstr "Snow Carving"
+
+msgid "decorationTypes/snowman"
+msgstr "Snowman"
+
+msgid "decorationTypes/street_garland"
+msgstr "External Garlands"
+
+msgid "decorationTypes/table"
+msgstr "Table"
+
+msgid "decorationTypes/top"
+msgstr "Tree Topper"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "PENDANT"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "TREE SKIRT"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "GARLAND"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "SMALL ILLUMINATION"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "KITCHEN"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "Random"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "SCULPTURE"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "SCULPTURE LIGHTING"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "TABLE"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "TREE TOPPER"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "EXTERNAL GARLAND"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "Colors do not affect the Festive Atmosphere Level."
+
+msgid "decorations/tooltip/notaffect"
+msgstr "Decorations do not affect the Festive Atmosphere Level."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "To unlock this item, purchase the Enhanced Bundle."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "To unlock this item, purchase the Excellent Bundle."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "To unlock this item, purchase the Awesome Bundle."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "To unlock this item, purchase the Amazing Bundle."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural ""
+"plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] ""
+"This rented item will be available for {{@ style (color $color)}} "
+"{{daysCount}} d{{/}}, after which it will be removed from your account "
+"without compensation."
+msgstr[1] ""
+"This rented item will be available for {{@ style (color $color)}} "
+"{{daysCount}} d{{/}}, after which it will be removed from your account "
+"without compensation."
+msgstr[2] ""
+"This rented item will be available for {{@ style (color $color)}} "
+"{{daysCount}} d{{/}}, after which it will be removed from your account "
+"without compensation."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr ""
+"This rented item will be available for {{@ style (color $color)}}less than 1"
+" d{{/}}, after which it will be removed from your account without "
+"compensation."
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(decorationType)s from the %(setName)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "Received from the Advent Calendar."
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "Received from Large Boxes."
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "Received for upgrading the Fair."
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "Received for upgrading the Christmas Tree."
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "Received for upgrading the Installation."
+
+msgid "decorations/tooltip/source/guest"
+msgstr "Received for completing certain Steve's Assignments."
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "Received from Ferdinand’s Sacks."
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "It can be received from the Advent Calendar."
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr ""
+"It can be received from Large Boxes and placed in all corresponding slots."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "This color can be received from the Advent Calendar."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "Colors for your Christmas Tree can be received from Large Boxes."
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr ""
+"Increase the Decoration Zone Level to unlock new slots and receive "
+"decorations of the corresponding group. Use Pure Emerald to improve the "
+"Fair."
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr ""
+"Increase the Decoration Zone Level to unlock new slots and receive "
+"decorations of the corresponding group, excluding Colors. Use Rock Crystal "
+"to improve the Christmas Tree."
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "It can be received for completing certain Steve's Assignments."
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr ""
+"Increase the Decoration Zone Level to unlock new slots and receive "
+"decorations of the corresponding group. Use Rock Crystal and Pure Emerald to"
+" improve the Installation."
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "It can be received from Ferdinand’s Sacks."
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "%(toyName)s Currently Unavailable"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "Decoration Currently Unavailable"
+
+msgid "dialog/purchase/button/buy"
+msgstr "Purchase"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "Get More Credits"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "Get More Gold"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr ""
+"Purchasing is temporarily unavailable for technical reasons. Try again "
+"later."
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "Purchasing Temporarily Unavailable"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "to credits"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "to Free XP"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "to Crew XP"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "to Combat XP"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "Continuous Bonus"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "Selectable Bonuses"
+
+msgid "economicBonuswidget/label/default"
+msgstr "TO ASSIGNMENTS"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr ""
+"Increase your Village's Festive Atmosphere Level for valuable rewards."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr ""
+"Increase your Village's Festive Atmosphere Level for valuable rewards."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "Festive Atmosphere"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "Keep completing Holiday Ops missions for even more rewards!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "Maximum Festive Atmosphere"
+
+msgid "entryPointBannerTooltip/description"
+msgstr ""
+"Complete Holiday Ops missions, gather resources, and increase your Village's"
+" Festive Atmosphere Level to receive valuable rewards, event currency, and "
+"daily bonuses. You can collect resources in your and your Best Friends' "
+"Villages, earn them in daily missions, or receive them in Large Boxes."
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "Event available for"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "Holiday Ops"
+
+msgid "friends/backLabel"
+msgstr "TO FRIENDS LIST"
+
+msgid "friends/card/collect"
+msgstr "Collect Resources From Friend"
+
+msgid "friends/card/empty/available"
+msgstr "Mark your Best Friend with a star."
+
+msgid "friends/card/empty/cooldown"
+msgstr ""
+"Once the timer stops, you will be able to add friends to your Best Friends."
+
+msgid "friends/card/empty/promo/description"
+msgstr ""
+"You can collect up to %(value)s resources of each type from their Villages "
+"every day."
+
+msgid "friends/card/empty/promo/title"
+msgstr "Add More Friends!"
+
+msgid "friends/card/moveToHangar"
+msgstr "Go to Friend's Village"
+
+msgid "friends/card/resourcesCollected"
+msgstr "Resources collected by your friend"
+
+msgid "friends/card/visited"
+msgstr "Number of times they visited your Village"
+
+msgid "friends/failure/message"
+msgstr ""
+"Error updating the list of your friends' Villages. Please enter this section"
+" again or try checking back later if this error persists."
+
+msgid "friends/failure/title"
+msgstr "Error Updating the List"
+
+msgid "friends/glade/welcomeText"
+msgstr ""
+"Welcome to {{@ style (color $color)}} {{friendName}}'s{{/}} Village: {{@ "
+"style (color $color)}} {{hangarName}} {{/}}"
+
+msgid "friends/header/best"
+msgstr "Best Friends: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "Friends: {{amount}}"
+
+msgid "friends/hint"
+msgstr ""
+"Mark your Best Friends with {{icon}}. You can collect resources from each of"
+" them once a day, and the friend will not lose anything. The list of Best "
+"Friends can be changed."
+
+msgid "friends/info/banner"
+msgstr ""
+"Only friends who have chosen their Village Name and are participating in the"
+" Holiday Ops 2027 event are displayed. Updating your Friends list can take "
+"up to 30 minutes."
+
+msgid "friends/loading/message"
+msgstr "Updating your Friends list..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr ""
+"If you enjoyed playing with a player, you can add them to your Friends list "
+"on the Battle Results screen."
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr ""
+"You can find like-minded players in the clan to add to your Friends list."
+
+msgid "friends/noFriends/subtitle/common"
+msgstr ""
+"Friends will help you collect up to %(value)s resources of each type every "
+"day."
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr ""
+"If you like playing in a Platoon with another player, you can add them to "
+"your Friends list to stay in touch."
+
+msgid "friends/noFriends/subtitle/social"
+msgstr ""
+"You can add a player to your Friends list by searching for their nickname in"
+" the game. Nicknames can be found on social networks or forums."
+
+msgid "friends/noFriends/title/battle"
+msgstr "On the Battle Results Screen"
+
+msgid "friends/noFriends/title/clan"
+msgstr "In Clans"
+
+msgid "friends/noFriends/title/common"
+msgstr "Find Your Friends!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "In Platoons"
+
+msgid "friends/noFriends/title/social"
+msgstr "From Social Networks"
+
+msgid "friends/search/backToList"
+msgstr "Back to List"
+
+msgid "friends/search/found"
+msgstr "Found: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "Friend with this name not found."
+
+msgid "friends/search/placeholder"
+msgstr "Search for a friend"
+
+msgid "friends/title"
+msgstr "Collect Resources From Friends' Villages"
+
+msgid "friends/tooltip/clear"
+msgstr "Clear"
+
+msgid "friends/tooltip/search"
+msgstr "Search"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr ""
+"You can collect additional resources from each of your Best Friends once a day.\n"
+"\n"
+"This will not reduce the number of resources your friends can collect. Your list of Best Friends can be changed."
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr ""
+"You can only enter the Villages of friends who are participating in Holiday Ops.\n"
+"\n"
+"To participate in the event, your friend needs to log in to the game and choose the name of their Village."
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr ""
+"You cannot mark more than {{@ style (color $color)}} {{count}} "
+"friends.{{/}}Unmark one of your friends to mark this one."
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr ""
+"You have collected all resources from this Best Friend's Village this year."
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "The mark can be removed in {{timer}}"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "Mark a friend as a Best Friend."
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "Remove from Best Friends."
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "In battle"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "Offline"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "Online"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr ""
+"You can collect more resources from this friend's Village in {{timer}}"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr ""
+"Steve's\n"
+"Assignments"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr ""
+"Holiday Ops\n"
+"Challenge"
+
+msgid "friendsChallenge/title"
+msgstr ""
+"{{@ style (color $color)}} {{friendName}}'s{{/}} Progress in the Event"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr ""
+"GET\n"
+"TOKENS"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr ""
+"USE\n"
+"TOKENS"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "Go to Purchase"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "There are a lot of different kinds of gifts. Good luck!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "PURCHASE WITH"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "MORE TOKENS, MORE GIFTS!"
+
+msgid "giftMachine/error"
+msgstr "Error"
+
+msgid "giftMachine/errorType"
+msgstr "Error completing the operation."
+
+msgid "giftMachine/hint"
+msgstr ""
+"Double click the red button or double press SPACE to skip the animation."
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "Receive Gifts"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "Earn Tokens"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "Click the Round Red Button"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "TO ASSIGNMENTS"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "Complete all of Steve's Assignments"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "Reach Festive Atmosphere Level&nbsp;{level}"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "CONDITIONS FOR PURCHASING TOKENS"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "TO VILLAGE"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr ""
+"You can receive Tokens as a reward for completing Holiday Ops Challenge "
+"missions and increasing your Village's Festive Atmosphere Level."
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "RECEIVE TOKENS AS REWARDS"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} Rental battles: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}} Rental days: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "Click the round red button again."
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "Continue"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "Back to Garage"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "View in Garage"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s Rental battles: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s Rental days: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr ""
+"Each {{icon}} {{@ style (color $color)}}Token{{/}} may grant you one of "
+"these items with the following probability:"
+
+msgid "giftMachineToken/tooltip/description"
+msgstr ""
+"Use Tokens to activate the Gift Terminal. You will receive one gift per "
+"Token."
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr ""
+"You can receive Tokens as a reward for completing Holiday Ops Challenge "
+"missions and increasing your Village's Festive Atmosphere Level."
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "Tokens available"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "Gift Terminal Token"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "Purchase"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "Cancel"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr ""
+"Purchasing is temporarily unavailable for technical reasons. Try again "
+"later."
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "Purchasing Temporarily Unavailable"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "Purchasing..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "Error purchasing. Try again later."
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "Price: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] ""
+"Purchase {{@ style (color $color)}}{{amount}}{{/}} Gift Terminal Token?"
+msgstr[1] ""
+"Purchase {{@ style (color $color)}}{{amount}}{{/}} Gift Terminal Tokens?"
+msgstr[2] ""
+"Purchase {{@ style (color $color)}}{{amount}}{{/}} Gift Terminal Tokens?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr ""
+"Purchase these recreational items and you might just find your new favorite "
+"pastime."
+
+msgid "guestQuest/description/gift_a_10"
+msgstr ""
+"Purchase this festive cable car to make your Village even more magical."
+
+msgid "guestQuest/description/gift_a_11"
+msgstr ""
+"Purchase this intricate embroidery hoop, perfect for unwinding this winter."
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "Purchase this toy snowman as a festive friend for your Village."
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "Purchase this box of tasteful details to complete any outfit."
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "Purchase this classic toy car: the perfect holiday stocking stuffer."
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "Purchase this festive tram to make your Village even more magical."
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "Purchase these classic city snacks to fuel a day of non-stop action."
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "Purchase these sculpting tools to create ice-cold works of art."
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "Purchase these festive fairy lights to give your Village a cozy glow."
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "Purchase this construction kit to make your own festive miniature."
+
+msgid "guestQuest/description/gift_a_2"
+msgstr ""
+"Purchase this Ferris wheel for unparalleled views of your festive Village."
+
+msgid "guestQuest/description/gift_a_20"
+msgstr ""
+"Purchase this movie camera to capture the most memorable moments of the "
+"season."
+
+msgid "guestQuest/description/gift_a_3"
+msgstr ""
+"Purchase this stand-up set and get practicing your wittiest one-liners."
+
+msgid "guestQuest/description/gift_a_4"
+msgstr ""
+"Purchase this watercolor set and step into the wonderful world of art."
+
+msgid "guestQuest/description/gift_a_5"
+msgstr ""
+"Purchase these investigative essentials to get to the bottom of every "
+"mystery."
+
+msgid "guestQuest/description/gift_a_6"
+msgstr ""
+"Purchase these vintage clothes and personal stereo to take a trip down "
+"memory lane."
+
+msgid "guestQuest/description/gift_a_7"
+msgstr ""
+"Purchase this toy train to take your Village full steam ahead into the "
+"holidays."
+
+msgid "guestQuest/description/gift_a_8"
+msgstr ""
+"Purchase this chemistry set and prepare for some explosive experiments."
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "Purchase this box of tasteful details to complete any outfit."
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "Success! Your guest received the treasured item."
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "Hobby Items"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "Cable Car"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "Embroidery Hoop"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "Grow-Your-Own Snowman"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "Finishing Touches"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "Toy Car"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "Winter Tram"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "City Snacks"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "Ice Sculpting Kit"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "Fairy Lights"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "Miniature Building"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "Ferris Wheel"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "Movie Camera"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "Stand-Up Set"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "Painting Supplies"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "Investigator's Items"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "Old-School Stuff"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "Toy Train"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "Chemistry Set"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "Finishing Touches"
+
+msgid "hangarNameDialog/accept"
+msgstr "Save"
+
+msgid "hangarNameDialog/cancel"
+msgstr "Cancel"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr ""
+"You will not be able to change your Village's name later. Save this name?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr ""
+"You will not be able to change your Village's name later. Save original "
+"name?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "Randomize"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "Save Original"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "Save New"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "You have not changed your Village name"
+
+msgid "hangarNameView/title"
+msgstr ""
+"Select and save a new name for your Village or save the original name. You "
+"cannot change the name later, so choose wisely!"
+
+msgid "hangarNameView/welcome/description"
+msgstr "This is the name of your Village. You can change it later."
+
+msgid "hangarNameView/welcome/title"
+msgstr "Welcome!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "%(name)s inscription"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "Inscriptions"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "%(name)s decal"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "Decals"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "%(name)s medal"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "%(name)s 2D style"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "%(name)s 3D style"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "Full completion"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "One mission"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "Less than a minute"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s d %(hours)s h"
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s h %(minutes)s min"
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s min"
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "All rewards received."
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "And {{count}} more"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "OTHER REWARDS"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "Select a vehicle to purchase at a discount."
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr ""
+"ASSIGNMENTS\n"
+"COMPLETED%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr ""
+"ALL ASSIGNMENTS\n"
+"ARE COMPLETED SEQUENTIALLY"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr ""
+"COMPLETE MISSIONS IN TIER IV–XI VEHICLES\n"
+"IN RANDOM BATTLES."
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "Steve's"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "Holiday Ops"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "Assignments"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "Challenge"
+
+msgid "holidayOps/challenge/office/description"
+msgstr ""
+"Complete Assignments to collect the entire set of items for your guests and "
+"hear their fascinating stories!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr ""
+"Steve's\n"
+"Amazing Story"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr ""
+"Our guest will definitely do something with the item that is brought to "
+"them."
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "Action"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "Amazing stories Steve is excited to share with you."
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "Story"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "Continuous bonus:"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}}%"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "Selectable bonuses:"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr ""
+"Purchasing is temporarily unavailable for technical reasons. We are working "
+"on fixing the issue. Try again later."
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "to credits"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "to Free XP"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "to Crew XP"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "to Combat XP"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "Economic bonuses for completing this Assignment:"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "Bonuses"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "The maximum bonus for completing %(questsValue)s Steve's Assignments"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr ""
+"Only two bonuses work in battle: The bonus to credits is always active, "
+"while the second bonus to XP must be manually {{@ style (color "
+"$color)}}selected in the Garage{{/}}."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr ""
+"The selected bonus to XP applies to vehicles of the same tier as the Festive"
+" Atmosphere Level, as well as to all lower-tier vehicles. The bonus does not"
+" apply to rental and Premium vehicles."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr ""
+"At Festive Atmosphere Level X, bonuses will also apply to Tier XI vehicles."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "Bonus Application"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "Maximum Bonus"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "Purchasing Temporarily Unavailable"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr ""
+"#1: Find Your Passion{{br}}Life’s a funny thing. We're just here on this big"
+" old rock, hurtling through space. Nothing really makes any sense, but we're"
+" expected to find some kind of meaning in the madness.{{br}}So what do we "
+"do? Well, that's the beauty of it. We do whatever we want. We play sports. "
+"We paint. We collect records. We start true crime shows and drive virtual "
+"tanks. We do dumb stuff that doesn't matter. But if something makes you feel"
+" alive, it's not dumb.{{br}}Find what puts a smile on your face and do it "
+"with your whole heart. Oh, and never let anyone tell you you're out of your "
+"element."
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr ""
+"#7: Move With the Seasons{{br}}Sometimes we get so caught up in our serious "
+"human concerns that we forget about the world around us. Instead of moving "
+"with the seasons, we try to outrun them. We try to do a million things at "
+"once without stopping to catch our breath, even when it's cold and dark "
+"out.{{br}}But what do animals do in winter? They slow down. They stay home "
+"and save their energy. Doesn't that tell us something?{{br}}We don't always "
+"have to rush everywhere. A change of pace can do you good. Put on a feel-"
+"good movie, take up a cozy hobby, play a little Holiday Ops. Some things can"
+" wait until spring."
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr ""
+"#8: Keep Your Cool{{br}}I'm not much of a superhero guy. Not my style. But "
+"if there's one thing I'd call a real-life superpower, it's being able to "
+"keep your cool when everyone around you is freaking out. I get it: we're "
+"irrational creatures. Sometimes our emotions are going to get the better of "
+"us. But they don't always have to.{{br}}Next time someone's losing their "
+"head and screaming at you to do something, just take a deep breath. Don't "
+"let their panic become yours. Do things in your own time. They might think "
+"you look insane; let 'em. The reality is you'll be the smartest one in the "
+"room."
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr ""
+"#9: Express Yourself{{br}}I’ve always respected people who've got their own "
+"thing going on. The kind of people you see walking down the street and "
+"think, \"Hell yeah.\"{{br}}What you drive should be a reflection of that, "
+"too. Of your inner self. It should say something about who you are and what "
+"you stand for. There's so much going on in that brain of yours. Be zany. Be "
+"off the wall. Put a silly style on your tank. Express yourself in any way "
+"you can. Make no apologies about being you.{{br}}You're bursting with life "
+"and personality and individuality. It'd be a waste to keep it all hidden "
+"away inside you."
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr ""
+"#10: Remember Your Roots{{br}}You get to choose a lot of things in life. "
+"Your friends, your job, the movies you watch and the games you play. But you"
+" don’t get to choose where you're from. And like it or not, you can leave "
+"your home, but your home never fully leaves you.{{br}}You carry that place "
+"with you everywhere you go. You'll be halfway across the world and find dumb"
+" little things that remind you of it: the smell of fresh coffee from a "
+"corner deli, a bakery selling glazed doughnuts, a pile of newspapers by a "
+"sidewalk newsstand.{{br}}Wherever you end up, don't forget where you came "
+"from."
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr ""
+"#11: Craft Your Future{{br}}Where do you see yourself five years from now? "
+"It’s an awful question, I know. The kind you might get asked in an interview"
+" for a job you're not sure you even want. But you've gotta confront it from "
+"time to time. The decisions we make today shape who we become down the "
+"line.{{br}}Don't get hung up on getting everything right first time, you'll "
+"drive yourself crazy. But take it from someone who's played characters "
+"who've made a bunch of questionable life choices: you're gonna have to live "
+"with your future self. Might as well try to make them somebody you get along"
+" with."
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr ""
+"#12: Direct the Movie of Your Life{{br}}Like movies? Good, you’re in one. "
+"Only in this movie, there's no script for you to follow and no editor "
+"cutting the parts you don't like.{{br}}So you've gotta improvise. It won't "
+"always be pretty, or comfortable. You'll end up with a mishmash of genres: "
+"some action here, a dash of comedy there. Hopefully a little romance, "
+"too.{{br}}But don't forget you have creative control over this thing. Plot "
+"getting stale? Throw in a twist, take it in a different direction. You're "
+"calling the shots here. There's new material everywhere you look. All you've"
+" gotta do is run with it."
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr ""
+"#2: Go All In{{br}}Look, if you want to get seriously good at something, "
+"you’ve got to be a little crazy about it. You've got to obsess over it and "
+"really sweat the small stuff. Fancy yourself as a stand-up comedian? "
+"Rehearse that routine till you're delivering it in your sleep. Like tanks? "
+"Hit that Armor Inspector and geek out over normalization angles.{{br}}I'm "
+"only half-joking. Everything in moderation, of course. But your interests "
+"are what make you you. So why not embrace them to the fullest? The more "
+"proudly you wear your passions on your sleeve, the more you'll get out of "
+"them."
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr ""
+"#3: Don’t Miss the Details{{br}}We're not all destined to be true crime "
+"hosts or private investigators working on decades-old cold cases. I'm not "
+"telling you to get a magnifying glass and notebook and start diving "
+"headfirst down conspiracy theory rabbit holes.{{br}}But it's never a bad "
+"idea to try to take a more methodical approach to things. To slow down and "
+"pay a bit more attention to the details you normally skip over. Yeah, even "
+"in battle. Keep your eyes open, and weigh up all the evidence before you "
+"draw too many conclusions. You might just be surprised what you discover."
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr ""
+"#4: Stay Young at Heart{{br}}Whether we like it or not, we all get older. "
+"But getting older doesn't mean you have to get old. The things we enjoyed as"
+" kids are such an important part of our life story, it seems a shame to just"
+" abandon them. Why should we lose touch with our inner child?{{br}}I don't "
+"think we should. There’s no time limit on being yourself. Do what you love, "
+"dress how you want. Revisit your old hobbies and try things you’ve never "
+"tried before. Don’t be afraid to look a little silly.{{br}}Anyone who tries "
+"to tell you to act your age can take a hike. You'll be having more fun than "
+"them anyway."
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr ""
+"#5: Never Stop Experimenting{{br}}Funny how we're all scientists when we're "
+"kids, isn't it? Those home chemistry kits were the perfect outlet for our "
+"natural curiosity. What'll happen if I mix this with that? What can I do to "
+"make this thing explode?{{br}}As we get older, we let ourselves lose that "
+"sense of wonder and thirst for knowledge. But what if we didn't?{{br}}I'm "
+"not saying you need to go all mad scientist and start a biotech lab in your "
+"garage. Just keep your mind curious and your heart open. Life gets a lot "
+"more fun when you start seeing every day as a chance to learn something new."
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr ""
+"#6: Respect Your Responsibilities{{br}}Do what you love, and do it a lot. "
+"But just remember that, unfortunately, life can't be fun and games all the "
+"time. There are things you've got to keep on top of, important decisions "
+"you've got to make.{{br}}You'll find looking the part helps with that. A "
+"nice suit, a solid wristwatch. A flower in the lapel for a touch of class. "
+"All that'll give you the confidence you need to tackle anything life throws "
+"your way.{{br}}Just keep things balanced. Be goofy, play games, take "
+"pleasure in simple things. But know when to put the controller down and get "
+"serious, too."
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "Complete Steve's Assignment to unlock the story."
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "Next rewards:"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "A new pair of missions will be available every day."
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "Rewards will be revealed when missions are available."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr ""
+"Select a researchable Tier {{@ style (color $color)}}{{level}} {{/}}vehicle "
+"to apply a {{@ style (color $color)}}{{discount}} {{/}}credit discount to."
+
+msgid ""
+"holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr ""
+"The vehicle price in credits has decreased by {{@ style (color "
+"$color)}}{{discount}}{{/}}."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr ""
+"Select a researchable Tier {{@ style (color $color)}}{{level}} {{/}}vehicle "
+"to apply a {{@ style (color $color)}}{{discount}} {{/}}credit discount to."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "The applied discount is permanent."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "Select Vehicle for Discount"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "Discount Applied: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "{{discount}} Discount on Tier {{tier}} Vehicles"
+
+msgid "infoPage/description"
+msgstr ""
+"The festive game event will take place from {{fromDate}} through {{toDate}}."
+" Collect resources to decorate and upgrade your cozy Village, complete daily"
+" missions and Assignments from Steve to receive a number of valuable "
+"rewards, increase your economic bonuses, and visit your friends' Villages."
+
+msgid "infoPage/descriptions/body/kit"
+msgstr ""
+"Each Large Box may contain Premium vehicles, 3D styles, 3D attachments, or "
+"other valuable rewards. They also provide you with gold and resources as a "
+"gift."
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr ""
+"Each Large Box may contain Premium vehicles, 3D styles, 3D attachments, or "
+"other valuable rewards. Large Boxes also provide you with resources as a "
+"gift and some other useful items."
+
+msgid "infoPage/descriptions/body/mining"
+msgstr ""
+"Earn resources for completing daily missions, or collect them in your "
+"Village and your Best Friends' Villages. Resources can also drop from Large "
+"Boxes."
+
+msgid "infoPage/descriptions/body/resource"
+msgstr ""
+"Resources can be used for a variety of purposes, including upgrading your "
+"Village, completing Assignments from your guests, and receiving economic "
+"bonuses."
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "Open Large Boxes and Receive Valuable Items"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "Get Resources From Different Sources"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "Use Festive Currency: Resources"
+
+msgid "infoPage/toBuy"
+msgstr "Go to Purchase"
+
+msgid "infoPage/toPortal"
+msgstr "Event Details"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "Go to Event"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "To Terminal"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "To Shop"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "To Rewards"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "To Cat"
+
+msgid "levelUpView/additionalRewards"
+msgstr "You also received:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "FESTIVE ATMOSPHERE LEVEL INCREASED!"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "MAXIMUM LEVEL!"
+
+msgid "levelUpView/level"
+msgstr "LEVEL %(level)s"
+
+msgid "levelUpView/okButton/default"
+msgstr "Affirmative!"
+
+msgid "levelUpView/okButton/level1"
+msgstr "To Garage"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "And %(count)s more"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "Tier {level} Holiday Ops vehicle slot received"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "The Holiday Ops Shop has been unlocked!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr ""
+"Complete Ferdinand's Missions to earn various rewards, and purchase "
+"Ferdinand's Bundles to get even better goodies and special gifts for your "
+"feline friend."
+
+msgid "levelUpView/rewards/level"
+msgstr "LEVEL %(level)s"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "Ferdinand the Cat"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "GIFTS FOR {{level}}"
+
+msgid "levelUpView/rewards/title"
+msgstr "CONGRATULATIONS!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr ""
+"Increase the Festive Atmosphere Level by upgrading the Christmas Tree, Fair,"
+" and Installation in your Village. To do this, use resources such as Rock "
+"Crystal and Pure Emerald."
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "Festive Atmosphere Level Not Reached"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "Recruit"
+
+msgid "levelsRewards/tankWoman"
+msgstr "Female Crew Member"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "Holiday Ops Vehicles"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)sx%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "x%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr ""
+"A special account status that gives you\n"
+"more credits and experience, as well as providing\n"
+"additional options."
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "Days of WoT Premium Account: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "Convert the resources that you have into the ones you need."
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "Resource Converter"
+
+msgid "marketplace/banner"
+msgstr ""
+"There are no limits on bundle purchases. Revisit sets from previous years "
+"and get extra copies of your favorite customization elements!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "Purchase the «%(name)s»?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "Purchase"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "Cancel"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "Total:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr ""
+"Purchasing is temporarily unavailable for technical reasons. Try again "
+"later."
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "Purchasing Temporarily Unavailable"
+
+msgid "marketplace/kit/button/buy"
+msgstr "Purchase"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "To Style"
+
+msgid "marketplace/kit/description/Atm"
+msgstr ""
+"Rewards for increasing the Festive Atmosphere Level in %(year)s. This bundle might contain a style.\n"
+"\n"
+"The first-time purchase discount applied depends on the Festive Atmosphere Level reached in Holiday Ops %(year)s (excluding Level I)."
+
+msgid "marketplace/kit/description/Bro"
+msgstr ""
+"Rewards for collecting resources in Best Friends' Villages in %(year)s. This bundle might contain a style, decal, and inscriptions.\n"
+"\n"
+"The first-time purchase discount applied depends on the number of rewards received earlier."
+
+msgid "marketplace/kit/description/Cat"
+msgstr ""
+"Rewards for completing the Redshire Cat's Assignments in %(year)s. This bundle might contain styles, decals, and inscriptions.\n"
+"\n"
+"The first-time purchase discount applied depends on the number of rewards already received."
+
+msgid "marketplace/kit/description/Dog"
+msgstr ""
+"Rewards for opening Chaffee's Sacks in Holiday Ops %(year)s. This bundle might contain a 2D style, decal, or inscription.\n"
+"\n"
+"The first-time purchase discount applied depends on the number of rewards received earlier."
+
+msgid "marketplace/kit/description/Gift2"
+msgstr ""
+"Rewards for collecting resources in Best Friends` Villages in %(year)s. This bundle might contain a style, decal, and inscriptions.\n"
+"\n"
+"The discount applied depends on the number of rewards received earlier."
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr ""
+"Rewards for the Holiday Post %(year)s progression. This bundle might contain styles, decals, and inscriptions.\n"
+"\n"
+"The first-time purchase discount applied depends on the number of rewards received earlier."
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "Surprise reward in Holiday Ops %(year)s. Contains a 2D style."
+
+msgid "marketplace/kit/description/default"
+msgstr ""
+"Rewards for completing a Collection from %(year)s. This bundle might contain styles, decals, emblems, and inscriptions.\n"
+"\n"
+"The first-time purchase discount applied depends on the number of rewards received earlier."
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "Box of Decorations Style Bundle"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "Chocolate Gift Style Bundle"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "Snow Much Fun Style Bundle"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "Holidays Are Here"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "Manners Maketh Man Style Bundle"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "From the Depths Style Bundle"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "Game Night"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "Casual Paw Print Style Bundle"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "Box O'Cats Style Bundle"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "Fluffball Style Bundle"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "Paw-schach Test"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "Tempered Glass Style Bundle"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "Gingerbread Armor Style Bundle"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "\"G, FIS, E, D, C, H, A, G\" Style Bundle"
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "Heat-Insulated Armor Style Bundle"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "On Guard Style Bundle"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "Good Boy Style Bundle"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "Bag of Bones"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "Heavy Present Style Bundle"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "Tangerhino Style Bundle"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "Birth Chart Style Bundle"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "Robot Camo Style Bundle"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "Forward to the Childhood Style Bundle"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "\"Unbent, UnBROken\" Style Bundle"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "Christmas Tree Decoration Decal"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "Unbridled Joy Decal"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "Wonderland Decal"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "Bad Ace Tanker Style Bundle"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "Carpet Diem Style Bundle"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "Grainy Armor Style Bundle"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "Citrus Style Bundle"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "Sparkling Night Style Bundle"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "Sakura Blossom Style Bundle"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "Pandamagic Style Bundle"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "Adorarmor Style Bundle"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "Roll Into Christmas Style Bundle"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "Festive Cheer Style Bundle"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "Wrapped to Perfection"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "Chinese New Year Style Bundle"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "Modern Christmas Style Bundle"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "Soviet New Year Style Bundle"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "Traditional Christmas Style Bundle"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "RECEIVED"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr ""
+"Festive Atmosphere Level {{level}} \n"
+"required for purchase"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "PURCHASE METHOD"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "BUNDLE CONTENT"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "PRICE"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "Festive Atmosphere Progression 2023"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "Festive Atmosphere Progression 2024"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "Festive Atmosphere Progression 2025"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "Festive Atmosphere Progression 2026"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "Best Friends Progression 2024"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "Best Friends Progression 2025"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "Best Friends Progression 2026"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "Redshire Cat Assignments 2023"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "Redshire Cat Assignments 2024"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "Redshire Cat Assignments 2025"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "Redshire Cat Assignments 2026"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "Christmas Collection Album 2019"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "Christmas Collection Album 2020"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "Christmas Collection Album 2021"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "Christmas Collection Album 2022"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "Chaffee's Missions 2024"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "Chaffee's Missions 2025"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "Chaffee's Missions 2026"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "Magic Collection Album 2019"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "Magic Collection Album 2020"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "Magic Collection Album 2021"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "Magic Collection Album 2022"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "Best Friends Progression 2023"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "Gift Giving System 2022"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "Album of Large Decorations 2020"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "Album of Large Decorations 2021"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "Album of Large Decorations 2022"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "New Year Collection Album 2019"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "New Year Collection Album 2020"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "New Year Collection Album 2021"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "New Year Collection Album 2022"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "Lunar Collection Album 2019"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "Lunar Collection Album 2020"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "Lunar Collection Album 2021"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "Lunar Collection Album 2022"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "Christmas Special Gift 2024"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "Christmas Special Gift 2025"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "Christmas Special Gift 2026"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "Chinese New Year Collection Album 2018"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "Modern Christmas Collection Album 2018"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "Soviet New Year Collection Album 2018"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "Traditional Christmas Collection Album 2018"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "Bundle not received"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "Reach Festive Atmosphere Level {level} to get access to purchase."
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "Festive Atmosphere Progression"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "Best Friends Progression"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "Redshire Cat Assignments"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "Christmas Collection Album"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "Chaffee's Missions"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "Magic Collection Album"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "Best Friends Progression"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "Gift Giving System"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "Album of Large Decorations"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "New Year Collection Album"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "Lunar Collection Album"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "Christmas Special Gift"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "Chinese New Year Collection Album"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "Modern Christmas Collection Album"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "Soviet New Year Collection Album"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "Traditional Christmas Collection Album"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "Festive Atmosphere Level reached in Holiday Ops {{year}}: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr ""
+"{{collectionName}} {{collectionYear}} rewards received: "
+"{{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "This vehicle requires repairs."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "Customization of the selected vehicle is unavailable."
+
+msgid ""
+"marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "Unavailable"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "This vehicle is in battle."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "This vehicle is in a tactical unit."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "No suitable vehicles."
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "Not Enough Resources"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "Required:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr ""
+"Collect resources in your Village and from your Best Friends, earn them in "
+"battle, and receive them in Large Boxes."
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "Rewards for Collections of 2021."
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "Rewards for Collections and Holiday Post rewards from 2022."
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr ""
+"Rewards for completing the event progressions and collecting resources from "
+"your friends in Holiday Ops 2023."
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr ""
+"Rewards for completing the event progressions and collecting resources from "
+"your friends in Holiday Ops 2024."
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr ""
+"Rewards for completing the event progressions and collecting resources from "
+"your friends in Holiday Ops 2025."
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr ""
+"Rewards for completing the event progressions and collecting resources from "
+"your friends in Holiday Ops 2026."
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "Rewards for Collections from 2018–2021."
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr ""
+"Available to players who reach Festive Atmosphere Level {level} during the "
+"Holiday Ops event."
+
+msgid "marketplaceToken/tooltip/description"
+msgstr ""
+"You can use resources to purchase rewards from previous events in the "
+"Holiday Ops Shop."
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "Special Items in the Holiday Ops Shop"
+
+msgid "masteryProgression/counter/title"
+msgstr "MASTERY"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] ""
+"Collect {{tokens}} Mastery Seal for a {{discount}}% discount on the Mastery "
+"reward."
+msgstr[1] ""
+"Collect {{tokens}} Mastery Seals for a {{discount}}% discount on the Mastery"
+" reward."
+msgstr[2] ""
+"Collect {{tokens}} Mastery Seals for a {{discount}}% discount on the Mastery"
+" reward."
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural ""
+"plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] ""
+"Collect {{tokens}} Mastery Seal to receive the Mastery reward for free."
+msgstr[1] ""
+"Collect {{tokens}} Mastery Seals to receive the Mastery reward for free."
+msgstr[2] ""
+"Collect {{tokens}} Mastery Seals to receive the Mastery reward for free."
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "-{{discount}}% Discount"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "Discount"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "Details"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr ""
+"Chaffee needs to be in your Village before you can unlock him as a pet.\n"
+"\n"
+"Upgrade the Christmas Tree, Fair, and Installation in your Village and reach Festive Atmosphere Level II."
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "Chaffee Is on His Way"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "Freya"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "Owned"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "Affirmative!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "Cancel"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "Get More Gold"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "Preview in Den"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "Purchase"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr ""
+"Pets don't join you in battle, but bring a touch of personality to your "
+"Garage and provide useful economic bonuses. The Husky grants +10% to Combat "
+"XP in each battle, up to 10 times per day."
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr ""
+"Collect {{masterySealsForDiscount}} Mastery Seals for a discount on your "
+"purchase, or {{masterySealsCountForFree}} Mastery Seals to get the pet "
+"completely free. Your pet will remain in your Garage forever, even after the"
+" event ends."
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr ""
+"Collect {{masterySealsForDiscount}} Mastery Seals for a discount on your "
+"purchase, or {{masterySealsCountForFree}} Mastery Seals to get the style "
+"completely free."
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr ""
+"Collect {{masterySealsForDiscount}} Mastery Seals for a discount on your "
+"purchase, or {{masterySealsCountForFree}} Mastery Seals to get the vehicle "
+"completely free."
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "Husky"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "Collect Mastery Seals"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "Mastery Reward"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "A New Pet for Your Garage"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr ""
+"Purchasing is temporarily unavailable for technical reasons. Try again "
+"later."
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "Purchasing Temporarily Unavailable"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "Back to Fair"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "Back to Christmas Tree"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "Back to Installation"
+
+msgid "maxLevelReached/description"
+msgstr ""
+"As a reward, you have received decorations for your Village. They create a "
+"cozy atmosphere and will remain in your Village until the end of the event."
+
+msgid "maxLevelReached/title/Fair"
+msgstr ""
+"Fair Level increased to %(level)s. You received %(toysCount)s decorations "
+"and one scenery piece."
+
+msgid "maxLevelReached/title/Fir"
+msgstr ""
+"Christmas Tree Level increased to %(level)s. You received %(toysCount)s "
+"decorations and one scenery piece."
+
+msgid "maxLevelReached/title/Installation"
+msgstr ""
+"Installation Level increased to %(level)s. You received %(toysCount)s "
+"decorations and one scenery piece."
+
+msgid "menu/backToFriendsList"
+msgstr "TO FRIENDS LIST"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "Click to return to your Friends list."
+
+msgid "menu/close"
+msgstr "TO GARAGE"
+
+msgid "menu/closeTooltip"
+msgstr "Back to Garage"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "Drop Rates"
+
+msgid "messages/quotes"
+msgstr "«%(text)s»"
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "Name of your friend's Village."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr ""
+"Friends who visit your Village will see its unique name throughout the "
+"entire event."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "Name of Your Village"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "Festive Atmosphere Level in your friend's Village."
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "To Exterior"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "To Garage"
+
+msgid "notification/attached3D/description"
+msgstr "Check the 3D Attachments section in the Exterior."
+
+msgid "notification/attached3D/subtitle"
+msgstr "%(rarity)s 3D attachment"
+
+msgid "notification/cityNameChanged"
+msgstr "Village name saved."
+
+msgid "notification/cityNameChanged/error"
+msgstr "Unable to save Village name. Try again later."
+
+msgid "notification/cityNameChanged/header"
+msgstr "Congratulations!"
+
+msgid "notification/finish"
+msgstr ""
+"Holiday Ops has ended. Thank you for your participation and see you on the "
+"battlefield!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "Resources Collected From %(friendName)s!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "Error completing the operation."
+
+msgid "notification/friendService/disabled"
+msgstr "The Friends section is unavailable for technical reasons."
+
+msgid "notification/friendService/requestError"
+msgstr "Error completing the operation."
+
+msgid "notification/fullCityName"
+msgstr "%(description)s %(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "You can now purchase Gift Terminal Tokens."
+
+msgid "notification/giftMachine/available/button"
+msgstr "To Terminal"
+
+msgid "notification/giftMachine/available/header"
+msgstr "Congratulations!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "Festive Atmosphere Level Reached: %(level)s of %(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "Rewards Received!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "Operations with boxes are temporarily suspended."
+
+msgid "notification/lootBox/suspend/header"
+msgstr "Attention!"
+
+msgid "notification/marketplace/available/body"
+msgstr "Items are available for purchase in the Holiday Ops Shop."
+
+msgid "notification/marketplace/available/button"
+msgstr "Go to Shop"
+
+msgid "notification/marketplace/available/header"
+msgstr "Congratulations!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "Affirmative!"
+
+msgid "notification/piggyBank/button/style"
+msgstr "To Style"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "To Friends"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "Rewards for Best Friends received!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "%(reward)s received!"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "To Friends"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "Collect Resources"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "To Resources"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "Add some friends, and they will share resources with you!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "You missed a day, so make sure to collect more resources today!"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr ""
+"Want to get up to {{@ style (color $color)}} {{resourcesCount}} "
+"resources{{/}} of each type every day?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr ""
+"Collect {{@ style (color $color)}} {{resourcesCount}} resources{{/}} of each"
+" type from {{@ style (color $color)}}{{friendName}}!{{/}}"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr ""
+"Collect {{@ style (color $color)}} {{resourcesCount}} resources{{/}} of each"
+" type!"
+
+msgid "notification/resume"
+msgstr "Holiday Ops has resumed."
+
+msgid "notification/rewardsReminder"
+msgstr ""
+"You have some unused rewards. Don't forget to activate them by the middle of"
+" March!"
+
+msgid "notification/suspend"
+msgstr "Holiday Ops is temporarily suspended."
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "And %(amount)s More"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "Go to Event"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr ""
+"Festive Atmosphere Level Reached: {{@ style (color $color)}}{{level}}{{/}} "
+"of {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "All Holiday Ops Challenge Missions Completed"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr ""
+"Holiday Ops Challenge Missions Completed: {{@ style (color "
+"$color)}}{{completedAssignments}}{{/}} of {{@ style (color "
+"$color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "%(rarity)s 3D attachment"
+
+msgid "notifications/challenge/label/discount"
+msgstr "Discount on Tier %(level)s vehicle"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "All {{guestName}} Assignments Completed!"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "Steve's"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr ""
+"{{guestName}} Assignments Completed: {{@ style (color "
+"$color)}}{{completedAssignments}}{{/}} of {{@ style (color "
+"$color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "To Boxes"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "Christmas Boxes Received!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "Magic Boxes Received!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "New Year Boxes Received!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "Lunar Boxes Received!"
+
+msgid "notifications/mastery/title"
+msgstr "Holiday Ops Challenge Completed for Mastery"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "Ferdinand's Missions {{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr ""
+"Completed: {{@ style (color $color)}}{{current}}{{/}} / {{@ style (color "
+"$color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "Enjoy your gift: 3D attachments and more"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "Enjoy your gift: %(amount)s \"%(itemName)s\" inscriptions received"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "Enjoy your gift: %(amount)s \"%(itemName)s\" decals received"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "Enjoy your gift: \"%(itemName)s\" 2D style received"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "To Ferdinand"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "Purchase Bundles to get improved rewards and items for Ferdinand."
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "Ferdinand Is Here, With a Surprise for You!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "Tokens available"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "Exchange Tokens for rewards in the special Gift Terminal."
+
+msgid "nyMenuGiftTooltip/note"
+msgstr ""
+"Earn Tokens by completing Holiday Ops Challenge missions or reaching certain"
+" Festive Atmosphere Levels. Tokens are used to activate the Gift Terminal."
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "Gift Terminal"
+
+msgid "percentageValue/default"
+msgstr "%(value)s%"
+
+msgid "percentageValue/withMinus"
+msgstr "-{{value}}%"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s%"
+
+msgid "petRewardView/buttonAccept"
+msgstr "Affirmative!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "Go to Den"
+
+msgid "petRewardView/rewardDescription"
+msgstr ""
+"{{petName}} will bring a touch of life to your Garage between battles.\n"
+"Get additional rewards and access unique events!"
+
+msgid "petRewardView/title"
+msgstr "{{petName}} is here to stay!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "HOLIDAY OPS CHALLENGE"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "CHALLENGE MISSION COMPLETED"
+
+msgid "progress/default"
+msgstr "{{value}} / {{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "Go to Challenge"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "Purchase"
+
+msgid "promoInfo/text"
+msgstr ""
+"Complete Holiday Ops Challenge missions to earn {{petName}} as a permanent "
+"addition to your Garage for free, or purchase this four-legged friend with "
+"gold. {{petName}} will remain with you even after the event ends."
+
+msgid "promoInfo/title"
+msgstr "How to Receive"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr ""
+"Use Tokens to activate the Gift Terminal. You will receive one gift per "
+"Token."
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "Economic Bonuses"
+
+msgid "randomResourceTooltip/description"
+msgstr ""
+"Use resources to complete assignments from your guests, increase the "
+"Christmas Tree, Installation, and Fair Levels, and perform other actions."
+
+msgid "randomResourceTooltip/subtitle"
+msgstr ""
+"{{@ style (color $color)}} {{value}} items {{/}}of one of the following "
+"resources:"
+
+msgid "randomResourceTooltip/title"
+msgstr "Random Resource"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr ""
+"Applied to the whole crew. When studied, the Crew Book provides each crew "
+"member with 20,000 XP. Can be earned by completing missions and "
+"participating in game events."
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr ""
+"Directives are effective for one battle. They improve trained perks or "
+"activate those not yet trained."
+
+msgid "randomReward/description/randomHOGuide"
+msgstr ""
+"Applied to the whole crew. When studied, the Crew Book provides each crew "
+"member with 100,000 XP. Can be earned by participating in game events."
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr ""
+"Directives improve the effect of equipment mounted on a vehicle for one "
+"battle."
+
+msgid "randomReward/description/randomHOToy"
+msgstr ""
+"Decorations do not affect the Festive Atmosphere Level. They will stay with "
+"you until the event is over and make your Village nice and cozy."
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "Get a random Training Booklet to train your crew members faster"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "Get random crew directives"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "Get a random Training Guide to train your crew members faster"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "Get random equipment directives"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "Get a random decoration for the Christmas Tree, Fair, or Installation"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "Random Training Booklet"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "Random Crew Directives"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "Random Training Guide"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "Random Equipment Directives"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "Random Decoration"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "Warm Amber"
+
+msgid "resource/type/ny_crystal"
+msgstr "Rock Crystal"
+
+msgid "resource/type/ny_emerald"
+msgstr "Pure Emerald"
+
+msgid "resource/type/ny_iron"
+msgstr "Meteoric Iron"
+
+msgid "resourceBox/label/multiple"
+msgstr "CLAIM REWARDS"
+
+msgid "resourceBox/label/single"
+msgstr "CLAIM REWARD"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "All rewards received."
+
+msgid "resourceBox/tooltip/content/description"
+msgstr ""
+"You can collect resources from each of your %(friendsCount)s Best Friends "
+"once a day. This will not reduce the number of resources they can collect in"
+" their Villages."
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "Collecting Resources"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "Click to View Rewards"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr ""
+"You can receive rewards when collecting resources in your Best Friends' "
+"Villages."
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "Reward for Collecting Resources From Best Friends"
+
+msgid "resourceCollector/button/collect"
+msgstr "Collect Resources"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "Mark as Best Friend"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "To Friends"
+
+msgid "resourceCollector/status/Available"
+msgstr ""
+"Collect {{@ style (color $color)}} {{collectAmount}} resources{{/}} of each "
+"type from your friend's Village every day!"
+
+msgid "resourceCollector/status/Finished"
+msgstr ""
+"You have collected all resources from this Best Friend's Village this year! "
+"Check out the other ways to get more resources."
+
+msgid "resourceCollector/status/Limit"
+msgstr ""
+"You already have {{@ style (color $color)}}two Best Friends{{/}}. To collect"
+" resources from this friend, mark them as a Best Friend in your Friends "
+"list."
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr ""
+"You have exceeded the limit of {{@ style (color $color)}}Best Friends{{/}} "
+"from whom you can collect additional resources. You can change your "
+"selection in your Friends list in {{icon}} {{@ style (color $color)}} "
+"{{timer}}.{{/}}"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr ""
+"To collect {{@ style (color $color)}} {{collectAmount}} resources{{/}} of "
+"each type every day from this friend's Village, mark them as a {{@ style "
+"(color $color)}}Best Friend.{{/}}"
+
+msgid "resourceCollector/status/Timer"
+msgstr ""
+"{{icon}} You can collect {{@ style (color $color)}} {{collectAmount}} "
+"resources{{/}} of each type from your Best Friend's Village in{{@ style "
+"(color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/available"
+msgstr ""
+"Collect {{@ style (color $color)}} {{collectAmount}} resources {{/}}of each "
+"type!"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr ""
+"{{icon}} Days of collecting missed: {{skippedDays}}. Today, you can collect "
+"your daily amount of {{@ style (color $color)}} {{collectAmount}} resources "
+"{{/}}and an additional {{@ style (color $color)}} {{collectAmountExtra}} "
+"resources {{/}}of each type!"
+
+msgid "resourceCollector/status/collected"
+msgstr ""
+"{{icon}} You can collect {{@ style (color $color)}} {{collectAmount}} "
+"resources {{/}}of each type in {{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/finished"
+msgstr ""
+"You have collected all resources available in the Village this year! Check "
+"out the other ways to get more resources."
+
+msgid "resourceCollector/status/note"
+msgstr "This will not reduce the number of resources your friend can collect."
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr ""
+"You can collect {{@ style (color $color)}} {{collectAmount}} resources{{/}} "
+"of each type once per day.{{br}}If you miss one or more days, you will be "
+"able to collect {{@ style (color $color)}} {{collectAmountExtra}} "
+"resources{{/}} of each type next time.{{br}}Resources are compensated for "
+"{{@ style (color $color)}}one{{/}} missed day only."
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr ""
+"You have missed one or more days and have not collected resources. Today, "
+"you can collect {{@ style (color $color)}} {{collectAmountExtra}} "
+"resources{{/}} of each type.{{br}}Regular number per day: {{@ style (color "
+"$color)}} {{collectAmount}} resources{{/}} of each type."
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr ""
+"You can collect {{@ style (color $color)}} {{collectAmount}} resources{{/}} "
+"of each type once per day.{{br}}If you miss one or more days, you will be "
+"able to collect {{@ style (color $color)}} {{collectAmountExtra}} "
+"resources{{/}} of each type next time.{{br}}Resources are compensated for "
+"{{@ style (color $color)}}one{{/}} missed day only."
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr ""
+"You have collected all resources available in the Village this "
+"year!{{br}}Check out the other ways to get more resources."
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "We are working on fixing the issue. Please try again later."
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "Collecting Resources"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "Resources for Missed Days"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "Resources will be available in {{timer}}"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "Collecting Resources"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "Unable to Collect"
+
+msgid "resourceListTooltip/title"
+msgstr "Main Resources by Box Types"
+
+msgid "resourceProgression/collectLabel"
+msgstr "All rewards collected"
+
+msgid "resourceProgression/finalLabel"
+msgstr "All rewards received"
+
+msgid "resourceProgression/label"
+msgstr "Resource Collections From Best Friends"
+
+msgid "resourceTooltip/available"
+msgstr "Available"
+
+msgid "resourceTooltip/description"
+msgstr "Collected per day"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "Use Warm Amber to complete Assignments."
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr ""
+"Use Rock Crystal to increase your Christmas Tree and Installation Levels."
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "Use Pure Emerald to increase your Fair and Installation Levels."
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "Use Meteoric Iron to complete Assignments."
+
+msgid "resourceTooltip/forShop/description"
+msgstr ""
+"A temporary in-game currency in Holiday Ops. Use resources to complete "
+"assignments from your guests, increase the Christmas Tree, Installation, and"
+" Fair Levels, as well as perform other actions."
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "Each box contains resources"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "If you miss one or more days, you will get more Warm Amber next time."
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr ""
+"If you miss one or more days, you will get more Rock Crystal next time."
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr ""
+"If you miss one or more days, you will get more Pure Emerald next time."
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr ""
+"If you miss one or more days, you will get more Meteoric Iron next time."
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "We are working on fixing the issue. Please try again later."
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "Data Unavailable"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "Convert"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "Cancel"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr ""
+"The operation is temporarily unavailable for technical reasons. Please try "
+"again later."
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "Unable to Convert"
+
+msgid "resourcesConvertDialog/title"
+msgstr "Convert {{from}} into {{to}}?"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "Convert"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr ""
+"You have specified a greater value of resources than you have in your vault."
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "Exchange rate: {{from}} to {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr ""
+"Specify a value that is a {{@ style (color $color)}}multiple of {{multiple}}"
+" {{/}}to receive a whole number of the required resource. Values that are "
+"not multiples of {{multiple}} are {{@ style (color "
+"$color)}}automatically{{/}} rounded down."
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr ""
+"Specify a value that is a {{@ style (color $color)}}multiple of {{multiple}}"
+" {{/}}to spend a whole number of the required resource. Values that are not "
+"multiples of {{multiple}} are {{@ style (color $color)}}automatically{{/}} "
+"rounded down."
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "To Large Boxes"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "To Daily Missions"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr ""
+"Collect resources in your Village and from your Best Friends, earn them in "
+"battle, and receive them in Large Boxes."
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "Not Enough Resources"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "You have already selected the initial resource."
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "Not enough resources for exchange."
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "From"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "To"
+
+msgid "resourcesConvertPopover/title"
+msgstr "Resource Converter"
+
+msgid "reward/label/premiumDay"
+msgstr "WoT Premium Account day"
+
+msgid "reward/label/premiumDays"
+msgstr "WoT Premium Account days: %(count)s"
+
+msgid "reward/tmanToken"
+msgstr "Crew member \"%(name)s\""
+
+msgid "rewardKit/Christmas"
+msgstr "Christmas"
+
+msgid "rewardKit/Fairytale"
+msgstr "Magic"
+
+msgid "rewardKit/NewYear"
+msgstr "New Year"
+
+msgid "rewardKit/Oriental"
+msgstr "Lunar"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "Purchasing and opening are temporarily unavailable"
+
+msgid "rewardKit/buy"
+msgstr "Purchase"
+
+msgid "rewardKit/get"
+msgstr "Get More"
+
+msgid "rewardKit/name/premium"
+msgstr "Large Boxes"
+
+msgid "rewardKit/open"
+msgstr "To Boxes"
+
+msgid "rewardKit/unavailable"
+msgstr "Temporarily unavailable"
+
+msgid "rewardKit/upper/get"
+msgstr "GET MORE"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr ""
+"Joins you at {{@ style (color $color)}}Festive Atmosphere Level II{{/}}"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr ""
+"Ferdinand will bring you Sacks for completing his Missions. You can also "
+"purchase new, enhanced {{@ style (color $color)}}Ferdinand's Bundles{{/}} "
+"with improved rewards."
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "Can be found at your Headquarters"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "Feline friend"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "Ferdinand"
+
+msgid "sackOwner/backLabel"
+msgstr "TO FERDINAND"
+
+msgid "sackOwner/empty/button"
+msgstr "To Village"
+
+msgid "sackOwner/empty/description"
+msgstr ""
+"Reach Festive Atmosphere Level II by upgrading the Christmas Tree, Fair, and"
+" Installation in your Village. Then, Ferdinand will arrive with missions, "
+"rewards, and customization elements!"
+
+msgid "sackOwner/empty/title"
+msgstr "Ferdinand Is on the Way"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "Get an Enhanced Sack and unlock the Enhanced Bundle for Ferdinand."
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "Get an Excellent Sack and unlock the Excellent Bundle for Ferdinand."
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "Get an Awesome Sack and unlock the Awesome Bundle for Ferdinand."
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "Get an Amazing Sack and unlock the Amazing Bundle for Ferdinand."
+
+msgid "sacksActionButtonWidget/title"
+msgstr "More Rewards for Ferdinand's Missions"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr ""
+"{{missionsCompleted}} of {{missionsTotal}} Ferdinand's Missions completed.\n"
+"Check back later for more."
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr ""
+"Completed: {{missionsCompleted}} {{@ style (color $color)}}/ "
+"{{missionsTotal}} {{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "Ferdinand's Missions {{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr ""
+"You will receive a {{@ style (color $color)}}Basic Sack{{/}} for completing "
+"a Ferdinand's Mission.{{br}}Click Purchase to get more valuable rewards for "
+"completing a Ferdinand's Mission."
+
+msgid "sacksTooltip/description/level2"
+msgstr ""
+"You will receive an {{@ style (color $color)}}Enhanced Sack{{/}} for "
+"completing a Ferdinand's Mission.{{br}}Click Purchase to get more valuable "
+"rewards for completing a Ferdinand's Mission."
+
+msgid "sacksTooltip/description/level3"
+msgstr ""
+"You will receive an {{@ style (color $color)}}Excellent Sack{{/}} for "
+"completing a Ferdinand's Mission.{{br}}Click Purchase to get more valuable "
+"rewards for completing a Ferdinand's Mission."
+
+msgid "sacksTooltip/description/level4"
+msgstr ""
+"You will receive an {{@ style (color $color)}}Awesome Sack{{/}} for "
+"completing a Ferdinand's Mission.{{br}}Click Purchase to get more valuable "
+"rewards for completing a Ferdinand's Mission."
+
+msgid "sacksTooltip/description/level5"
+msgstr ""
+"You will receive an {{@ style (color $color)}}Amazing Sack{{/}} for "
+"completing a Ferdinand's Mission.{{br}}This Sack contains the most valuable "
+"rewards for completing a Ferdinand's Mission. To learn more about them, "
+"click the Sack information button."
+
+msgid "sacksTooltip/title/level1"
+msgstr "Basic Sack"
+
+msgid "sacksTooltip/title/level2"
+msgstr "Enhanced Sack"
+
+msgid "sacksTooltip/title/level3"
+msgstr "Excellent Sack"
+
+msgid "sacksTooltip/title/level4"
+msgstr "Awesome Sack"
+
+msgid "sacksTooltip/title/level5"
+msgstr "Amazing Sack"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr ""
+"You can receive Tokens as a reward for completing Holiday Ops Challenge "
+"missions and increasing your Village's Festive Atmosphere Level."
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "No Tokens Available"
+
+msgid "settings/Christmas"
+msgstr "Christmas"
+
+msgid "settings/Fairytale"
+msgstr "Magic New Year"
+
+msgid "settings/NewYear"
+msgstr "New Year"
+
+msgid "settings/Oriental"
+msgstr "Lunar New Year"
+
+msgid "settings/asian"
+msgstr "Chinese New Year"
+
+msgid "settings/modernWestern"
+msgstr "Modern Christmas"
+
+msgid "settings/soviet"
+msgstr "Soviet New Year"
+
+msgid "settings/traditionalWestern"
+msgstr "Traditional Christmas"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] ""
+"{{@ style (color $color)}} {{count}} {{/}}festive bundle available today"
+msgstr[1] ""
+"{{@ style (color $color)}} {{count}} {{/}}festive bundles available today"
+msgstr[2] ""
+"{{@ style (color $color)}} {{count}} {{/}}festive bundles available today"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr ""
+"You cannot purchase more than %(maxCount)s festive bundles within 24 hours"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr ""
+"Today is the final day of the event—you have already received all available "
+"festive bundles."
+
+msgid "shopOverlay/tooltip/lock"
+msgstr ""
+"You have already received %(maxCount)s festive bundles today. The limit will"
+" be reset in %(hours)s h : %(minutes)s m."
+
+msgid "shopOverlay/tooltip/title"
+msgstr "Festive Bundles Purchase"
+
+msgid "slotLockedTooltip/caption"
+msgstr ""
+"Upgrade this Decoration Zone to {{@ style (color $color)}}Level {{level}} "
+"{{/}}to unlock this slot."
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "Error claiming gift. The operation is temporarily unavailable."
+
+msgid "surpriseBanner/active/description"
+msgstr "A gift is ready to claim"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "A gift is coming soon"
+
+msgid "surpriseBanner/title"
+msgstr "Ho, ho, ho, Commanders!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "View in Garage"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "+%(value)s%% bonus %(bonusName)s added"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "to credits"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "to Free XP"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "to Crew XP"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "to Combat XP"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "Steve's"
+
+msgid ""
+"systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "Mastery Seal added"
+
+msgid ""
+"systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "Mastery Seals added %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "Challenge Seal added"
+
+msgid ""
+"systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "Challenge Seals added %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "Gift Terminal Token added"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "Gift Terminal Token added: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "%(guest)s Assignment Completed!"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "Ferdinand the Cat has arrived"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "Enjoy your gift!"
+
+msgid "tabBar/Fair"
+msgstr "Fair"
+
+msgid "tabBar/Fir"
+msgstr "Christmas Tree"
+
+msgid "tabBar/FriendFair"
+msgstr "Fair"
+
+msgid "tabBar/FriendFir"
+msgstr "Christmas Tree"
+
+msgid "tabBar/FriendInstallation"
+msgstr "Installation"
+
+msgid "tabBar/FriendResources"
+msgstr "Resources"
+
+msgid "tabBar/FriendTown"
+msgstr "Village View"
+
+msgid "tabBar/Installation"
+msgstr "Installation"
+
+msgid "tabBar/Resources"
+msgstr "Resources"
+
+msgid "tabBar/Town"
+msgstr "Village View"
+
+msgid "tabBar/body/Fair"
+msgstr "Improve the Fair to increase the Festive Atmosphere Level."
+
+msgid "tabBar/body/Fir"
+msgstr "Improve the Christmas Tree to increase the Festive Atmosphere Level."
+
+msgid "tabBar/body/FriendFair"
+msgstr "The Fair decorated by your friend."
+
+msgid "tabBar/body/FriendFir"
+msgstr "The Christmas Tree decorated by your friend."
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "The Installation decorated by your friend."
+
+msgid "tabBar/body/FriendResources"
+msgstr "Collect resources from your Best Friends' Villages and get rewards."
+
+msgid "tabBar/body/FriendTown"
+msgstr "A view of the decorated objects in your friend's Village."
+
+msgid "tabBar/body/Installation"
+msgstr "Improve the Installation to increase the Festive Atmosphere Level."
+
+msgid "tabBar/body/Resources"
+msgstr "Collect resources to advance through the Holiday Ops Progression."
+
+msgid "tabBar/body/Town"
+msgstr ""
+"Improve the objects in your Village to increase the Festive Atmosphere "
+"Level."
+
+msgid "tabBar/body/guestA"
+msgstr ""
+"Complete Steve's Assignments to receive rewards, including economic bonuses."
+
+msgid "tabBar/body/headquarters"
+msgstr ""
+"At Headquarters, you will find all the guests, as well as the items gifted "
+"to them."
+
+msgid "tabBar/body/sackOwner"
+msgstr "Complete Ferdinand's Missions to get more rewards."
+
+msgid "tabBar/body/tournament"
+msgstr "Complete special missions and receive valuable rewards."
+
+msgid "tabBar/guestA"
+msgstr "Assignments"
+
+msgid "tabBar/headquarters"
+msgstr "HQ"
+
+msgid "tabBar/previous"
+msgstr "Legacy"
+
+msgid "tabBar/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "Assignments"
+
+msgid "tabBar/title/headquarters"
+msgstr "Headquarters"
+
+msgid "tabBar/title/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/tournament"
+msgstr "Holiday Ops Challenge"
+
+msgid "tabBar/tournament"
+msgstr "Challenge"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value)%"
+
+msgid "tankSlot/tooltip/description"
+msgstr ""
+"You can select a Tier V–X vehicle (except for Premium and rental vehicles) "
+"for the slot. The vehicle tier depends on the Festive Atmosphere Level. The "
+"bonus for each slot with a vehicle is selected manually:"
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "to Free Experience"
+
+msgid "tankSlot/tooltip/header"
+msgstr "Holiday Ops Slot"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr ""
+"The maximum bonus to credits activated during the event will be applied to "
+"Holiday Ops vehicles for a certain period after the end of the event."
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "to Crew Experience"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "to Combat Experience"
+
+msgid "titles/friendHangar"
+msgstr "FRIEND'S VILLAGE"
+
+msgid "titles/holidayOps"
+msgstr "HOLIDAY OPS"
+
+msgid "tooltip/randomHOToy/description"
+msgstr ""
+"Get a random decoration for the Christmas Tree, Fair, or Installation.\n"
+"\n"
+"Decorations do not affect the Festive Atmosphere Level. They will stay with you until the event is over and make your Village nice and cozy."
+
+msgid "tooltip/randomHOToy/title"
+msgstr "Random Decoration"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr ""
+"Get a random color for the Christmas Tree in your Village.\n"
+"\n"
+"Decorations do not affect the Festive Atmosphere Level. They will stay with you until the event is over and make your Village nice and cozy."
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "Tree Colors"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s%%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "VIEW MORE"
+
+msgid "tournament/arrowButton/opened"
+msgstr "VIEW LESS"
+
+msgid "tournament/backLabel"
+msgstr "TO CHALLENGE"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "Decoration Level"
+
+msgid "triggerHints/DecorationZones"
+msgstr ""
+"Increase the Decoration\n"
+"Zone Level!"
+
+msgid "triggerHints/Marketplace"
+msgstr ""
+"Unlimited Bundle\n"
+"Purchase Available"
+
+msgid "triggerHints/Resources"
+msgstr "Collect resources!"
+
+msgid "triggerHints/guestA"
+msgstr "Complete Assignments!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr ""
+"Increase the Decoration\n"
+"Zone Level!"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "Collect resources!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "Complete Assignments!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "Complete missions!"
+
+msgid "triggerHints/tournament"
+msgstr "Complete missions!"
+
+msgid "upgrade/title/fair"
+msgstr "Increase the Fair Level to %(level)s"
+
+msgid "upgrade/title/fir"
+msgstr "Increase the Christmas Tree Level to %(level)s"
+
+msgid "upgrade/title/installation"
+msgstr "Increase the Installation Level to %(level)s"
+
+msgid "upgrade/title/notEnough"
+msgstr "Not Enough Resources"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr ""
+"Show/hide Holiday Ops style over the applied customization elements. Bonuses"
+" to concealment are not added together."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr ""
+"Show/hide Holiday Ops style over the applied customization elements. Bonuses"
+" to concealment are not added together."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "Holiday Ops style"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "Holiday Ops style"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr ""
+"No suitable vehicles. All researchable Tier {{level}} vehicles have been "
+"obtained."
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "Nation"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "Type"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "Cancel"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "Select"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "No suitable vehicles matching the criteria found."
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr ""
+"Select a Tier {{level}} vehicle to apply a {{@ style (color $color)}} "
+"{{discount}}% credit discount{{/}} to. The list does not display vehicles "
+"that already have the same or a larger discount applied."
+
+msgid "vehicleDiscountPopover/title"
+msgstr "Select a Tier {{level}} Vehicle"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "This vehicle line leads to:"
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s%%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "The bonus for each unlocked slot is selected manually."
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "To Free Experience"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr ""
+"Increase your Festive Atmosphere Level to select vehicles of a higher tier "
+"for the slots."
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "OR"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "To Crew Experience"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "To Combat Experience"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s–%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr ""
+"You can select a Tier V–X vehicle for the slot. The vehicle tier depends on "
+"the Festive Atmosphere Level."
+
+msgid "vehiclesView/subtitle"
+msgstr ""
+"Select any vehicle (except for Premium and rental vehicles) and receive "
+"additional bonuses to the selected experience in Random Battles."
+
+msgid "vehiclesView/title"
+msgstr "Holiday Ops Vehicles"
+
+msgid "widget/description"
+msgstr ""
+"You have three objects to decorate. Each object has five levels. To improve "
+"an object, use the {{@class $nowrap}}{{crystalIcon}}Rock{{/}} Crystal and "
+"{{@class $nowrap}}{{emeraldIcon}}Pure{{/}} Emerald resources. Improving "
+"objects increases the Festive Atmosphere Level."
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr ""
+"Permanently active. Can be increased upon completing Steve's Assignments."
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "Credit Bonus"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr ""
+"When completing Steve's Assignments, you accumulate economic bonuses that "
+"increase both the credits you earn in every battle and an experience type of"
+" your choice."
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "Economic Bonuses"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "or"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr ""
+"Increase the Festive Atmosphere to {{@ style (color $color)}}Level "
+"{{level}}{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr ""
+"Select {{@ style (color $color)}}a vehicle of a tier equal{{/}} to or lower "
+"than the Festive Atmosphere Level."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr ""
+"At Festive Atmosphere Level X, bonuses will also apply to Tier XI vehicles."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "Bonus to XP Not Active"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr ""
+"The bonus does not apply to {{@ style (color $color)}}Premium{{/}} and {{@ "
+"style (color $color)}}rental vehicles{{/}}."
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "A bonus to one of three experience types of your choice."
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr ""
+"Active if the vehicle tier is equal to or lower than the Festive Atmosphere "
+"Level. Can be increased upon completing Steve's Assignments."
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr ""
+"At Festive Atmosphere Level X, bonuses will also apply to Tier XI vehicles."
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "Bonus to XP"
+
+msgid "widget/menu/challenge/body"
+msgstr ""
+"Complete the Holiday Ops Challenge and Steve's Assignments to receive "
+"valuable rewards, including economic bonuses."
+
+msgid "widget/menu/challenge/header"
+msgstr "Missions"
+
+msgid "widget/menu/challenge/title"
+msgstr "MISSIONS"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr ""
+"Keep track of your Best Friends' progress in Guests' Assignments in the "
+"Holiday Ops event."
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "Friend's HQ"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "FRIEND'S HQ"
+
+msgid "widget/menu/friendGlade/body"
+msgstr ""
+"Collect resources from your Best Friends' Villages, and keep track of their "
+"progress in the Holiday Ops event."
+
+msgid "widget/menu/friendGlade/header"
+msgstr "Friend's Village"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "FRIEND'S VILLAGE"
+
+msgid "widget/menu/friends/body"
+msgstr ""
+"Collect resources from your Best Friends' Villages, and keep track of their "
+"progress in the Holiday Ops event."
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "The Friends section is currently unavailable for technical reasons."
+
+msgid "widget/menu/friends/header"
+msgstr "Friends"
+
+msgid "widget/menu/friends/title"
+msgstr "FRIENDS"
+
+msgid "widget/menu/gift/title"
+msgstr "TERMINAL"
+
+msgid "widget/menu/glade/body"
+msgstr ""
+"Improve the objects in your Village to increase the Festive Atmosphere "
+"Level."
+
+msgid "widget/menu/glade/header"
+msgstr "Village"
+
+msgid "widget/menu/glade/title"
+msgstr "VILLAGE"
+
+msgid "widget/menu/info/body"
+msgstr "Detailed information about Holiday Ops."
+
+msgid "widget/menu/info/header"
+msgstr "About the Event"
+
+msgid "widget/menu/marketplace/body"
+msgstr "Purchase the rewards from past Holiday Ops events."
+
+msgid "widget/menu/marketplace/header"
+msgstr "Holiday Ops Shop"
+
+msgid "widget/menu/marketplace/title"
+msgstr "SHOP"
+
+msgid "widget/menu/rewards/body"
+msgstr "List of rewards for increasing the Festive Atmosphere Level."
+
+msgid "widget/menu/rewards/header"
+msgstr "Rewards"
+
+msgid "widget/menu/rewards/title"
+msgstr "REWARDS"
+
+msgid "widget/rewardsButton/label"
+msgstr "Level Rewards"
+
+msgid "widget/title"
+msgstr "Festive Atmosphere"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "RENAME"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr ""
+"You can select and save a new name for your Village or save the original "
+"name."
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "Changing Your Village Name"
+
+msgid "widgetTooltip/level"
+msgstr "Atmosphere Level"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints} – {finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "Atmosphere Points"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "Festive Atmosphere Level"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "Increase the Festive Atmosphere Level to get valuable rewards."

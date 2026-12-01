@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>content/3D_Customization/Cus_206_Bumper_car/normal/lod1/Cus_206_Bumper_car</nodefullVisual>
+	<parent>content/3D_Customization/Cus_206_Bumper_car/normal/lod2/Cus_206_Bumper_car</parent>
+	<extent>64.000000</extent>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-0.605367 -0.007522 -0.464141</min>
+		<max>0.018000 0.454247 0.468216</max>
+	</visibilityBox>
+</root>

@@ -65,6 +65,8 @@ package
       
       public static const MAPS_ICONS_RANKEDBATTLES_AWARDS_BG:String = "../maps/icons/rankedBattles/awards/bg.png";
       
+      public static const MAPS_ICONS_SENIORITYAWARDS_BG:String = "../maps/icons/seniorityAwards/bg.png";
+      
       public static const MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_BG:String = "../maps/icons/skillTree/notifications/perk_available/bg.png";
       
       public static const MAPS_ICONS_TANKMEN_ROLES_BIG_DOG:String = "../maps/icons/tankmen/roles/big/dog.png";

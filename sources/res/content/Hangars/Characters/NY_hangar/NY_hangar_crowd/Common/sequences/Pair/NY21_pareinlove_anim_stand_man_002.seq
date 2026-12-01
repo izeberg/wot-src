@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>47.100002</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Model Object 0</name>
+		<type>model</type>
+		<resource>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/ny_Man/normal/lod0/ny_Man_01_B.model</resource>
+		<track>
+			<name>animation</name>
+			<type>animation</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>47.100002</duration>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY2021_Pair/NY21_pareinlove_anim_stand_man_001.fbx</resourceID>
+				<clipName/>
+				<speed>1.000000</speed>
+				<layer>0</layer>
+				<blendIn>constant</blendIn>
+				<blendOut>constant</blendOut>
+				<blendInTime>0.000000</blendInTime>
+				<blendOutTime>0.000000</blendOutTime>
+				<clipStartTime>0.000000</clipStartTime>
+				<clipEndTime>47.099998</clipEndTime>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Model Object 1</name>
+		<type>model</type>
+		<resource>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/ny_Woman/normal/lod0/ny_Woman_01_B.model</resource>
+		<track>
+			<name>animation</name>
+			<type>animation</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>47.099998</duration>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY2021_Pair/NY21_pareinlove_anim_stand_woman_001.fbx</resourceID>
+				<clipName/>
+				<speed>1.000000</speed>
+				<layer>0</layer>
+				<blendIn>constant</blendIn>
+				<blendOut>constant</blendOut>
+				<blendInTime>0.000000</blendInTime>
+				<blendOutTime>0.000000</blendOutTime>
+				<clipStartTime>0.000000</clipStartTime>
+				<clipEndTime>47.099998</clipEndTime>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

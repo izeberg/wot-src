@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<stream>uv2</stream>
+			<stream>colour</stream>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_0_ncl1_1</identifier>
+					<fx>shaders/std_effects/PBS_tank.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>108</materialKind>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_StreetLamp/h41_NY27_StreetLamp_Detail_set_AM.dds</Texture>
+					</property>
+					<property>
+						g_heatColorGradient
+						<Texture>particles/content_deferred/GFX_models/GFX_textures/Gradients/heatmech_pale_yellow_HCG.dds</Texture>
+					</property>
+					<property>
+						g_heatEmissionCoefficient
+						<Float>12.000000</Float>
+					</property>
+					<property>
+						g_heatMap
+						<Texture>particles/content_deferred/GFX_models/New_Year/NY27_bulb_HM.dds</Texture>
+					</property>
+					<property>
+						g_heatPercentage
+						<Float>0.460000</Float>
+					</property>
+					<property>
+						g_useOverheatMechanic
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>0.000001 6.477636 -0.001615</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				1
+				<material>
+					<identifier>glass</identifier>
+					<fx>shaders/custom/vector_animation_2.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>0</materialKind>
+					<property>
+						destBlend
+						<Int>2</Int>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>particles/content_deferred/GFX_models/New_Year/NY27_StreetLamp_glow_glass_01.dds</Texture>
+					</property>
+					<property>
+						lightMultipliers
+						<Vector4>4.000000 0.000000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						TintlColor
+						<Vector4>1.000000 0.470588 0.105882 0.850000</Vector4>
+					</property>
+				</material>
+				<groupOrigin>-0.001696 6.503576 -0.001875</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				2
+				<material>
+					<identifier>standardSurface1</identifier>
+					<fx>shaders/custom/volumetric_effect_vtx.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>0</materialKind>
+					<property>
+						alphaFreshnelEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						destBlend
+						<Int>2</Int>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>particles/content_deferred/GFX_models/GFX_textures/volume_lights.dds</Texture>
+					</property>
+					<property>
+						doubleSided
+						<Bool>true</Bool>
+					</property>
+					<property>
+						FreshnelColor
+						<Vector4>1.000000 0.896118 0.740000 1.000000</Vector4>
+					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
+					<property>
+						lightMultipliers
+						<Vector4>1.500000 1.000000 2.000000 0.000000</Vector4>
+					</property>
+					<property>
+						TintlColor
+						<Vector4>1.000000 0.823529 0.643137 0.850000</Vector4>
+					</property>
+				</material>
+				<groupOrigin>0.000000 3.567482 0.000005</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-23.392065 0.000000 -23.413700</min>
+		<max>23.392065 7.134963 23.413710</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>70272</geometrySize>
+</root>

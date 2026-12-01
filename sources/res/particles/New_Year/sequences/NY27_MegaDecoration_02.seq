@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>12.000001</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>-0.233081 0.001256 0.165888</inTangent>
+				<outTangent>-0.233081 0.001256 0.165888</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>3.000000</startTime>
+				<value>-0.699243 0.003767 0.497663</value>
+				<inTangent>-0.005889 -0.000089 0.091622</inTangent>
+				<outTangent>-0.005889 -0.000089 0.091622</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.000000</startTime>
+				<value>-0.035336 -0.000536 0.549730</value>
+				<inTangent>-0.107134 -0.000427 -0.317612</inTangent>
+				<outTangent>-0.107134 -0.000427 -0.317612</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.000000</startTime>
+				<value>-1.342050 0.001205 -1.408011</value>
+				<inTangent>0.005889 0.000089 -0.091622</inTangent>
+				<outTangent>0.005889 0.000089 -0.091622</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.000001</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>0.447350 -0.000402 0.469337</inTangent>
+				<outTangent>0.447350 -0.000402 0.469337</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>scale</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.000000 1.000000 1.000000</value>
+				<inTangent>0.000000 -0.007500 0.000000</inTangent>
+				<outTangent>0.000000 -0.007500 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>1.000000 0.985000 1.000000</value>
+				<inTangent>0.000000 0.000500 0.000000</inTangent>
+				<outTangent>0.000000 0.000500 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.000000</startTime>
+				<value>1.000000 1.002000 1.000000</value>
+				<inTangent>0.000000 -0.001250 0.000000</inTangent>
+				<outTangent>0.000000 -0.001250 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.000000</startTime>
+				<value>1.000000 0.980000 1.000000</value>
+				<inTangent>0.000000 -0.000250 0.000000</inTangent>
+				<outTangent>0.000000 -0.000250 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.000000</startTime>
+				<value>1.000000 1.001000 1.000000</value>
+				<inTangent>0.000000 0.001250 0.000000</inTangent>
+				<outTangent>0.000000 0.001250 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.000001</startTime>
+				<value>1.000000 0.985000 1.000000</value>
+				<inTangent>0.000000 -0.000250 0.000000</inTangent>
+				<outTangent>0.000000 -0.000250 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.000001</startTime>
+				<value>1.000000 1.000000 1.000000</value>
+				<inTangent>-0.000000 0.007500 -0.000000</inTangent>
+				<outTangent>-0.000000 0.007500 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

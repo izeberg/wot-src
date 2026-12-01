@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+		<node>
+			<identifier>lod0</identifier>
+			<transform>
+				<row0>1.000000 0.000000 0.000000</row0>
+				<row1>0.000000 1.000000 0.000000</row1>
+				<row2>0.000000 0.000000 1.000000</row2>
+				<row3>0.000000 0.000000 0.000000</row3>
+			</transform>
+			<node>
+				<identifier>turret_01</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.000000 0.000000 0.000000</row3>
+				</transform>
+			</node>
+		</node>
+		<node>
+			<identifier>nodes_01</identifier>
+			<transform>
+				<row0>1.000000 0.000000 0.000000</row0>
+				<row1>0.000000 1.000000 0.000000</row1>
+				<row2>0.000000 0.000000 1.000000</row2>
+				<row3>0.000000 0.000000 0.000000</row3>
+			</transform>
+			<node>
+				<identifier>HP_gunJoint</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-0.002456 0.431995 1.293419</row3>
+				</transform>
+			</node>
+			<node>
+				<identifier>radar</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.696500 1.867343 -2.501626</row3>
+				</transform>
+				<node>
+					<identifier>radar_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-0.696500 -1.867343 2.501626</row3>
+					</transform>
+				</node>
+			</node>
+		</node>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>radar_BlendBone</node>
+		<geometry>
+			<vertices>turret_01_rafarShape.vertices</vertices>
+			<stream>turret_01_rafarShape.colour</stream>
+			<primitive>turret_01_rafarShape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>tank_turret_01_skinned</identifier>
+					<fx>shaders/std_effects/PBS_tank_skinned.fx</fx>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>0</materialKind>
+					<property>
+						diffuseMap
+						<Texture>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/Kampfpanzer_67_HO26_3Dst_turret_01_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/Kampfpanzer_67_HO26_3Dst_turret_01_AO.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/Kampfpanzer_67_HO26_3Dst_turret_01_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/Kampfpanzer_67_HO26_3Dst_turret_01_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>0.696902 2.055054 2.384907</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>turret_01</node>
+		<geometry>
+			<vertices>turret_01Shape.vertices</vertices>
+			<stream>turret_01Shape.colour</stream>
+			<primitive>turret_01Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>tank_turret_01</identifier>
+					<fx>shaders/std_effects/PBS_tank.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>0</materialKind>
+					<property>
+						g_detailUVTiling
+						<Vector4>7.013700 3.506850 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_detailPowerGloss
+						<Float>
+							0.35
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_detailPowerAlbedo
+						<Float>
+							0.11
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_maskBias
+						<Float>
+							0.18
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_detailPower
+						<Float>5</Float>
+					</property>
+					<property>
+						metallicDetailMap
+						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
+					</property>
+					<property>
+						g_useDetailMetallic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/Kampfpanzer_67_HO26_3Dst_turret_01_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/Kampfpanzer_67_HO26_3Dst_turret_01_ANM.dds</Texture>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/Kampfpanzer_67_HO26_3Dst_turret_01_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/Kampfpanzer_67_HO26_3Dst_turret_01_AO.dds</Texture>
+					</property>
+					<property>
+						alphaReference
+						<Int>64</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_defaultDetail
+						<Bool>false</Bool>
+					</property>
+					<property>
+						g_detailParams
+						<matrix>
+							<element>39927265</element>
+							<element>1020081200</element>
+							<element>89614182</element>
+							<element>1006632960</element>
+							<element>427836641</element>
+							<element>1006632960</element>
+							<element>931158886</element>
+							<element>1006632960</element>
+							<element>327172096</element>
+							<element>1006632960</element>
+							<element>159399936</element>
+							<element>1006632960</element>
+							<element>536888934</element>
+							<element>0</element>
+							<element>994059233</element>
+							<element>1006632960</element>
+						</matrix>
+					</property>
+				</material>
+				<groupOrigin>0.000000 1.414675 -0.976813</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				1
+				<material>
+					<identifier>tank_net</identifier>
+					<fx>shaders/std_effects/PBS_ext.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>0</materialKind>
+					<property>
+						alphaReference
+						<Int>128</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/Kampfpanzer_67_HO26_3Dst_net_AM.dds</Texture>
+					</property>
+					<property>
+						doubleSided
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableTransmission
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/Kampfpanzer_67_HO26_3Dst_net_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/Kampfpanzer_67_HO26_3Dst_net_ANM.dds</Texture>
+					</property>
+					<property>
+						g_vertexAnimationParams
+						<Vector4>0.170000 0.080000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_vertexColorMode
+						<Int>1</Int>
+					</property>
+				</material>
+				<groupOrigin>-0.163769 0.550715 -1.294170</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<constraints/>
+	<boundingBox>
+		<min>-1.746062 0.016828 -3.507867</min>
+		<max>1.569472 2.808350 1.516453</max>
+	</boundingBox>
+	<geometrySize>2883892</geometrySize>
+</root>

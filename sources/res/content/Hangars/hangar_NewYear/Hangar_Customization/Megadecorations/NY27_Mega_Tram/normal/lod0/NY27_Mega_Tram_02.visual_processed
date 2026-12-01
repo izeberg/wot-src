@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0</identifier>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>110</materialKind>
+					<fx>shaders/std_effects/glow.fx</fx>
+					<property>
+						destBlend
+						<Int>2</Int>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/NY_UniversalTextures/NY_UniversalDecor/NY_UniversalDecor_AM.dds</Texture>
+					</property>
+					<property>
+						g_tintColor
+						<Vector4>0.662745 0.682353 0.850980 1.000000</Vector4>
+					</property>
+					<property>
+						selfIllumination
+						<Float>3.000000</Float>
+					</property>
+					<property>
+						srcBlend
+						<Int>9</Int>
+					</property>
+				</material>
+				<groupOrigin>0.002071 1.773856 -0.001689</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-1.117079 0.848975 -4.738860</min>
+		<max>1.121222 2.572828 4.735482</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>4034</geometrySize>
+</root>

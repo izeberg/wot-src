@@ -1,0 +1,1625 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+		<node>
+			<identifier>nyBoy01_root_jnt</identifier>
+			<transform>
+				<row0>1.000000 0.000000 0.000000</row0>
+				<row1>0.000000 1.000000 0.000000</row1>
+				<row2>0.000000 0.000000 1.000000</row2>
+				<row3>0.000000 0.000015 0.000000</row3>
+			</transform>
+			<node>
+				<identifier>nyBoy01_root_jnt_BlendBone</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 -1.000000</row2>
+					<row3>0.000000 -0.000015 0.000000</row3>
+				</transform>
+			</node>
+			<node>
+				<identifier>nyBoy01_hips_jnt</identifier>
+				<transform>
+					<row0>-0.001665 0.999554 -0.029823</row0>
+					<row1>-0.000055 -0.029823 -0.999555</row1>
+					<row2>-0.999999 -0.001663 0.000105</row2>
+					<row3>-0.000069 0.570775 0.011982</row3>
+				</transform>
+				<node>
+					<identifier>nyBoy01_leg_left_jnt</identifier>
+					<transform>
+						<row0>-0.994407 0.098860 -0.037162</row0>
+						<row1>0.098837 0.995101 0.002471</row1>
+						<row2>0.037224 -0.001216 -0.999306</row2>
+						<row3>-0.000121 -0.000013 -0.065865</row3>
+					</transform>
+					<node>
+						<identifier>nyBoy01_knee_left_jnt</identifier>
+						<transform>
+							<row0>0.973261 -0.228010 -0.027817</row0>
+							<row1>0.227973 0.973657 -0.004519</row1>
+							<row2>0.028115 -0.001944 0.999603</row2>
+							<row3>0.238687 0.000000 0.000000</row3>
+						</transform>
+						<node>
+							<identifier>nyBoy01_ancle_left_jnt1</identifier>
+							<transform>
+								<row0>0.362383 0.932010 -0.005973</row0>
+								<row1>-0.931970 0.362425 0.008934</row1>
+								<row2>0.010492 0.002329 0.999942</row2>
+								<row3>0.277136 0.000000 0.000000</row3>
+							</transform>
+							<node>
+								<identifier>nyBoy01_toe_left_jnt</identifier>
+								<transform>
+									<row0>0.861945 0.507002 0.000025</row0>
+									<row1>-0.507002 0.861945 -0.000007</row1>
+									<row2>-0.000025 -0.000007 1.000000</row2>
+									<row3>0.116965 0.000000 0.000000</row3>
+								</transform>
+								<node>
+									<identifier>nyBoy01_toe_left_jnt_BlendBone</identifier>
+									<transform>
+										<row0>-0.000600 -0.000007 1.000000</row0>
+										<row1>0.000000 1.000000 0.000007</row1>
+										<row2>1.000000 -0.000000 0.000600</row2>
+										<row3>-0.060904 0.000001 -0.077969</row3>
+									</transform>
+								</node>
+							</node>
+							<node>
+								<identifier>nyBoy01_ancle_left_jnt1_BlendBone</identifier>
+								<transform>
+									<row0>-0.000538 -0.000317 1.000000</row0>
+									<row1>-0.507001 0.861945 -0.000000</row1>
+									<row2>0.861945 0.507001 0.000624</row2>
+									<row3>0.064470 -0.030877 -0.077971</row3>
+								</transform>
+							</node>
+						</node>
+						<node>
+							<identifier>nyBoy01_knee_left_jnt_BlendBone</identifier>
+							<transform>
+								<row0>0.010592 0.001713 0.999943</row0>
+								<row1>-0.987036 -0.160140 0.010729</row1>
+								<row2>-0.160149 0.987093 0.000005</row2>
+								<row3>0.328458 0.048715 -0.078627</row3>
+							</transform>
+						</node>
+					</node>
+					<node>
+						<identifier>nyBoy01_leg_left_jnt_BlendBone</identifier>
+						<transform>
+							<row0>0.038812 -0.002691 0.999243</row0>
+							<row1>-0.996850 0.069111 0.038905</row1>
+							<row2>0.069164 0.997605 -0.000000</row2>
+							<row3>0.567257 -0.027307 -0.087953</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>nyBoy01_leg_right_jnt</identifier>
+					<transform>
+						<row0>0.994278 -0.098864 -0.040462</row0>
+						<row1>-0.098827 -0.995100 0.002910</row1>
+						<row2>-0.040552 0.001105 -0.999177</row2>
+						<row3>0.000098 -0.000005 0.065727</row3>
+					</transform>
+					<node>
+						<identifier>nyBoy01_knee_right_jnt</identifier>
+						<transform>
+							<row0>0.973262 -0.228009 -0.027817</row0>
+							<row1>0.227973 0.973657 -0.004519</row1>
+							<row2>0.028115 -0.001944 0.999603</row2>
+							<row3>-0.238687 -0.000000 0.000000</row3>
+						</transform>
+						<node>
+							<identifier>nyBoy01_ancle_right_jnt1</identifier>
+							<transform>
+								<row0>0.362382 0.932010 -0.005973</row0>
+								<row1>-0.931970 0.362424 0.008934</row1>
+								<row2>0.010492 0.002329 0.999942</row2>
+								<row3>-0.277136 0.000000 0.000000</row3>
+							</transform>
+							<node>
+								<identifier>nyBoy01_toe_right_jnt</identifier>
+								<transform>
+									<row0>0.861945 0.507002 0.000025</row0>
+									<row1>-0.507002 0.861945 -0.000007</row1>
+									<row2>-0.000025 -0.000007 1.000000</row2>
+									<row3>-0.116965 0.000000 -0.000000</row3>
+								</transform>
+								<node>
+									<identifier>nyBoy01_toeTip_right_jnt</identifier>
+									<transform>
+										<row0>1.000000 -0.000000 -0.000000</row0>
+										<row1>-0.000000 1.000000 -0.000000</row1>
+										<row2>0.000000 0.000000 1.000000</row2>
+										<row3>-0.043734 0.000000 -0.000000</row3>
+									</transform>
+									<node>
+										<identifier>nyBoy01_toeTip_right_jnt_BlendBone</identifier>
+										<transform>
+											<row0>-0.000600 -0.000007 1.000000</row0>
+											<row1>-0.000001 -1.000000 -0.000006</row1>
+											<row2>-0.999999 0.000002 -0.000599</row2>
+											<row3>0.104639 -0.000002 0.077969</row3>
+										</transform>
+									</node>
+									<node>
+										<identifier>nyBoy01_toeTip_right_jnt_BlendBone</identifier>
+										<transform>
+											<row0>-0.000600 -0.000007 1.000000</row0>
+											<row1>-0.000001 -1.000000 -0.000006</row1>
+											<row2>-0.999999 0.000002 -0.000599</row2>
+											<row3>0.104639 -0.000002 0.077969</row3>
+										</transform>
+									</node>
+								</node>
+								<node>
+									<identifier>nyBoy01_toe_right_jnt_BlendBone</identifier>
+									<transform>
+										<row0>-0.000600 -0.000007 1.000000</row0>
+										<row1>-0.000001 -1.000000 -0.000007</row1>
+										<row2>-1.000000 0.000001 -0.000600</row2>
+										<row3>0.060904 -0.000001 0.077969</row3>
+									</transform>
+								</node>
+							</node>
+							<node>
+								<identifier>nyBoy01_ancle_right_jnt1_BlendBone</identifier>
+								<transform>
+									<row0>-0.000538 -0.000317 1.000000</row0>
+									<row1>0.507001 -0.861945 -0.000000</row1>
+									<row2>-0.861945 -0.507001 -0.000624</row2>
+									<row3>-0.064470 0.030877 0.077971</row3>
+								</transform>
+							</node>
+						</node>
+						<node>
+							<identifier>nyBoy01_knee_right_jnt_BlendBone</identifier>
+							<transform>
+								<row0>0.010592 0.001713 0.999943</row0>
+								<row1>0.987036 0.160141 -0.010729</row1>
+								<row2>0.160150 -0.987093 -0.000005</row2>
+								<row3>-0.328457 -0.048715 0.078627</row3>
+							</transform>
+						</node>
+					</node>
+					<node>
+						<identifier>nyBoy01_leg_right_jnt_BlendBone</identifier>
+						<transform>
+							<row0>0.038812 -0.002691 0.999243</row0>
+							<row1>0.996850 -0.069111 -0.038905</row1>
+							<row2>-0.069163 -0.997605 0.000000</row2>
+							<row3>-0.567257 0.027307 0.087953</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>nyBoy01_spine01_jnt</identifier>
+					<transform>
+						<row0>0.998477 0.055159 -0.001259</row0>
+						<row1>-0.055158 0.998477 0.000751</row1>
+						<row2>0.001299 -0.000680 0.999999</row2>
+						<row3>0.034578 0.000000 0.000000</row3>
+					</transform>
+					<node>
+						<identifier>nyBoy01_spine02_jnt</identifier>
+						<transform>
+							<row0>0.999886 0.012655 -0.008265</row0>
+							<row1>-0.012655 0.999920 0.000028</row1>
+							<row2>0.008264 0.000076 0.999966</row2>
+							<row3>0.105899 -0.000000 0.000000</row3>
+						</transform>
+						<node>
+							<identifier>nyBoy01_spine03_jnt</identifier>
+							<transform>
+								<row0>0.992623 -0.120982 0.007881</row0>
+								<row1>0.120978 0.992655 0.000928</row1>
+								<row2>-0.007935 0.000032 0.999969</row2>
+								<row3>0.098851 0.000000 0.000000</row3>
+							</transform>
+							<node>
+								<identifier>nyBoy01_chest_jnt</identifier>
+								<transform>
+									<row0>0.985606 -0.169057 0.000120</row0>
+									<row1>0.169057 0.985606 0.000031</row1>
+									<row2>-0.000124 -0.000010 1.000000</row2>
+									<row3>0.092215 0.000000 0.000000</row3>
+								</transform>
+								<node>
+									<identifier>nyBoy01_neck_jnt</identifier>
+									<transform>
+										<row0>1.000000 0.000000 -0.000000</row0>
+										<row1>0.000000 1.000000 -0.000738</row1>
+										<row2>-0.000000 0.000738 1.000000</row2>
+										<row3>0.073618 0.000000 -0.000000</row3>
+									</transform>
+									<node>
+										<identifier>nyBoy01_head_jnt</identifier>
+										<transform>
+											<row0>0.981341 0.192275 0.000000</row0>
+											<row1>-0.192275 0.981341 0.000000</row1>
+											<row2>0.000000 0.000000 1.000000</row2>
+											<row3>0.087813 0.007985 0.000496</row3>
+										</transform>
+										<node>
+											<identifier>nyBoy01_headTip_jnt</identifier>
+											<transform>
+												<row0>1.000000 -0.000000 -0.000000</row0>
+												<row1>-0.000000 1.000000 0.000000</row1>
+												<row2>-0.000000 0.000000 1.000000</row2>
+												<row3>0.124669 -0.000000 0.000000</row3>
+											</transform>
+											<node>
+												<identifier>nyBoy01_headTip_jnt_BlendBone</identifier>
+												<transform>
+													<row0>0.000001 0.000007 -1.000001</row0>
+													<row1>1.000000 0.000002 0.000001</row1>
+													<row2>-0.000002 1.000000 0.000007</row2>
+													<row3>-1.186058 0.017697 0.000110</row3>
+												</transform>
+											</node>
+											<node>
+												<identifier>nyBoy01_headTip_jnt_BlendBone</identifier>
+												<transform>
+													<row0>0.000001 0.000007 -1.000001</row0>
+													<row1>1.000000 0.000002 0.000001</row1>
+													<row2>-0.000002 1.000000 0.000007</row2>
+													<row3>-1.186058 0.017697 0.000110</row3>
+												</transform>
+											</node>
+										</node>
+										<node>
+											<identifier>nyBoy01_head_jnt_BlendBone</identifier>
+											<transform>
+												<row0>0.000001 0.000007 -1.000000</row0>
+												<row1>1.000000 0.000000 0.000001</row1>
+												<row2>-0.000000 1.000000 0.000007</row2>
+												<row3>-1.061388 0.017699 0.000109</row3>
+											</transform>
+										</node>
+									</node>
+									<node>
+										<identifier>nyBoy01_neck_jnt_BlendBone</identifier>
+										<transform>
+											<row0>-0.000000 0.000007 -1.000000</row0>
+											<row1>0.981341 0.192275 0.000001</row1>
+											<row2>-0.192275 0.981341 0.000007</row2>
+											<row3>-0.957174 -0.178725 0.000605</row3>
+										</transform>
+									</node>
+								</node>
+								<node>
+									<identifier>nyBoy01_scarf00_jnt</identifier>
+									<transform>
+										<row0>-0.997891 0.052336 -0.038405</row0>
+										<row1>0.052173 0.998624 0.005230</row1>
+										<row2>0.038626 0.003215 -0.999249</row2>
+										<row3>0.008840 0.065009 0.005294</row3>
+									</transform>
+									<node>
+										<identifier>nyBoy01_scarf01_jnt</identifier>
+										<transform>
+											<row0>0.975305 -0.212879 -0.058851</row0>
+											<row1>0.213405 0.976960 0.002736</row1>
+											<row2>0.056913 -0.015227 0.998263</row2>
+											<row3>0.129391 0.000000 0.000000</row3>
+										</transform>
+										<node>
+											<identifier>nyBoy01_scarf02_jnt</identifier>
+											<transform>
+												<row0>1.000000 -0.000000 -0.000000</row0>
+												<row1>0.000000 1.000000 0.000000</row1>
+												<row2>-0.000000 -0.000000 1.000000</row2>
+												<row3>0.109459 -0.000000 -0.000000</row3>
+											</transform>
+											<node>
+												<identifier>nyBoy01_scarf02_jnt_BlendBone</identifier>
+												<transform>
+													<row0>-0.020119 0.005099 0.999786</row0>
+													<row1>-0.999318 0.030880 -0.020266</row1>
+													<row2>0.030977 0.999509 -0.004474</row2>
+													<row3>0.684136 -0.123643 0.016371</row3>
+												</transform>
+											</node>
+											<node>
+												<identifier>nyBoy01_scarf02_jnt_BlendBone</identifier>
+												<transform>
+													<row0>-0.020119 0.005099 0.999786</row0>
+													<row1>-0.999318 0.030880 -0.020266</row1>
+													<row2>0.030977 0.999509 -0.004474</row2>
+													<row3>0.684136 -0.123643 0.016371</row3>
+												</transform>
+											</node>
+										</node>
+										<node>
+											<identifier>nyBoy01_scarf01_jnt_BlendBone</identifier>
+											<transform>
+												<row0>-0.020118 0.005099 0.999785</row0>
+												<row1>-0.999318 0.030879 -0.020266</row1>
+												<row2>0.030975 0.999510 -0.004474</row2>
+												<row3>0.793594 -0.123641 0.016371</row3>
+											</transform>
+										</node>
+									</node>
+									<node>
+										<identifier>nyBoy01_scarf00_jnt_BlendBone</identifier>
+										<transform>
+											<row0>0.038367 -0.005960 0.999246</row0>
+											<row1>-0.969203 0.243209 0.038664</row1>
+											<row2>0.243256 0.969955 -0.003555</row2>
+											<row3>0.877933 -0.289981 -0.030700</row3>
+										</transform>
+									</node>
+								</node>
+								<node>
+									<identifier>nyBoy01_shoulder_left_jnt</identifier>
+									<transform>
+										<row0>-0.014043 -0.174407 -0.984573</row0>
+										<row1>-0.197428 0.965769 -0.168260</row1>
+										<row2>0.980217 0.192020 -0.047995</row2>
+										<row3>0.028946 -0.017481 -0.030945</row3>
+									</transform>
+									<node>
+										<identifier>nyBoy01_arm_left_jnt</identifier>
+										<transform>
+											<row0>0.755827 0.291300 -0.586405</row0>
+											<row1>-0.142074 0.947212 0.287410</row1>
+											<row2>0.639172 -0.133919 0.757314</row2>
+											<row3>0.070352 0.000000 0.000000</row3>
+										</transform>
+										<node>
+											<identifier>nyBoy01_foreArm_left_jnt</identifier>
+											<transform>
+												<row0>0.955481 0.279727 -0.093859</row0>
+												<row1>-0.278803 0.960071 0.023089</row1>
+												<row2>0.096570 0.004107 0.995318</row2>
+												<row3>0.216117 -0.000000 0.000000</row3>
+											</transform>
+											<node>
+												<identifier>nyBoy01_hand_left_jnt</identifier>
+												<transform>
+													<row0>0.992168 0.090354 -0.086244</row0>
+													<row1>-0.098684 0.990303 -0.097781</row1>
+													<row2>0.076573 0.105526 0.991464</row2>
+													<row3>0.172413 0.000000 -0.000000</row3>
+												</transform>
+												<node>
+													<identifier>nyBoy01_index00_left_jnt</identifier>
+													<transform>
+														<row0>0.991701 -0.102275 0.077906</row0>
+														<row1>-0.062354 0.147305 0.987124</row1>
+														<row2>-0.112434 -0.983789 0.139706</row2>
+														<row3>0.011319 0.007677 0.003995</row3>
+													</transform>
+													<node>
+														<identifier>nyBoy01_index01_left_jnt</identifier>
+														<transform>
+															<row0>0.899029 -0.340283 0.275597</row0>
+															<row1>0.308958 0.938938 0.151462</row1>
+															<row2>-0.310309 -0.051021 0.949266</row2>
+															<row3>0.040354 0.000000 0.000000</row3>
+														</transform>
+														<node>
+															<identifier>nyBoy01_index02_left_jnt</identifier>
+															<transform>
+																<row0>0.974953 -0.220802 0.026692</row0>
+																<row1>0.219902 0.974965 0.032971</row1>
+																<row2>-0.033304 -0.026276 0.999100</row2>
+																<row3>0.028779 0.000000 0.000000</row3>
+															</transform>
+															<node>
+																<identifier>nyBoy01_index03_left_jnt</identifier>
+																<transform>
+																	<row0>0.999570 0.005843 0.028735</row0>
+																	<row1>-0.005825 0.999983 -0.000693</row1>
+																	<row2>-0.028738 0.000526 0.999587</row2>
+																	<row3>0.015568 0.000000 0.000000</row3>
+																</transform>
+																<node>
+																	<identifier>nyBoy01_index04_left_jnt</identifier>
+																	<transform>
+																		<row0>1.000000 -0.000000 0.000000</row0>
+																		<row1>0.000000 1.000000 0.000000</row1>
+																		<row2>-0.000000 0.000000 1.000000</row2>
+																		<row3>0.018559 0.000000 0.000000</row3>
+																	</transform>
+																	<node>
+																		<identifier>nyBoy01_index04_left_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>0.286808 0.957643 0.025800</row0>
+																			<row1>-0.953789 0.287966 -0.085793</row1>
+																			<row2>0.089588 0.000002 -0.995979</row2>
+																			<row3>0.440617 -0.597681 0.159950</row3>
+																		</transform>
+																	</node>
+																	<node>
+																		<identifier>nyBoy01_index04_left_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>0.286808 0.957643 0.025800</row0>
+																			<row1>-0.953789 0.287966 -0.085793</row1>
+																			<row2>0.089588 0.000002 -0.995979</row2>
+																			<row3>0.440617 -0.597681 0.159950</row3>
+																		</transform>
+																	</node>
+																</node>
+																<node>
+																	<identifier>nyBoy01_index03_left_jnt_BlendBone</identifier>
+																	<transform>
+																		<row0>0.286808 0.957641 0.025799</row0>
+																		<row1>-0.953790 0.287966 -0.085792</row1>
+																		<row2>0.089587 0.000001 -0.995979</row2>
+																		<row3>0.459177 -0.597678 0.159949</row3>
+																	</transform>
+																</node>
+															</node>
+															<node>
+																<identifier>nyBoy01_index02_left_jnt_BlendBone</identifier>
+																<transform>
+																	<row0>0.280365 0.959314 0.033366</row0>
+																	<row1>-0.952592 0.282343 -0.113363</row1>
+																	<row2>0.118171 0.000001 -0.992993</row2>
+																	<row3>0.473433 -0.594901 0.173492</row3>
+																</transform>
+															</node>
+														</node>
+														<node>
+															<identifier>nyBoy01_index01_left_jnt_BlendBone</identifier>
+															<transform>
+																<row0>0.483186 0.872515 0.072450</row0>
+																<row1>-0.862870 0.488587 -0.129378</row1>
+																<row2>0.148282 0.000001 -0.988945</row2>
+																<row3>0.353756 -0.689101 0.166358</row3>
+															</transform>
+														</node>
+													</node>
+													<node>
+														<identifier>nyBoy01_index00_left_jnt_BlendBone</identifier>
+														<transform>
+															<row0>0.681487 0.651121 0.334092</row0>
+															<row1>-0.584645 0.758974 -0.286616</row1>
+															<row2>0.440189 -0.000000 -0.897905</row2>
+															<row3>0.093865 -0.775887 0.151039</row3>
+														</transform>
+													</node>
+												</node>
+												<node>
+													<identifier>nyBoy01_midle00_left_jnt</identifier>
+													<transform>
+														<row0>0.972317 -0.232385 0.024445</row0>
+														<row1>0.000728 0.107629 0.994191</row1>
+														<row2>-0.233666 -0.966650 0.104819</row2>
+														<row3>0.007216 -0.002462 0.007213</row3>
+													</transform>
+													<node>
+														<identifier>nyBoy01_midle01_left_jnt</identifier>
+														<transform>
+															<row0>0.964406 -0.215575 0.153131</row0>
+															<row1>0.206812 0.975786 0.071210</row1>
+															<row2>-0.164774 -0.037006 0.985637</row2>
+															<row3>0.038805 0.000000 0.000000</row3>
+														</transform>
+														<node>
+															<identifier>nyBoy01_midle02_left_jnt</identifier>
+															<transform>
+																<row0>0.877257 -0.479903 -0.010619</row0>
+																<row1>0.479071 0.873915 0.082239</row1>
+																<row2>-0.030186 -0.077232 0.996556</row2>
+																<row3>0.029011 0.000000 0.000000</row3>
+															</transform>
+															<node>
+																<identifier>nyBoy01_midle03_left_jnt</identifier>
+																<transform>
+																	<row0>0.999027 0.000000 0.044110</row0>
+																	<row1>-0.000000 1.000000 -0.000000</row1>
+																	<row2>-0.044110 -0.000000 0.999027</row2>
+																	<row3>0.019897 0.000000 -0.000000</row3>
+																</transform>
+																<node>
+																	<identifier>nyBoy01_midle04_left_jnt</identifier>
+																	<transform>
+																		<row0>1.000000 -0.000000 0.000000</row0>
+																		<row1>0.000000 1.000000 0.000000</row1>
+																		<row2>0.000000 -0.000000 1.000000</row2>
+																		<row3>0.019324 0.000000 0.000000</row3>
+																	</transform>
+																	<node>
+																		<identifier>nyBoy01_midle04_left_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>0.058330 0.998276 0.006766</row0>
+																			<row1>-0.991631 0.058720 -0.114988</row1>
+																			<row2>0.115187 0.000003 -0.993343</row2>
+																			<row3>0.555462 -0.471751 0.171353</row3>
+																		</transform>
+																	</node>
+																	<node>
+																		<identifier>nyBoy01_midle04_left_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>0.058330 0.998276 0.006766</row0>
+																			<row1>-0.991631 0.058720 -0.114988</row1>
+																			<row2>0.115187 0.000003 -0.993343</row2>
+																			<row3>0.555462 -0.471751 0.171353</row3>
+																		</transform>
+																	</node>
+																</node>
+																<node>
+																	<identifier>nyBoy01_midle03_left_jnt_BlendBone</identifier>
+																	<transform>
+																		<row0>0.058329 0.998275 0.006766</row0>
+																		<row1>-0.991630 0.058720 -0.114987</row1>
+																		<row2>0.115186 0.000002 -0.993344</row2>
+																		<row3>0.574786 -0.471749 0.171352</row3>
+																	</transform>
+																</node>
+															</node>
+															<node>
+																<identifier>nyBoy01_midle02_left_jnt_BlendBone</identifier>
+																<transform>
+																	<row0>0.057974 0.998274 0.009332</row0>
+																	<row1>-0.985593 0.058720 -0.158615</row1>
+																	<row2>0.158890 0.000002 -0.987296</row2>
+																	<row3>0.586565 -0.471749 0.196539</row3>
+																</transform>
+															</node>
+														</node>
+														<node>
+															<identifier>nyBoy01_midle01_left_jnt_BlendBone</identifier>
+															<transform>
+																<row0>0.528820 0.843865 0.090781</row0>
+																<row1>-0.831699 0.536556 -0.142774</row1>
+																<row2>0.169191 0.000001 -0.985583</row2>
+																<row3>0.311645 -0.708942 0.150837</row3>
+															</transform>
+														</node>
+													</node>
+													<node>
+														<identifier>nyBoy01_midle00_left_jnt_BlendBone</identifier>
+														<transform>
+															<row0>0.669560 0.706072 0.230548</row0>
+															<row1>-0.667604 0.708141 -0.229874</row1>
+															<row2>0.325568 0.000000 -0.945519</row2>
+															<row3>0.167885 -0.764540 0.145909</row3>
+														</transform>
+													</node>
+												</node>
+												<node>
+													<identifier>nyBoy01_pinky00_left_jnt</identifier>
+													<transform>
+														<row0>0.895892 -0.437440 0.077612</row0>
+														<row1>-0.025340 0.124098 0.991946</row1>
+														<row2>-0.443548 -0.890644 0.100094</row2>
+														<row3>-0.003015 -0.018878 0.000824</row3>
+													</transform>
+													<node>
+														<identifier>nyBoy01_pinky01_left_jnt</identifier>
+														<transform>
+															<row0>0.840157 -0.536051 -0.082374</row0>
+															<row1>0.541033 0.838955 0.058631</row1>
+															<row2>0.037679 -0.093826 0.994875</row2>
+															<row3>0.032302 0.000000 0.000000</row3>
+														</transform>
+														<node>
+															<identifier>nyBoy01_pinky02_left_jnt</identifier>
+															<transform>
+																<row0>0.928988 -0.363588 -0.069170</row0>
+																<row1>0.367858 0.927650 0.064387</row1>
+																<row2>0.040755 -0.085260 0.995525</row2>
+																<row3>0.022101 0.000000 0.000000</row3>
+															</transform>
+															<node>
+																<identifier>nyBoy01_pinky03_left_jnt</identifier>
+																<transform>
+																	<row0>0.998315 -0.020099 -0.054434</row0>
+																	<row1>0.020389 0.999781 0.004781</row1>
+																	<row2>0.054326 -0.005883 0.998506</row2>
+																	<row3>0.012022 0.000000 0.000000</row3>
+																</transform>
+																<node>
+																	<identifier>nyBoy01_pinky04_left_jnt</identifier>
+																	<transform>
+																		<row0>1.000000 -0.000000 0.000000</row0>
+																		<row1>0.000000 1.000000 -0.000000</row1>
+																		<row2>0.000000 0.000000 1.000000</row2>
+																		<row3>0.017417 0.000000 0.000000</row3>
+																	</transform>
+																	<node>
+																		<identifier>nyBoy01_pinky04_left_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>-0.154160 0.987016 -0.045120</row0>
+																			<row1>-0.947270 -0.160627 -0.277270</row1>
+																			<row2>0.280916 0.000003 -0.959731</row2>
+																			<row3>0.619264 -0.308838 0.264149</row3>
+																		</transform>
+																	</node>
+																	<node>
+																		<identifier>nyBoy01_pinky04_left_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>-0.154160 0.987016 -0.045120</row0>
+																			<row1>-0.947270 -0.160627 -0.277270</row1>
+																			<row2>0.280916 0.000003 -0.959731</row2>
+																			<row3>0.619264 -0.308838 0.264149</row3>
+																		</transform>
+																	</node>
+																</node>
+																<node>
+																	<identifier>nyBoy01_pinky03_left_jnt_BlendBone</identifier>
+																	<transform>
+																		<row0>-0.154161 0.987015 -0.045121</row0>
+																		<row1>-0.947270 -0.160628 -0.277268</row1>
+																		<row2>0.280916 0.000002 -0.959733</row2>
+																		<row3>0.636681 -0.308837 0.264148</row3>
+																	</transform>
+																</node>
+															</node>
+															<node>
+																<identifier>nyBoy01_pinky02_left_jnt_BlendBone</identifier>
+																<transform>
+																	<row0>-0.136228 0.990162 -0.031943</row0>
+																	<row1>-0.964012 -0.139923 -0.226058</row1>
+																	<row2>0.228304 0.000002 -0.973590</row2>
+																	<row3>0.655683 -0.323120 0.227619</row3>
+																</transform>
+															</node>
+														</node>
+														<node>
+															<identifier>nyBoy01_pinky01_left_jnt_BlendBone</identifier>
+															<transform>
+																<row0>0.236384 0.970778 0.041377</row0>
+																<row1>-0.956241 0.239978 -0.167375</row1>
+																<row2>0.172414 0.000002 -0.985025</row2>
+																<row3>0.521637 -0.557547 0.160442</row3>
+															</transform>
+														</node>
+													</node>
+													<node>
+														<identifier>nyBoy01_pinky00_left_jnt_BlendBone</identifier>
+														<transform>
+															<row0>0.725381 0.683844 0.078611</row0>
+															<row1>-0.679863 0.729629 -0.073678</row1>
+															<row2>0.107741 0.000000 -0.994179</row2>
+															<row3>0.174953 -0.762435 0.083961</row3>
+														</transform>
+													</node>
+												</node>
+												<node>
+													<identifier>nyBoy01_ring00_left_jnt</identifier>
+													<transform>
+														<row0>0.939706 -0.335815 0.064655</row0>
+														<row1>-0.024173 0.123363 0.992067</row1>
+														<row2>-0.341127 -0.933815 0.107807</row2>
+														<row3>0.002846 -0.011639 0.006228</row3>
+													</transform>
+													<node>
+														<identifier>nyBoy01_ring01_left_jnt</identifier>
+														<transform>
+															<row0>0.899337 -0.437084 0.012237</row0>
+															<row1>0.433999 0.895699 0.096787</row1>
+															<row2>-0.053265 -0.081733 0.995230</row2>
+															<row3>0.037096 0.000000 -0.000000</row3>
+														</transform>
+														<node>
+															<identifier>nyBoy01_ring02_left_jnt</identifier>
+															<transform>
+																<row0>0.878446 -0.477556 0.016521</row0>
+																<row1>0.474449 0.875801 0.088720</row1>
+																<row2>-0.056838 -0.070098 0.995920</row2>
+																<row3>0.027470 0.000000 0.000000</row3>
+															</transform>
+															<node>
+																<identifier>nyBoy01_ring03_left_jnt</identifier>
+																<transform>
+																	<row0>0.999704 -0.013039 -0.020533</row0>
+																	<row1>0.013081 0.999913 0.001920</row1>
+																	<row2>0.020506 -0.002188 0.999787</row2>
+																	<row3>0.018837 -0.000000 0.000000</row3>
+																</transform>
+																<node>
+																	<identifier>nyBoy01_ring04_left_jnt</identifier>
+																	<transform>
+																		<row0>1.000000 -0.000000 -0.000000</row0>
+																		<row1>-0.000000 1.000000 -0.000000</row1>
+																		<row2>-0.000000 -0.000000 1.000000</row2>
+																		<row3>0.017610 0.000000 0.000000</row3>
+																	</transform>
+																	<node>
+																		<identifier>nyBoy01_ring04_left_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>-0.158413 0.987016 -0.026583</row0>
+																			<row1>-0.973403 -0.160627 -0.163354</row1>
+																			<row2>0.165502 0.000003 -0.986209</row2>
+																			<row3>0.635023 -0.321716 0.199979</row3>
+																		</transform>
+																	</node>
+																	<node>
+																		<identifier>nyBoy01_ring04_left_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>-0.158413 0.987016 -0.026583</row0>
+																			<row1>-0.973403 -0.160627 -0.163354</row1>
+																			<row2>0.165502 0.000003 -0.986209</row2>
+																			<row3>0.635023 -0.321716 0.199979</row3>
+																		</transform>
+																	</node>
+																</node>
+																<node>
+																	<identifier>nyBoy01_ring03_left_jnt_BlendBone</identifier>
+																	<transform>
+																		<row0>-0.158414 0.987015 -0.026582</row0>
+																		<row1>-0.973403 -0.160628 -0.163353</row1>
+																		<row2>0.165502 0.000002 -0.986209</row2>
+																		<row3>0.652633 -0.321714 0.199978</row3>
+																	</transform>
+																</node>
+															</node>
+															<node>
+																<identifier>nyBoy01_ring02_left_jnt_BlendBone</identifier>
+																<transform>
+																	<row0>-0.146000 0.989052 -0.021428</row0>
+																	<row1>-0.978566 -0.147565 -0.143640</row1>
+																	<row2>0.145229 0.000002 -0.989398</row2>
+																	<row3>0.671169 -0.330633 0.185917</row3>
+																</transform>
+															</node>
+														</node>
+														<node>
+															<identifier>nyBoy01_ring01_left_jnt_BlendBone</identifier>
+															<transform>
+																<row0>0.342219 0.937438 0.063996</row0>
+																<row1>-0.921466 0.348152 -0.172312</row1>
+																<row2>0.183812 0.000001 -0.982961</row2>
+																<row3>0.449620 -0.623121 0.166913</row3>
+															</transform>
+														</node>
+													</node>
+													<node>
+														<identifier>nyBoy01_ring00_left_jnt_BlendBone</identifier>
+														<transform>
+															<row0>0.711210 0.684853 0.158610</row0>
+															<row1>-0.668433 0.728681 -0.149070</row1>
+															<row2>0.217667 0.000000 -0.976023</row2>
+															<row3>0.162131 -0.768293 0.111308</row3>
+														</transform>
+													</node>
+												</node>
+												<node>
+													<identifier>nyBoy01_thumb01_left_jnt</identifier>
+													<transform>
+														<row0>0.943095 0.107715 -0.314593</row0>
+														<row1>-0.067666 0.988452 0.135587</row1>
+														<row2>0.325565 -0.106584 0.939493</row2>
+														<row3>0.007177 0.015591 -0.005611</row3>
+													</transform>
+													<node>
+														<identifier>nyBoy01_thumb02_left_jnt</identifier>
+														<transform>
+															<row0>0.997754 -0.058527 0.032584</row0>
+															<row1>0.059295 0.997972 -0.023129</row1>
+															<row2>-0.031164 0.025009 0.999201</row2>
+															<row3>0.023047 -0.000000 -0.000000</row3>
+														</transform>
+														<node>
+															<identifier>nyBoy01_thumb03_left_jnt</identifier>
+															<transform>
+																<row0>0.949529 -0.313207 -0.017201</row0>
+																<row1>0.313335 0.949628 0.005295</row1>
+																<row2>0.014676 -0.010417 0.999838</row2>
+																<row3>0.025660 0.000000 0.000000</row3>
+															</transform>
+															<node>
+																<identifier>nyBoy01_thumb04_left_jnt</identifier>
+																<transform>
+																	<row0>1.000000 0.000000 -0.000000</row0>
+																	<row1>0.000000 1.000000 0.000000</row1>
+																	<row2>0.000000 -0.000000 1.000000</row2>
+																	<row3>0.020512 0.000000 0.000000</row3>
+																</transform>
+																<node>
+																	<identifier>nyBoy01_thumb04_left_jnt_BlendBone</identifier>
+																	<transform>
+																		<row0>0.383879 -0.118172 0.915791</row0>
+																		<row1>-0.875258 0.269435 0.401656</row1>
+																		<row2>0.294211 0.955739 0.000002</row2>
+																		<row3>0.360067 -0.251984 -0.622681</row3>
+																	</transform>
+																</node>
+																<node>
+																	<identifier>nyBoy01_thumb04_left_jnt_BlendBone</identifier>
+																	<transform>
+																		<row0>0.383879 -0.118172 0.915791</row0>
+																		<row1>-0.875258 0.269435 0.401656</row1>
+																		<row2>0.294211 0.955739 0.000002</row2>
+																		<row3>0.360067 -0.251984 -0.622681</row3>
+																	</transform>
+																</node>
+															</node>
+															<node>
+																<identifier>nyBoy01_thumb03_left_jnt_BlendBone</identifier>
+																<transform>
+																	<row0>0.383879 -0.118172 0.915791</row0>
+																	<row1>-0.875259 0.269434 0.401656</row1>
+																	<row2>0.294209 0.955741 0.000001</row2>
+																	<row3>0.380580 -0.251983 -0.622680</row3>
+																</transform>
+															</node>
+														</node>
+														<node>
+															<identifier>nyBoy01_thumb02_left_jnt_BlendBone</identifier>
+															<transform>
+																<row0>0.340917 -0.241993 0.908414</row0>
+																<row1>-0.740766 0.525815 0.418073</row1>
+																<row2>0.578828 0.815450 0.000001</row2>
+																<row3>0.298937 -0.352004 -0.630460</row3>
+															</transform>
+														</node>
+													</node>
+													<node>
+														<identifier>nyBoy01_thumb01_left_jnt_BlendBone</identifier>
+														<transform>
+															<row0>0.297492 -0.238737 0.924394</row0>
+															<row1>-0.720953 0.578559 0.381440</row1>
+															<row2>0.625880 0.779919 0.000001</row2>
+															<row3>0.320089 -0.384554 -0.612074</row3>
+														</transform>
+													</node>
+												</node>
+												<node>
+													<identifier>nyBoy01_hand_left_jnt_BlendBone</identifier>
+													<transform>
+														<row0>0.597668 -0.302461 0.742503</row0>
+														<row1>-0.594893 0.453565 0.663612</row1>
+														<row2>0.537491 0.838329 -0.091149</row2>
+														<row3>0.135803 -0.264806 -0.733488</row3>
+													</transform>
+												</node>
+											</node>
+											<node>
+												<identifier>nyBoy01_foreArm_left_jnt_BlendBone</identifier>
+												<transform>
+													<row0>0.679691 -0.167174 0.714194</row0>
+													<row1>-0.584178 0.465445 0.664904</row1>
+													<row2>0.443572 0.869146 -0.218699</row2>
+													<row3>0.277119 -0.327370 -0.713047</row3>
+												</transform>
+											</node>
+										</node>
+										<node>
+											<identifier>nyBoy01_arm_left_jnt_BlendBone</identifier>
+											<transform>
+												<row0>0.765010 0.032562 0.643195</row0>
+												<row1>-0.623728 0.286180 0.727368</row1>
+												<row2>0.160385 0.957622 -0.239241</row2>
+												<row3>0.503311 -0.239709 -0.743277</row3>
+											</transform>
+										</node>
+									</node>
+									<node>
+										<identifier>nyBoy01_shoulder_left_jnt_BlendBone</identifier>
+										<transform>
+											<row0>0.984701 0.167554 0.047854</row0>
+											<row1>-0.047176 -0.008027 0.998854</row1>
+											<row2>-0.167746 0.985830 0.000000</row2>
+											<row3>0.009742 0.019098 -0.926933</row3>
+										</transform>
+									</node>
+								</node>
+								<node>
+									<identifier>nyBoy01_shoulder_right_jnt</identifier>
+									<transform>
+										<row0>0.014043 0.172967 -0.984827</row0>
+										<row1>0.197428 -0.966014 -0.166848</row1>
+										<row2>-0.980217 -0.192090 -0.047714</row2>
+										<row3>0.028946 -0.017435 0.030971</row3>
+									</transform>
+									<node>
+										<identifier>nyBoy01_arm_right_jnt</identifier>
+										<transform>
+											<row0>0.755828 0.291296 -0.586405</row0>
+											<row1>-0.142071 0.947213 0.287408</row1>
+											<row2>0.639172 -0.133920 0.757314</row2>
+											<row3>-0.070352 -0.000000 0.000000</row3>
+										</transform>
+										<node>
+											<identifier>nyBoy01_foreArm_right_jnt</identifier>
+											<transform>
+												<row0>0.955478 0.279734 -0.093862</row0>
+												<row1>-0.278809 0.960069 0.023090</row1>
+												<row2>0.096572 0.004108 0.995318</row2>
+												<row3>-0.216116 -0.000000 0.000000</row3>
+											</transform>
+											<node>
+												<identifier>nyBoy01_hand_right_jnt</identifier>
+												<transform>
+													<row0>0.992169 0.090348 -0.086242</row0>
+													<row1>-0.098678 0.990304 -0.097782</row1>
+													<row2>0.076571 0.105526 0.991464</row2>
+													<row3>-0.172414 0.000000 -0.000001</row3>
+												</transform>
+												<node>
+													<identifier>nyBoy01_index00_right_jnt</identifier>
+													<transform>
+														<row0>0.991701 -0.102270 0.077904</row0>
+														<row1>-0.062354 0.147306 0.987124</row1>
+														<row2>-0.112429 -0.983790 0.139706</row2>
+														<row3>-0.011319 -0.007677 -0.003994</row3>
+													</transform>
+													<node>
+														<identifier>nyBoy01_index01_right_jnt</identifier>
+														<transform>
+															<row0>0.899029 -0.340283 0.275597</row0>
+															<row1>0.308958 0.938938 0.151462</row1>
+															<row2>-0.310309 -0.051021 0.949266</row2>
+															<row3>-0.040353 -0.000000 0.000001</row3>
+														</transform>
+														<node>
+															<identifier>nyBoy01_index02_right_jnt</identifier>
+															<transform>
+																<row0>0.974953 -0.220802 0.026692</row0>
+																<row1>0.219902 0.974965 0.032971</row1>
+																<row2>-0.033304 -0.026276 0.999100</row2>
+																<row3>-0.028779 -0.000001 -0.000000</row3>
+															</transform>
+															<node>
+																<identifier>nyBoy01_index03_right_jnt</identifier>
+																<transform>
+																	<row0>0.999570 0.005843 0.028735</row0>
+																	<row1>-0.005825 0.999983 -0.000693</row1>
+																	<row2>-0.028738 0.000526 0.999587</row2>
+																	<row3>-0.015569 0.000001 0.000000</row3>
+																</transform>
+																<node>
+																	<identifier>nyBoy01_index04_right_jnt</identifier>
+																	<transform>
+																		<row0>1.000000 0.000000 0.000000</row0>
+																		<row1>0.000000 1.000000 -0.000000</row1>
+																		<row2>0.000000 0.000000 1.000000</row2>
+																		<row3>-0.018559 -0.000000 -0.000001</row3>
+																	</transform>
+																	<node>
+																		<identifier>nyBoy01_index04_right_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>0.286807 0.957642 0.025803</row0>
+																			<row1>0.953790 -0.287966 0.085795</row1>
+																			<row2>-0.089590 -0.000004 0.995979</row2>
+																			<row3>-0.440966 0.596518 -0.159981</row3>
+																		</transform>
+																	</node>
+																	<node>
+																		<identifier>nyBoy01_index04_right_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>0.286807 0.957642 0.025803</row0>
+																			<row1>0.953790 -0.287966 0.085795</row1>
+																			<row2>-0.089590 -0.000004 0.995979</row2>
+																			<row3>-0.440966 0.596518 -0.159981</row3>
+																		</transform>
+																	</node>
+																</node>
+																<node>
+																	<identifier>nyBoy01_index03_right_jnt_BlendBone</identifier>
+																	<transform>
+																		<row0>0.286807 0.957641 0.025802</row0>
+																		<row1>0.953790 -0.287966 0.085793</row1>
+																		<row2>-0.089589 -0.000003 0.995979</row2>
+																		<row3>-0.459524 0.596517 -0.159981</row3>
+																	</transform>
+																</node>
+															</node>
+															<node>
+																<identifier>nyBoy01_index02_right_jnt_BlendBone</identifier>
+																<transform>
+																	<row0>0.280364 0.959314 0.033368</row0>
+																	<row1>0.952592 -0.282343 0.113364</row1>
+																	<row2>-0.118173 -0.000003 0.992993</row2>
+																	<row3>-0.473772 0.593738 -0.173533</row3>
+																</transform>
+															</node>
+														</node>
+														<node>
+															<identifier>nyBoy01_index01_right_jnt_BlendBone</identifier>
+															<transform>
+																<row0>0.483185 0.872515 0.072452</row0>
+																<row1>0.862869 -0.488587 0.129380</row1>
+																<row2>-0.148285 -0.000002 0.988945</row2>
+																<row3>-0.354341 0.688043 -0.166446</row3>
+															</transform>
+														</node>
+													</node>
+													<node>
+														<identifier>nyBoy01_index00_right_jnt_BlendBone</identifier>
+														<transform>
+															<row0>0.681486 0.651121 0.334094</row0>
+															<row1>0.584644 -0.758974 0.286618</row1>
+															<row2>-0.440191 -0.000000 0.897904</row2>
+															<row3>-0.094690 0.775098 -0.151444</row3>
+														</transform>
+													</node>
+												</node>
+												<node>
+													<identifier>nyBoy01_midle00_right_jnt</identifier>
+													<transform>
+														<row0>0.972318 -0.232380 0.024444</row0>
+														<row1>0.000729 0.107629 0.994191</row1>
+														<row2>-0.233661 -0.966652 0.104819</row2>
+														<row3>-0.007216 0.002462 -0.007213</row3>
+													</transform>
+													<node>
+														<identifier>nyBoy01_midle01_right_jnt</identifier>
+														<transform>
+															<row0>0.964406 -0.215575 0.153131</row0>
+															<row1>0.206812 0.975786 0.071210</row1>
+															<row2>-0.164774 -0.037006 0.985637</row2>
+															<row3>-0.038805 0.000001 -0.000000</row3>
+														</transform>
+														<node>
+															<identifier>nyBoy01_midle02_right_jnt</identifier>
+															<transform>
+																<row0>0.877257 -0.479903 -0.010619</row0>
+																<row1>0.479071 0.873915 0.082239</row1>
+																<row2>-0.030186 -0.077232 0.996556</row2>
+																<row3>-0.029010 0.000000 -0.000000</row3>
+															</transform>
+															<node>
+																<identifier>nyBoy01_midle03_right_jnt</identifier>
+																<transform>
+																	<row0>0.999027 -0.000000 0.044110</row0>
+																	<row1>0.000000 1.000000 0.000000</row1>
+																	<row2>-0.044110 0.000000 0.999027</row2>
+																	<row3>-0.019897 -0.000000 0.000001</row3>
+																</transform>
+																<node>
+																	<identifier>nyBoy01_midle04_right_jnt</identifier>
+																	<transform>
+																		<row0>1.000000 -0.000000 0.000000</row0>
+																		<row1>0.000000 1.000000 -0.000000</row1>
+																		<row2>0.000000 -0.000000 1.000000</row2>
+																		<row3>-0.019325 0.000000 0.000000</row3>
+																	</transform>
+																	<node>
+																		<identifier>nyBoy01_midle04_right_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>0.058329 0.998275 0.006769</row0>
+																			<row1>0.991630 -0.058719 0.114990</row1>
+																			<row2>-0.115189 -0.000004 0.993344</row2>
+																			<row3>-0.555532 0.470539 -0.171362</row3>
+																		</transform>
+																	</node>
+																	<node>
+																		<identifier>nyBoy01_midle04_right_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>0.058329 0.998275 0.006769</row0>
+																			<row1>0.991630 -0.058719 0.114990</row1>
+																			<row2>-0.115189 -0.000004 0.993344</row2>
+																			<row3>-0.555532 0.470539 -0.171362</row3>
+																		</transform>
+																	</node>
+																</node>
+																<node>
+																	<identifier>nyBoy01_midle03_right_jnt_BlendBone</identifier>
+																	<transform>
+																		<row0>0.058329 0.998275 0.006768</row0>
+																		<row1>0.991630 -0.058720 0.114988</row1>
+																		<row2>-0.115187 -0.000004 0.993344</row2>
+																		<row3>-0.574856 0.470539 -0.171360</row3>
+																	</transform>
+																</node>
+															</node>
+															<node>
+																<identifier>nyBoy01_midle02_right_jnt_BlendBone</identifier>
+																<transform>
+																	<row0>0.057973 0.998275 0.009334</row0>
+																	<row1>0.985593 -0.058720 0.158617</row1>
+																	<row2>-0.158891 -0.000004 0.987296</row2>
+																	<row3>-0.586635 0.470539 -0.196550</row3>
+																</transform>
+															</node>
+														</node>
+														<node>
+															<identifier>nyBoy01_midle01_right_jnt_BlendBone</identifier>
+															<transform>
+																<row0>0.528820 0.843865 0.090783</row0>
+																<row1>0.831699 -0.536556 0.142776</row1>
+																<row2>-0.169194 -0.000002 0.985583</row2>
+																<row3>-0.312285 0.707919 -0.150947</row3>
+															</transform>
+														</node>
+													</node>
+													<node>
+														<identifier>nyBoy01_midle00_right_jnt_BlendBone</identifier>
+														<transform>
+															<row0>0.669559 0.706072 0.230550</row0>
+															<row1>0.667603 -0.708140 0.229876</row1>
+															<row2>-0.325570 -0.000001 0.945518</row2>
+															<row3>-0.168697 0.763685 -0.146189</row3>
+														</transform>
+													</node>
+												</node>
+												<node>
+													<identifier>nyBoy01_pinky00_right_jnt</identifier>
+													<transform>
+														<row0>0.895895 -0.437435 0.077611</row0>
+														<row1>-0.025339 0.124098 0.991946</row1>
+														<row2>-0.443543 -0.890646 0.100095</row2>
+														<row3>0.003014 0.018879 -0.000824</row3>
+													</transform>
+													<node>
+														<identifier>nyBoy01_pinky01_right_jnt</identifier>
+														<transform>
+															<row0>0.840157 -0.536051 -0.082374</row0>
+															<row1>0.541033 0.838955 0.058631</row1>
+															<row2>0.037679 -0.093826 0.994875</row2>
+															<row3>-0.032300 0.000000 0.000000</row3>
+														</transform>
+														<node>
+															<identifier>nyBoy01_pinky02_right_jnt</identifier>
+															<transform>
+																<row0>0.928988 -0.363588 -0.069170</row0>
+																<row1>0.367859 0.927650 0.064387</row1>
+																<row2>0.040755 -0.085260 0.995525</row2>
+																<row3>-0.022102 -0.000000 -0.000000</row3>
+															</transform>
+															<node>
+																<identifier>nyBoy01_pinky03_right_jnt</identifier>
+																<transform>
+																	<row0>0.998315 -0.020099 -0.054434</row0>
+																	<row1>0.020389 0.999781 0.004781</row1>
+																	<row2>0.054326 -0.005883 0.998506</row2>
+																	<row3>-0.012022 0.000000 0.000000</row3>
+																</transform>
+																<node>
+																	<identifier>nyBoy01_pinky04_right_jnt</identifier>
+																	<transform>
+																		<row0>1.000000 0.000000 0.000000</row0>
+																		<row1>-0.000000 1.000000 -0.000000</row1>
+																		<row2>-0.000000 0.000000 1.000000</row2>
+																		<row3>-0.017416 0.000000 0.000000</row3>
+																	</transform>
+																	<node>
+																		<identifier>nyBoy01_pinky04_right_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>-0.154162 0.987016 -0.045118</row0>
+																			<row1>0.947269 0.160630 0.277271</row1>
+																			<row2>-0.280918 -0.000006 0.959731</row2>
+																			<row3>-0.619078 0.307641 -0.264094</row3>
+																		</transform>
+																	</node>
+																	<node>
+																		<identifier>nyBoy01_pinky04_right_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>-0.154162 0.987016 -0.045118</row0>
+																			<row1>0.947269 0.160630 0.277271</row1>
+																			<row2>-0.280918 -0.000006 0.959731</row2>
+																			<row3>-0.619078 0.307641 -0.264094</row3>
+																		</transform>
+																	</node>
+																</node>
+																<node>
+																	<identifier>nyBoy01_pinky03_right_jnt_BlendBone</identifier>
+																	<transform>
+																		<row0>-0.154162 0.987015 -0.045119</row0>
+																		<row1>0.947270 0.160629 0.277270</row1>
+																		<row2>-0.280917 -0.000005 0.959732</row2>
+																		<row3>-0.636493 0.307640 -0.264093</row3>
+																	</transform>
+																</node>
+															</node>
+															<node>
+																<identifier>nyBoy01_pinky02_right_jnt_BlendBone</identifier>
+																<transform>
+																	<row0>-0.136229 0.990162 -0.031940</row0>
+																	<row1>0.964012 0.139923 0.226060</row1>
+																	<row2>-0.228305 -0.000005 0.973590</row2>
+																	<row3>-0.655517 0.321920 -0.227581</row3>
+																</transform>
+															</node>
+														</node>
+														<node>
+															<identifier>nyBoy01_pinky01_right_jnt_BlendBone</identifier>
+															<transform>
+																<row0>0.236383 0.970778 0.041379</row0>
+																<row1>0.956240 -0.239978 0.167377</row1>
+																<row2>-0.172416 -0.000003 0.985024</row2>
+																<row3>-0.521924 0.556370 -0.160493</row3>
+															</transform>
+														</node>
+													</node>
+													<node>
+														<identifier>nyBoy01_pinky00_right_jnt_BlendBone</identifier>
+														<transform>
+															<row0>0.725381 0.683844 0.078613</row0>
+															<row1>0.679863 -0.729628 0.073680</row1>
+															<row2>-0.107744 -0.000000 0.994179</row2>
+															<row3>-0.175831 0.761606 -0.084057</row3>
+														</transform>
+													</node>
+												</node>
+												<node>
+													<identifier>nyBoy01_ring00_right_jnt</identifier>
+													<transform>
+														<row0>0.939708 -0.335810 0.064654</row0>
+														<row1>-0.024172 0.123363 0.992067</row1>
+														<row2>-0.341122 -0.933817 0.107808</row2>
+														<row3>-0.002846 0.011639 -0.006227</row3>
+													</transform>
+													<node>
+														<identifier>nyBoy01_ring01_right_jnt</identifier>
+														<transform>
+															<row0>0.899337 -0.437085 0.012237</row0>
+															<row1>0.433999 0.895699 0.096787</row1>
+															<row2>-0.053265 -0.081733 0.995230</row2>
+															<row3>-0.037096 -0.000000 -0.000000</row3>
+														</transform>
+														<node>
+															<identifier>nyBoy01_ring02_right_jnt</identifier>
+															<transform>
+																<row0>0.878446 -0.477556 0.016521</row0>
+																<row1>0.474449 0.875801 0.088720</row1>
+																<row2>-0.056838 -0.070098 0.995920</row2>
+																<row3>-0.027469 -0.000000 0.000000</row3>
+															</transform>
+															<node>
+																<identifier>nyBoy01_ring03_right_jnt</identifier>
+																<transform>
+																	<row0>0.999704 -0.013039 -0.020533</row0>
+																	<row1>0.013081 0.999913 0.001920</row1>
+																	<row2>0.020506 -0.002188 0.999787</row2>
+																	<row3>-0.018837 -0.000000 -0.000000</row3>
+																</transform>
+																<node>
+																	<identifier>nyBoy01_ring04_right_jnt</identifier>
+																	<transform>
+																		<row0>1.000000 -0.000000 0.000000</row0>
+																		<row1>-0.000000 1.000000 -0.000000</row1>
+																		<row2>0.000000 0.000000 1.000000</row2>
+																		<row3>-0.017610 0.000000 0.000000</row3>
+																	</transform>
+																	<node>
+																		<identifier>nyBoy01_ring04_right_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>-0.158415 0.987015 -0.026580</row0>
+																			<row1>0.973403 0.160628 0.163356</row1>
+																			<row2>-0.165504 -0.000005 0.986209</row2>
+																			<row3>-0.634832 0.320517 -0.199947</row3>
+																		</transform>
+																	</node>
+																	<node>
+																		<identifier>nyBoy01_ring04_right_jnt_BlendBone</identifier>
+																		<transform>
+																			<row0>-0.158415 0.987015 -0.026580</row0>
+																			<row1>0.973403 0.160628 0.163356</row1>
+																			<row2>-0.165504 -0.000005 0.986209</row2>
+																			<row3>-0.634832 0.320517 -0.199947</row3>
+																		</transform>
+																	</node>
+																</node>
+																<node>
+																	<identifier>nyBoy01_ring03_right_jnt_BlendBone</identifier>
+																	<transform>
+																		<row0>-0.158414 0.987015 -0.026580</row0>
+																		<row1>0.973403 0.160629 0.163355</row1>
+																		<row2>-0.165503 -0.000005 0.986209</row2>
+																		<row3>-0.652441 0.320518 -0.199946</row3>
+																	</transform>
+																</node>
+															</node>
+															<node>
+																<identifier>nyBoy01_ring02_right_jnt_BlendBone</identifier>
+																<transform>
+																	<row0>-0.146001 0.989052 -0.021426</row0>
+																	<row1>0.978566 0.147565 0.143641</row1>
+																	<row2>-0.145231 -0.000005 0.989398</row2>
+																	<row3>-0.670992 0.329434 -0.185891</row3>
+																</transform>
+															</node>
+														</node>
+														<node>
+															<identifier>nyBoy01_ring01_right_jnt_BlendBone</identifier>
+															<transform>
+																<row0>0.342219 0.937438 0.063998</row0>
+																<row1>0.921465 -0.348152 0.172314</row1>
+																<row2>-0.183815 -0.000003 0.982961</row2>
+																<row3>-0.450034 0.621985 -0.166990</row3>
+															</transform>
+														</node>
+													</node>
+													<node>
+														<identifier>nyBoy01_ring00_right_jnt_BlendBone</identifier>
+														<transform>
+															<row0>0.711209 0.684853 0.158612</row0>
+															<row1>0.668432 -0.728681 0.149071</row1>
+															<row2>-0.217670 -0.000000 0.976023</row2>
+															<row3>-0.162993 0.767463 -0.111501</row3>
+														</transform>
+													</node>
+												</node>
+												<node>
+													<identifier>nyBoy01_thumb01_right_jnt</identifier>
+													<transform>
+														<row0>0.943094 0.107720 -0.314594</row0>
+														<row1>-0.067672 0.988452 0.135587</row1>
+														<row2>0.325567 -0.106582 0.939493</row2>
+														<row3>-0.007177 -0.015591 0.005612</row3>
+													</transform>
+													<node>
+														<identifier>nyBoy01_thumb02_right_jnt</identifier>
+														<transform>
+															<row0>0.997754 -0.058527 0.032584</row0>
+															<row1>0.059295 0.997972 -0.023129</row1>
+															<row2>-0.031164 0.025009 0.999201</row2>
+															<row3>-0.023047 -0.000000 -0.000001</row3>
+														</transform>
+														<node>
+															<identifier>nyBoy01_thumb03_right_jnt</identifier>
+															<transform>
+																<row0>0.949529 -0.313207 -0.017201</row0>
+																<row1>0.313335 0.949628 0.005295</row1>
+																<row2>0.014676 -0.010417 0.999838</row2>
+																<row3>-0.025660 0.000001 -0.000000</row3>
+															</transform>
+															<node>
+																<identifier>nyBoy01_thumb04_right_jnt</identifier>
+																<transform>
+																	<row0>1.000000 -0.000000 -0.000000</row0>
+																	<row1>0.000000 1.000000 -0.000000</row1>
+																	<row2>-0.000000 -0.000000 1.000000</row2>
+																	<row3>-0.020513 -0.000000 0.000000</row3>
+																</transform>
+																<node>
+																	<identifier>nyBoy01_thumb04_right_jnt_BlendBone</identifier>
+																	<transform>
+																		<row0>0.383877 -0.118175 0.915791</row0>
+																		<row1>0.875258 -0.269438 -0.401655</row1>
+																		<row2>-0.294213 -0.955739 -0.000003</row2>
+																		<row3>-0.360531 0.252127 0.621571</row3>
+																	</transform>
+																</node>
+																<node>
+																	<identifier>nyBoy01_thumb04_right_jnt_BlendBone</identifier>
+																	<transform>
+																		<row0>0.383877 -0.118175 0.915791</row0>
+																		<row1>0.875258 -0.269438 -0.401655</row1>
+																		<row2>-0.294213 -0.955739 -0.000003</row2>
+																		<row3>-0.360531 0.252127 0.621571</row3>
+																	</transform>
+																</node>
+															</node>
+															<node>
+																<identifier>nyBoy01_thumb03_right_jnt_BlendBone</identifier>
+																<transform>
+																	<row0>0.383878 -0.118174 0.915791</row0>
+																	<row1>0.875258 -0.269435 -0.401656</row1>
+																	<row2>-0.294212 -0.955740 -0.000003</row2>
+																	<row3>-0.381045 0.252127 0.621571</row3>
+																</transform>
+															</node>
+														</node>
+														<node>
+															<identifier>nyBoy01_thumb02_right_jnt_BlendBone</identifier>
+															<transform>
+																<row0>0.340915 -0.241995 0.908414</row0>
+																<row1>0.740765 -0.525816 -0.418073</row1>
+																<row2>-0.578830 -0.815448 -0.000002</row2>
+																<row3>-0.299351 0.352298 0.629359</row3>
+															</transform>
+														</node>
+													</node>
+													<node>
+														<identifier>nyBoy01_thumb01_right_jnt_BlendBone</identifier>
+														<transform>
+															<row0>0.297490 -0.238738 0.924394</row0>
+															<row1>0.720952 -0.578561 -0.381440</row1>
+															<row2>-0.625882 -0.779918 -0.000003</row2>
+															<row3>-0.320449 0.384843 0.610953</row3>
+														</transform>
+													</node>
+												</node>
+												<node>
+													<identifier>nyBoy01_hand_right_jnt_BlendBone</identifier>
+													<transform>
+														<row0>0.597669 -0.302460 0.742503</row0>
+														<row1>0.594894 -0.453564 -0.663612</row1>
+														<row2>-0.537488 -0.838331 0.091150</row2>
+														<row3>-0.136527 0.265172 0.732589</row3>
+													</transform>
+												</node>
+											</node>
+											<node>
+												<identifier>nyBoy01_foreArm_right_jnt_BlendBone</identifier>
+												<transform>
+													<row0>0.679689 -0.167175 0.714196</row0>
+													<row1>0.584178 -0.465447 -0.664903</row1>
+													<row2>-0.443575 -0.869144 0.218699</row2>
+													<row3>-0.277943 0.327573 0.712181</row3>
+												</transform>
+											</node>
+										</node>
+										<node>
+											<identifier>nyBoy01_arm_right_jnt_BlendBone</identifier>
+											<transform>
+												<row0>0.765010 0.032566 0.643195</row0>
+												<row1>0.623729 -0.286178 -0.727368</row1>
+												<row2>-0.160381 -0.957623 0.239241</row2>
+												<row3>-0.504239 0.239668 0.742498</row3>
+											</transform>
+										</node>
+									</node>
+									<node>
+										<identifier>nyBoy01_shoulder_right_jnt_BlendBone</identifier>
+										<transform>
+											<row0>0.984701 0.167554 0.047854</row0>
+											<row1>0.047176 0.008027 -0.998854</row1>
+											<row2>0.167746 -0.985830 0.000000</row2>
+											<row3>-0.010936 -0.019301 0.926875</row3>
+										</transform>
+									</node>
+								</node>
+								<node>
+									<identifier>nyBoy01_chest_jnt_BlendBone</identifier>
+									<transform>
+										<row0>0.000000 -0.000731 -1.000000</row0>
+										<row1>0.981341 0.192275 -0.000141</row1>
+										<row2>-0.192275 0.981341 -0.000717</row2>
+										<row3>-0.883556 -0.178725 0.000737</row3>
+									</transform>
+								</node>
+							</node>
+							<node>
+								<identifier>nyBoy01_spine03_jnt_BlendBone</identifier>
+								<transform>
+									<row0>-0.000000 -0.000711 -1.000000</row0>
+									<row1>0.999721 0.023606 -0.000017</row1>
+									<row2>-0.023606 0.999721 -0.000711</row2>
+									<row3>-0.808839 -0.026781 0.000625</row3>
+								</transform>
+							</node>
+						</node>
+						<node>
+							<identifier>nyBoy01_spine02_jnt_BlendBone</identifier>
+							<transform>
+								<row0>0.007849 -0.000737 -0.999969</row0>
+								<row1>0.995203 -0.097516 0.007884</row1>
+								<row2>0.097518 0.995234 0.000031</row2>
+								<row3>-0.707266 0.071270 -0.005774</row3>
+							</transform>
+						</node>
+					</node>
+					<node>
+						<identifier>nyBoy01_spine01_jnt_BlendBone</identifier>
+						<transform>
+							<row0>-0.000407 -0.000714 -1.000000</row0>
+							<row1>0.996388 -0.084913 -0.000345</row1>
+							<row2>0.084913 0.996388 -0.000746</row2>
+							<row3>-0.602236 0.062314 0.000074</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>nyBoy01_hips_jnt_BlendBone</identifier>
+					<transform>
+						<row0>-0.001665 -0.000055 -0.999999</row0>
+						<row1>0.999554 -0.029823 -0.001663</row1>
+						<row2>0.029823 0.999555 -0.000105</row2>
+						<row3>-0.570178 0.029000 0.000879</row3>
+					</transform>
+				</node>
+			</node>
+		</node>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>nyBoy01_chest_jnt_BlendBone</node>
+		<node>nyBoy01_scarf00_jnt_BlendBone</node>
+		<node>nyBoy01_spine03_jnt_BlendBone</node>
+		<node>nyBoy01_scarf01_jnt_BlendBone</node>
+		<node>nyBoy01_head_jnt_BlendBone</node>
+		<node>nyBoy01_knee_left_jnt_BlendBone</node>
+		<node>nyBoy01_leg_left_jnt_BlendBone</node>
+		<node>nyBoy01_ancle_left_jnt1_BlendBone</node>
+		<node>nyBoy01_knee_right_jnt_BlendBone</node>
+		<node>nyBoy01_ancle_right_jnt1_BlendBone</node>
+		<node>nyBoy01_leg_right_jnt_BlendBone</node>
+		<node>nyBoy01_spine01_jnt_BlendBone</node>
+		<node>nyBoy01_hips_jnt_BlendBone</node>
+		<node>nyBoy01_spine02_jnt_BlendBone</node>
+		<node>nyBoy01_shoulder_left_jnt_BlendBone</node>
+		<node>nyBoy01_arm_left_jnt_BlendBone</node>
+		<node>nyBoy01_shoulder_right_jnt_BlendBone</node>
+		<node>nyBoy01_foreArm_left_jnt_BlendBone</node>
+		<node>nyBoy01_hand_left_jnt_BlendBone</node>
+		<node>nyBoy01_arm_right_jnt_BlendBone</node>
+		<node>nyBoy01_foreArm_right_jnt_BlendBone</node>
+		<node>nyBoy01_hand_right_jnt_BlendBone</node>
+		<node>nyBoy01_toe_left_jnt_BlendBone</node>
+		<node>nyBoy01_toe_right_jnt_BlendBone</node>
+		<node>nyBoy01_neck_jnt_BlendBone</node>
+		<node>nyBoy01_midle02_left_jnt_BlendBone</node>
+		<node>nyBoy01_midle01_left_jnt_BlendBone</node>
+		<node>nyBoy01_midle03_left_jnt_BlendBone</node>
+		<node>nyBoy01_ring01_left_jnt_BlendBone</node>
+		<node>nyBoy01_ring00_left_jnt_BlendBone</node>
+		<node>nyBoy01_thumb03_left_jnt_BlendBone</node>
+		<node>nyBoy01_thumb02_left_jnt_BlendBone</node>
+		<node>nyBoy01_index00_left_jnt_BlendBone</node>
+		<node>nyBoy01_thumb01_left_jnt_BlendBone</node>
+		<node>nyBoy01_pinky03_left_jnt_BlendBone</node>
+		<node>nyBoy01_pinky02_left_jnt_BlendBone</node>
+		<node>nyBoy01_pinky01_left_jnt_BlendBone</node>
+		<node>nyBoy01_ring02_left_jnt_BlendBone</node>
+		<node>nyBoy01_ring03_left_jnt_BlendBone</node>
+		<node>nyBoy01_pinky00_left_jnt_BlendBone</node>
+		<node>nyBoy01_midle00_left_jnt_BlendBone</node>
+		<node>nyBoy01_index01_left_jnt_BlendBone</node>
+		<node>nyBoy01_index02_left_jnt_BlendBone</node>
+		<node>nyBoy01_index03_left_jnt_BlendBone</node>
+		<node>nyBoy01_thumb03_right_jnt_BlendBone</node>
+		<node>nyBoy01_thumb02_right_jnt_BlendBone</node>
+		<node>nyBoy01_index00_right_jnt_BlendBone</node>
+		<node>nyBoy01_thumb01_right_jnt_BlendBone</node>
+		<node>nyBoy01_pinky02_right_jnt_BlendBone</node>
+		<node>nyBoy01_pinky01_right_jnt_BlendBone</node>
+		<node>nyBoy01_pinky03_right_jnt_BlendBone</node>
+		<node>nyBoy01_ring03_right_jnt_BlendBone</node>
+		<node>nyBoy01_ring02_right_jnt_BlendBone</node>
+		<node>nyBoy01_ring01_right_jnt_BlendBone</node>
+		<node>nyBoy01_ring00_right_jnt_BlendBone</node>
+		<node>nyBoy01_midle01_right_jnt_BlendBone</node>
+		<node>nyBoy01_midle02_right_jnt_BlendBone</node>
+		<node>nyBoy01_midle03_right_jnt_BlendBone</node>
+		<node>nyBoy01_pinky00_right_jnt_BlendBone</node>
+		<node>nyBoy01_midle00_right_jnt_BlendBone</node>
+		<node>nyBoy01_index01_right_jnt_BlendBone</node>
+		<node>nyBoy01_index02_right_jnt_BlendBone</node>
+		<node>nyBoy01_index03_right_jnt_BlendBone</node>
+		<geometry>
+			<vertices>s0Shape.vertices</vertices>
+			<primitive>s0Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned_repaint.fx</fx>
+					<materialKind>0</materialKind>
+					<collisionFlags>255</collisionFlags>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/ny_Boy/ny_Boy_01_A_AM.dds</Texture>
+					</property>
+					<property>
+						g_baseColor
+						<Vector4>0.000000 0.000000 0.000000 1.000000</Vector4>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_repaintColor
+						<Vector4>0.000000 0.000000 0.000000 1.000000</Vector4>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/ny_Boy/ny_Boy_01_A_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/ny_Boy/ny_Boy_01_A_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>0.000263 0.611638 0.000221</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<constraints/>
+	<boundingBox>
+		<min>-1.543628 -0.001321 -3.149954</min>
+		<max>2.543769 1.232852 1.325614</max>
+	</boundingBox>
+	<geometrySize>234112</geometrySize>
+</root>

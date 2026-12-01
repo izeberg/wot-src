@@ -1,5 +1,5 @@
 from __future__ import absolute_import
-import locale, logging, time, weakref
+import locale, logging, time, typing, weakref
 from collections import namedtuple, defaultdict, OrderedDict
 from future.utils import viewvalues, lfilter
 from CurrentVehicle import g_currentVehicle
@@ -29,7 +29,7 @@ from gui.server_events.events_helpers import missionsSortFunc
 from gui.server_events.formatters import DECORATION_SIZES
 from gui.shared.formatters import text_styles
 from gui.shared.formatters.icons import makeImageTag
-from gui.shared.system_factory import collectSpecialQuestsCheckers
+from gui.shared.system_factory import collectQuestsGroupSortingFuncs, collectSpecialQuestsCheckers
 from helpers import dependency, time_utils, getLanguageCode
 from helpers.i18n import makeString as _ms
 from skeletons.gui.game_control import IRankedBattlesController, IBattleRoyaleController, IEpicBattleMetaGameController
@@ -37,6 +37,8 @@ from skeletons.gui.lobby_context import ILobbyContext
 from skeletons.gui.server_events import IEventsCache
 from skeletons.gui.shared import IItemsCache
 from soft_exception import SoftException
+if typing.TYPE_CHECKING:
+    from gui.server_events.event_items import Group, Quest
 _EventsBlockData = namedtuple('EventsBlockData', 'filteredCount totalCount blockData')
 _MAIN_QUEST_AWARDS_COUNT = 6
 _BIG_TOKENS_TRESHOLD = 2
@@ -423,6 +425,10 @@ class _GroupedEventsBlockInfo(_CollapsableEventsBlockInfo):
         super(_GroupedEventsBlockInfo, self).__init__(headerLinkage, bodyLinkage)
         self._group = group
         self._filterEnable = True
+        self._sortFunc = collectQuestsGroupSortingFuncs().get(group.getID()) or missionsSortFunc
+
+    def findEvents(self, srvEvents):
+        return sorted(self._findEvents(srvEvents), key=self._sortFunc, reverse=True)
 
     def buildEventsBlockData(self, srvEvents, filterFunc):
         self._suitableEvents = self.findEvents(srvEvents)

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+		<node>
+			<identifier>cup</identifier>
+			<transform>
+				<row0>0.965337 0.001329 0.261002</row0>
+				<row1>-0.004459 0.999925 0.011398</row1>
+				<row2>-0.260967 -0.012167 0.965271</row2>
+				<row3>0.607023 0.721305 -0.345209</row3>
+			</transform>
+			<node>
+				<identifier>cup_BlendBone</identifier>
+				<transform>
+					<row0>0.965337 -0.004459 -0.260967</row0>
+					<row1>0.001329 0.999925 -0.012167</row1>
+					<row2>-0.261002 -0.011398 -0.965271</row2>
+					<row3>-0.496840 -0.714609 0.500409</row3>
+				</transform>
+			</node>
+		</node>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>cup_BlendBone</node>
+		<geometry>
+			<vertices>s0Shape.vertices</vertices>
+			<primitive>s0Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>tea_set_02_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Room/h41_NY27_Decor/h41_NY27_Decor_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Room/h41_NY27_Decor/h41_NY27_Decor_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Room/h41_NY27_Decor/h41_NY27_Decor_ANM.dds</Texture>
+					</property>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>0.660090 0.702542 0.330985</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<constraints/>
+	<boundingBox>
+		<min>-0.062519 0.638145 -0.578711</min>
+		<max>0.758486 1.247934 -0.238202</max>
+	</boundingBox>
+	<geometrySize>22856</geometrySize>
+</root>

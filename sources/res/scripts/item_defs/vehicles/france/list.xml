@@ -1468,11 +1468,11 @@
 		<shortDescriptionSpecial>#france_vehicles:F147_AMX29_Belier_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#france_vehicles:F147_AMX29_Belier_long_special</longDescriptionSpecial>
 		<price>
-			100
+			22500
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>mediumTank role_MT_support HD special mediumTank2 improvedVentilation_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user earn_crystals secret testTank regular_battles</tags>
+		<tags>mediumTank role_MT_support HD mediumTank2 improvedVentilation_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user earn_crystals freeXP_reserve</tags>
 		<level>10</level>
 	</F147_AMX29_Belier>
 </root>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_276_Polar_Sledge/normal/lod2/Cus_276_Polar_Sledge_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.550000 -0.000000 -0.919102</min>
+		<max>0.057204 0.460463 0.990110</max>
+	</visibilityBox>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_276_Polar_Sledge/normal/lod1/Cus_276_Polar_Sledge_01</nodefullVisual>
+</root>

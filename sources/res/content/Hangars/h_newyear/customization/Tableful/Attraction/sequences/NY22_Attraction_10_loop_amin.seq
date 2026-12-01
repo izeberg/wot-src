@@ -66,7 +66,7 @@
 	<sequenceObject>
 		<name>Man</name>
 		<type>model</type>
-		<resource>content/Hangars/CharacterAnimations/h30_newyear/normal/lod0/ny_Man_05.model</resource>
+		<resource>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/ny_Man/normal/lod0/ny_Man_05.model</resource>
 		<castsShadow>false</castsShadow>
 		<track>
 			<name>animation</name>
@@ -74,7 +74,7 @@
 			<frame>
 				<startTime>0.000000</startTime>
 				<duration>13.600000</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_10/NY22_Attraction_10_Man_start.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_10/NY22_Attraction_10_Man_start.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -86,7 +86,7 @@
 			<frame>
 				<startTime>13.600000</startTime>
 				<duration>65.333328</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_10/NY22_Attraction_10_Man_loop.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_10/NY22_Attraction_10_Man_loop.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -98,7 +98,7 @@
 			<frame>
 				<startTime>78.933334</startTime>
 				<duration>6.366669</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_10/NY22_Attraction_10_Man_end.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_10/NY22_Attraction_10_Man_end.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -110,7 +110,7 @@
 			<frame>
 				<startTime>85.300003</startTime>
 				<duration>5.000000</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_10/NY22_Attraction_10_Man_idle.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_10/NY22_Attraction_10_Man_idle.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>

@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<stream>uv2</stream>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/std_effects/PBS_tiled_global.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						albedoHeightTile0
+						<Texture>content/Environment/00_Tiles/dds/RockGlacier_01_AM.dds</Texture>
+					</property>
+					<property>
+						albedoHeightTile1
+						<Texture>content/Environment/00_Tiles/dds/SnowGlacier_01_AM.dds</Texture>
+					</property>
+					<property>
+						albedoHeightTile2
+						<Texture>content/Environment/00_Tiles/dds/RockGlacier_01_AM.dds</Texture>
+					</property>
+					<property>
+						blendMask
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_Mountains/hd_env_EU_004_Snow_Cliff_02_atlas_blend.png</Texture>
+					</property>
+					<property>
+						colorTex
+						<Texture>content/Environment/00_Tiles/dds/SnowGlacier_01_AM.dds</Texture>
+					</property>
+					<property>
+						dirtMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_Mountains/Glacier_rocks_DM.dds</Texture>
+					</property>
+					<property>
+						g_dirtColorParams
+						<Vector4>0.580000 0.000000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_tileUVScale
+						<Vector4>32.000000 32.000000 1.000000 1.000000</Vector4>
+					</property>
+					<property>
+						globalTex
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_Mountains/hd_env_EU_004_Snow_Cliff_02_GT.dds</Texture>
+					</property>
+					<property>
+						metallicAOTile0
+						<Texture>content/Environment/00_Tiles/dds/RockGlacier_01_MAO.dds</Texture>
+					</property>
+					<property>
+						metallicAOTile1
+						<Texture>content/Environment/00_Tiles/dds/SnowGlacier_01_MAO.dds</Texture>
+					</property>
+					<property>
+						metallicAOTile2
+						<Texture>content/Environment/00_Tiles/dds/RockGlacier_01_MAO.dds</Texture>
+					</property>
+					<property>
+						normalGlossSpecTile0
+						<Texture>content/Environment/00_Tiles/dds/RockGlacier_01_GBMT.dds</Texture>
+					</property>
+					<property>
+						normalGlossSpecTile1
+						<Texture>content/Environment/00_Tiles/dds/SnowGlacier_02_GBMT.dds</Texture>
+					</property>
+					<property>
+						normalGlossSpecTile2
+						<Texture>content/Environment/00_Tiles/dds/RockGlacier_01_GBMT.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>74.746582 275.750000 210.675659</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				1
+				<material>
+					<identifier>s_nd1</identifier>
+					<fx>shaders/std_effects/PBS_tiled_global.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						albedoHeightTile0
+						<Texture>content/Environment/00_Tiles/dds/RockGlacier_01_AM.dds</Texture>
+					</property>
+					<property>
+						albedoHeightTile1
+						<Texture>content/Environment/00_Tiles/dds/SnowGlacier_01_AM.dds</Texture>
+					</property>
+					<property>
+						albedoHeightTile2
+						<Texture>content/Environment/00_Tiles/dds/RockGlacier_01_AM.dds</Texture>
+					</property>
+					<property>
+						blendMask
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_Mountains/hd_env_EU_004_Snow_Cliff_02_atlas_blend.png</Texture>
+					</property>
+					<property>
+						colorTex
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_Mountains/SnowGlacier_01_AM.dds</Texture>
+					</property>
+					<property>
+						dirtMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_Mountains/Glacier_rocks_DM.dds</Texture>
+					</property>
+					<property>
+						g_dirtColorParams
+						<Vector4>0.580000 0.000000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_tileUVScale
+						<Vector4>32.000000 32.000000 1.000000 1.000000</Vector4>
+					</property>
+					<property>
+						globalTex
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_Mountains/hd_env_EU_004_Snow_Cliff_02_GT.dds</Texture>
+					</property>
+					<property>
+						metallicAOTile0
+						<Texture>content/Environment/00_Tiles/dds/RockGlacier_01_MAO.dds</Texture>
+					</property>
+					<property>
+						metallicAOTile1
+						<Texture>content/Environment/00_Tiles/dds/SnowGlacier_01_MAO.dds</Texture>
+					</property>
+					<property>
+						metallicAOTile2
+						<Texture>content/Environment/00_Tiles/dds/RockGlacier_01_MAO.dds</Texture>
+					</property>
+					<property>
+						normalGlossSpecTile0
+						<Texture>content/Environment/00_Tiles/dds/RockGlacier_01_GBMT.dds</Texture>
+					</property>
+					<property>
+						normalGlossSpecTile1
+						<Texture>content/Environment/00_Tiles/dds/SnowGlacier_02_GBMT.dds</Texture>
+					</property>
+					<property>
+						normalGlossSpecTile2
+						<Texture>content/Environment/00_Tiles/dds/RockGlacier_01_GBMT.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>2190.466309 395.703552 1065.352539</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-2309.354248 73.789703 -2134.339600</min>
+		<max>2467.040771 503.063965 2555.690918</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>2166742</geometrySize>
+</root>

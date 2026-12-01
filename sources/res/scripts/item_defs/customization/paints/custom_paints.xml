@@ -13311,6 +13311,36 @@
 		</paint>
 	</itemGroup>
 	<itemGroup>
+		<name>Well Deserved Award 2026</name>
+		<userString>#vehicle_customization:repaint/color_group_04</userString>
+		<season>ALL</season>
+		<historical>1</historical>
+		<priceGroup>paints 20g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<vehicles>china:Ch01_Type59_Gold germany:G114_Rheinmetall_Skorpian germany:G119_Panzer58_BF usa:A13_T34_hvy_BF ussr:R61_Object252_BF</vehicles>
+			</exclude>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<paint>
+			<id>707</id>
+			<color>38 38 38 255</color>
+			<gloss>
+				0.63
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.235
+				<!--BW_String-->
+			</metallic>
+			<texture>gui/maps/vehicles/repaints/custom_color_31.png</texture>
+			<userString>#vehicle_customization:special_style/well_deserved_award_2026</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+	</itemGroup>
+	<itemGroup>
 		<name>12 Days of Tankmas 2026</name>
 		<userString>#vehicle_customization:repaint/color_group_04</userString>
 		<season>ALL</season>
@@ -13690,5 +13720,116 @@
 			<userString>#vehicle_customization:repaint/prime_festivity_cn</userString>
 			<tags>hiddenInUI</tags>
 		</paint>
+	</itemGroup>
+	<itemGroup>
+		<name>NY boxes 2026</name>
+		<userString>#vehicle_customization:repaint/color_group_04</userString>
+		<season>ALL</season>
+		<historical>1</historical>
+		<priceGroup>paints 20g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<vehicles>china:Ch01_Type59_Gold germany:G114_Rheinmetall_Skorpian germany:G119_Panzer58_BF usa:A13_T34_hvy_BF ussr:R61_Object252_BF</vehicles>
+			</exclude>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<paint>
+			<id>711</id>
+			<texture>gui/maps/vehicles/repaints/sweden_color_05.png</texture>
+			<color>145 65 7 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ny_boxes_2026_1</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>712</id>
+			<texture>gui/maps/vehicles/repaints/france_color_02.png</texture>
+			<color>140 140 140 255</color>
+			<gloss>
+				0.72
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.618
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ny_boxes_2026_3</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>713</id>
+			<texture>gui/maps/vehicles/repaints/czech_color_04.png</texture>
+			<color>33 33 35 255</color>
+			<gloss>
+				0.4
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.235
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ny_boxes_2026_4</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>714</id>
+			<texture>gui/maps/vehicles/repaints/czech_base_color.png</texture>
+			<color>89 81 74 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ny_boxes_2026_5</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>715</id>
+			<texture>gui/maps/vehicles/repaints/custom_color_29.png</texture>
+			<color>191 191 191 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ny_boxes_2026_6</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>716</id>
+			<texture>gui/maps/vehicles/repaints/custom_color_22.png</texture>
+			<color>20 20 38 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ny_boxes_2026_7</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<usages>
+			<item>
+				<componentType>ALL</componentType>
+				<cost>1</cost>
+			</item>
+		</usages>
 	</itemGroup>
 </root>

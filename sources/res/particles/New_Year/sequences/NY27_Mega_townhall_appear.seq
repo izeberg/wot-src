@@ -1,0 +1,1433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>2.000000</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+	</sequenceObject>
+	<sequenceObject>
+		<name>top_appear_01</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>54.394878 21.413635 63.011497</value>
+				<inTangent>-17.719019 101.005203 -30.284945</inTangent>
+				<outTangent>-16.201454 0.056674 10.784168</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>21.991968 21.526983 84.579834</value>
+				<inTangent>-16.201454 0.056674 10.784168</inTangent>
+				<outTangent>-318.902344 41.250854 215.683350</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-2.217156 34.309376 -6.120371</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>29.999998</inTangent>
+				<outTangent>29.999998</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>1.000000</value>
+				<inTangent>29.999998</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.966667</startTime>
+				<value>1.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-30.000135</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>-30.000135</inTangent>
+				<outTangent>-30.000135</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>front_appear_01</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>49.762299 12.978011 56.762699</value>
+				<inTangent>-49.840160 0.000000 33.360401</inTangent>
+				<outTangent>-24.920080 0.000000 16.680201</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.200000</startTime>
+				<value>44.778282 12.978011 60.098740</value>
+				<inTangent>-24.920080 -0.000000 16.680201</inTangent>
+				<outTangent>0.000000 44.012249 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.266667</startTime>
+				<value>44.778282 15.912161 60.098740</value>
+				<inTangent>-0.000000 44.012249 -0.000000</inTangent>
+				<outTangent>-20.355608 0.000000 13.624993</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.366667</startTime>
+				<value>42.742722 15.912161 61.461239</value>
+				<inTangent>-20.355608 -0.000000 13.624993</inTangent>
+				<outTangent>0.000000 -41.199558 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.433333</startTime>
+				<value>42.742722 13.165523 61.461239</value>
+				<inTangent>-0.000000 -41.199558 -0.000000</inTangent>
+				<outTangent>-25.887144 0.000000 19.139994</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.633333</startTime>
+				<value>37.565292 13.165523 65.289238</value>
+				<inTangent>-25.887144 -0.000000 19.139994</inTangent>
+				<outTangent>0.000000 29.789431 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.733333</startTime>
+				<value>37.565292 16.144464 65.289238</value>
+				<inTangent>-0.000000 29.789431 -0.000000</inTangent>
+				<outTangent>-20.250927 0.000000 16.102673</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.833333</startTime>
+				<value>35.540199 16.144464 66.899506</value>
+				<inTangent>-20.250927 -0.000000 16.102673</inTangent>
+				<outTangent>0.000000 -32.689194 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.933333</startTime>
+				<value>35.540199 12.875545 66.899506</value>
+				<inTangent>-0.000000 -32.689194 -0.000000</inTangent>
+				<outTangent>-29.392933 0.000000 20.691381</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.100000</startTime>
+				<value>30.641378 12.875545 70.348068</value>
+				<inTangent>-29.392933 -0.000000 20.691381</inTangent>
+				<outTangent>0.000000 30.507530 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.200000</startTime>
+				<value>30.641378 15.926298 70.348068</value>
+				<inTangent>-0.000000 30.507530 -0.000000</inTangent>
+				<outTangent>-22.348705 0.000000 17.320477</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.300000</startTime>
+				<value>28.406507 15.926298 72.080116</value>
+				<inTangent>-22.348705 -0.000000 17.320477</inTangent>
+				<outTangent>0.000000 -42.046158 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.366667</startTime>
+				<value>28.406507 13.123219 72.080116</value>
+				<inTangent>-0.000000 -42.046158 -0.000000</inTangent>
+				<outTangent>-24.817877 0.000000 17.097403</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.566667</startTime>
+				<value>23.442934 13.123219 75.499596</value>
+				<inTangent>-24.817877 -0.000000 17.097403</inTangent>
+				<outTangent>0.000000 31.802038 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>23.442934 16.303423 75.499596</value>
+				<inTangent>-0.000000 31.802038 -0.000000</inTangent>
+				<outTangent>-31.609327 0.000000 22.039471</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.733333</startTime>
+				<value>21.335644 16.303423 76.968895</value>
+				<inTangent>-31.609327 -0.000000 22.039471</inTangent>
+				<outTangent>-1.386625 -29.573088 -0.578156</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.833333</startTime>
+				<value>21.196981 13.346117 76.911079</value>
+				<inTangent>-1.386625 -29.573088 -0.578156</inTangent>
+				<outTangent>-25.318789 0.436432 16.506367</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>16.977184 13.418856 79.662140</value>
+				<inTangent>-25.318789 0.436432 16.506367</inTangent>
+				<outTangent>-53.839272 -2.949123 36.037132</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>59.999996</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>2.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.966667</startTime>
+				<value>2.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>-60.000271</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>front_appear_02</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>6.527057 13.599216 40.219608</value>
+				<inTangent>-49.840160 0.000000 33.360401</inTangent>
+				<outTangent>13.753503 -0.000012 22.704081</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.233333</startTime>
+				<value>9.736208 13.599214 45.517227</value>
+				<inTangent>13.753503 -0.000012 22.704081</inTangent>
+				<outTangent>0.000010 25.030167 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.333333</startTime>
+				<value>9.736209 16.102230 45.517227</value>
+				<inTangent>0.000010 25.030167 -0.000000</inTangent>
+				<outTangent>11.781424 0.000000 19.448582</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.433333</startTime>
+				<value>10.914351 16.102230 47.462086</value>
+				<inTangent>11.781424 -0.000000 19.448582</inTangent>
+				<outTangent>0.000000 -21.913822 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.566667</startTime>
+				<value>10.914351 13.180387 47.462086</value>
+				<inTangent>-0.000000 -21.913822 -0.000000</inTangent>
+				<outTangent>12.820456 -0.000007 21.163832</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.833333</startTime>
+				<value>14.333139 13.180385 53.105774</value>
+				<inTangent>12.820456 -0.000007 21.163832</inTangent>
+				<outTangent>0.000010 29.612907 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.933333</startTime>
+				<value>14.333140 16.141676 53.105774</value>
+				<inTangent>0.000010 29.612907 -0.000000</inTangent>
+				<outTangent>11.887310 0.000000 19.623409</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.033333</startTime>
+				<value>15.521872 16.141676 55.068115</value>
+				<inTangent>11.887310 -0.000000 19.623409</inTangent>
+				<outTangent>0.000000 -21.890160 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.166667</startTime>
+				<value>15.521872 13.222988 55.068115</value>
+				<inTangent>-0.000000 -21.890160 -0.000000</inTangent>
+				<outTangent>12.887929 -0.000007 21.275211</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.433333</startTime>
+				<value>18.958652 13.222986 60.741505</value>
+				<inTangent>12.887929 -0.000007 21.275211</inTangent>
+				<outTangent>0.000000 28.938402 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.533333</startTime>
+				<value>18.958652 16.116827 60.741505</value>
+				<inTangent>-0.000000 28.938402 -0.000000</inTangent>
+				<outTangent>12.254999 0.000000 20.230366</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.633333</startTime>
+				<value>20.184153 16.116827 62.764542</value>
+				<inTangent>12.254999 -0.000000 20.230366</inTangent>
+				<outTangent>0.000000 -28.607458 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.733333</startTime>
+				<value>20.184153 13.256081 62.764542</value>
+				<inTangent>-0.000000 -28.607458 -0.000000</inTangent>
+				<outTangent>12.035771 -0.000007 19.868498</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>23.393690 13.256079 68.062805</value>
+				<inTangent>12.035771 -0.000007 19.868498</inTangent>
+				<outTangent>16.047693 -0.000010 26.491327</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000012 31.206312 -0.000003</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>59.999996</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>2.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.966667</startTime>
+				<value>2.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>-60.000271</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>top_appear_02</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.117475 21.413635 44.318928</value>
+				<inTangent>-17.719019 101.005203 -30.284945</inTangent>
+				<outTangent>8.456535 0.056674 14.040449</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>17.030544 21.526983 72.399826</value>
+				<inTangent>8.456535 0.056674 14.040449</inTangent>
+				<outTangent>-318.902344 41.250854 215.683350</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000 120.000000 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>29.999998</inTangent>
+				<outTangent>29.999998</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>1.000000</value>
+				<inTangent>29.999998</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.966667</startTime>
+				<value>1.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-30.000135</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>-30.000135</inTangent>
+				<outTangent>-30.000135</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>front_appear_03</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>49.762299 10.468551 56.762699</value>
+				<inTangent>-49.840160 0.000000 33.360401</inTangent>
+				<outTangent>-16.392557 0.220422 11.449720</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>16.977184 10.909395 79.662140</value>
+				<inTangent>-16.392557 0.220422 11.449720</inTangent>
+				<outTangent>-53.839272 -2.949123 36.037132</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>59.999996</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>2.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.966667</startTime>
+				<value>2.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>-60.000271</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>front_appear_04</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>6.527057 10.943165 40.219608</value>
+				<inTangent>-49.840160 0.000000 33.360401</inTangent>
+				<outTangent>8.433316 -0.171569 13.921598</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>23.393690 10.600027 68.062805</value>
+				<inTangent>8.433316 -0.171569 13.921598</inTangent>
+				<outTangent>16.047693 -0.000010 26.491327</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000012 31.206312 -0.000003</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>59.999996</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>2.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.966667</startTime>
+				<value>2.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>-60.000271</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>tower_01</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.170490 0.939021 34.753841</value>
+				<inTangent>0.616742 61.902603 -0.696190</inTangent>
+				<outTangent>0.198948 19.968580 -0.224577</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.033333</startTime>
+				<value>1.376070 21.573221 34.521778</value>
+				<inTangent>0.198948 19.968580 -0.224577</inTangent>
+				<outTangent>-3.164950 20.858780 11.902044</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.133333</startTime>
+				<value>1.059575 23.659100 35.711983</value>
+				<inTangent>-3.164950 20.858780 11.902044</inTangent>
+				<outTangent>-1.039465 17.986238 8.391707</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.333333</startTime>
+				<value>0.851682 27.256346 37.390324</value>
+				<inTangent>-1.039465 17.986238 8.391707</inTangent>
+				<outTangent>-0.910870 18.562141 7.187537</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.433333</startTime>
+				<value>0.760595 29.112560 38.109077</value>
+				<inTangent>-0.910870 18.562141 7.187537</inTangent>
+				<outTangent>-0.228261 20.029081 2.815106</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.631247 40.462372 39.704304</value>
+				<inTangent>-0.228261 20.029081 2.815106</inTangent>
+				<outTangent>-1.293480 113.498093 15.952260</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000012 31.206312 -0.000003</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>59.999996</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>2.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.966667</startTime>
+				<value>2.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>-60.000271</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>tower_02</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>5.435214 0.939020 40.205688</value>
+				<inTangent>0.007155 19.968580 0.328955</inTangent>
+				<outTangent>0.007155 19.968580 0.328955</outTangent>
+				<tangentMode>256</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.033333</startTime>
+				<value>5.442608 21.573221 40.545609</value>
+				<inTangent>0.007155 19.968580 0.328955</inTangent>
+				<outTangent>-6.931799 20.858780 -1.644554</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.133333</startTime>
+				<value>4.749428 23.659100 40.381153</value>
+				<inTangent>-6.931799 20.858780 -1.644554</inTangent>
+				<outTangent>-7.923856 17.986238 -1.376000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.333333</startTime>
+				<value>3.164657 27.256346 40.105953</value>
+				<inTangent>-7.923856 17.986238 -1.376000</inTangent>
+				<outTangent>-7.202779 18.562141 -0.324821</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.433333</startTime>
+				<value>2.444379 29.112560 40.073471</value>
+				<inTangent>-7.202779 18.562141 -0.324821</inTangent>
+				<outTangent>-2.603443 20.029081 -0.283713</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.969095 40.462372 39.912701</value>
+				<inTangent>-2.603443 20.029081 -0.283713</inTangent>
+				<outTangent>-1.293480 113.498093 15.952260</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000012 31.206312 -0.000003</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>59.999996</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>2.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.966667</startTime>
+				<value>2.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>-60.000271</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>tower_03</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-4.065142 0.939021 39.940941</value>
+				<inTangent>0.616742 61.902603 -0.696190</inTangent>
+				<outTangent>0.071723 19.968580 -0.304933</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.033333</startTime>
+				<value>-3.991028 21.573221 39.625843</value>
+				<inTangent>0.071723 19.968580 -0.304933</inTangent>
+				<outTangent>3.429369 20.858780 -1.499214</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.133333</startTime>
+				<value>-3.648091 23.659100 39.475922</value>
+				<inTangent>3.429369 20.858780 -1.499214</inTangent>
+				<outTangent>9.033339 17.986238 1.324711</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.333333</startTime>
+				<value>-1.841424 27.256346 39.740864</value>
+				<inTangent>9.033339 17.986238 1.324711</inTangent>
+				<outTangent>6.709739 18.562141 -0.072823</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.433333</startTime>
+				<value>-1.170450 29.112560 39.733582</value>
+				<inTangent>6.709739 18.562141 -0.072823</inTangent>
+				<outTangent>2.702818 20.029081 0.164162</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.361147 40.462372 39.826607</value>
+				<inTangent>2.702818 20.029081 0.164162</inTangent>
+				<outTangent>-1.293480 113.498093 15.952260</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000012 31.206312 -0.000003</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>59.999996</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>2.000000</value>
+				<inTangent>59.999996</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.966667</startTime>
+				<value>2.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>-60.000271</inTangent>
+				<outTangent>-60.000271</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>tower_01_01</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>1.671306 21.573221 35.521873</value>
+				<inTangent>-0.000000 -0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 9.236067 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.100000</startTime>
+				<value>1.671306 22.496828 35.521873</value>
+				<inTangent>1.010920 9.645956 1.668796</inTangent>
+				<outTangent>1.010920 9.645956 1.668796</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.200000</startTime>
+				<value>1.873490 23.502413 35.855633</value>
+				<inTangent>2.791854 10.037525 4.608745</inTangent>
+				<outTangent>2.791854 10.037525 4.608745</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.300000</startTime>
+				<value>2.229677 24.504333 36.443623</value>
+				<inTangent>3.663704 9.757154 5.148143</inTangent>
+				<outTangent>3.663704 9.757154 5.148143</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.400000</startTime>
+				<value>2.606231 25.453844 36.885262</value>
+				<inTangent>3.728772 9.429932 4.291048</inTangent>
+				<outTangent>3.728772 9.429932 4.291048</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.533333</startTime>
+				<value>3.098498 26.702478 37.440689</value>
+				<inTangent>2.742244 10.390750 3.334680</inTangent>
+				<outTangent>2.742244 10.390750 3.334680</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>3.337496 28.224710 37.774509</value>
+				<inTangent>1.792485 11.416741 2.503653</inTangent>
+				<outTangent>1.792485 11.416741 2.503653</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000012 31.206312 -0.000003</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>2.000000</inTangent>
+				<outTangent>2.000000</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>2.000000</value>
+				<inTangent>-1.142857</inTangent>
+				<outTangent>-1.142857</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>0.000000</value>
+				<inTangent>-4.285714</inTangent>
+				<outTangent>-4.285714</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.700000</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-0.000000</outTangent>
+				<tangentMode>2</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>tower_01_02</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>5.157673 21.573219 39.628441</value>
+				<inTangent>0.201673 20.241966 -0.227652</inTangent>
+				<outTangent>0.000000 9.818190 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.100000</startTime>
+				<value>5.157673 22.555038 39.628441</value>
+				<inTangent>-1.262314 10.913036 -2.083835</inTangent>
+				<outTangent>-1.262314 10.913036 -2.083835</outTangent>
+				<tangentMode>1</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.200000</startTime>
+				<value>4.905210 23.755827 39.211674</value>
+				<inTangent>-3.204634 11.385229 -5.290202</inTangent>
+				<outTangent>-3.204634 11.385229 -5.290202</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.300000</startTime>
+				<value>4.516746 24.832085 38.570400</value>
+				<inTangent>-3.474850 10.287540 -5.736236</inTangent>
+				<outTangent>-3.474850 10.287540 -5.736236</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.400000</startTime>
+				<value>4.210240 25.813335 38.064426</value>
+				<inTangent>-2.348238 8.635060 -3.876438</inTangent>
+				<outTangent>-2.348238 8.635060 -3.876438</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.533333</startTime>
+				<value>3.992718 26.807684 37.705341</value>
+				<inTangent>-1.555751 9.075087 -2.568226</inTangent>
+				<outTangent>-1.555751 9.075087 -2.568226</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>3.795373 28.233358 37.379566</value>
+				<inTangent>-1.480088 10.692559 -2.443314</inTangent>
+				<outTangent>-1.480088 10.692559 -2.443314</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000012 31.206312 -0.000003</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>2.000000</inTangent>
+				<outTangent>2.000000</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>2.000000</value>
+				<inTangent>-1.142857</inTangent>
+				<outTangent>-1.142857</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>0.000000</value>
+				<inTangent>-4.285714</inTangent>
+				<outTangent>-4.285714</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>tower_01_03</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>-3.658176 21.573221 38.820808</value>
+				<inTangent>-0.000000 -0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 11.033667 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.100000</startTime>
+				<value>-3.658176 22.676588 38.820808</value>
+				<inTangent>0.769130 9.445084 -0.371170</inTangent>
+				<outTangent>0.769130 9.445084 -0.371170</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.200000</startTime>
+				<value>-3.504350 23.462238 38.746574</value>
+				<inTangent>2.558354 6.353463 -1.549778</inTangent>
+				<outTangent>2.558354 6.353463 -1.549778</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.300000</startTime>
+				<value>-3.146505 23.947281 38.510853</value>
+				<inTangent>5.181134 8.595808 -3.991336</inTangent>
+				<outTangent>5.181134 8.595808 -3.991336</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.400000</startTime>
+				<value>-2.468123 25.181400 37.948307</value>
+				<inTangent>5.811024 11.761421 -4.623971</inTangent>
+				<outTangent>5.811024 11.761421 -4.623971</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.533333</startTime>
+				<value>-1.823026 26.672287 37.465309</value>
+				<inTangent>3.547163 11.970263 -2.722907</inTangent>
+				<outTangent>3.547163 11.970263 -2.722907</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>-1.522213 28.373470 37.222198</value>
+				<inTangent>2.256097 12.758876 -1.823330</inTangent>
+				<outTangent>2.256097 12.758876 -1.823330</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000012 31.206312 -0.000003</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>2.000000</inTangent>
+				<outTangent>2.000000</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>2.000000</value>
+				<inTangent>-1.142857</inTangent>
+				<outTangent>-1.142857</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>0.000000</value>
+				<inTangent>-4.285714</inTangent>
+				<outTangent>-4.285714</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>tower_01_04</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>0.432208 21.573221 35.412895</value>
+				<inTangent>-0.000000 -0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 9.328535 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.100000</startTime>
+				<value>0.432208 22.506075 35.412895</value>
+				<inTangent>-1.341965 9.425495 0.812931</inTangent>
+				<outTangent>-1.341965 9.425495 0.812931</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.200000</startTime>
+				<value>0.163815 23.458321 35.575481</value>
+				<inTangent>-3.600239 8.564423 2.180938</inTangent>
+				<outTangent>-3.600239 8.564423 2.180938</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.300000</startTime>
+				<value>-0.287840 24.218960 35.849083</value>
+				<inTangent>-5.894039 9.693230 3.570441</inTangent>
+				<outTangent>-5.894039 9.693230 3.570441</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.400000</startTime>
+				<value>-1.014993 25.396967 36.289570</value>
+				<inTangent>-5.494831 10.857744 3.328604</inTangent>
+				<outTangent>-5.494831 10.857744 3.328604</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.533333</startTime>
+				<value>-1.510744 26.721689 36.589882</value>
+				<inTangent>-3.084480 11.008445 1.868491</inTangent>
+				<outTangent>-3.084480 11.008445 1.868491</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>-1.837521 28.332552 36.787834</value>
+				<inTangent>-2.450828 12.081471 1.484642</inTangent>
+				<outTangent>-2.450828 12.081471 1.484642</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000012 31.206312 -0.000003</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>2.000000</inTangent>
+				<outTangent>2.000000</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>2.000000</value>
+				<inTangent>-1.142857</inTangent>
+				<outTangent>-1.142857</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>0.000000</value>
+				<inTangent>-4.285714</inTangent>
+				<outTangent>-4.285714</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>tower_01_05</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>0.960629 21.573221 44.143448</value>
+				<inTangent>-0.000000 -0.000000 -0.000000</inTangent>
+				<outTangent>0.000010 11.033667 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.100000</startTime>
+				<value>0.960630 22.676588 44.143448</value>
+				<inTangent>0.769130 9.445084 -0.371170</inTangent>
+				<outTangent>0.769130 9.445084 -0.371170</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.200000</startTime>
+				<value>1.114455 23.462238 44.069214</value>
+				<inTangent>2.558355 6.353463 -1.549778</inTangent>
+				<outTangent>2.558355 6.353463 -1.549778</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.300000</startTime>
+				<value>1.472301 23.947281 43.833492</value>
+				<inTangent>5.181134 8.595808 -3.991336</inTangent>
+				<outTangent>5.181134 8.595808 -3.991336</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.400000</startTime>
+				<value>2.150682 25.181400 43.270947</value>
+				<inTangent>5.811022 11.761421 -4.623971</inTangent>
+				<outTangent>5.811022 11.761421 -4.623971</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.533333</startTime>
+				<value>2.795780 26.672287 42.787949</value>
+				<inTangent>3.547163 11.970263 -2.722907</inTangent>
+				<outTangent>3.547163 11.970263 -2.722907</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>3.096592 28.373470 42.544838</value>
+				<inTangent>2.256090 12.758876 -1.823330</inTangent>
+				<outTangent>2.256090 12.758876 -1.823330</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000012 31.206312 -0.000003</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>2.000000</inTangent>
+				<outTangent>2.000000</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>2.000000</value>
+				<inTangent>-1.142857</inTangent>
+				<outTangent>-1.142857</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>0.000000</value>
+				<inTangent>-4.285714</inTangent>
+				<outTangent>-4.285714</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>tower_01_06</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/ny27_slot_appear_02.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>5.051013 21.573221 40.970982</value>
+				<inTangent>-0.000000 -0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 9.328535 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.100000</startTime>
+				<value>5.051013 22.506075 40.970982</value>
+				<inTangent>-1.341965 9.425495 0.812931</inTangent>
+				<outTangent>-1.341965 9.425495 0.812931</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.200000</startTime>
+				<value>4.782620 23.458321 41.133568</value>
+				<inTangent>-3.600234 8.564423 2.180938</inTangent>
+				<outTangent>-3.600234 8.564423 2.180938</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.300000</startTime>
+				<value>4.330966 24.218960 41.407169</value>
+				<inTangent>-5.894034 9.693230 4.073123</inTangent>
+				<outTangent>-5.894034 9.693230 4.073123</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.400000</startTime>
+				<value>3.603813 25.396967 41.948193</value>
+				<inTangent>-5.494831 10.857744 4.396410</inTangent>
+				<outTangent>-5.494831 10.857744 4.396410</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.533333</startTime>
+				<value>3.108062 26.721689 42.399204</value>
+				<inTangent>-2.757653 11.008445 2.330704</inTangent>
+				<outTangent>-2.757653 11.008445 2.330704</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>2.868439 28.332552 42.569714</value>
+				<inTangent>-1.797173 12.081471 1.278820</inTangent>
+				<outTangent>-1.797173 12.081471 1.278820</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000012 31.206312 -0.000003</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>2.000000</inTangent>
+				<outTangent>2.000000</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>2.000000</value>
+				<inTangent>-1.142857</inTangent>
+				<outTangent>-1.142857</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>0.000000</value>
+				<inTangent>-4.285714</inTangent>
+				<outTangent>-4.285714</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

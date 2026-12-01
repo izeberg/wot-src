@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<stream>colour</stream>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>lambert2</identifier>
+					<fx>shaders/custom/emissive.fx</fx>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>0</materialKind>
+					<property>
+						emissiveTexture
+						<Texture>particles/content_deferred/GFX_models/New_Year/NY27_night_windows_atlas.dds</Texture>
+					</property>
+					<property>
+						g_coldColor
+						<Vector4>0.647059 0.333333 0.184314 1.000000</Vector4>
+					</property>
+					<property>
+						g_hotColor
+						<Vector4>0.741176 0.435294 0.223529 1.000000</Vector4>
+					</property>
+					<property>
+						g_maskFromTex
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_usePulse
+						<Bool>false</Bool>
+					</property>
+					<property>
+						srcBlend
+						<Int>3</Int>
+					</property>
+					<property>
+						g_emissiveParams
+						<Vector4>1.000000 8.500000 1.000000 8.840000</Vector4>
+					</property>
+				</material>
+				<groupOrigin>0.000000 9.040513 0.000000</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-107.750671 0.000000 -22.961752</min>
+		<max>107.750671 18.081026 22.961752</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>11904</geometrySize>
+</root>

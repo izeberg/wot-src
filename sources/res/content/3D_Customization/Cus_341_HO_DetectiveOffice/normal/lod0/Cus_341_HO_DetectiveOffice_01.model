@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>content/3D_Customization/Cus_341_HO_DetectiveOffice/normal/lod1/Cus_341_HO_DetectiveOffice_01</parent>
+	<extent>32.000000</extent>
+	<nodefullVisual>content/3D_Customization/Cus_341_HO_DetectiveOffice/normal/lod0/Cus_341_HO_DetectiveOffice_01</nodefullVisual>
+	<visibilityBox>
+		<min>-0.518741 -0.002508 -0.735393</min>
+		<max>0.052812 0.406378 0.735393</max>
+	</visibilityBox>
+</root>

@@ -1,0 +1,2277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>26.700001</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+		<track>
+			<name>animation</name>
+			<type>animation</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>26.700001</duration>
+				<resourceID>content/Hangars/Characters/NY_hangar/Celebrity/NY27_Celeb_01/animations/NY27_Celeb_Gift_1.fbx</resourceID>
+				<clipName/>
+				<speed>1.000000</speed>
+				<layer>0</layer>
+				<blendIn>constant</blendIn>
+				<blendOut>constant</blendOut>
+				<blendInTime>0.000000</blendInTime>
+				<blendOutTime>0.000000</blendOutTime>
+				<clipStartTime>0.000000</clipStartTime>
+				<clipEndTime>26.700001</clipEndTime>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-2.016156 -0.032166 1.716887</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000 -35.000000 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Brush</name>
+		<type>model</type>
+		<resource>content/Hangars/Characters/NY_hangar/Celebrity/NY27_Celeb_01/normal/lod0/NY27_Gifts_03_02.model</resource>
+		<track>
+			<name>animation</name>
+			<type>animation</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>26.700001</duration>
+				<resourceID>content/Hangars/Characters/NY_hangar/Celebrity/NY27_Celeb_01/animations/NY27_Celeb_Gift_1_Gifts_03_02.fbx</resourceID>
+				<clipName/>
+				<speed>1.000000</speed>
+				<layer>0</layer>
+				<blendIn>constant</blendIn>
+				<blendOut>constant</blendOut>
+				<blendInTime>0.000000</blendInTime>
+				<blendOutTime>0.000000</blendOutTime>
+				<clipStartTime>0.000000</clipStartTime>
+				<clipEndTime>26.700001</clipEndTime>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Model 0</name>
+		<type>model</type>
+		<resource>content/Hangars/Characters/NY_hangar/Celebrity/NY27_Celeb_01/normal/lod0/NY27_Gifts_03_01.model</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.544747 0.747772 -0.432563</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Model 1</name>
+		<type>model</type>
+		<resource>content/Hangars/Characters/NY_hangar/Celebrity/NY27_Celeb_01/normal/lod0/NY27_Gifts_03_03.model</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.547357 0.740906 -0.584812</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>NY27_Celeb_Gift_1_sfx</name>
+		<type>sound</type>
+		<track>
+			<name>hangar_newyear_celeb_music_01</name>
+			<type>sound</type>
+			<frame>
+				<startTime>6.000000</startTime>
+				<duration>12.000000</duration>
+				<sequenceSound>hangar_newyear_celeb_music_01</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+		<track>
+			<name>hangar_newyear_celeb_painting</name>
+			<type>sound</type>
+			<frame>
+				<startTime>7.000000</startTime>
+				<duration>8.687647</duration>
+				<sequenceSound>hangar_newyear_celeb_painting</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+		<track>
+			<name>hangar_newyear_celeb_glasses_04</name>
+			<type>sound</type>
+			<frame>
+				<startTime>1.000000</startTime>
+				<duration>0.686893</duration>
+				<sequenceSound>hangar_newyear_celeb_glasses</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+		<track>
+			<name>hangar_newyear_celeb_leaned_table</name>
+			<type>sound</type>
+			<frame>
+				<startTime>2.400000</startTime>
+				<duration>0.421321</duration>
+				<sequenceSound>hangar_newyear_celeb_leaned_table</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>16.566668</startTime>
+				<duration>0.421322</duration>
+				<sequenceSound>hangar_newyear_celeb_leaned_table</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+		<track>
+			<name>hangar_newyear_celeb_placed_item</name>
+			<type>sound</type>
+			<frame>
+				<startTime>17.433334</startTime>
+				<duration>0.866667</duration>
+				<sequenceSound>hangar_newyear_celeb_placed_item</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+		<track>
+			<name>hangar_newyear_celeb_placed_toy_house</name>
+			<type>sound</type>
+			<frame>
+				<startTime>17.433334</startTime>
+				<duration>1.941957</duration>
+				<sequenceSound>hangar_newyear_celeb_placed_toy_house</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+		<track>
+			<name>hangar_newyear_celeb_took_item</name>
+			<type>sound</type>
+			<frame>
+				<startTime>4.400000</startTime>
+				<duration>0.530792</duration>
+				<sequenceSound>hangar_newyear_celeb_took_item</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+		<track>
+			<name>hangar_newyear_celeb_placed_toy_house</name>
+			<type>sound</type>
+			<frame>
+				<startTime>19.766668</startTime>
+				<duration>1.933332</duration>
+				<sequenceSound>hangar_newyear_celeb_placed_toy_house</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Maquette_1_baked</name>
+		<type>model</type>
+		<resource>content/Hangars/Characters/NY_hangar/Celebrity/NY27_Celeb_01/normal/lod0/NY27_Gifts_03_04_01.model</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.141312 0.832582 -1.183360</value>
+				<inTangent>0.000000 0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 0.000000 -0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.466670</startTime>
+				<value>0.141312 0.832582 -1.183360</value>
+				<inTangent>0.000000 0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 0.002396 -0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.533330</startTime>
+				<value>0.141312 0.833438 -1.183360</value>
+				<inTangent>0.000000 0.037901 -0.000000</inTangent>
+				<outTangent>-0.008637 0.037854 -0.000675</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.566670</startTime>
+				<value>0.140735 0.835269 -1.183420</value>
+				<inTangent>-0.015655 0.078610 0.002699</inTangent>
+				<outTangent>-0.015665 0.078596 0.003376</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.600000</startTime>
+				<value>0.140269 0.838677 -1.183150</value>
+				<inTangent>-0.003309 0.126874 0.020257</inTangent>
+				<outTangent>-0.003307 0.126797 0.020250</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.666670</startTime>
+				<value>0.139407 0.858730 -1.179360</value>
+				<inTangent>-0.000101 0.779582 0.140736</inTangent>
+				<outTangent>-0.000113 0.779680 0.140639</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.766670</startTime>
+				<value>0.138184 0.943167 -1.155350</value>
+				<inTangent>-0.010169 0.904297 0.350281</inTangent>
+				<outTangent>-0.010125 0.904421 0.350321</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.833330</startTime>
+				<value>0.140439 1.007340 -1.127980</value>
+				<inTangent>0.095579 1.002497 0.451232</inTangent>
+				<outTangent>0.095545 1.002362 0.451232</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.966670</startTime>
+				<value>0.185750 1.154340 -1.063070</value>
+				<inTangent>0.607341 1.169085 0.519406</inTangent>
+				<outTangent>0.607403 1.169217 0.519352</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.066670</startTime>
+				<value>0.271396 1.265260 -1.015630</value>
+				<inTangent>1.076086 0.972328 0.443645</inTangent>
+				<outTangent>1.076306 0.972323 0.443823</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.233330</startTime>
+				<value>0.486452 1.405020 -0.954027</value>
+				<inTangent>1.247023 0.656811 0.148940</inTangent>
+				<outTangent>1.246772 0.656693 0.148909</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.333330</startTime>
+				<value>0.599116 1.452040 -0.945780</value>
+				<inTangent>1.000698 0.260801 -0.026328</inTangent>
+				<outTangent>1.000574 0.260884 -0.026325</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.400000</startTime>
+				<value>0.657753 1.458290 -0.949007</value>
+				<inTangent>0.745832 -0.085724 -0.104792</inTangent>
+				<outTangent>0.746117 -0.085078 -0.104862</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.433330</startTime>
+				<value>0.680941 1.452500 -0.952113</value>
+				<inTangent>0.577718 -0.211344 -0.102431</inTangent>
+				<outTangent>0.577470 -0.211258 -0.102389</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.600000</startTime>
+				<value>0.759950 1.387000 -0.975478</value>
+				<inTangent>0.332564 -0.537195 -0.166842</inTangent>
+				<outTangent>0.332546 -0.537293 -0.166835</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.800000</startTime>
+				<value>0.792450 1.297930 -1.010560</value>
+				<inTangent>0.113399 -0.312746 -0.178130</inTangent>
+				<outTangent>0.113389 -0.312781 -0.178218</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.900000</startTime>
+				<value>0.798043 1.283880 -1.024370</value>
+				<inTangent>0.047075 -0.011926 -0.102385</inTangent>
+				<outTangent>0.047081 -0.011812 -0.102599</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.966670</startTime>
+				<value>0.799072 1.287720 -1.028420</value>
+				<inTangent>0.036247 0.074924 -0.036450</inTangent>
+				<outTangent>0.036259 0.074949 -0.037137</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.000000</startTime>
+				<value>0.799488 1.291490 -1.028910</value>
+				<inTangent>0.009183 0.130993 -0.001350</inTangent>
+				<outTangent>0.009197 0.131455 -0.001519</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.133330</startTime>
+				<value>0.801182 1.303490 -1.026300</value>
+				<inTangent>0.009939 0.032737 0.034762</inTangent>
+				<outTangent>0.009922 0.032737 0.034425</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.200000</startTime>
+				<value>0.800427 1.304520 -1.024140</value>
+				<inTangent>-0.020250 -0.008100 0.031387</inTangent>
+				<outTangent>-0.020252 -0.008326 0.031503</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.300000</startTime>
+				<value>0.796018 1.301650 -1.021360</value>
+				<inTangent>-0.067034 -0.022502 0.007201</inTangent>
+				<outTangent>-0.067049 -0.022957 0.006752</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.333330</startTime>
+				<value>0.793443 1.301040 -1.021340</value>
+				<inTangent>-0.107157 -0.015530 -0.002701</inTangent>
+				<outTangent>-0.107087 -0.015525 -0.002700</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.466670</startTime>
+				<value>0.779095 1.300400 -1.023730</value>
+				<inTangent>-0.149511 -0.003544 0.002025</inTangent>
+				<outTangent>-0.149525 -0.003431 0.002081</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.866670</startTime>
+				<value>0.742512 1.291580 -1.012700</value>
+				<inTangent>0.002891 -0.040387 -0.004781</inTangent>
+				<outTangent>0.002902 -0.040162 -0.004725</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.933330</startTime>
+				<value>0.741803 1.289920 -1.012430</value>
+				<inTangent>0.020250 -0.029700 -0.008100</inTangent>
+				<outTangent>0.020216 -0.029700 -0.008437</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.000000</startTime>
+				<value>0.742432 1.289000 -1.012390</value>
+				<inTangent>0.030847 -0.014175 -0.011137</inTangent>
+				<outTangent>0.030790 -0.014180 -0.010804</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.033330</startTime>
+				<value>0.742914 1.288910 -1.012390</value>
+				<inTangent>0.014652 -0.001350 0.001350</inTangent>
+				<outTangent>0.014575 -0.001350 0.002024</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.066670</startTime>
+				<value>0.743406 1.288910 -1.012270</value>
+				<inTangent>0.010459 0.002024 -0.000675</inTangent>
+				<outTangent>0.010466 0.002026 -0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.100000</startTime>
+				<value>0.743612 1.289030 -1.012420</value>
+				<inTangent>0.008845 0.008103 -0.011479</inTangent>
+				<outTangent>0.008809 0.008100 -0.012150</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.166670</startTime>
+				<value>0.743479 1.289440 -1.012930</value>
+				<inTangent>0.006986 0.006750 0.002362</inTangent>
+				<outTangent>0.006955 0.006752 0.002026</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.200000</startTime>
+				<value>0.744458 1.289890 -1.012900</value>
+				<inTangent>0.053680 0.014855 0.015530</inTangent>
+				<outTangent>0.053692 0.014716 0.015391</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.366670</startTime>
+				<value>0.751722 1.296910 -1.019070</value>
+				<inTangent>-0.000796 0.029563 -0.030778</inTangent>
+				<outTangent>-0.000810 0.029710 -0.030385</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.400000</startTime>
+				<value>0.751649 1.297760 -1.019580</value>
+				<inTangent>-0.008778 0.016205 -0.000000</inTangent>
+				<outTangent>-0.008710 0.016880 -0.000675</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.433330</startTime>
+				<value>0.751138 1.298030 -1.019100</value>
+				<inTangent>-0.014045 -0.002701 0.027684</inTangent>
+				<outTangent>-0.014083 -0.002700 0.027897</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.533330</startTime>
+				<value>0.747439 1.294670 -1.012330</value>
+				<inTangent>-0.026238 -0.058956 0.109586</inTangent>
+				<outTangent>-0.026223 -0.058837 0.109574</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.733330</startTime>
+				<value>0.736060 1.287270 -0.995835</value>
+				<inTangent>-0.045213 0.012262 0.059118</inTangent>
+				<outTangent>-0.045197 0.012373 0.059145</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.833330</startTime>
+				<value>0.732704 1.288310 -0.991234</value>
+				<inTangent>-0.019397 0.007426 0.028218</inTangent>
+				<outTangent>-0.019393 0.007424 0.028211</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.933330</startTime>
+				<value>0.730519 1.286740 -0.989560</value>
+				<inTangent>-0.021737 -0.030153 -0.000608</inTangent>
+				<outTangent>-0.021755 -0.030146 -0.000607</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.033330</startTime>
+				<value>0.728791 1.284450 -0.990201</value>
+				<inTangent>-0.002520 -0.015977 0.008213</inTangent>
+				<outTangent>-0.002497 -0.016194 0.008165</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.066670</startTime>
+				<value>0.727947 1.284150 -0.990200</value>
+				<inTangent>-0.035762 0.004723 -0.015317</inTangent>
+				<outTangent>-0.035777 0.004320 -0.015350</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.233330</startTime>
+				<value>0.724140 1.286330 -0.992922</value>
+				<inTangent>-0.002471 0.024841 -0.043405</inTangent>
+				<outTangent>-0.002464 0.024637 -0.043402</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.300000</startTime>
+				<value>0.725503 1.287700 -0.995016</value>
+				<inTangent>-0.014006 0.023962 -0.033783</inTangent>
+				<outTangent>-0.014040 0.023962 -0.033783</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.366670</startTime>
+				<value>0.725290 1.290620 -0.998628</value>
+				<inTangent>-0.006682 0.062437 -0.050186</inTangent>
+				<outTangent>-0.006683 0.062556 -0.050225</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.466670</startTime>
+				<value>0.728809 1.301350 -1.003730</value>
+				<inTangent>0.032261 0.130934 -0.070191</inTangent>
+				<outTangent>0.032281 0.130780 -0.070199</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.600000</startTime>
+				<value>0.737367 1.318770 -1.013470</value>
+				<inTangent>0.001536 0.149173 0.009281</inTangent>
+				<outTangent>0.001485 0.149224 0.008778</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.633330</startTime>
+				<value>0.737416 1.323990 -1.012740</value>
+				<inTangent>-0.018839 0.166104 0.047941</inTangent>
+				<outTangent>-0.018826 0.165992 0.047233</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.666670</startTime>
+				<value>0.736111 1.329850 -1.010310</value>
+				<inTangent>-0.050202 0.164642 0.132928</inTangent>
+				<outTangent>-0.050197 0.165035 0.132670</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.866670</startTime>
+				<value>0.720986 1.380400 -0.972062</value>
+				<inTangent>-0.002756 0.251772 0.192980</inTangent>
+				<outTangent>-0.002745 0.251800 0.192979</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.966670</startTime>
+				<value>0.724898 1.402810 -0.959969</value>
+				<inTangent>0.082137 0.089989 0.038133</inTangent>
+				<outTangent>0.082137 0.090022 0.038120</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.333330</startTime>
+				<value>0.757178 1.427500 -0.998030</value>
+				<inTangent>0.105511 -0.004725 -0.116415</inTangent>
+				<outTangent>0.105507 -0.004689 -0.116420</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.966670</startTime>
+				<value>0.823247 1.460440 -1.067470</value>
+				<inTangent>0.060047 0.049773 -0.075920</inTangent>
+				<outTangent>0.060072 0.049741 -0.075850</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.066700</startTime>
+				<value>0.825108 1.462090 -1.068690</value>
+				<inTangent>0.023236 0.024270 -0.048090</inTangent>
+				<outTangent>0.023311 0.024324 -0.047973</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.100000</startTime>
+				<value>0.825257 1.462070 -1.068690</value>
+				<inTangent>0.016081 -0.010135 0.000676</inTangent>
+				<outTangent>0.016047 -0.010811 0.000338</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.166700</startTime>
+				<value>0.826236 1.460560 -1.068370</value>
+				<inTangent>0.046094 -0.046128 -0.003367</inTangent>
+				<outTangent>0.046228 -0.045992 -0.003544</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.433300</startTime>
+				<value>0.834719 1.451680 -1.074370</value>
+				<inTangent>-0.009072 -0.008861 -0.001266</inTangent>
+				<outTangent>-0.009054 -0.009459 -0.001351</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.466700</startTime>
+				<value>0.834096 1.451500 -1.074430</value>
+				<inTangent>-0.028108 -0.002703 0.002703</inTangent>
+				<outTangent>-0.028108 -0.003378 0.003378</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.500000</startTime>
+				<value>0.832847 1.451480 -1.074170</value>
+				<inTangent>-0.045405 0.000676 0.012162</inTangent>
+				<outTangent>-0.045473 0.000000 0.012838</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.533300</startTime>
+				<value>0.831069 1.451510 -1.073590</value>
+				<inTangent>-0.056149 -0.002027 0.031757</inTangent>
+				<outTangent>-0.055926 -0.001684 0.031987</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.600000</startTime>
+				<value>0.827526 1.451310 -1.071790</value>
+				<inTangent>-0.041081 -0.005743 0.040203</inTangent>
+				<outTangent>-0.041018 -0.005460 0.040061</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.966700</startTime>
+				<value>0.816913 1.448140 -1.064160</value>
+				<inTangent>-0.021822 0.004417 0.016135</inTangent>
+				<outTangent>-0.021851 0.004459 0.016216</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>11.133300</startTime>
+				<value>0.814261 1.448940 -1.060100</value>
+				<inTangent>-0.012541 0.000405 0.023919</inTangent>
+				<outTangent>-0.012520 0.000450 0.023847</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>11.333300</startTime>
+				<value>0.813053 1.444660 -1.055180</value>
+				<inTangent>-0.002452 -0.030709 0.021147</inTangent>
+				<outTangent>-0.002445 -0.030523 0.021248</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>11.466700</startTime>
+				<value>0.813595 1.442570 -1.053900</value>
+				<inTangent>0.002260 -0.008263 0.008094</inTangent>
+				<outTangent>0.002261 -0.008211 0.008099</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>11.666700</startTime>
+				<value>0.811027 1.441230 -1.049340</value>
+				<inTangent>-0.023105 -0.000675 0.023172</inTangent>
+				<outTangent>-0.023142 -0.000676 0.023311</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>11.733300</startTime>
+				<value>0.809469 1.441410 -1.047330</value>
+				<inTangent>-0.015946 0.000676 0.043581</inTangent>
+				<outTangent>-0.015938 0.000337 0.043522</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.066700</startTime>
+				<value>0.805752 1.437810 -1.039650</value>
+				<inTangent>-0.006120 -0.016262 0.034008</inTangent>
+				<outTangent>-0.006149 -0.016216 0.034459</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.100000</startTime>
+				<value>0.806350 1.437590 -1.038410</value>
+				<inTangent>0.027365 -0.004054 0.037838</inTangent>
+				<outTangent>0.027331 -0.004392 0.037838</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.166700</startTime>
+				<value>0.810155 1.437890 -1.035160</value>
+				<inTangent>0.083636 0.000000 0.053199</inTangent>
+				<outTangent>0.083986 0.000000 0.054054</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.200000</startTime>
+				<value>0.813164 1.437530 -1.033550</value>
+				<inTangent>0.092230 -0.014865 0.031757</inTangent>
+				<outTangent>0.092057 -0.014334 0.031703</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.333300</startTime>
+				<value>0.833140 1.429290 -1.029840</value>
+				<inTangent>0.169172 -0.060642 -0.028378</inTangent>
+				<outTangent>0.168999 -0.060630 -0.028234</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.533300</startTime>
+				<value>0.848942 1.417620 -1.041750</value>
+				<inTangent>0.006985 -0.056468 -0.000787</inTangent>
+				<outTangent>0.006959 -0.056757 -0.000676</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.566700</startTime>
+				<value>0.849137 1.415790 -1.041720</value>
+				<inTangent>0.006419 -0.058784 0.014865</inTangent>
+				<outTangent>0.006392 -0.058514 0.015405</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.000000 -178.625000 -0.000000</value>
+				<inTangent>-0.000000 -0.000000 0.000000</inTangent>
+				<outTangent>-0.000000 -0.000000 0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.533330</startTime>
+				<value>-0.000000 -178.625000 -0.000000</value>
+				<inTangent>-0.000000 -0.000000 0.000000</inTangent>
+				<outTangent>-3.883260 4.556193 20.185656</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.600000</startTime>
+				<value>-0.165178 -178.259995 1.561440</value>
+				<inTangent>5.414917 1.552481 17.830915</inTangent>
+				<outTangent>5.416746 1.620527 17.836597</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.633330</startTime>
+				<value>0.102112 -178.216995 2.534470</value>
+				<inTangent>13.958946 -1.215395 33.664417</inTangent>
+				<outTangent>13.949528 -1.214575 33.641701</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.666670</startTime>
+				<value>0.765116 -178.341003 3.805000</value>
+				<inTangent>22.630095 2.091768 42.890015</inTangent>
+				<outTangent>22.645105 2.160702 42.918972</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.700000</startTime>
+				<value>1.611310 -178.074005 5.394800</value>
+				<inTangent>19.529371 7.427414 53.977718</inTangent>
+				<outTangent>19.529371 7.427414 53.977718</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.733330</startTime>
+				<value>2.066660 -177.845993 7.402360</value>
+				<inTangent>18.192438 32.950710 71.095879</inTangent>
+				<outTangent>18.179487 32.928474 71.048584</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.766670</startTime>
+				<value>2.823720 -175.878998 10.133000</value>
+				<inTangent>28.881241 70.647774 94.234146</inTangent>
+				<outTangent>28.900743 70.763000 94.301147</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.800000</startTime>
+				<value>3.992750 -173.132996 13.686900</value>
+				<inTangent>34.619175 92.572586 120.236328</inTangent>
+				<outTangent>34.619175 92.640106 120.229576</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.833330</startTime>
+				<value>5.130910 -169.707993 18.146099</value>
+				<inTangent>17.961512 111.073601 132.275482</inTangent>
+				<outTangent>17.950068 110.998650 132.186234</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.866670</startTime>
+				<value>5.189820 -165.727997 22.502199</value>
+				<inTangent>-14.423752 123.616737 127.287453</inTangent>
+				<outTangent>-14.432816 123.632683 127.373398</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.900000</startTime>
+				<value>4.169010 -161.466003 26.634899</value>
+				<inTangent>-45.447670 140.715729 139.331528</inTangent>
+				<outTangent>-45.448345 140.715729 139.331528</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.933330</startTime>
+				<value>2.160940 -156.350998 31.788000</value>
+				<inTangent>-82.720459 156.785950 171.985138</inTangent>
+				<outTangent>-82.665047 156.680161 171.869095</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.966670</startTime>
+				<value>-1.343910 -151.016998 38.096901</value>
+				<inTangent>-111.292244 139.608643 181.842102</inTangent>
+				<outTangent>-111.367996 139.702896 181.971634</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.000000</startTime>
+				<value>-5.261160 -147.039993 43.915199</value>
+				<inTangent>-102.401077 92.370018 146.603653</inTangent>
+				<outTangent>-102.401756 92.370018 146.603653</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.033330</startTime>
+				<value>-8.168450 -144.860992 47.867298</value>
+				<inTangent>-39.974342 58.203915 73.409859</inTangent>
+				<outTangent>-39.947369 58.232121 73.353577</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.066670</startTime>
+				<value>-7.925260 -143.158005 48.807400</value>
+				<inTangent>58.024967 68.286102 -8.299595</inTangent>
+				<outTangent>58.064144 68.332207 -8.298447</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.100000</startTime>
+				<value>-4.298770 -140.307999 47.314201</value>
+				<inTangent>149.619858 107.832542 -48.446995</inTangent>
+				<outTangent>149.619858 107.900070 -48.446995</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.133330</startTime>
+				<value>2.046160 -135.968002 45.578800</value>
+				<inTangent>195.284943 155.232956 -44.591492</inTangent>
+				<outTangent>195.153839 155.060730 -44.561405</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.166670</startTime>
+				<value>8.716020 -129.964996 44.342400</value>
+				<inTangent>169.708496 193.994598 -27.348179</inTangent>
+				<outTangent>169.823090 194.125595 -27.359892</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.200000</startTime>
+				<value>13.364000 -123.031998 43.755199</value>
+				<inTangent>91.336937 193.720459 7.258609</inTangent>
+				<outTangent>91.343689 193.720459 7.258609</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.233330</startTime>
+				<value>14.803400 -117.056000 44.826199</value>
+				<inTangent>14.618501 158.676575 55.624577</inTangent>
+				<outTangent>14.601890 158.569504 55.593792</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.266670</startTime>
+				<value>14.338100 -112.457001 47.462502</value>
+				<inTangent>-20.269905 126.113358 80.148445</inTangent>
+				<outTangent>-20.290344 126.266037 80.202568</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.300000</startTime>
+				<value>13.451300 -108.642998 50.171501</value>
+				<inTangent>-30.391626 93.450371 77.110062</inTangent>
+				<outTangent>-30.391626 93.450371 77.110062</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.333330</startTime>
+				<value>12.312600 -106.227997 52.601501</value>
+				<inTangent>-33.322079 64.010803 64.139091</inTangent>
+				<outTangent>-33.299595 63.900135 64.095818</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.366670</startTime>
+				<value>11.230500 -104.378998 54.445999</value>
+				<inTangent>-28.697706 42.510120 40.701756</inTangent>
+				<outTangent>-28.723835 42.606346 40.729237</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.400000</startTime>
+				<value>10.398400 -103.390999 55.315800</value>
+				<inTangent>-17.589466 18.163403 11.195138</inTangent>
+				<outTangent>-17.589466 18.163403 11.195138</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.433330</startTime>
+				<value>10.058100 -103.168999 55.192101</value>
+				<inTangent>-13.517894 -9.520595 -9.149223</inTangent>
+				<outTangent>-13.505398 -9.514170 -9.143050</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.466670</startTime>
+				<value>9.497610 -104.027000 54.706001</value>
+				<inTangent>-17.300945 -32.118759 -18.083672</inTangent>
+				<outTangent>-17.312626 -32.072926 -18.095881</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.500000</startTime>
+				<value>8.904320 -105.307999 53.986198</value>
+				<inTangent>-16.116814 -44.159351 -24.726536</inTangent>
+				<outTangent>-16.116814 -44.226875 -24.719784</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.533330</startTime>
+				<value>8.423490 -106.970001 53.058399</value>
+				<inTangent>-10.963538 -58.541527 -32.059418</inTangent>
+				<outTangent>-10.956141 -58.569500 -32.031040</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.566670</startTime>
+				<value>8.173650 -109.212997 51.849800</value>
+				<inTangent>-2.801620 -74.021591 -40.492577</inTangent>
+				<outTangent>-2.804186 -74.004051 -40.513168</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.600000</startTime>
+				<value>8.236640 -111.904999 50.358299</value>
+				<inTangent>6.571911 -89.128967 -49.196487</inTangent>
+				<outTangent>6.569355 -89.065140 -49.179886</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.666670</startTime>
+				<value>9.249730 -118.379997 46.792999</value>
+				<inTangent>21.886600 -106.243675 -54.323322</inTangent>
+				<outTangent>21.893991 -106.279541 -54.334908</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.700000</startTime>
+				<value>10.070700 -122.233002 44.949699</value>
+				<inTangent>18.272114 -114.449699 -66.299797</inTangent>
+				<outTangent>18.278191 -114.449699 -66.299797</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.733330</startTime>
+				<value>10.467600 -126.007004 42.374500</value>
+				<inTangent>3.227549 -107.494934 -84.442947</inTangent>
+				<outTangent>3.218623 -107.422401 -84.385963</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.766670</startTime>
+				<value>10.285500 -129.397003 39.322102</value>
+				<inTangent>-13.771930 -88.056679 -92.537109</inTangent>
+				<outTangent>-13.781229 -88.116135 -92.599594</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.800000</startTime>
+				<value>9.549040 -131.880997 36.203201</value>
+				<inTangent>-27.873058 -59.284267 -89.655640</inTangent>
+				<outTangent>-27.873058 -59.284267 -89.655640</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.833330</startTime>
+				<value>8.427920 -133.345993 33.346901</value>
+				<inTangent>-34.953411 -34.503716 -79.000679</inTangent>
+				<outTangent>-34.929150 -34.480431 -78.947365</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.866670</startTime>
+				<value>7.219590 -134.181000 30.938200</value>
+				<inTangent>-35.155197 -18.960863 -62.381916</inTangent>
+				<outTangent>-35.178932 -18.906145 -62.424038</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.900000</startTime>
+				<value>6.083420 -134.608994 29.186600</value>
+				<inTangent>-31.324106 -7.224848 -42.538826</inTangent>
+				<outTangent>-31.324781 -7.224848 -42.538826</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.933330</startTime>
+				<value>5.131980 -134.662994 28.103201</value>
+				<inTangent>-24.538151 7.359892 -25.111412</inTangent>
+				<outTangent>-24.522266 7.287449 -25.101215</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.966670</startTime>
+				<value>4.448040 -134.119995 27.512800</value>
+				<inTangent>-16.263832 23.616734 -10.560054</inTangent>
+				<outTangent>-16.275490 23.632681 -10.560432</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.000000</startTime>
+				<value>4.047320 -133.089005 27.399099</value>
+				<inTangent>-9.156651 30.182310 3.997299</inTangent>
+				<outTangent>-9.153898 30.172123 3.992575</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.066670</startTime>
+				<value>3.867520 -130.306000 27.859200</value>
+				<inTangent>1.549781 36.989536 10.398245</inTangent>
+				<outTangent>1.549443 36.989536 10.398245</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.133330</startTime>
+				<value>4.372810 -127.242996 28.097300</value>
+				<inTangent>11.897064 35.842052 1.289234</inTangent>
+				<outTangent>11.895613 35.838020 1.291339</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.233330</startTime>
+				<value>5.614410 -123.513000 27.608200</value>
+				<inTangent>10.720522 39.356434 -12.556255</inTangent>
+				<outTangent>10.719204 39.352009 -12.554843</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.300000</startTime>
+				<value>6.208870 -121.301003 26.873600</value>
+				<inTangent>9.723928 24.670942 -1.937226</inTangent>
+				<outTangent>9.723591 24.670942 -1.940601</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.366670</startTime>
+				<value>6.719030 -120.119003 26.891399</value>
+				<inTangent>4.890651 11.036112 5.113061</inTangent>
+				<outTangent>4.890398 11.027675 5.112217</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.633330</startTime>
+				<value>8.943730 -116.486000 29.009501</value>
+				<inTangent>8.161239 11.432670 2.580155</inTangent>
+				<outTangent>8.160180 11.406075 2.580427</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.733330</startTime>
+				<value>9.643100 -115.415001 29.229700</value>
+				<inTangent>5.838884 4.950495 -0.303780</inTangent>
+				<outTangent>5.838283 4.940605 -0.302376</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.900000</startTime>
+				<value>10.333400 -115.519997 28.275801</value>
+				<inTangent>2.578642 -0.216012 -7.116241</inTangent>
+				<outTangent>2.579992 -0.216012 -7.116241</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.066670</startTime>
+				<value>10.491400 -115.125999 27.710699</value>
+				<inTangent>0.364471 1.714363 2.664687</inTangent>
+				<outTangent>0.363170 1.728095 2.663697</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.233330</startTime>
+				<value>10.307000 -114.888000 27.002199</value>
+				<inTangent>-3.399487 2.511138 0.560281</inTangent>
+				<outTangent>-3.400270 2.497469 0.560243</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.366670</startTime>
+				<value>9.659950 -114.978996 27.430901</value>
+				<inTangent>-5.981269 -6.176173 1.901789</inTangent>
+				<outTangent>-5.981998 -6.165617 1.901440</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.466670</startTime>
+				<value>9.406930 -115.718002 27.800100</value>
+				<inTangent>0.998875 -10.281215 -1.550056</inTangent>
+				<outTangent>0.999325 -10.261026 -1.550405</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.566670</startTime>
+				<value>9.870270 -116.149002 27.441900</value>
+				<inTangent>8.224747 1.012373 -6.895388</inTangent>
+				<outTangent>8.225279 1.012487 -6.896726</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.700000</startTime>
+				<value>10.763800 -115.872002 26.075199</value>
+				<inTangent>3.044212 2.868714 -9.321633</inTangent>
+				<outTangent>3.044212 2.857464 -9.320509</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.900000</startTime>
+				<value>10.829100 -114.954002 24.819599</value>
+				<inTangent>0.771740 -0.809990 -9.764878</inTangent>
+				<outTangent>0.772242 -0.796544 -9.766438</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.066670</startTime>
+				<value>11.023200 -115.550003 23.430901</value>
+				<inTangent>1.522678 -0.634449 -3.968683</inTangent>
+				<outTangent>1.522106 -0.624367 -3.970638</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.200000</startTime>
+				<value>10.883600 -115.046997 23.021299</value>
+				<inTangent>0.437057 4.235572 2.291596</inTangent>
+				<outTangent>0.437057 4.218697 2.291596</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.333330</startTime>
+				<value>10.834400 -115.012001 23.362000</value>
+				<inTangent>-1.636855 -2.936213 -2.021600</inTangent>
+				<outTangent>-1.636855 -2.936213 -2.024975</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.400000</startTime>
+				<value>10.390100 -114.871002 23.343201</value>
+				<inTangent>-5.099561 8.639892 14.795815</inTangent>
+				<outTangent>-5.099561 8.606142 14.795815</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.466670</startTime>
+				<value>9.661430 -114.540001 24.273500</value>
+				<inTangent>-12.327708 1.586230 14.610192</inTangent>
+				<outTangent>-12.328983 1.620162 14.612962</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.566670</startTime>
+				<value>8.027060 -115.120003 25.154100</value>
+				<inTangent>-14.863442 -0.584927 10.474690</inTangent>
+				<outTangent>-14.870358 -0.607697 10.479405</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.600000</startTime>
+				<value>7.549720 -114.782997 25.454700</value>
+				<inTangent>-13.692775 16.745441 10.121539</inTangent>
+				<outTangent>-13.692100 16.812963 10.121539</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.633330</startTime>
+				<value>7.114530 -114.001999 25.828699</value>
+				<inTangent>-13.309926 29.844700 11.998650</inTangent>
+				<outTangent>-13.305433 29.834627 11.994600</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.700000</startTime>
+				<value>6.384750 -111.278999 27.007999</value>
+				<inTangent>-12.585555 49.848125 19.611879</inTangent>
+				<outTangent>-12.587084 49.864986 19.615211</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.800000</startTime>
+				<value>5.334280 -105.535004 29.835199</value>
+				<inTangent>-10.627138 62.713772 27.956795</inTangent>
+				<outTangent>-10.627138 62.713772 27.956795</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.900000</startTime>
+				<value>4.526830 -99.238403 32.976101</value>
+				<inTangent>-3.538254 58.294331 30.409540</inTangent>
+				<outTangent>-3.537968 58.295647 30.408369</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.966670</startTime>
+				<value>4.453730 -95.943100 35.168098</value>
+				<inTangent>3.319608 37.229160 31.960850</inTangent>
+				<outTangent>3.320729 37.245106 31.971642</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.000000</startTime>
+				<value>4.438720 -95.063698 35.908699</value>
+				<inTangent>-1.184335 19.810938 17.170830</inTangent>
+				<outTangent>-1.184335 19.804186 17.170830</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.033330</startTime>
+				<value>4.374800 -94.623100 36.312599</value>
+				<inTangent>-7.058744 5.793383 -3.598920</inTangent>
+				<outTangent>-7.055568 5.795276 -3.599550</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.133330</startTime>
+				<value>4.126000 -94.619598 37.046398</value>
+				<inTangent>-7.177318 -0.650315 -0.517552</inTangent>
+				<outTangent>-7.175478 -0.650169 -0.519685</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.233330</startTime>
+				<value>3.324900 -95.009399 37.025200</value>
+				<inTangent>-10.706796 10.535554 -4.628713</inTangent>
+				<outTangent>-10.705049 10.533207 -4.627430</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.400000</startTime>
+				<value>1.909740 -93.920097 36.259201</value>
+				<inTangent>-4.631835 14.239233 -2.724450</inTangent>
+				<outTangent>-4.631454 14.237822 -2.723591</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.600000</startTime>
+				<value>1.269090 -89.749001 34.942501</value>
+				<inTangent>-4.296321 16.955788 -0.312746</inTangent>
+				<outTangent>-4.297772 16.961512 -0.317353</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.633330</startTime>
+				<value>1.165150 -88.983597 34.863800</value>
+				<inTangent>-3.080351 33.281567 -5.091155</inTangent>
+				<outTangent>-3.078974 33.273708 -5.086061</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.700000</startTime>
+				<value>0.927108 -86.339600 34.348400</value>
+				<inTangent>-6.188728 47.249409 -12.834965</inTangent>
+				<outTangent>-6.188660 47.249409 -12.834965</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.766670</startTime>
+				<value>0.634696 -83.305199 33.551899</value>
+				<inTangent>-2.679548 37.181911 -8.913263</inTangent>
+				<outTangent>-2.679838 37.187218 -8.910892</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.866670</startTime>
+				<value>0.502731 -80.111099 32.437099</value>
+				<inTangent>-1.947402 20.794151 -12.177728</inTangent>
+				<outTangent>-1.947621 20.793116 -12.180223</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.933330</startTime>
+				<value>0.341883 -79.170799 31.985100</value>
+				<inTangent>-3.083463 1.802227 -0.928113</inTangent>
+				<outTangent>-3.083664 1.802349 -0.930201</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.100000</startTime>
+				<value>0.073913 -79.441704 32.411201</value>
+				<inTangent>0.399024 -5.233468 -0.565452</inTangent>
+				<outTangent>0.398889 -5.231029 -0.566610</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.233300</startTime>
+				<value>0.156769 -79.339104 31.689199</value>
+				<inTangent>1.961539 2.265203 -8.746622</inTangent>
+				<outTangent>1.958907 2.263158 -8.736842</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.400000</startTime>
+				<value>0.131077 -79.670502 29.995800</value>
+				<inTangent>-1.126032 -0.411606 -3.782726</inTangent>
+				<outTangent>-1.126478 -0.411765 -3.783992</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.633300</startTime>
+				<value>0.237299 -80.126801 29.564899</value>
+				<inTangent>3.097682 1.548698 -2.847637</inTangent>
+				<outTangent>3.097686 1.548698 -2.848602</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.866700</startTime>
+				<value>0.820016 -80.384003 29.215599</value>
+				<inTangent>2.074397 -3.013500 -0.383799</inTangent>
+				<outTangent>2.074976 -3.014855 -0.384200</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>11.200000</startTime>
+				<value>1.022050 -80.389503 29.905399</value>
+				<inTangent>0.900371 -3.822417 0.339635</inTangent>
+				<outTangent>0.900253 -3.821097 0.339241</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>11.466700</startTime>
+				<value>1.332530 -80.920998 28.973600</value>
+				<inTangent>0.420826 0.856661 -0.980607</inTangent>
+				<outTangent>0.421119 0.858245 -0.981678</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>11.700000</startTime>
+				<value>1.602520 -80.293198 28.348700</value>
+				<inTangent>-0.086692 1.375121 1.415622</inTangent>
+				<outTangent>-0.086640 1.373819 1.415655</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>11.866700</startTime>
+				<value>1.797240 -80.454803 28.456200</value>
+				<inTangent>-0.714170 -3.568151 -2.264508</inTangent>
+				<outTangent>-0.714599 -3.570464 -2.264979</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.133300</startTime>
+				<value>1.568690 -81.459702 27.928900</value>
+				<inTangent>-4.487933 -1.890295 -2.451477</inTangent>
+				<outTangent>-4.484149 -1.888702 -2.450253</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.266700</startTime>
+				<value>0.598284 -82.277702 27.996500</value>
+				<inTangent>-7.879696 -6.898819 -8.576729</inTangent>
+				<outTangent>-7.885468 -6.904532 -8.581485</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.500000</startTime>
+				<value>-1.394310 -84.766998 25.935900</value>
+				<inTangent>-5.775940 -7.806171 -7.257473</inTangent>
+				<outTangent>-5.781757 -7.815315 -7.263514</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.600000</startTime>
+				<value>-1.896590 -85.603600 25.999901</value>
+				<inTangent>-1.637613 -2.238739 3.045045</inTangent>
+				<outTangent>-1.637613 -2.240991 3.045045</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>visibility</name>
+			<type>bool</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>true</value>
+			</frame>
+			<frame>
+				<startTime>12.400001</startTime>
+				<value>false</value>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Maquette_2_baked</name>
+		<type>model</type>
+		<resource>content/Hangars/Characters/NY_hangar/Celebrity/NY27_Celeb_01/normal/lod0/NY27_Gifts_03_04_02.model</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>12.066700</startTime>
+				<value>0.805752 1.437810 -1.039650</value>
+				<inTangent>-0.006120 -0.016262 0.034008</inTangent>
+				<outTangent>-0.006149 -0.016216 0.034459</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.100000</startTime>
+				<value>0.806350 1.437590 -1.038410</value>
+				<inTangent>0.027365 -0.004054 0.037838</inTangent>
+				<outTangent>0.027331 -0.004392 0.037838</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.166700</startTime>
+				<value>0.810155 1.437890 -1.035160</value>
+				<inTangent>0.083636 0.000000 0.053199</inTangent>
+				<outTangent>0.083986 0.000000 0.054054</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.200000</startTime>
+				<value>0.813164 1.437530 -1.033550</value>
+				<inTangent>0.092230 -0.014865 0.031757</inTangent>
+				<outTangent>0.092057 -0.014334 0.031703</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.333300</startTime>
+				<value>0.833140 1.429290 -1.029840</value>
+				<inTangent>0.169172 -0.060642 -0.028378</inTangent>
+				<outTangent>0.168999 -0.060630 -0.028234</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.533300</startTime>
+				<value>0.848942 1.417620 -1.041750</value>
+				<inTangent>0.006985 -0.056468 -0.000787</inTangent>
+				<outTangent>0.006959 -0.056757 -0.000676</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.566700</startTime>
+				<value>0.849137 1.415790 -1.041720</value>
+				<inTangent>0.006419 -0.058784 0.014865</inTangent>
+				<outTangent>0.006392 -0.058514 0.015405</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.733300</startTime>
+				<value>0.844139 1.409640 -1.029230</value>
+				<inTangent>-0.036068 0.001757 0.120405</inTangent>
+				<outTangent>-0.036029 0.001687 0.120247</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.933300</startTime>
+				<value>0.833990 1.418520 -1.008970</value>
+				<inTangent>-0.059359 0.026547 0.076153</inTangent>
+				<outTangent>-0.059226 0.026599 0.076094</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.000000</startTime>
+				<value>0.830637 1.419320 -1.004350</value>
+				<inTangent>-0.049257 0.003378 0.066216</inTangent>
+				<outTangent>-0.049257 0.003153 0.066216</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.100000</startTime>
+				<value>0.828191 1.419150 -0.999772</value>
+				<inTangent>0.001554 0.003378 0.020000</inTangent>
+				<outTangent>0.001554 0.003716 0.020101</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.166700</startTime>
+				<value>0.828538 1.419390 -0.999012</value>
+				<inTangent>0.008519 0.007071 -0.000337</inTangent>
+				<outTangent>0.008515 0.006974 -0.000326</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.366700</startTime>
+				<value>0.830234 1.422060 -0.999935</value>
+				<inTangent>0.001519 0.011811 0.002081</inTangent>
+				<outTangent>0.001486 0.011486 0.002128</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.433300</startTime>
+				<value>0.830315 1.422470 -0.999912</value>
+				<inTangent>-0.002264 0.001351 0.002534</inTangent>
+				<outTangent>-0.002230 0.001351 0.002500</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.466700</startTime>
+				<value>0.830223 1.422550 -0.999812</value>
+				<inTangent>-0.003716 0.001351 0.002703</inTangent>
+				<outTangent>-0.003716 0.001351 0.002703</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.533300</startTime>
+				<value>0.829717 1.422310 -0.999698</value>
+				<inTangent>-0.008581 -0.004392 0.000304</inTangent>
+				<outTangent>-0.008581 -0.004730 0.000338</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.566700</startTime>
+				<value>0.829497 1.422250 -0.999712</value>
+				<inTangent>-0.005203 0.004054 -0.000608</inTangent>
+				<outTangent>-0.005198 0.004641 -0.000591</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.833300</startTime>
+				<value>0.828200 1.420410 -0.996619</value>
+				<inTangent>0.001122 -0.005063 0.014565</inTangent>
+				<outTangent>0.001120 -0.004993 0.014548</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.000000</startTime>
+				<value>0.828680 1.421890 -0.994492</value>
+				<inTangent>0.001930 0.001889 0.010040</inTangent>
+				<outTangent>0.001924 0.001687 0.010045</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.200000</startTime>
+				<value>0.827956 1.418880 -0.991121</value>
+				<inTangent>0.000562 -0.020360 0.013633</inTangent>
+				<outTangent>0.000541 -0.020270 0.013649</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.233300</startTime>
+				<value>0.828398 1.418410 -0.991008</value>
+				<inTangent>0.025000 -0.008784 -0.005743</inTangent>
+				<outTangent>0.025000 -0.008784 -0.005811</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.266700</startTime>
+				<value>0.829620 1.418300 -0.991505</value>
+				<inTangent>0.051351 0.014189 -0.024595</inTangent>
+				<outTangent>0.051385 0.014189 -0.024561</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.333300</startTime>
+				<value>0.833457 1.419260 -0.994302</value>
+				<inTangent>0.079493 0.036149 -0.058750</inTangent>
+				<outTangent>0.079379 0.036302 -0.058677</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.500000</startTime>
+				<value>0.853652 1.422760 -1.008760</value>
+				<inTangent>0.157503 0.005938 -0.105803</inTangent>
+				<outTangent>0.157578 0.005823 -0.105992</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.766700</startTime>
+				<value>0.882454 1.409180 -1.033390</value>
+				<inTangent>0.027538 -0.059275 -0.015767</inTangent>
+				<outTangent>0.027568 -0.059459 -0.015541</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.800000</startTime>
+				<value>0.883274 1.407350 -1.033440</value>
+				<inTangent>0.012162 -0.045270 0.011486</inTangent>
+				<outTangent>0.012200 -0.045344 0.011606</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.966700</startTime>
+				<value>0.874938 1.400290 -1.019520</value>
+				<inTangent>-0.082510 -0.006883 0.128475</inTangent>
+				<outTangent>-0.082520 -0.006862 0.128684</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.166700</startTime>
+				<value>0.864370 1.404520 -1.003670</value>
+				<inTangent>-0.024477 -0.005624 0.033183</inTangent>
+				<outTangent>-0.024527 -0.005405 0.033446</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.233300</startTime>
+				<value>0.863655 1.402860 -1.001510</value>
+				<inTangent>0.004291 -0.048986 0.027027</inTangent>
+				<outTangent>0.004315 -0.048989 0.026517</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.333300</startTime>
+				<value>0.863778 1.397300 -0.999465</value>
+				<inTangent>0.003108 -0.061261 0.015203</inTangent>
+				<outTangent>0.003090 -0.061269 0.015263</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.500000</startTime>
+				<value>0.864395 1.388150 -0.998407</value>
+				<inTangent>0.000661 -0.022807 0.005277</inTangent>
+				<outTangent>0.000653 -0.022748 0.005293</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.600000</startTime>
+				<value>0.864322 1.387120 -0.996607</value>
+				<inTangent>0.000856 -0.004054 0.024505</inTangent>
+				<outTangent>0.000811 -0.004054 0.024459</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.633300</startTime>
+				<value>0.864365 1.387080 -0.996007</value>
+				<inTangent>0.003243 0.007432 0.009527</inTangent>
+				<outTangent>0.003243 0.006757 0.009527</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.666700</startTime>
+				<value>0.864538 1.387590 -0.995974</value>
+				<inTangent>-0.005203 0.025000 -0.005811</inTangent>
+				<outTangent>-0.005169 0.024493 -0.005811</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.800000</startTime>
+				<value>0.870604 1.393280 -0.998154</value>
+				<inTangent>0.079646 0.026644 -0.020742</inTangent>
+				<outTangent>0.079797 0.027027 -0.020777</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.866700</startTime>
+				<value>0.874085 1.394190 -0.999640</value>
+				<inTangent>0.019394 -0.000673 -0.021751</inTangent>
+				<outTangent>0.019459 -0.000676 -0.021892</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.900000</startTime>
+				<value>0.874385 1.393940 -1.000590</value>
+				<inTangent>-0.002905 -0.006081 -0.044730</inTangent>
+				<outTangent>-0.002939 -0.006081 -0.044257</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.966700</startTime>
+				<value>0.869384 1.392170 -1.001930</value>
+				<inTangent>-0.127340 -0.029966 -0.017845</inTangent>
+				<outTangent>-0.127804 -0.030068 -0.017905</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.033300</startTime>
+				<value>0.858579 1.388950 -1.000590</value>
+				<inTangent>-0.201216 -0.049662 0.034122</inTangent>
+				<outTangent>-0.200990 -0.049831 0.034128</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.233299</startTime>
+				<value>0.790094 1.367930 -0.991108</value>
+				<inTangent>-0.539640 -0.150506 0.021732</inTangent>
+				<outTangent>-0.538451 -0.150168 0.021717</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.299999</startTime>
+				<value>0.750958 1.356700 -0.990299</value>
+				<inTangent>-0.657230 -0.188176 -0.012669</inTangent>
+				<outTangent>-0.656088 -0.187690 -0.012631</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.433300</startTime>
+				<value>0.651867 1.327940 -0.994297</value>
+				<inTangent>-0.858547 -0.247466 -0.070372</inTangent>
+				<outTangent>-0.857382 -0.247166 -0.070263</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.766701</startTime>
+				<value>0.344256 1.230340 -1.031030</value>
+				<inTangent>-0.807463 -0.360054 -0.225810</inTangent>
+				<outTangent>-0.808547 -0.360473 -0.226014</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.900000</startTime>
+				<value>0.253783 1.156860 -1.070360</value>
+				<inTangent>-0.520202 -0.637268 -0.344351</inTangent>
+				<outTangent>-0.520588 -0.637608 -0.344744</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.133301</startTime>
+				<value>0.166261 0.994256 -1.146330</value>
+				<inTangent>-0.237666 -0.641119 -0.250145</inTangent>
+				<outTangent>-0.237571 -0.640918 -0.250067</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.299999</startTime>
+				<value>0.139849 0.902857 -1.167990</value>
+				<inTangent>-0.083941 -0.377476 -0.055466</inTangent>
+				<outTangent>-0.083992 -0.377662 -0.055443</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.566700</startTime>
+				<value>0.133053 0.841982 -1.175590</value>
+				<inTangent>-0.013010 -0.107218 -0.001602</inTangent>
+				<outTangent>-0.013041 -0.107399 -0.001689</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.633301</startTime>
+				<value>0.132879 0.836473 -1.175750</value>
+				<inTangent>-0.010101 -0.062905 0.003716</inTangent>
+				<outTangent>-0.010135 -0.062905 0.003378</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.666700</startTime>
+				<value>0.132852 0.834753 -1.175730</value>
+				<inTangent>-0.000473 -0.042838 0.001351</inTangent>
+				<outTangent>0.000000 -0.042838 0.001351</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.700001</startTime>
+				<value>0.132849 0.833619 -1.175680</value>
+				<inTangent>0.000000 -0.027635 0.002027</inTangent>
+				<outTangent>0.000000 -0.027601 0.002027</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.766701</startTime>
+				<value>0.132862 0.832805 -1.175600</value>
+				<inTangent>0.000000 -0.001616 0.000337</inTangent>
+				<outTangent>0.000000 0.000000 -0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.933300</startTime>
+				<value>0.132862 0.832805 -1.175600</value>
+				<inTangent>0.000000 0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 0.000000 -0.003378</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.966700</startTime>
+				<value>0.132857 0.832805 -1.175800</value>
+				<inTangent>0.000000 0.000000 -0.011486</inTangent>
+				<outTangent>-0.000270 0.000000 -0.011249</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>18.166700</startTime>
+				<value>0.133802 0.832805 -1.180620</value>
+				<inTangent>-0.000472 0.000000 -0.019685</inTangent>
+				<outTangent>0.000000 0.000000 -0.019932</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>18.233299</startTime>
+				<value>0.133784 0.832805 -1.181350</value>
+				<inTangent>0.000000 0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 0.000000 -0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>19.733299</startTime>
+				<value>0.133784 0.832805 -1.181350</value>
+				<inTangent>0.000000 0.000000 -0.000000</inTangent>
+				<outTangent>0.000640 0.000000 -0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>19.799999</startTime>
+				<value>0.134351 0.832788 -1.181500</value>
+				<inTangent>0.016520 0.000000 -0.004392</inTangent>
+				<outTangent>0.016527 -0.000488 -0.004351</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>20.100000</startTime>
+				<value>0.140909 0.832594 -1.183250</value>
+				<inTangent>0.006827 -0.000203 -0.001800</inTangent>
+				<outTangent>0.006824 0.000000 -0.001689</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>20.166700</startTime>
+				<value>0.141312 0.832582 -1.183360</value>
+				<inTangent>-0.005892 0.000000 0.001347</inTangent>
+				<outTangent>0.000000 0.000000 -0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>26.700001</startTime>
+				<value>0.141312 0.832582 -1.183360</value>
+				<inTangent>0.000000 0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 0.000000 -0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>12.133300</startTime>
+				<value>1.568690 -81.459702 27.928900</value>
+				<inTangent>-4.487933 -1.890295 -2.451477</inTangent>
+				<outTangent>-4.484149 -1.888702 -2.450253</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.266700</startTime>
+				<value>0.598284 -82.277702 27.996500</value>
+				<inTangent>-7.879696 -6.898819 -8.576729</inTangent>
+				<outTangent>-7.885468 -6.904532 -8.581485</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.500000</startTime>
+				<value>-1.394310 -84.766998 25.935900</value>
+				<inTangent>-5.775940 -7.806171 -7.257473</inTangent>
+				<outTangent>-5.781757 -7.815315 -7.263514</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.600000</startTime>
+				<value>-1.896590 -85.603600 25.999901</value>
+				<inTangent>-1.637613 -2.238739 3.045045</inTangent>
+				<outTangent>-1.637613 -2.240991 3.045045</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.700000</startTime>
+				<value>-1.875180 -85.504204 26.483200</value>
+				<inTangent>3.801577 9.231982 4.441442</inTangent>
+				<outTangent>3.801351 9.231982 4.441442</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.800000</startTime>
+				<value>-1.662790 -84.069099 27.358101</value>
+				<inTangent>0.846396 15.808558 15.835586</inTangent>
+				<outTangent>0.844857 15.784148 15.811130</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.933300</startTime>
+				<value>-1.668730 -82.509300 29.618900</value>
+				<inTangent>1.673480 7.744933 11.662162</inTangent>
+				<outTangent>1.670489 7.731872 11.642496</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.066700</startTime>
+				<value>-1.142390 -81.475700 30.494600</value>
+				<inTangent>2.931703 6.003373 0.527825</inTangent>
+				<outTangent>2.936937 6.013514 0.527027</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.166700</startTime>
+				<value>-0.999599 -81.136299 30.379499</value>
+				<inTangent>-2.136494 -0.346067 -5.750562</inTangent>
+				<outTangent>-2.139692 -0.347337 -5.759940</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.466700</startTime>
+				<value>-1.546470 -81.869904 29.607700</value>
+				<inTangent>-0.618741 1.026986 -3.761619</inTangent>
+				<outTangent>-0.619205 1.028507 -3.764441</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.766700</startTime>
+				<value>-1.355440 -82.044601 28.905199</value>
+				<inTangent>0.525262 2.673163 -2.444528</inTangent>
+				<outTangent>0.525653 2.674167 -2.445544</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.266700</startTime>
+				<value>-0.997166 -81.332603 28.264500</value>
+				<inTangent>0.997364 2.623482 -4.067926</inTangent>
+				<outTangent>0.998716 2.628378 -4.074324</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.400000</startTime>
+				<value>-2.147380 -80.722702 27.891001</value>
+				<inTangent>-9.396627 6.472176 -4.244519</inTangent>
+				<outTangent>-9.412388 6.484234 -4.252252</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.500000</startTime>
+				<value>-3.339000 -80.196899 27.222099</value>
+				<inTangent>-9.597523 4.439189 -11.567568</inTangent>
+				<outTangent>-9.597748 4.441442 -11.567568</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.600000</startTime>
+				<value>-4.040660 -79.571404 25.749100</value>
+				<inTangent>-2.256306 5.966216 -17.646397</inTangent>
+				<outTangent>-2.252277 5.954469 -17.617201</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.733300</startTime>
+				<value>-3.544000 -78.951797 22.923201</value>
+				<inTangent>6.609122 2.572635 -16.974663</inTangent>
+				<outTangent>6.594157 2.568539 -16.937078</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.833300</startTime>
+				<value>-2.795680 -78.190498 22.022301</value>
+				<inTangent>9.485360 10.734234 -3.502252</inTangent>
+				<outTangent>9.463820 10.710113 -3.494382</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.933300</startTime>
+				<value>-1.782220 -76.694504 22.019699</value>
+				<inTangent>8.433784 18.815315 2.290540</inTangent>
+				<outTangent>8.414607 18.773033 2.287640</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.033300</startTime>
+				<value>-1.395230 -75.170403 22.634100</value>
+				<inTangent>-0.246622 8.018018 5.693694</inTangent>
+				<outTangent>-0.246067 7.997753 5.678652</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.133300</startTime>
+				<value>-1.442970 -74.893600 22.826700</value>
+				<inTangent>-0.179504 -2.970721 -1.364865</inTangent>
+				<outTangent>-0.178876 -2.964045 -1.359551</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.233300</startTime>
+				<value>-1.099610 -75.147697 22.251801</value>
+				<inTangent>5.838964 -4.155406 -9.831081</inTangent>
+				<outTangent>5.829039 -4.149241 -9.812817</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.500000</startTime>
+				<value>0.829255 -77.112701 19.478600</value>
+				<inTangent>4.327553 -4.405063 -8.229536</inTangent>
+				<outTangent>4.331194 -4.409910 -8.238739</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.600000</startTime>
+				<value>0.979938 -77.230003 19.290001</value>
+				<inTangent>1.735473 4.096847 0.299550</inTangent>
+				<outTangent>1.735405 4.099099 0.297297</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.700000</startTime>
+				<value>1.132250 -76.413399 19.555000</value>
+				<inTangent>1.124775 11.448198 5.378378</inTangent>
+				<outTangent>1.122934 11.426644 5.369308</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.833300</startTime>
+				<value>1.432910 -74.442497 20.461901</value>
+				<inTangent>6.842906 10.547297 4.640203</inTangent>
+				<outTangent>6.831366 10.529510 4.632378</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.966700</startTime>
+				<value>0.810101 -73.573502 20.546400</value>
+				<inTangent>-2.865363 4.701518 0.814503</inTangent>
+				<outTangent>-2.870203 4.712838 0.817568</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.033300</startTime>
+				<value>1.114070 -73.762398 20.586599</value>
+				<inTangent>16.868649 -6.182433 2.908784</inTangent>
+				<outTangent>16.812120 -6.158249 2.898990</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.100000</startTime>
+				<value>3.000810 -74.782898 20.736500</value>
+				<inTangent>36.013512 -18.172297 2.337838</inTangent>
+				<outTangent>36.012836 -18.168919 2.331081</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.133301</startTime>
+				<value>4.162280 -75.533203 20.738899</value>
+				<inTangent>35.383785 -28.635136 -1.027027</inTangent>
+				<outTangent>35.383785 -28.635136 -1.027027</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.166700</startTime>
+				<value>5.357360 -76.690002 20.667900</value>
+				<inTangent>35.955406 -44.175674 -3.716216</inTangent>
+				<outTangent>35.954731 -44.182434 -3.709460</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.200001</startTime>
+				<value>6.556890 -78.475700 20.491699</value>
+				<inTangent>35.547298 -61.945946 -7.682433</inTangent>
+				<outTangent>35.547974 -61.939190 -7.682433</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.233299</startTime>
+				<value>7.724840 -80.815598 20.156300</value>
+				<inTangent>33.935810 -77.479729 -13.121622</inTangent>
+				<outTangent>33.935810 -77.472977 -13.121622</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.266701</startTime>
+				<value>8.817020 -83.635597 19.617800</value>
+				<inTangent>30.883108 -90.817566 -19.574324</inTangent>
+				<outTangent>30.882433 -90.824326 -19.581081</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.299999</startTime>
+				<value>9.781630 -86.864197 18.852400</value>
+				<inTangent>26.436487 -101.959457 -26.081081</inTangent>
+				<outTangent>26.438175 -101.962837 -26.081081</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.366699</startTime>
+				<value>11.107400 -94.256897 16.647499</value>
+				<inTangent>12.131313 -117.269363 -38.784512</inTangent>
+				<outTangent>12.172297 -117.662163 -38.915539</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.433300</startTime>
+				<value>11.296800 -102.370003 13.752200</value>
+				<inTangent>-7.388514 -123.479729 -46.266891</inTangent>
+				<outTangent>-7.363636 -123.097641 -46.107742</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.500000</startTime>
+				<value>10.099700 -110.531998 10.651200</value>
+				<inTangent>-28.966217 -119.155403 -44.841217</inTangent>
+				<outTangent>-28.962162 -119.189186 -44.845272</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.533300</startTime>
+				<value>8.971140 -114.428001 9.215270</value>
+				<inTangent>-38.777027 -113.783783 -40.450676</inTangent>
+				<outTangent>-38.777702 -113.783783 -40.450001</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.566700</startTime>
+				<value>7.517180 -118.109001 7.957180</value>
+				<inTangent>-47.943245 -106.689186 -34.086487</inTangent>
+				<outTangent>-47.943920 -106.621620 -34.085812</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.600000</startTime>
+				<value>5.778100 -121.531998 6.945150</value>
+				<inTangent>-55.801350 -98.040543 -25.937162</inTangent>
+				<outTangent>-55.801350 -98.108109 -25.937838</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.633301</startTime>
+				<value>3.800810 -124.640999 6.229750</value>
+				<inTangent>-61.544594 -87.905403 -17.027702</inTangent>
+				<outTangent>-61.337711 -87.643097 -16.970371</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.700001</startTime>
+				<value>0.037264 -129.910995 5.145860</value>
+				<inTangent>-50.297508 -77.263512 -17.968580</inTangent>
+				<outTangent>-50.297421 -77.297295 -17.968580</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.766701</startTime>
+				<value>-2.896330 -135.123001 3.906950</value>
+				<inTangent>-32.059933 -77.306396 -18.288216</inTangent>
+				<outTangent>-32.168243 -77.567566 -18.350676</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.799999</startTime>
+				<value>-3.756970 -137.697998 3.361640</value>
+				<inTangent>-18.369595 -76.621620 -15.335135</inTangent>
+				<outTangent>-18.369257 -76.587837 -15.334797</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.866699</startTime>
+				<value>-4.124500 -142.699997 2.505180</value>
+				<inTangent>-1.559259 -73.265991 -10.596633</inTangent>
+				<outTangent>-1.564640 -73.513512 -10.632207</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.966700</startTime>
+				<value>-4.324740 -149.612000 1.760980</value>
+				<inTangent>-1.527865 -63.235954 -4.913483</inTangent>
+				<outTangent>-1.531419 -63.378380 -4.924325</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.033300</startTime>
+				<value>-4.402090 -153.466003 1.509460</value>
+				<inTangent>0.056081 -51.655407 -3.287500</inTangent>
+				<outTangent>0.055892 -51.481480 -3.276431</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.100000</startTime>
+				<value>-4.381630 -156.404007 1.305640</value>
+				<inTangent>1.910135 -35.844593 -3.852365</inTangent>
+				<outTangent>1.906914 -35.767284 -3.846037</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.233299</startTime>
+				<value>-4.109630 -160.367004 0.781024</value>
+				<inTangent>3.481926 -24.087837 -3.247432</inTangent>
+				<outTangent>3.476054 -24.047218 -3.241956</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.366699</startTime>
+				<value>-3.197540 -162.921997 0.431603</value>
+				<inTangent>9.145025 -14.654300 -1.901906</inTangent>
+				<outTangent>9.160676 -14.675675 -1.905108</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.533300</startTime>
+				<value>-1.482330 -164.604996 0.222827</value>
+				<inTangent>10.170405 -6.121622 -0.649054</inTangent>
+				<outTangent>10.156505 -6.126855 -0.648165</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.700001</startTime>
+				<value>-0.176065 -165.153000 0.171980</value>
+				<inTangent>4.272294 -1.039136 -0.038489</inTangent>
+				<outTangent>4.278040 -1.013514 -0.038514</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.733299</startTime>
+				<value>-0.065233 -165.177002 0.170925</value>
+				<inTangent>2.249905 -0.472973 -0.018041</inTangent>
+				<outTangent>2.249905 -0.472973 0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.766701</startTime>
+				<value>-0.026222 -165.184006 0.170777</value>
+				<inTangent>0.585764 -0.067568 0.000000</inTangent>
+				<outTangent>-0.000000 -0.000000 0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>19.733299</startTime>
+				<value>-0.026222 -165.184006 0.170777</value>
+				<inTangent>-0.000000 -0.000000 0.000000</inTangent>
+				<outTangent>0.019919 -4.121622 -0.049865</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>19.766701</startTime>
+				<value>-0.024895 -165.455002 0.167456</value>
+				<inTangent>0.085412 -15.743243 -0.191149</inTangent>
+				<outTangent>0.085419 -15.777027 -0.191182</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>19.833300</startTime>
+				<value>-0.016643 -167.320999 0.144306</value>
+				<inTangent>0.162578 -38.243244 -0.476993</inTangent>
+				<outTangent>0.162356 -38.178139 -0.476356</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>20.000000</startTime>
+				<value>0.000816 -175.013000 0.045134</value>
+				<inTangent>0.011848 -41.524967 -0.545370</inTangent>
+				<outTangent>0.011864 -41.587837 -0.546108</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>20.066700</startTime>
+				<value>0.000904 -177.210999 0.016782</value>
+				<inTangent>-0.018086 -22.895622 -0.278593</inTangent>
+				<outTangent>-0.018147 -23.006756 -0.279537</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>20.133301</startTime>
+				<value>0.000160 -178.453003 0.002060</value>
+				<inTangent>-0.022085 -14.358109 -0.170881</inTangent>
+				<outTangent>-0.000000 -14.391891 -0.170881</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>20.166700</startTime>
+				<value>0.000000 -178.625000 -0.000000</value>
+				<inTangent>-0.000000 -2.567568 -0.030939</inTangent>
+				<outTangent>-0.000000 -0.000000 0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>visibility</name>
+			<type>bool</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>false</value>
+			</frame>
+			<frame>
+				<startTime>12.333334</startTime>
+				<value>true</value>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

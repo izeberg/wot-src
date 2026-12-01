@@ -275,8 +275,20 @@
 		<isDevelopment>false</isDevelopment>
 	</map>
 	<map>
+		<isHangar>True</isHangar>
+		<name>h41_newyear_2027</name>
+	</map>
+	<map>
 		<isHangar>true</isHangar>
 		<name>hangar_v4_advent_2027</name>
 		<isDevelopment>false</isDevelopment>
+	</map>
+	<map>
+		<id>2026</id>
+		<name>227_gift_defend</name>
+	</map>
+	<map>
+		<id>2028</id>
+		<name>229_last_gift_standing_improved</name>
 	</map>
 </root>
