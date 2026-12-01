@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/crash/lod3/Hull</parent>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-1.867131 -0.947723 -3.961682</min>
+		<max>2.074831 0.637074 4.117412</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/crash/lod2/Hull</nodefullVisual>
+</root>

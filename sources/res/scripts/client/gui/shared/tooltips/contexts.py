@@ -51,7 +51,7 @@ class StatsConfiguration(object):
                  'vehiclesCount', 'node', 'xp', 'dailyXP', 'minRentPrice', 'restorePrice',
                  'rentals', 'slotIdx', 'futureRentals', 'isAwardWindow', 'showBonus',
                  'showRankedBonusBattle', 'showCompatibles', 'withSlots', 'isStaticInfoOnly',
-                 'showEarnCrystals')
+                 'showEarnCrystals', 'showFreeXpReserve')
 
     def __init__(self):
         self.vehicle = None
@@ -75,6 +75,7 @@ class StatsConfiguration(object):
         self.withSlots = False
         self.isStaticInfoOnly = False
         self.showEarnCrystals = True
+        self.showFreeXpReserve = True
         return
 
 
@@ -484,6 +485,7 @@ class HangarCarouselContext(CarouselContext):
         dynamicEconomics = self.__hangarGuiCtrl.dynamicEconomics
         value.showEarnCrystals = dynamicEconomics.checkCurrentCrystalRewards(default=value.showEarnCrystals)
         value.dailyXP = dynamicEconomics.checkCurrentBonusCaps(_CAPS.DAILY_MULTIPLIED_XP, default=value.dailyXP)
+        value.showFreeXpReserve = dynamicEconomics.checkCurrentBonusCaps(_CAPS.PIGGY_BANK_FREE_XP, default=value.showFreeXpReserve)
         return self.__applyRankedStatsConfiguration(item, value)
 
     def __applyRankedStatsConfiguration(self, item, value):

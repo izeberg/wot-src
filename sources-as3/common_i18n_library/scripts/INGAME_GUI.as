@@ -1995,16 +1995,6 @@ package
       
       public static const QUICKREPLY_HINT_TOCOMMEND:String = "#ingame_gui:quickReply/hint/toCommend";
       
-      public static const REWARDWINDOW_PIGGYBANK_WINHEADERTEXT:String = "#ingame_gui:rewardWindow/piggyBank/winHeaderText";
-      
-      public static const REWARDWINDOW_PIGGYBANK_HEADERTEXT:String = "#ingame_gui:rewardWindow/piggyBank/headerText";
-      
-      public static const REWARDWINDOW_PIGGYBANK_SUBHEADERTEXT:String = "#ingame_gui:rewardWindow/piggyBank/subHeaderText";
-      
-      public static const REWARDWINDOW_PIGGYBANK_DESCTEXT:String = "#ingame_gui:rewardWindow/piggyBank/descText";
-      
-      public static const REWARDWINDOW_PIGGYBANK_BTNLABEL:String = "#ingame_gui:rewardWindow/piggyBank/btnLabel";
-      
       public static const REWARDWINDOW_COMMANDER_MARINA_HEADERTEXT:String = "#ingame_gui:rewardWindow/commander_marina/headerText";
       
       public static const REWARDWINDOW_COMMANDER_MARINA_SUBHEADERTEXT:String = "#ingame_gui:rewardWindow/commander_marina/subHeaderText";

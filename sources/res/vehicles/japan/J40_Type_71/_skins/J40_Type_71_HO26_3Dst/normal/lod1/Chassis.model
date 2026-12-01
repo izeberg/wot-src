@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/normal/lod2/Chassis</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-1.673730 -0.001234 -4.604838</min>
+		<max>1.673730 1.212622 3.229876</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/normal/lod1/Chassis</nodefullVisual>
+</root>

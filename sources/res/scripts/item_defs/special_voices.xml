@@ -934,6 +934,11 @@
 				<isFullCrew>gup_leopon_crew</isFullCrew>
 			</specialModes>
 		</tankman>
+		<tankman>
+			<tag>celebrity27SpecialVoice</tag>
+			<gender>male</gender>
+			<languageMode>ho27_men</languageMode>
+		</tankman>
 	</voiceover>
 	<arenaMusic>
 		<style>

@@ -1,0 +1,143 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: World Of Tanks\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2010-06-01 10:00+0300\n"
+"PO-Revision-Date: 2010-06-01 10:00+0300\n"
+"Last-Translator: WoT Translator <noreply@wargaming.net>\n"
+"Language-Team: WoT Team <noreply@wargaming.net>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "bonusName/ny_gp"
+msgstr "礼物硬币"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr ""
+"{{date}}前，使用资源每天开启每日精选窗口，获取礼物。您可\n"
+"免费开启12月31日的最终窗口。"
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "资源可通过完成任务、每天从您的村镇或挚友的村镇中收集，或开启大型补给品获得。"
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "资源不足"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "{{date}}前，花费假日行动资源来开启剩余的每日精选窗口。"
+
+msgid "notification/nyTerminalToken/title"
+msgstr "已添加礼物终端令牌"
+
+msgid "notification/ny_gp/title"
+msgstr "已添加礼物硬币"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D附件"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "随机圣诞树颜色"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "银币"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "金币"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "VIII–X级坦克"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "随机资源"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "II–V级金币坦克"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "春暖琥珀"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "新生岩晶"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "圣洁翡翠"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "天外陨铁"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "《坦克世界》高级账号天数"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "随机装饰物"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "IX-X级坦克的3D风格"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "大型新年补给品"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "每个补给品内含"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "列表中物品的掉落率: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural ""
+"plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "再开启{{@ style (color #FFE4C0)}}{{count}}个每日精选窗口{{/}}即可获得该礼物。"
+msgstr[1] "再开启{{@ style (color #FFE4C0)}}{{count}}个每日精选窗口{{/}}即可获得该礼物。"
+msgstr[2] "再开启{{@ style (color #FFE4C0)}}{{count}}个每日精选窗口{{/}}即可获得该礼物。"
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr "、"
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "未及时领取礼物"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "未获得"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "获得进度中的上一个礼物才能解锁。"
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "已获得"
+
+msgid "purchaseView/cancel"
+msgstr "取消"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr ""
+"资源可通过完成任务、\n"
+"每天从您的村镇或挚友的村镇中收集，或开启大型补给品获得。"
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "资源不足"
+
+msgid "purchaseView/open"
+msgstr "开启"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "前往补给品"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "点击前往大型补给品"
+
+msgid "server_error"
+msgstr "由于技术原因，操作暂时不可用。请稍后再试。"

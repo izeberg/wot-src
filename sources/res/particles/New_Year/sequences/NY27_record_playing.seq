@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>1.800000</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+	</sequenceObject>
+	<sequenceObject>
+		<name>record</name>
+		<type>model</type>
+		<resource>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Room/h41_NY27_Turntable/normal/lod0/h41_NY27_Turntable_01_02.model</resource>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>0.000000 199.999985 0.000000</inTangent>
+				<outTangent>0.000000 199.999985 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.800000</startTime>
+				<value>0.000000 360.000000 0.000000</value>
+				<inTangent>-0.000000 199.999985 -0.000000</inTangent>
+				<outTangent>-0.000000 199.999985 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

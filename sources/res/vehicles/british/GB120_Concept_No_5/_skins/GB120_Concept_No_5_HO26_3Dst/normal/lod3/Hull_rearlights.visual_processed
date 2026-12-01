@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>tank_lights</identifier>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>0</materialKind>
+					<fx>shaders/std_effects/PBS_tank.fx</fx>
+					<property>
+						colorIdMap
+						<Texture>vehicles/russian/common/common_ID.dds</Texture>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/Concept_No_5_HO26_3Dst_lights_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/Concept_No_5_HO26_3Dst_lights_AO.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/Concept_No_5_HO26_3Dst_lights_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/Concept_No_5_HO26_3Dst_lights_ANM.dds</Texture>
+					</property>
+					<property>
+						g_heatColorGradient
+						<Texture>particles/content_deferred/GFX_models/GFX_textures/Gradients/heatmech_red_01_HCG.dds</Texture>
+					</property>
+					<property>
+						g_heatMap
+						<Texture>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/Concept_No_5_HO26_3Dst_lights_HM.dds</Texture>
+					</property>
+					<property>
+						g_heatPercentage
+						<Float>0.100000</Float>
+					</property>
+					<property>
+						g_useOverheatMechanic
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>0.000000 0.255380 -3.227930</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-1.523210 0.076200 -3.313710</min>
+		<max>1.523210 0.434560 -3.146950</max>
+	</boundingBox>
+	<geometrySize>888</geometrySize>
+</root>

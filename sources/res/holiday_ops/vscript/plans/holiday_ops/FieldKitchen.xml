@@ -253,6 +253,21 @@
 				</params>
 			</block>
 			<block>
+				<class>If</class>
+				<id>If_9</id>
+			</block>
+			<block>
+				<class>HasComponent</class>
+				<id>HasComponent_2</id>
+				<params>
+					<param>
+						Selection
+						<name>Component Type</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
 				<class>CompareString</class>
 				<id>CompareString_12</id>
 				<slots>
@@ -291,6 +306,10 @@
 			<block>
 				<class>OnPreviewVehicleOrStyleSelected</class>
 				<id>OnPreviewVehicleOrStyleSelected_2</id>
+			</block>
+			<block>
+				<class>OnVehicleChanged</class>
+				<id>OnVehicleChanged_1</id>
 			</block>
 			<block>
 				<class>If</class>
@@ -564,20 +583,20 @@
 			</connection>
 			<connection>
 				<from>If_6</from>
-				<input>in</input>
-				<to>RemoveComponent_1</to>
+				<input>input</input>
+				<to>If_9</to>
 				<output>true</output>
 			</connection>
 			<connection>
 				<from>If_5</from>
-				<input>in</input>
-				<to>RemoveComponent_1</to>
+				<input>input</input>
+				<to>If_9</to>
 				<output>true</output>
 			</connection>
 			<connection>
 				<from>If_8</from>
-				<input>in</input>
-				<to>RemoveComponent_1</to>
+				<input>input</input>
+				<to>If_9</to>
 				<output>true</output>
 			</connection>
 			<connection>
@@ -594,6 +613,12 @@
 			</connection>
 			<connection>
 				<from>OnPreviewVehicleOrStyleSelected_2</from>
+				<input>input</input>
+				<to>If_6</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>OnVehicleChanged_1</from>
 				<input>input</input>
 				<to>If_6</to>
 				<output>out</output>
@@ -651,6 +676,24 @@
 				<input>a</input>
 				<to>CompareString_22</to>
 				<output>objectName</output>
+			</connection>
+			<connection>
+				<from>HasComponent_2</from>
+				<input>value</input>
+				<to>If_9</to>
+				<output>res</output>
+			</connection>
+			<connection>
+				<from>ContextGetSelf_1</from>
+				<input>gameObject</input>
+				<to>HasComponent_2</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>If_9</from>
+				<input>in</input>
+				<to>RemoveComponent_1</to>
+				<output>true</output>
 			</connection>
 		</connections>
 		<macros/>

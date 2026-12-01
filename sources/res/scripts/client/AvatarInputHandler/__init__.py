@@ -93,6 +93,7 @@ _CTRLS_DESC_MAP = {_CTRL_MODE.ARCADE: (
                              kill_cam_modes.LookAtKillerMode, 'killCamMode', _CTRL_TYPE.USUAL), 
    _CTRL_MODE.VEHICLES_SELECTION: (
                                  VehiclesSelectionControlMode, 'vehiclesSelection', _CTRL_TYPE.USUAL)}
+AIH_COMMANDS_DESC_MAP = {}
 
 def addEmptyIfNotExits(name):
     if name not in _CTRLS_DESC_MAP:
@@ -294,38 +295,44 @@ class AvatarInputHandler(CallbackDelayer, ComponentController):
                     self.__commands.append(self.siegeModeControl)
             if typeDescr.isDualgunVehicle and not self.dualGunControl:
                 self.dualGunControl = DualGunController(typeDescr)
-            elif not typeDescr.isDualgunVehicle:
-                self.dualGunControl = None
-            self.__commands.extend(createMechanicControls(typeDescr))
-            if player.hasBonusCap(ARENA_BONUS_TYPE_CAPS.RADAR):
-                self.__commands.append(RadarControl())
-            if player.hasBonusCap(ARENA_BONUS_TYPE_CAPS.BATTLEROYALE):
-                self.__commands.append(VehicleUpdateControl())
-                self.__commands.append(VehicleUpgradePanelControl())
-                self.__detachedCommands.append(VehicleUpgradePanelControl())
-            if player.hasBonusCap(ARENA_BONUS_TYPE_CAPS.EPIC):
-                self.__detachedCommands.append(FLRandomReserves())
-            self.__persistentCommands.append(createDevCommandsControl())
-            if player.hasBonusCap(ARENA_BONUS_TYPE_CAPS.PRE_BATTLE_HIGHLIGHTS):
-                self.__persistentCommands.append(PrebattleHighlightsCommandsSetup())
-            if player.hasBonusCap(ARENA_BONUS_TYPE_CAPS.SWITCH_SETUPS):
-                self.__persistentCommands.append(PrebattleSetupsControl())
-            queue = CGF.CommandQueue(player.spaceID)
-            mode = _CTRL_MODES.index(self.__ctrlModeName)
-            if vehicle.appearance:
-                go = vehicle.appearance.gameObject
-                status = go.findWrite(GenericComponents.ControlModeStatus)
-                if status is None:
-                    queue.createComponent(go, GenericComponents.ControlModeStatus, mode)
-                else:
-                    status.mode = mode
-            if player.inWorld:
-                status = player.entityGameObject.findWrite(GenericComponents.ControlModeStatus)
-                if status is None:
-                    queue.createComponent(player.entityGameObject, GenericComponents.ControlModeStatus, mode)
-                else:
-                    status.mode = mode
-            self.__commands.append(ArmorFlashlightControl())
+            else:
+                if not typeDescr.isDualgunVehicle:
+                    self.dualGunControl = None
+                self.__commands.extend(createMechanicControls(typeDescr))
+                if player.hasBonusCap(ARENA_BONUS_TYPE_CAPS.RADAR):
+                    self.__commands.append(RadarControl())
+                if player.hasBonusCap(ARENA_BONUS_TYPE_CAPS.BATTLEROYALE):
+                    self.__commands.append(VehicleUpdateControl())
+                    self.__commands.append(VehicleUpgradePanelControl())
+                    self.__detachedCommands.append(VehicleUpgradePanelControl())
+                if player.hasBonusCap(ARENA_BONUS_TYPE_CAPS.EPIC):
+                    self.__detachedCommands.append(FLRandomReserves())
+                self.__persistentCommands.append(createDevCommandsControl())
+                if player.hasBonusCap(ARENA_BONUS_TYPE_CAPS.PRE_BATTLE_HIGHLIGHTS):
+                    self.__persistentCommands.append(PrebattleHighlightsCommandsSetup())
+                if player.hasBonusCap(ARENA_BONUS_TYPE_CAPS.SWITCH_SETUPS):
+                    self.__persistentCommands.append(PrebattleSetupsControl())
+                queue = CGF.CommandQueue(player.spaceID)
+                mode = _CTRL_MODES.index(self.__ctrlModeName)
+                if vehicle.appearance:
+                    go = vehicle.appearance.gameObject
+                    status = go.findWrite(GenericComponents.ControlModeStatus)
+                    if status is None:
+                        queue.createComponent(go, GenericComponents.ControlModeStatus, mode)
+                    else:
+                        status.mode = mode
+                if player.inWorld:
+                    status = player.entityGameObject.findWrite(GenericComponents.ControlModeStatus)
+                    if status is None:
+                        queue.createComponent(player.entityGameObject, GenericComponents.ControlModeStatus, mode)
+                    else:
+                        status.mode = mode
+                self.__commands.append(ArmorFlashlightControl())
+                for bonusCap, commands in AIH_COMMANDS_DESC_MAP.items():
+                    if player.hasBonusCap(bonusCap):
+                        for command in commands:
+                            self.__commands.append(command())
+
             return
 
     def prerequisites(self):

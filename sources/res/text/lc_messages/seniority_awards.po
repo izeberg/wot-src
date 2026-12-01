@@ -15,21 +15,19 @@ msgid "#PluralForms"
 msgstr "nplurals=1; plural=0;"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "领取奖励"
 
 msgid "notifications/manualClaim/title"
-msgstr "服役资历奖励等待着您！"
+msgstr "领取服役资历奖励！"
 
 msgid "notifications/selectVehicles/button"
 msgstr "选择"
 
 msgid "notifications/selectVehicles/title"
-msgstr ""
-"自选服役资历\n"
-"奖励坦克"
+msgstr "服役资历奖励坦克"
 
 msgid "notifications/tokens/button"
 msgstr "前往军械库"
@@ -44,7 +42,7 @@ msgid "rewardsView/applyBtn"
 msgstr "了解！"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "使用您的令牌在军械库中兑换奖励。"
+msgstr "使用您的令牌在军械库中兑换奖励"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "车库中查看"
@@ -52,20 +50,18 @@ msgstr "车库中查看"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "前往军械库"
 
-msgid "rewardsView/info"
-msgstr "关于头衔的更多信息"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "更多奖励！"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "更多奖励！({count})"
+msgstr "更多奖励！({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}}辆自选服役资历奖励坦克"
 
-msgid "rewardsView/selection/received"
-msgstr "已获得奖励"
+msgid "rewardsView/subTitle/info"
+msgstr ""
+"您已在战场上奋战多时，我们很荣幸能有您一路相伴。为了庆祝您走过的这段征程，我们为您准备了一些专属奖励。希望您能喜欢这些奖励，也愿您在未来体验更多史诗般的战斗、驾驭更强力的坦克、享受更多激动人心的时刻。祝您百战百胜！"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "您同时获得:"
@@ -89,7 +85,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "传说"
 
 msgid "rewardsView/subTitle/text"
-msgstr "已达成{rank}头衔"
+msgstr "已达成{{rank}}头衔"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "欢迎来到《坦克世界》！"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "服役资历"
+msgstr[1] "服役资历"
+msgstr[2] "服役资历"
 
 msgid "rewardsView/textButton/select"
 msgstr "选择"
@@ -97,8 +102,14 @@ msgstr "选择"
 msgid "rewardsView/title"
 msgstr "恭喜！"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "选择研发分支！"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "前往奖励！"
 
 msgid "specialItem/body"
 msgstr "因战斗资历而获奖。活动结束后，所有剩余的令牌将被移除。"
@@ -173,13 +184,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10–14年"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15年"
+msgstr "15年以上"
+
+msgid "tooltip/umg/description/main"
+msgstr "根据您的服役资历领取年度奖励，包括令牌、珍贵的游戏内物品，以及一辆全新的D系VII级自行反坦克炮——7号坦歼\"平底锅\"。"
+
+msgid "tooltip/umg/inactive/text"
+msgstr "当身处小队中、等待加入战斗、安装坦克个性化元素或在训练房间中时，您将无法领取奖励。"
+
+msgid "tooltip/umg/title"
+msgstr "\"当之无愧\"奖励"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "一辆拥有出色操控性的传奇轻型坦克。该坦克拥有不俗的平均每分钟损伤和良好的火炮俯仰角，能在战斗中利用不规则地形发挥优势。"
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "该坦克装备了一门大口径火炮，并且装甲防护良好，这对其机动性和操控性造成了一定影响。虽然灵活性欠佳，但它在撞击轻装甲坦克时非常高效。"
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "这辆中型坦克机动性适中，装备了一门威力强劲的火炮，不仅拥有良好的最大俯角，甚至还能击穿强敌的正面装甲。"
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "这辆敏捷的轻型坦克装备了一门独特的4连发弹夹炮，装填迅速。得益于出色的机动性和不俗的损伤输出能力，该坦克非常适合采用游击战术。"
 
 msgid "vehicle/R160_T_50_2"
 msgstr "这辆轻型坦克非常适合在战斗的各个阶段进行主动侦察。较小的尺寸和较高的速度使其能避开敌方的射击，这对火力欠佳的它来说极为重要。"

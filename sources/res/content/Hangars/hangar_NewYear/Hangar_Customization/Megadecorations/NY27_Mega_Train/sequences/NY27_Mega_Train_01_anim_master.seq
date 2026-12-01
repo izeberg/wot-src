@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>139.800003</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+	</sequenceObject>
+	<sequenceObject>
+		<name>seq 1</name>
+		<type>model</type>
+		<resource>content/Environment/env_null_model/null_model.model</resource>
+		<castsShadow>false</castsShadow>
+		<track>
+			<name>sequence</name>
+			<type>sequence</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/sequences/NY27_Mega_Train_01_anim_01_arrive.seq</value>
+				<speed>1.000000</speed>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>seq 2</name>
+		<type>model</type>
+		<resource>content/Environment/env_null_model/null_model.model</resource>
+		<castsShadow>false</castsShadow>
+		<track>
+			<name>sequence</name>
+			<type>sequence</type>
+			<frame>
+				<startTime>29.900002</startTime>
+				<duration>60.000000</duration>
+				<value>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/sequences/NY27_Mega_Train_01_anim_02_static.seq</value>
+				<speed>1.000000</speed>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>seq 3</name>
+		<type>model</type>
+		<resource>content/Environment/env_null_model/null_model.model</resource>
+		<castsShadow>false</castsShadow>
+		<track>
+			<name>sequence</name>
+			<type>sequence</type>
+			<frame>
+				<startTime>89.800003</startTime>
+				<duration>50.000000</duration>
+				<value>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/sequences/NY27_Mega_Train_01_anim_03_depart.seq</value>
+				<speed>1.000000</speed>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

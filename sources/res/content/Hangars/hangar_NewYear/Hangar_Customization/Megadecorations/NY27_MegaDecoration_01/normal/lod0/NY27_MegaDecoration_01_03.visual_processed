@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/custom/emissive_playground.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						animationMode
+						<Int>1</Int>
+					</property>
+					<property>
+						doubleSided
+						<Bool>true</Bool>
+					</property>
+					<property>
+						emissionMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_MegaDecoration_01/NY27_MegaDecoration_01_Glow_AM.dds</Texture>
+					</property>
+					<property>
+						g_deferredMult
+						<Float>4.000000</Float>
+					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
+					<property>
+						pattern
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_MegaDecoration_01/NY27_MegaDecoration_01_Glow_CM.dds</Texture>
+					</property>
+					<property>
+						phaseMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_MegaDecoration_01/NY27_MegaDecoration_01_Glow_CM.dds</Texture>
+					</property>
+					<property>
+						speed
+						<Float>0.000000</Float>
+					</property>
+				</material>
+				<groupOrigin>0.003627 19.738512 0.006163</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-3.777276 -0.000232 -3.787314</min>
+		<max>3.784529 39.477257 3.799639</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>205054</geometrySize>
+</root>

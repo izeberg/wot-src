@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd2</identifier>
+					<fx>shaders/std_effects/PBS_ext_repaint.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_SetDecor/h41_NY27_SetDecor_AM.dds</Texture>
+					</property>
+					<property>
+						g_baseColor
+						<Vector4>0.501961 0.501961 0.501961 1.000000</Vector4>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_repaintColor
+						<Vector4>0.345098 0.415686 0.450980 1.000000</Vector4>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_SetDecor/h41_NY27_SetDecor_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_SetDecor/h41_NY27_SetDecor_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>41.226360 4.857620 0.000000</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				1
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/std_effects/PBS_ext_repaint.fx</fx>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_SetDecor/h41_NY27_SetDecor_AM.dds</Texture>
+					</property>
+					<property>
+						g_baseColor
+						<Vector4>0.501961 0.501961 0.501961 1.000000</Vector4>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_repaintColor
+						<Vector4>0.501961 0.596078 0.643137 1.000000</Vector4>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_SetDecor/h41_NY27_SetDecor_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_SetDecor/h41_NY27_SetDecor_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>-5.596039 9.518210 4.106674</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				2
+				<material>
+					<identifier>s_nd3</identifier>
+					<fx>shaders/std_effects/PBS_ext_repaint.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_SetDecor/h41_NY27_SetDecor_AM.dds</Texture>
+					</property>
+					<property>
+						g_baseColor
+						<Vector4>0.501961 0.501961 0.501961 1.000000</Vector4>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_repaintColor
+						<Vector4>0.568627 0.337255 0.262745 1.000000</Vector4>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_SetDecor/h41_NY27_SetDecor_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_SetDecor/h41_NY27_SetDecor_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>28.506134 5.954772 -11.948477</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				3
+				<material>
+					<identifier>s_nd1</identifier>
+					<fx>shaders/std_effects/PBS_ext_repaint.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_SetDecor/h41_NY27_SetDecor_AM.dds</Texture>
+					</property>
+					<property>
+						g_baseColor
+						<Vector4>0.501961 0.501961 0.501961 1.000000</Vector4>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_repaintColor
+						<Vector4>0.431373 0.313726 0.235294 1.000000</Vector4>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_SetDecor/h41_NY27_SetDecor_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/h41_NY27_SetDecor/h41_NY27_SetDecor_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>-2.789818 11.062431 -21.872383</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-74.233185 0.000000 -90.312370</min>
+		<max>74.233185 20.401310 90.312370</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>1175872</geometrySize>
+</root>

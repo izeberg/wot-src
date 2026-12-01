@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<stream>colour</stream>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd1</identifier>
+					<fx>shaders/custom/emissive_playground.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						angleFalloffParams
+						<Vector4>1.000000 0.000000 1.000000 0.000000</Vector4>
+					</property>
+					<property>
+						doubleSided
+						<Bool>true</Bool>
+					</property>
+					<property>
+						emissionMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Room/h41_NY27_Fireplace/h41_NY27_Fireplace_Glow_01_AM.dds</Texture>
+					</property>
+					<property>
+						g_contrast
+						<Float>2.500000</Float>
+					</property>
+					<property>
+						g_deferredMult
+						<Float>100.000000</Float>
+					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_offsetBlack
+						<Float>1.000000</Float>
+					</property>
+					<property>
+						pattern
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Room/h41_NY27_ChristmasTree/h41_NY27_ChristmasTree_01_Glow_CM.dds</Texture>
+					</property>
+					<property>
+						phaseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Room/h41_NY27_ChristmasTree/h41_NY27_ChristmasTree_01_Glow_CM.dds</Texture>
+					</property>
+					<property>
+						speed
+						<Float>0.000000</Float>
+					</property>
+					<property>
+						usePhaseMap
+						<Bool>true</Bool>
+					</property>
+					<property>
+						waveLen
+						<Float>5.000000</Float>
+					</property>
+					<property>
+						g_tint
+						<Vector4>1.000000 0.462745 0.149020 1.000000</Vector4>
+					</property>
+				</material>
+				<groupOrigin>-0.286185 1.372165 -0.085240</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				1
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/std_effects/PBS_ext.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Room/h41_NY27_Fireplace/h41_NY27_Fireplace_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Room/h41_NY27_Fireplace/h41_NY27_Fireplace_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Room/h41_NY27_Fireplace/h41_NY27_Fireplace_ANM.dds</Texture>
+					</property>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>108</materialKind>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.376141 0.758002 -0.041014</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-1.069237 -0.000000 -1.212573</min>
+		<max>0.316954 1.571909 1.130546</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>157902</geometrySize>
+</root>

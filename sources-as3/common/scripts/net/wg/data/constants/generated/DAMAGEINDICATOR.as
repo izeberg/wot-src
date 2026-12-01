@@ -119,6 +119,10 @@ package net.wg.data.constants.generated
       
       public static const WHEEL_CIRCLE:String = "wheelCircle";
       
+      public static const GRINCH_AT_SPG:String = "grinch_AT-SPG";
+      
+      public static const GRINCH_SPG:String = "grinch_SPG";
+      
       public static const HW_ALPHA:String = "hw_alpha";
       
       public static const HW_BOMBER:String = "hw_bomber";

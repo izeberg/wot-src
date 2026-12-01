@@ -1718,11 +1718,11 @@
 		<shortDescriptionSpecial>#gb_vehicles:GB159_FV4602_Victorious_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#gb_vehicles:GB159_FV4602_Victorious_long_special</longDescriptionSpecial>
 		<price>
-			100
+			22500
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>heavyTank role_HT_universal HD improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals special secret testTank regular_battles</tags>
+		<tags>heavyTank role_HT_universal HD improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals freeXP_reserve</tags>
 		<level>10</level>
 	</GB159_FV4602_Victorious>
 	<GB160_A20>
@@ -1733,11 +1733,11 @@
 		<shortDescriptionSpecial>#gb_vehicles:GB160_A20_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#gb_vehicles:GB160_A20_long_special</longDescriptionSpecial>
 		<price>
-			100
+			950
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>heavyTank HD improvedVentilation_class3_user extraHealthReserve_class3_user secret testTank regular_battles</tags>
+		<tags>heavyTank HD improvedVentilation_class3_user extraHealthReserve_class3_user</tags>
 		<level>4</level>
 	</GB160_A20>
 	<GB147_FV4025_Contriver_7x7>

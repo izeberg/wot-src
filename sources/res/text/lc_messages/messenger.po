@@ -2347,6 +2347,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "银币和金币储备库已开启！"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "货币储备库已开启！"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "竞拍"
 
@@ -2387,7 +2390,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "已获得令牌"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "获得银币"
+msgstr "已获得银币"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "获得战争债券"
@@ -2399,10 +2402,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "已获得周年纪念币"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "收到全局经验"
+msgstr "已获得全局经验"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "收到金币"
+msgstr "已获得金币"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "超世英杰奖励"
@@ -2694,6 +2697,9 @@ msgstr ""
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "添加%(defResCount)s工业资源到指挥中心仓库中。"
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "全局经验储备库已满: 您无法再累积全局经验了"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "前往活动"

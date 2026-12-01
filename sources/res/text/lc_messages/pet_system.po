@@ -46,10 +46,10 @@ msgstr "展示您的忠实伙伴！"
 msgid "bonus/showoff/title"
 msgstr "展示"
 
-msgid "bonus/tankmenXP/description"
+msgid "bonus/tankXP/description"
 msgstr "获取战斗经验加成，在战斗中获得更多收益！"
 
-msgid "bonus/tankmenXP/title"
+msgid "bonus/tankXP/title"
 msgstr "战斗经验"
 
 msgid "breedName/dog_1"
@@ -57,6 +57,9 @@ msgstr "黑贝"
 
 msgid "breedName/dog_2"
 msgstr "拉布拉多"
+
+msgid "breedName/dog_3"
+msgstr "哈士奇"
 
 msgid "eventView/button"
 msgstr "收到!"
@@ -98,6 +101,10 @@ msgstr ""
 msgid "petDescription/dog_2"
 msgstr ""
 "这只活泼的拉布拉多犬总是渴望冒险，是一位忠诚的伙伴，听到人们的笑声时，它也会欢快地应和两声，结识新朋友时还会高兴地摇起尾巴。有传言说它曾同时出现在两个地方，但至今没人知道它是如何做到的。"
+
+msgid "petDescription/dog_3"
+msgstr ""
+"这只精力充沛的哈士奇是一位忠诚的伙伴，随时准备好踏上冒险之旅...当然，得按它自己的方式来。只要赢得它的信任，您就能拥有一位始终陪伴左右的可靠朋友。不过可要提前做好心理准备，让它乖乖听从您的命令，本身就是一场冒险。"
 
 msgid "petEventTooltip/body"
 msgstr "%(petName)s在您离开时发现了一些好物！快去查看！"

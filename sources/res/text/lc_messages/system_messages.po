@@ -1921,6 +1921,15 @@ msgstr "成功完成运输。%(res)s工业资源已由建筑物%(fromBuilding)s�
 msgid "fortification/vacationSet"
 msgstr "要塞保持%(vacationPeriod)s.中立"
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "全局经验储备库已停用。"
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "全局经验储备库暂时不可用"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "全局经验储备库可用"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "操作不可用。"
 
@@ -3354,6 +3363,9 @@ msgstr "由于系统维护，当之无愧奖活动暂不开放。"
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "获得奖励时发生错误。操作暂时无法执行。"
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "暂时无法执行此操作。请稍后再试。"
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "获得奖励时发生错误。请联系客服中心。"

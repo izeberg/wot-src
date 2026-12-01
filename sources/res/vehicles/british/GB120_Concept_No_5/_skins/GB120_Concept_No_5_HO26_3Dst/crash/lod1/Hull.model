@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/crash/lod2/Hull</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-1.565868 -0.718000 -3.440525</min>
+		<max>1.565767 0.617023 3.500051</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/crash/lod1/Hull</nodefullVisual>
+</root>

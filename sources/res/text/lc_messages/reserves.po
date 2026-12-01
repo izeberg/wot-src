@@ -1,0 +1,116 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: World Of Tanks\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2010-06-01 10:00+0300\n"
+"PO-Revision-Date: 2010-06-01 10:00+0300\n"
+"Last-Translator: WoT Translator <noreply@wargaming.net>\n"
+"Language-Team: WoT Team <noreply@wargaming.net>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "currency_reserves/buttonText"
+msgstr "购买"
+
+msgid "currency_reserves/description/credit"
+msgstr "《坦克世界》高级账号福利"
+
+msgid "currency_reserves/description/freeXP"
+msgstr "X级特种坦克福利"
+
+msgid "currency_reserves/description/gold"
+msgstr "坦克世界Plus福利"
+
+msgid "currency_reserves/header/active"
+msgstr "货币储备库将{{@ style (color #EDE6D9E5)}}每7天{{/}}同时开启一次"
+
+msgid "currency_reserves/header/inactive"
+msgstr "货币会暂时储存在这里，之后再发放给玩家。储备库将{{@ style (color #EDE6D9E5)}}每7天{{/}}同时开启一次。"
+
+msgid "currency_reserves/inactive/common/description/credit"
+msgstr "《坦克世界》高级账号"
+
+msgid "currency_reserves/inactive/common/description/freeXP"
+msgstr "X级特种坦克"
+
+msgid "currency_reserves/inactive/common/description/gold"
+msgstr "坦克世界Plus"
+
+msgid "currency_reserves/inactive/description/credit"
+msgstr "激活{{@ style (color #FFE4C0)}}《坦克世界》高级账号{{/}}，每7天最多可获得{{currency}}"
+
+msgid "currency_reserves/inactive/description/freeXP"
+msgstr "获取一辆{{@ style (color #FFE4C0)}}X级特种{{/}}坦克，每7天最多可获得{{currency}}"
+
+msgid "currency_reserves/inactive/description/gold"
+msgstr "激活{{@ style (color #FFE4C0)}}坦克世界Plus{{/}}，每7天最多可获得{{currency}}"
+
+msgid "currency_reserves/inactive/link/credit"
+msgstr "《坦克世界》高级账号"
+
+msgid "currency_reserves/inactive/link/gold"
+msgstr "坦克世界Plus"
+
+msgid "currency_reserves/inactive/text/credit"
+msgstr "只有激活{{link}}时，银币储备库才能累积银币"
+
+msgid "currency_reserves/inactive/text/freeXP"
+msgstr "获取一辆X级特种坦克"
+
+msgid "currency_reserves/inactive/text/gold"
+msgstr "只有激活{{link}}订阅时，金币储备库才能累积金币"
+
+msgid "currency_reserves/notifications/freXP_reserve/button"
+msgstr "前往储备库"
+
+msgid "currency_reserves/notifications/freXP_reserve/description"
+msgstr "您获得了一辆可以为货币储备库累积全局经验的坦克。"
+
+msgid "currency_reserves/notifications/freXP_reserve/title"
+msgstr "为储备库累积全局经验！"
+
+msgid "currency_reserves/title/credit"
+msgstr "银币储备库"
+
+msgid "currency_reserves/title/freeXP"
+msgstr "全局经验储备库"
+
+msgid "currency_reserves/title/gold"
+msgstr "金币储备库"
+
+msgid "currency_reserves/tooltips/freeXP/description"
+msgstr "驾驶X级特种坦克参加战斗，以在货币储备库中累积全局经验。每周一次，所有累积的全局经验都会自动发放至您的账号。"
+
+msgid "currency_reserves/tooltips/freeXP/title"
+msgstr "大多数X级金币坦克都能为货币储备库累积全局经验"
+
+msgid "currency_reserves/unavailable"
+msgstr "暂不开放"
+
+msgid "currency_reserves/zero"
+msgstr "0"
+
+msgid "rewards/footer"
+msgstr "收到!"
+
+msgid "rewards/title"
+msgstr "货币储备库已开启！"
+
+msgid "rewards/warning/credits/link"
+msgstr "《坦克世界》高级账号"
+
+msgid "rewards/warning/credits/text"
+msgstr "银币储备库已停用。激活{{link}}以继续累积银币。"
+
+msgid "rewards/warning/freeXP/link"
+msgstr "X级特种坦克"
+
+msgid "rewards/warning/freeXP/text"
+msgstr "驾驶{{link}}参加战斗以累积更多全局经验。"
+
+msgid "rewards/warning/gold/link"
+msgstr "坦克世界Plus"
+
+msgid "rewards/warning/gold/text"
+msgstr "金币储备库已停用。激活{{link}}以继续累积金币。"

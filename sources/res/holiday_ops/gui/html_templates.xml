@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<dialogs>
+		<confirmVehDiscount>
+			<context>
+				<discount_tag_open>&lt;font color=&quot;#FFF0B6&quot;&gt;</discount_tag_open>
+				<vehicle_tag_open>&lt;font color=&quot;#CED9D9&quot;&gt;</vehicle_tag_open>
+				<tag_close>&lt;/font&gt;</tag_close>
+				<veh_type_tag_open>&lt;img src=&apos;img://gui/maps/icons/vehicleTypes/</veh_type_tag_open>
+				<veh_type_tag_close>.png&apos; width=&apos;18&apos; height=&apos;18&apos; vspace=&apos;-4&apos; /&gt;</veh_type_tag_close>
+			</context>
+			<text>_(#dialogs:confirmApplyVehicleDiscount/message)</text>
+		</confirmVehDiscount>
+	</dialogs>
+	<system_messages>
+		<guestQuestRewards>
+			<rewards>&lt;br/&gt;&lt;font color=&quot;#595950&quot;&gt;%(message)s&lt;/font&gt;</rewards>
+		</guestQuestRewards>
+	</system_messages>
+</root>

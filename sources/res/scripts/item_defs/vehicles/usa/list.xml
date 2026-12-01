@@ -2215,11 +2215,11 @@
 		<shortDescriptionSpecial>#usa_vehicles:A186_XM94_Shadow_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#usa_vehicles:A186_XM94_Shadow_long_special</longDescriptionSpecial>
 		<price>
-			100
+			6750
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>mediumTank role_MT_universal HD improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user secret testTank regular_battles</tags>
+		<tags>mediumTank role_MT_universal HD improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user</tags>
 		<level>8</level>
 	</A186_XM94_Shadow>
 	<A187_Ares_75>
@@ -2314,11 +2314,11 @@
 		<shortDescriptionSpecial>#usa_vehicles:A198_Christie_M1921_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#usa_vehicles:A198_Christie_M1921_long_special</longDescriptionSpecial>
 		<price>
-			100
+			500
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>AT-SPG HD improvedVentilation_class3_user extraHealthReserve_class3_user secret testTank regular_battles</tags>
+		<tags>AT-SPG HD improvedVentilation_class3_user extraHealthReserve_class3_user</tags>
 		<level>2</level>
 	</A198_Christie_M1921>
 	<A85_T110E3_7x7>

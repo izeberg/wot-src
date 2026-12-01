@@ -1281,13 +1281,13 @@ msgstr "活动奖励战争债券"
 msgid "crystals/info/tab/earn/level/description"
 msgstr ""
 "战争债券可使用%(level10And11)可研发坦克，以及\n"
-"拥有战争债券标记的%(level9)金币坦克在下列模式中获取:"
+"带有战争债券标记的%(level9And10)金币坦克和特种坦克在下列模式中获取:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "X-XI级"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "IX级"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "IX–X级"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr ""
@@ -1330,10 +1330,16 @@ msgid "crystals/info/tab/get/card/win"
 msgstr "胜利"
 
 msgid "crystals/info/tab/get/description"
-msgstr "驾驶带有战争债券标记的坦克投身标准模式战斗。所获基础经验在战斗结果中排名越高，战斗奖励的战争债券也就越多。"
+msgstr "驾驶带有战争债券标记的坦克投身%(randomBattles)s战斗。所获基础经验在战斗结果中排名越高，战斗奖励的战争债券也就越多。"
 
-msgid "crystals/info/tab/get/random"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
 msgstr "标准模式"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "IX级金币坦克和X–XI级可研发坦克"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "X级特种坦克"
 
 msgid "crystals/info/tab/getTab"
 msgstr "获取条件"

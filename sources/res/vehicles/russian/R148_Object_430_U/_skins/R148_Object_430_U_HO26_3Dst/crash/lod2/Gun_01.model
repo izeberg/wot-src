@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/crash/lod2/Gun_01</nodefullVisual>
+	<parent>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/crash/lod3/Gun_01</parent>
+	<extent>96.000000</extent>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-0.415150 -0.254393 -1.228930</min>
+		<max>0.343386 0.317457 5.206434</max>
+	</visibilityBox>
+</root>

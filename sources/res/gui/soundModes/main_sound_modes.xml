@@ -1991,6 +1991,15 @@
 				<bank>gup_jp/gup_leopon/voiceover.bnk</bank>
 			</wwbanks>
 		</mode>
+		<mode>
+			<name>ho27_men</name>
+			<wwise_language>holiday_ops/ho27_men</wwise_language>
+			<description/>
+			<invisible>True</invisible>
+			<wwbanks>
+				<bank>holiday_ops/ho27_men/voiceover.bnk</bank>
+			</wwbanks>
+		</mode>
 	</modes>
 	<nationalPresets>
 		<preset>

@@ -149,6 +149,15 @@ msgstr "授予为《坦克世界》不断改进作出宝贵贡献的玩家们。
 msgid "15YearsOfService_descr"
 msgstr "从%(regDate)s开始一直在体验游戏"
 
+msgid "16YearsOfService"
+msgstr "服役16年"
+
+msgid "16YearsOfService_condition"
+msgstr "授予为《坦克世界》不断改进作出宝贵贡献的玩家们。"
+
+msgid "16YearsOfService_descr"
+msgstr "从%(regDate)s开始一直在体验游戏"
+
 msgid "BPReserveAchievement_4"
 msgstr "战斗通行证储备成就4"
 
@@ -963,6 +972,23 @@ msgstr "你已完成“利维坦入侵”中所有的周任务以及活动任务
 
 msgid "HE17A3_notification"
 msgstr "你已完成“利维坦入侵”中所有的周任务以及活动任务。"
+
+msgid "HO27_AtmsphrLevel"
+msgstr "璀璨闪耀"
+
+msgid "HO27_AtmsphrLevel_condition"
+msgstr ""
+"• 您可通过升级村镇中的载体来提高节日气氛等级。\n"
+"• 授予在假日行动2027活动期间满足相应条件的所有玩家。"
+
+msgid "HO27_AtmsphrLevel_descr"
+msgstr "参加假日行动2027，达到节日气氛等级X。"
+
+msgid "HO27_CelebChallenge"
+msgstr "小众经典"
+
+msgid "HO27_CelebChallenge_descr"
+msgstr "奖励给在假日行动2027活动期间完成相应史蒂夫任务的玩家。"
 
 msgid "LunarNY2026CN"
 msgstr "吉祥硬币"
@@ -2481,6 +2507,15 @@ msgstr "奖励给在该特殊游戏活动中满足所需条件的全部玩家。
 
 msgid "grinch_medal_2026_descr"
 msgstr "完成寒冬突袭模式进度。"
+
+msgid "grinch_medal_2027"
+msgstr "节日狂欢"
+
+msgid "grinch_medal_2027_condition"
+msgstr "奖励给在该特殊游戏活动中满足所需条件的全部玩家。"
+
+msgid "grinch_medal_2027_descr"
+msgstr "在假日行动2027期间完成寒冬突袭模式进度。"
 
 msgid "guardsman"
 msgstr "警卫兵 %(rank)s"

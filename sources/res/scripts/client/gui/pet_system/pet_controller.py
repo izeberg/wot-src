@@ -1,32 +1,33 @@
 from __future__ import absolute_import
-import random, BigWorld, SoundGroups
+import random, BigWorld
 from adisp import adisp_process
 from arena_bonus_type_caps import ARENA_BONUS_TYPE_CAPS
 from chat_shared import SYS_MESSAGE_TYPE
+from Event import Event, EventManager
+from pet_system_common import pet_constants
+from pet_system_common.pet_constants import PETS_SYSTEM_PDATA_KEY, PetAchievementAnimation, PetHangarObject, PetPromoConsts, PetSounds, PetStateBehavior, PetSystemGeneralConsts
+from wg_async import wg_async
 from frameworks.wulf import WindowLayer
-from gui.Scaleform.lobby_entry import getLobbyStateMachine
+from skeletons.gui.game_control import IFadingController, IHangarGuiController, IHangarLoadingController
+from skeletons.gui.lobby_context import ILobbyContext
+from skeletons.gui.pet_system import IPetSystemController
+from skeletons.gui.shared import IItemsCache
+from skeletons.gui.shared.utils import IHangarSpace
+import SoundGroups
 from gui.hangar_cameras.hangar_camera_common import CameraRelatedEvents
 from gui.impl.lobby.pet_system.states import PetEventFullscreenWindowState, PetStorageObserver
-from gui.pet_system.processor import FirstClickSynergyProcessor, PetEventOpenProcessor, PetPurchaseProcessor
-from gui.pet_system.pet_animation_helper import PetPrefabProxy, StoragePrefabProxy
-from gui.shared import EVENT_BUS_SCOPE, events, g_eventBus
-from gui.pet_system.requester import INVALID_EVENT_ID, INVALID_PET_ID
-from messenger.proto.events import g_messengerEvents
-from skeletons.gui.game_control import IFadingController, IHangarLoadingController, IHangarGuiController
-from skeletons.gui.shared.utils import IHangarSpace
 from gui.pet_system.constants import PS_PDATA_KEYS
-from skeletons.gui.shared import IItemsCache
+from gui.pet_system.pet_animation_helper import PetPrefabProxy, StoragePrefabProxy
+from gui.pet_system.processor import FirstClickSynergyProcessor, PetEventOpenProcessor, PetPurchaseProcessor
+from gui.pet_system.requester import INVALID_EVENT_ID, INVALID_PET_ID
 from gui.pet_system.synergy_helper import SynergyItem
-from PlayerEvents import g_playerEvents
-from gui.shared.event_dispatcher import openPetEventFullscreenWindow, showPetEventView
-from pet_system_common import pet_constants
-from pet_system_common.pet_constants import PETS_SYSTEM_PDATA_KEY, PetAchievementAnimation, PetPromoConsts, PetSystemGeneralConsts, PetHangarObject, PetSounds, PetStateBehavior
-from skeletons.gui.lobby_context import ILobbyContext
-from helpers import dependency
-from Event import Event, EventManager
 from gui.prb_control.entities.listener import IGlobalListener
-from skeletons.gui.pet_system import IPetSystemController
-from wg_async import wg_async
+from gui.Scaleform.lobby_entry import getLobbyStateMachine
+from gui.shared import EVENT_BUS_SCOPE, events, g_eventBus
+from gui.shared.event_dispatcher import openPetEventFullscreenWindow, showPetEventView
+from helpers import dependency
+from messenger.proto.events import g_messengerEvents
+from PlayerEvents import g_playerEvents
 
 class PetSystemController(IGlobalListener, IPetSystemController):
     itemsCache = dependency.descriptor(IItemsCache)
@@ -375,8 +376,7 @@ class PetSystemController(IGlobalListener, IPetSystemController):
                 self._petInHangar = None
                 self.__medalReceived = False
             elif PetPromoConsts.CONFIG_NAME in sysDiff:
-                if sysDiff[PetPromoConsts.CONFIG_NAME].get(PetPromoConsts.IS_ENABLED, False):
-                    self._petInHangar = None
+                self._petInHangar = None
             self.storageProxy.onServerSettingsChanged()
             self.petProxy.onServerSettingsChanged()
         return

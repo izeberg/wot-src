@@ -49,7 +49,11 @@
 					</property>
 					<property>
 						TintlColor
-						<Vector4>1.000000 0.498039 0.160784 1.000000</Vector4>
+						<Vector4>1.000000 0.556863 0.258824 0.500000</Vector4>
+					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
 					</property>
 				</material>
 				<groupOrigin>0.000000 -3.451767 0.000000</groupOrigin>

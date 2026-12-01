@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/custom/emissive.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>117</materialKind>
+					<property>
+						emissiveTexture
+						<Texture>content/Outland/hd_out_UNI_064_Constellation/hd_out_UNI_064_Constellation_01_emissive.dds</Texture>
+					</property>
+					<property>
+						g_coldColor
+						<Vector4>0.141176 0.207843 0.388235 1.000000</Vector4>
+					</property>
+					<property>
+						g_emissiveParams
+						<Vector4>1.000000 8.500000 1.000000 30.000000</Vector4>
+					</property>
+					<property>
+						g_hotColor
+						<Vector4>0.882353 0.882353 0.882353 1.000000</Vector4>
+					</property>
+					<property>
+						g_maskFromTex
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_usePulse
+						<Bool>false</Bool>
+					</property>
+					<property>
+						phaseTexture
+						<Texture>content/UniversalTextures/Graybox_01_AM.dds</Texture>
+					</property>
+					<property>
+						srcBlend
+						<Int>3</Int>
+					</property>
+				</material>
+				<groupOrigin>-0.226141 0.540856 1.571140</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-3.944238 -10.104323 -19.798897</min>
+		<max>3.491956 11.186035 22.941177</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>1120</geometrySize>
+</root>

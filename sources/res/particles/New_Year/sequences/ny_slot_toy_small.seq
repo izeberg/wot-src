@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>1.033333</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+	</sequenceObject>
+	<sequenceObject>
+		<name>magic_sparkle</name>
+		<type>particle</type>
+		<resource>particles/new_year/effects/ny27_cat_hover.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.190454 0.218597 0.004046</value>
+				<inTangent>0.172427 0.092699 1.180801</inTangent>
+				<outTangent>0.172427 0.092699 1.180801</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.266667</startTime>
+				<value>0.028443 0.243317 0.204406</value>
+				<inTangent>0.792540 -0.177841 0.011175</inTangent>
+				<outTangent>0.792540 -0.177841 0.011175</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.533333</startTime>
+				<value>0.232234 0.123749 0.010007</value>
+				<inTangent>-0.040982 -0.224191 -0.761097</inTangent>
+				<outTangent>-0.040982 -0.224191 -0.761097</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.800000</startTime>
+				<value>0.006585 0.123749 -0.201512</value>
+				<inTangent>-0.845318 0.203247 0.043885</inTangent>
+				<outTangent>-0.845318 0.203247 0.043885</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.033333</startTime>
+				<value>-0.190454 0.218597 0.004046</value>
+				<inTangent>0.023505 0.406495 1.768877</inTangent>
+				<outTangent>0.023505 0.406495 1.768877</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.000000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.180000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

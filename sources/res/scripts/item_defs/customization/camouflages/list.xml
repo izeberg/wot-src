@@ -370583,6 +370583,51 @@
 			</exclude>
 		</vehicleFilter>
 		<camouflage>
+			<id>1187</id>
+			<texture>vehicles/russian/Camouflage/well_deserved_award_2026.dds</texture>
+			<description>#vehicle_customization:camouflage/empty/description</description>
+			<scales>
+				1.2 1 0.7
+				<!--BW_String-->
+			</scales>
+			<userString>#vehicle_customization:camouflage/well_deserved_award_2026/label</userString>
+			<tags>hiddenInUI fullRGB</tags>
+			<invisibilityFactor>1</invisibilityFactor>
+			<tilingSettings>
+				<type>relativewithfactor</type>
+				<factor>
+					1.73 1.73
+					<!--BW_String-->
+				</factor>
+				<offset>
+					0.36 0
+					<!--BW_String-->
+				</offset>
+			</tilingSettings>
+			<palettes>
+				<palette>
+					<c0>255 0 0 255</c0>
+					<c1>0 255 0 255</c1>
+					<c2>0 0 255 255</c2>
+					<c3>0 0 0 255</c3>
+				</palette>
+			</palettes>
+		</camouflage>
+	</itemGroup>
+	<itemGroup>
+		<userString>#vehicle_customization:camouflage/opaque</userString>
+		<season>ALL</season>
+		<historical>1</historical>
+		<priceGroup>camouflages 50g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<vehicles>china:Ch01_Type59_Gold germany:G114_Rheinmetall_Skorpian germany:G119_Panzer58_BF usa:A13_T34_hvy_BF ussr:R61_Object252_BF</vehicles>
+			</exclude>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<camouflage>
 			<id>1188</id>
 			<texture>vehicles/russian/Camouflage/tankmas_2026.dds</texture>
 			<description>#vehicle_customization:camouflage/empty/description</description>
@@ -373944,6 +373989,310 @@
 					<!--BW_String-->
 				</factor>
 				<offset>7 -1</offset>
+			</tilingSettings>
+		</camouflage>
+	</itemGroup>
+	<itemGroup>
+		<userString>#vehicle_customization:camouflage/opaque</userString>
+		<season>ALL</season>
+		<historical>1</historical>
+		<priceGroup>camouflages 50g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<vehicles>china:Ch01_Type59_Gold germany:G114_Rheinmetall_Skorpian germany:G119_Panzer58_BF usa:A13_T34_hvy_BF ussr:R61_Object252_BF</vehicles>
+			</exclude>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<camouflage>
+			<id>1191</id>
+			<texture>vehicles/russian/Camouflage/ny_boxes_2026_1.dds</texture>
+			<userString>#vehicle_customization:camouflage/ny_boxes_2026_1/label</userString>
+			<description>#vehicle_customization:camouflage/empty/description</description>
+			<scales>
+				1.2 1 0.7
+				<!--BW_String-->
+			</scales>
+			<tags>fullRGB hiddenInUI</tags>
+			<invisibilityFactor>1</invisibilityFactor>
+			<palettes>
+				<palette>
+					<c0>255 0 0 255</c0>
+					<c1>0 255 0 255</c1>
+					<c2>0 0 255 255</c2>
+					<c3>0 0 0 255</c3>
+				</palette>
+			</palettes>
+			<tilingSettings>
+				<type>relativewithfactor</type>
+				<factor>2 2</factor>
+				<offset>
+					-0.51 -0.62
+					<!--BW_String-->
+				</offset>
+			</tilingSettings>
+		</camouflage>
+		<camouflage>
+			<id>1192</id>
+			<texture>vehicles/russian/Camouflage/ny_boxes_2026_1_gun.dds</texture>
+			<userString>#vehicle_customization:camouflage/ny_boxes_2026_1/label</userString>
+			<description>#vehicle_customization:camouflage/empty/description</description>
+			<scales>
+				1.2 1 0.7
+				<!--BW_String-->
+			</scales>
+			<tags>fullRGB hiddenInUI</tags>
+			<invisibilityFactor>1</invisibilityFactor>
+			<palettes>
+				<palette>
+					<c0>255 0 0 255</c0>
+					<c1>0 255 0 255</c1>
+					<c2>0 0 255 255</c2>
+					<c3>0 0 0 255</c3>
+				</palette>
+			</palettes>
+			<tilingSettings>
+				<type>relativewithfactor</type>
+				<factor>2 2</factor>
+				<offset>
+					-0.51 -0.62
+					<!--BW_String-->
+				</offset>
+			</tilingSettings>
+			<rotation>
+				<HULL>-0.339117</HULL>
+				<TURRET>-0.339117</TURRET>
+				<GUN>-0.339117</GUN>
+			</rotation>
+		</camouflage>
+		<camouflage>
+			<id>1193</id>
+			<texture>vehicles/russian/Camouflage/ny_boxes_2026_2.dds</texture>
+			<userString>#vehicle_customization:camouflage/ny_boxes_2026_2/label</userString>
+			<description>#vehicle_customization:camouflage/empty/description</description>
+			<scales>
+				1.2 1 0.7
+				<!--BW_String-->
+			</scales>
+			<tags>fullRGB hiddenInUI</tags>
+			<invisibilityFactor>1</invisibilityFactor>
+			<palettes>
+				<palette>
+					<c0>255 0 0 255</c0>
+					<c1>0 255 0 255</c1>
+					<c2>0 0 255 255</c2>
+					<c3>0 0 0 255</c3>
+				</palette>
+			</palettes>
+			<tilingSettings>
+				<type>relativewithfactor</type>
+				<factor>
+					2.2 2.2
+					<!--BW_String-->
+				</factor>
+				<offset>0 0</offset>
+			</tilingSettings>
+			<glossMetallicMap>vehicles/russian/Camouflage/ny_boxes_2026_2_GMM.dds</glossMetallicMap>
+			<rotation>
+				<HULL>0.069813</HULL>
+				<TURRET>-0.095993</TURRET>
+			</rotation>
+		</camouflage>
+		<camouflage>
+			<id>1194</id>
+			<texture>vehicles/russian/Camouflage/ny_boxes_2026_3.dds</texture>
+			<userString>#vehicle_customization:camouflage/ny_boxes_2026_3/label</userString>
+			<description>#vehicle_customization:camouflage/empty/description</description>
+			<scales>
+				1.2 1 0.7
+				<!--BW_String-->
+			</scales>
+			<tags>fullRGB hiddenInUI</tags>
+			<invisibilityFactor>1</invisibilityFactor>
+			<palettes>
+				<palette>
+					<c0>255 0 0 255</c0>
+					<c1>0 255 0 255</c1>
+					<c2>0 0 255 255</c2>
+					<c3>0 0 0 255</c3>
+				</palette>
+			</palettes>
+			<tilingSettings>
+				<type>relativewithfactor</type>
+				<factor>
+					2.03 2.03
+					<!--BW_String-->
+				</factor>
+				<offset>
+					0.25 0
+					<!--BW_String-->
+				</offset>
+			</tilingSettings>
+			<glossMetallicMap>vehicles/russian/Camouflage/ny_boxes_2026_3_GMM.dds</glossMetallicMap>
+		</camouflage>
+		<camouflage>
+			<id>1195</id>
+			<texture>vehicles/russian/Camouflage/ny_boxes_2026_3_gun.dds</texture>
+			<userString>#vehicle_customization:camouflage/ny_boxes_2026_3/label</userString>
+			<description>#vehicle_customization:camouflage/empty/description</description>
+			<scales>
+				1.2 1 0.7
+				<!--BW_String-->
+			</scales>
+			<tags>fullRGB hiddenInUI</tags>
+			<invisibilityFactor>1</invisibilityFactor>
+			<palettes>
+				<palette>
+					<c0>255 0 0 255</c0>
+					<c1>0 255 0 255</c1>
+					<c2>0 0 255 255</c2>
+					<c3>0 0 0 255</c3>
+				</palette>
+			</palettes>
+			<tilingSettings>
+				<type>relativewithfactor</type>
+				<factor>
+					2.03 2.03
+					<!--BW_String-->
+				</factor>
+				<offset>
+					0.25 0
+					<!--BW_String-->
+				</offset>
+			</tilingSettings>
+			<glossMetallicMap>vehicles/russian/Camouflage/ny_boxes_2026_3_gun_GMM.dds</glossMetallicMap>
+		</camouflage>
+		<camouflage>
+			<id>1196</id>
+			<texture>vehicles/russian/Camouflage/ny_boxes_2026_4.dds</texture>
+			<userString>#vehicle_customization:camouflage/ny_boxes_2026_4/label</userString>
+			<description>#vehicle_customization:camouflage/empty/description</description>
+			<scales>
+				1.2 1 0.7
+				<!--BW_String-->
+			</scales>
+			<tags>fullRGB hiddenInUI</tags>
+			<invisibilityFactor>1</invisibilityFactor>
+			<palettes>
+				<palette>
+					<c0>255 0 0 255</c0>
+					<c1>0 255 0 255</c1>
+					<c2>0 0 255 255</c2>
+					<c3>0 0 0 255</c3>
+				</palette>
+			</palettes>
+			<tilingSettings>
+				<type>relativewithfactor</type>
+				<factor>
+					2.51 2.51
+					<!--BW_String-->
+				</factor>
+				<offset>
+					0.3 0.05
+					<!--BW_String-->
+				</offset>
+			</tilingSettings>
+			<glossMetallicMap>vehicles/russian/Camouflage/ny_boxes_2026_4_GMM.dds</glossMetallicMap>
+			<rotation>
+				<HULL>-0.341037</HULL>
+				<TURRET>-0.571944</TURRET>
+				<GUN>-0.341037</GUN>
+			</rotation>
+		</camouflage>
+		<camouflage>
+			<id>1197</id>
+			<texture>vehicles/russian/Camouflage/ny_boxes_2026_5.dds</texture>
+			<userString>#vehicle_customization:camouflage/ny_boxes_2026_5/label</userString>
+			<description>#vehicle_customization:camouflage/empty/description</description>
+			<scales>
+				1.2 1 0.7
+				<!--BW_String-->
+			</scales>
+			<tags>fullRGB hiddenInUI</tags>
+			<invisibilityFactor>1</invisibilityFactor>
+			<palettes>
+				<palette>
+					<c0>255 0 0 255</c0>
+					<c1>0 255 0 255</c1>
+					<c2>0 0 255 255</c2>
+					<c3>0 0 0 255</c3>
+				</palette>
+			</palettes>
+			<tilingSettings>
+				<type>relativewithfactor</type>
+				<factor>
+					2.3 2.3
+					<!--BW_String-->
+				</factor>
+				<offset>
+					0.77 0.4
+					<!--BW_String-->
+				</offset>
+			</tilingSettings>
+			<rotation>
+				<HULL>0.077318</HULL>
+				<TURRET>0.077318</TURRET>
+				<GUN>0.077318</GUN>
+			</rotation>
+		</camouflage>
+		<camouflage>
+			<id>1198</id>
+			<texture>vehicles/russian/Camouflage/ny_boxes_2026_6.dds</texture>
+			<userString>#vehicle_customization:camouflage/ny_boxes_2026_6/label</userString>
+			<description>#vehicle_customization:camouflage/empty/description</description>
+			<scales>
+				1.2 1 0.7
+				<!--BW_String-->
+			</scales>
+			<tags>fullRGB hiddenInUI</tags>
+			<invisibilityFactor>1</invisibilityFactor>
+			<palettes>
+				<palette>
+					<c0>255 0 0 255</c0>
+					<c1>0 255 0 255</c1>
+					<c2>0 0 255 255</c2>
+					<c3>0 0 0 255</c3>
+				</palette>
+			</palettes>
+			<tilingSettings>
+				<type>relativewithfactor</type>
+				<factor>
+					2.38 2.38
+					<!--BW_String-->
+				</factor>
+				<offset>
+					-0.58 -0.35
+					<!--BW_String-->
+				</offset>
+			</tilingSettings>
+		</camouflage>
+		<camouflage>
+			<id>1199</id>
+			<texture>vehicles/russian/Camouflage/ny_boxes_2026_7.dds</texture>
+			<userString>#vehicle_customization:camouflage/ny_boxes_2026_7/label</userString>
+			<description>#vehicle_customization:camouflage/empty/description</description>
+			<scales>
+				1.2 1 0.7
+				<!--BW_String-->
+			</scales>
+			<tags>fullRGB hiddenInUI</tags>
+			<invisibilityFactor>1</invisibilityFactor>
+			<palettes>
+				<palette>
+					<c0>255 0 0 255</c0>
+					<c1>0 255 0 255</c1>
+					<c2>0 0 255 255</c2>
+					<c3>0 0 0 255</c3>
+				</palette>
+			</palettes>
+			<tilingSettings>
+				<type>relativewithfactor</type>
+				<factor>
+					1.4 1.4
+					<!--BW_String-->
+				</factor>
+				<offset>0 0</offset>
 			</tilingSettings>
 		</camouflage>
 	</itemGroup>
@@ -529349,6 +529698,53 @@
 				</factor>
 				<offset>0 0</offset>
 			</tilingSettings>
+		</camouflage>
+	</itemGroup>
+	<itemGroup>
+		<userString>#vehicle_customization:camouflage/opaque</userString>
+		<season>desert</season>
+		<historical>0</historical>
+		<priceGroup>camouflages 50g notInShop</priceGroup>
+		<vehicleFilter>
+			<include>
+				<vehicles>ussr:R148_Object_430_U</vehicles>
+			</include>
+		</vehicleFilter>
+		<camouflage>
+			<id>1207</id>
+			<texture>vehicles/russian/Camouflage/R148_Object_430_U_HO26_3Dst.dds</texture>
+			<description>#vehicle_customization:camouflage/empty/description</description>
+			<scales>
+				1.2 1 0.7
+				<!--BW_String-->
+			</scales>
+			<userString>#vehicle_customization:camouflage/R148_Object_430_U_HO26_3Dst/label</userString>
+			<tags>hiddenInUI</tags>
+			<invisibilityFactor>1</invisibilityFactor>
+			<rotation>
+				<HULL>-0.320617</HULL>
+				<TURRET>-0.320617</TURRET>
+				<GUN>-0.320617</GUN>
+			</rotation>
+			<tilingSettings>
+				<type>relativewithfactor</type>
+				<factor>
+					1.69 1.69
+					<!--BW_String-->
+				</factor>
+				<offset>
+					-0.33 0.24
+					<!--BW_String-->
+				</offset>
+			</tilingSettings>
+			<palettes>
+				<palette>
+					<c0>38 27 24 255</c0>
+					<c1>166 159 149 255</c1>
+					<c2>140 116 63 255</c2>
+					<c3>0 0 0 0</c3>
+				</palette>
+			</palettes>
 		</camouflage>
 	</itemGroup>
 	<itemGroup>

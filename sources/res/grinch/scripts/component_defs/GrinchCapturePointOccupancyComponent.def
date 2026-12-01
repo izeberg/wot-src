@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<Properties>
+		<occupancyState>
+			<Type>INT8</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</occupancyState>
+	</Properties>
+	<ofEntity>
+		<Entity/>
+	</ofEntity>
+	<DefaultKeyName>grinchCapturePointOccupancyComponent</DefaultKeyName>
+</root>

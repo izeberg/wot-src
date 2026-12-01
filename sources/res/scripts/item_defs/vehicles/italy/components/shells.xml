@@ -623,7 +623,7 @@
 		<isTracer>true</isTracer>
 		<effects>mediumHighExplosive</effects>
 		<damage>
-			<armor>140</armor>
+			<armor>150</armor>
 			<devices>81</devices>
 		</damage>
 		<armorSpalls>
@@ -633,7 +633,7 @@
 			</impactRadius>
 			<coneAngle>90</coneAngle>
 			<damage>
-				<armor>70</armor>
+				<armor>75</armor>
 				<devices>45</devices>
 			</damage>
 		</armorSpalls>
