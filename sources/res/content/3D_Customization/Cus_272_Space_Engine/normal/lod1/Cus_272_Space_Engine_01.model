@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_272_Space_Engine/normal/lod2/Cus_272_Space_Engine_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.550274 -0.000513 -0.405717</min>
+		<max>0.048833 0.493961 0.417435</max>
+	</visibilityBox>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_272_Space_Engine/normal/lod1/Cus_272_Space_Engine_01</nodefullVisual>
+</root>

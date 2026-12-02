@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/Hangars/hangar_NewYear/Hangar_Customization/Tent/NY21_Tent_Base/normal/lod2/NY21_Tent_Base</parent>
+	<extent>100.000000</extent>
+	<visibilityBox>
+		<min>-3.336866 -0.053398 -6.046596</min>
+		<max>3.336866 4.238657 6.055591</max>
+	</visibilityBox>
+	<nodelessVisual>content/Hangars/hangar_NewYear/Hangar_Customization/Tent/NY21_Tent_Base/normal/lod1/NY21_Tent_Base</nodelessVisual>
+</root>

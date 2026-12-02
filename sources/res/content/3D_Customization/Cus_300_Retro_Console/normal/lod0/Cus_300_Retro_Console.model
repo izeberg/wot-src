@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<visibilityBox>
+		<min>-0.208793 -0.070000 -0.191193</min>
+		<max>0.204118 0.480129 0.199739</max>
+	</visibilityBox>
+	<parent>content/3D_Customization/Cus_300_Retro_Console/normal/lod1/Cus_300_Retro_Console</parent>
+	<extent>32.000000</extent>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_300_Retro_Console/normal/lod0/Cus_300_Retro_Console</nodefullVisual>
+</root>

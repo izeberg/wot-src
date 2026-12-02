@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>1.000000</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Particle Object 0</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/h23_slot_glow_point3.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-5.479595 0.839144 -0.164337</value>
+				<inTangent>-9.067352 -0.000014 -1.415951</inTangent>
+				<outTangent>-9.067352 -0.000014 -1.415951</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.266667</startTime>
+				<value>-7.055489 1.277420 0.523033</value>
+				<inTangent>-0.658824 -1.069075 10.544971</inTangent>
+				<outTangent>-0.658824 -1.069075 10.544971</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.566667</startTime>
+				<value>-5.316429 1.021151 1.511795</value>
+				<inTangent>6.469293 1.399513 -10.464836</inTangent>
+				<outTangent>6.469293 1.399513 -10.464836</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>-5.479595 0.839144 -0.164337</value>
+				<inTangent>-6.027461 0.000008 -1.229901</inTangent>
+				<outTangent>-6.027461 0.000008 -1.229901</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Particle Object 1</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/h23_slot_glow_point3.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>6.892280 1.263050 -5.334420</value>
+				<inTangent>-7.773463 -0.175745 -8.675708</inTangent>
+				<outTangent>-7.773463 -0.175745 -8.675708</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.300000</startTime>
+				<value>4.587501 0.980290 -4.586078</value>
+				<inTangent>-0.132538 -1.774043 9.232490</inTangent>
+				<outTangent>-0.132538 -1.774043 9.232490</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.600000</startTime>
+				<value>6.439693 0.759865 -3.374808</value>
+				<inTangent>7.664388 -1.397649 -2.651336</inTangent>
+				<outTangent>7.664388 -1.397649 -2.651336</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>6.892278 1.263045 -5.334417</value>
+				<inTangent>-8.350121 0.191626 -6.912257</inTangent>
+				<outTangent>-8.350121 0.191626 -6.912257</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Particle Object 2</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/h23_slot_glow_point3.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-3.770390 1.190090 -6.814880</value>
+				<inTangent>-1.361600 0.121660 -11.971788</inTangent>
+				<outTangent>-1.361600 0.121660 -11.971788</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.266667</startTime>
+				<value>-2.641174 1.452541 -8.239365</value>
+				<inTangent>4.645654 0.171595 4.284801</inTangent>
+				<outTangent>4.645654 0.171595 4.284801</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.633333</startTime>
+				<value>-2.378460 1.285724 -6.528965</value>
+				<inTangent>-4.228873 -0.274258 1.987235</inTangent>
+				<outTangent>-4.228873 -0.274258 1.987235</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>-3.770391 1.190088 -6.814877</value>
+				<inTangent>-2.812681 -0.392174 -8.219185</inTangent>
+				<outTangent>-2.812681 -0.392174 -8.219185</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

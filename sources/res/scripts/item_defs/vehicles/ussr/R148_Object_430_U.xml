@@ -129,6 +129,11 @@
 					<destroyed>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_BP8_3DSt/crash/lod0/Hull.model</destroyed>
 					<exploded>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_BP8_3DSt/crash/lod0/Hull.model</exploded>
 				</R148_Object_430_U_BP8_3DSt>
+				<R148_Object_430_U_HO26_3Dst>
+					<undamaged>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/normal/lod0/Hull.model</undamaged>
+					<destroyed>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/crash/lod0/Hull.model</destroyed>
+					<exploded>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/crash/lod0/Hull.model</exploded>
+				</R148_Object_430_U_HO26_3Dst>
 			</sets>
 		</models>
 		<swinging>
@@ -178,6 +183,25 @@
 					0.19
 					<!--BW_String-->
 				</size>
+			</slot>
+			<slot>
+				<slotType>clan</slotType>
+				<slotId>10001</slotId>
+				<rayStart>
+					-0.511702 0.51839 2.343924
+					<!--BW_String-->
+				</rayStart>
+				<rayEnd>-0.511702 0.471141 2.316644</rayEnd>
+				<rayUp>
+					-0 0.500012 -0.866018
+					<!--BW_String-->
+				</rayUp>
+				<compatibleModels>R148_Object_430_U_HO26_3Dst</compatibleModels>
+				<size>
+					0.17
+					<!--BW_String-->
+				</size>
+				<isUVProportional>false</isUVProportional>
 			</slot>
 			<slot>
 				<slotType>paint</slotType>
@@ -1599,6 +1623,57 @@
 				<anchorShift>0.560578</anchorShift>
 			</slot>
 			<slot>
+				<slotType>projectionDecal</slotType>
+				<slotId>15065</slotId>
+				<position>0.507657 1.503099 1.858641</position>
+				<rotation>0.015229 0.000001 3.141564</rotation>
+				<scale>0.540242 0.890345 0.540247</scale>
+				<tags>formfactor_square</tags>
+				<compatibleModels>R148_Object_430_U_HO26_3Dst</compatibleModels>
+				<showOn>16</showOn>
+				<anchorShift>
+					-0.04
+					<!--BW_String-->
+				</anchorShift>
+				<clipAngle>0.923494</clipAngle>
+			</slot>
+			<slot>
+				<slotType>projectionDecal</slotType>
+				<slotId>15066</slotId>
+				<position>
+					-0.926864 1.333009 1.79166
+					<!--BW_String-->
+				</position>
+				<rotation>
+					-0.064177 -0.007086 3.1405
+					<!--BW_String-->
+				</rotation>
+				<scale>0.767264 0.233407 0.767264</scale>
+				<tags>formfactor_square</tags>
+				<compatibleModels>R148_Object_430_U_HO26_3Dst</compatibleModels>
+				<showOn>16</showOn>
+				<anchorShift>
+					0.13
+					<!--BW_String-->
+				</anchorShift>
+			</slot>
+			<slot>
+				<slotType>projectionDecal</slotType>
+				<slotId>15067</slotId>
+				<position>0.002384 1.411808 -2.467551</position>
+				<rotation>
+					0.099784 3.14002 3.134512
+					<!--BW_String-->
+				</rotation>
+				<scale>0.580468 0.236165 0.580479</scale>
+				<tags>formfactor_square</tags>
+				<compatibleModels>R148_Object_430_U_HO26_3Dst</compatibleModels>
+				<showOn>16</showOn>
+				<clipAngle>0.763407</clipAngle>
+				<verticalMirror>true</verticalMirror>
+				<anchorShift>-0.033132</anchorShift>
+			</slot>
+			<slot>
 				<slotType>attachment</slotType>
 				<slotId>18000</slotId>
 				<position>
@@ -1642,6 +1717,14 @@
 				<scale>0.999955 0.999955 0.999958</scale>
 				<applyType>universal</applyType>
 				<size>medium</size>
+			</slot>
+			<slot>
+				<slotType>attachment</slotType>
+				<slotId>18003</slotId>
+				<position>0 0 0</position>
+				<rotation>0 0 0</rotation>
+				<hiddenForUser>true</hiddenForUser>
+				<scale>1 1 1</scale>
 			</slot>
 		</customizationSlots>
 		<customization>
@@ -1716,6 +1799,11 @@
 						<destroyed>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_BP8_3DSt/crash/lod0/Chassis.model</destroyed>
 						<exploded>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_BP8_3DSt/crash/lod0/Chassis.model</exploded>
 					</R148_Object_430_U_BP8_3DSt>
+					<R148_Object_430_U_HO26_3Dst>
+						<undamaged>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/normal/lod0/Chassis.model</undamaged>
+						<destroyed>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/crash/lod0/Chassis.model</destroyed>
+						<exploded>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/crash/lod0/Chassis.model</exploded>
+					</R148_Object_430_U_HO26_3Dst>
 				</sets>
 			</models>
 			<traces>
@@ -1831,6 +1919,45 @@
 									<row3>-1.699000 0.921744 -0.166634</row3>
 								</boxCollider>
 							</hullCollider>
+							<hullCollider>
+								<modelsSet>R148_Object_430_U_HO26_3Dst</modelsSet>
+								<boxCollider>
+									<row0>1.862810 0.000000 0.000000</row0>
+									<row1>0.000000 0.972838 0.000000</row1>
+									<row2>0.000000 0.000000 6.099010</row2>
+									<row3>0.000000 0.880750 0.078405</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>3.125090 0.000000 -0.000000</row0>
+									<row1>0.000000 0.300000 0.000000</row1>
+									<row2>0.000000 -0.000000 6.113660</row2>
+									<row3>0.000000 1.130960 0.039166</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>3.064700 -0.000000 -0.000001</row0>
+									<row1>0.000000 0.231394 0.190936</row1>
+									<row2>0.000000 -0.234560 0.284261</row2>
+									<row3>-0.000000 1.076100 3.081730</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>3.064700 0.000001 -0.000001</row0>
+									<row1>-0.000000 0.200532 -0.223129</row1>
+									<row2>-0.000000 0.274108 0.246349</row2>
+									<row3>-0.000002 1.028810 -3.030320</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>0.257849 -0.153343 0.000000</row0>
+									<row1>0.174211 0.292939 0.000000</row1>
+									<row2>0.000000 0.000000 5.108131</row2>
+									<row3>-1.699000 0.921744 -0.166634</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>3.064700 0.000000 -0.000000</row0>
+									<row1>-0.000000 0.019397 -0.299372</row1>
+									<row2>-0.000000 0.299372 0.019397</row2>
+									<row3>-0.000007 0.581452 -3.153710</row3>
+								</boxCollider>
+							</hullCollider>
 						</physicalParams>
 					</trackDebris>
 					<trackDebris>
@@ -1925,6 +2052,45 @@
 									<row1>-0.174202 0.292944 0.000000</row1>
 									<row2>0.000004 -0.000002 5.108131</row2>
 									<row3>1.698972 0.921744 -0.166634</row3>
+								</boxCollider>
+							</hullCollider>
+							<hullCollider>
+								<modelsSet>R148_Object_430_U_HO26_3Dst</modelsSet>
+								<boxCollider>
+									<row0>1.862810 0.000000 0.000000</row0>
+									<row1>0.000000 0.972838 0.000000</row1>
+									<row2>0.000000 0.000000 6.099010</row2>
+									<row3>0.000000 0.880750 0.078405</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>3.125090 0.000000 -0.000000</row0>
+									<row1>0.000000 0.300000 0.000000</row1>
+									<row2>0.000000 -0.000000 6.113660</row2>
+									<row3>0.000000 1.130960 0.039166</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>3.064700 -0.000000 -0.000001</row0>
+									<row1>0.000000 0.231394 0.190936</row1>
+									<row2>0.000000 -0.234560 0.284261</row2>
+									<row3>-0.000000 1.076100 3.081730</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>3.064700 0.000001 -0.000001</row0>
+									<row1>-0.000000 0.200532 -0.223129</row1>
+									<row2>-0.000000 0.274108 0.246349</row2>
+									<row3>-0.000002 1.028810 -3.030320</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>0.257853 0.153335 -0.000000</row0>
+									<row1>-0.174202 0.292944 0.000000</row1>
+									<row2>0.000004 -0.000002 5.108131</row2>
+									<row3>1.698972 0.921744 -0.166634</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>3.064700 0.000000 -0.000000</row0>
+									<row1>-0.000000 0.019397 -0.299372</row1>
+									<row2>-0.000000 0.299372 0.019397</row2>
+									<row3>-0.000007 0.581452 -3.153710</row3>
 								</boxCollider>
 							</hullCollider>
 						</physicalParams>
@@ -2581,6 +2747,10 @@
 							<segmentModelLeft>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_BP8_3DSt/track/segment.model</segmentModelLeft>
 							<segmentModelRight>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_BP8_3DSt/track/segment.model</segmentModelRight>
 						</R148_Object_430_U_BP8_3DSt>
+						<R148_Object_430_U_HO26_3Dst>
+							<segmentModelLeft>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/track/segment.model</segmentModelLeft>
+							<segmentModelRight>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/track/segment.model</segmentModelRight>
+						</R148_Object_430_U_HO26_3Dst>
 					</modelSets>
 				</trackPair>
 				<lodDist>SPLINE_TRACK</lodDist>
@@ -2616,6 +2786,9 @@
 						<R148_Object_430_U_BP8_3DSt>
 							<mainSegmentModel>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_BP8_3DSt/track/segment.model</mainSegmentModel>
 						</R148_Object_430_U_BP8_3DSt>
+						<R148_Object_430_U_HO26_3Dst>
+							<mainSegmentModel>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/track/segment.model</mainSegmentModel>
+						</R148_Object_430_U_HO26_3Dst>
 					</modelSets>
 					<collisionHull>
 						<top>
@@ -3127,6 +3300,9 @@
 						<R148_Object_430_U_BP8_3DSt>
 							<mainSegmentModel>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_BP8_3DSt/track/segment.model</mainSegmentModel>
 						</R148_Object_430_U_BP8_3DSt>
+						<R148_Object_430_U_HO26_3Dst>
+							<mainSegmentModel>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/track/segment.model</mainSegmentModel>
+						</R148_Object_430_U_HO26_3Dst>
 					</modelSets>
 					<collisionHull>
 						<top>
@@ -3209,7 +3385,7 @@
 						<segmentSyncPivotOffset>0</segmentSyncPivotOffset>
 						<sync>
 							<name>WD_R1</name>
-							<startAngle>-114.532997</startAngle>
+							<startAngle>-0.017453</startAngle>
 							<teethCount>13</teethCount>
 						</sync>
 						<sync>
@@ -3787,6 +3963,11 @@
 								<destroyed>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_BP8_3DSt/crash/lod0/Gun_01.model</destroyed>
 								<exploded>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_BP8_3DSt/crash/lod0/Gun_01.model</exploded>
 							</R148_Object_430_U_BP8_3DSt>
+							<R148_Object_430_U_HO26_3Dst>
+								<undamaged>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/normal/lod0/Gun_01.model</undamaged>
+								<destroyed>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/crash/lod0/Gun_01.model</destroyed>
+								<exploded>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/crash/lod0/Gun_01.model</exploded>
+							</R148_Object_430_U_HO26_3Dst>
 						</sets>
 					</models>
 					<hitTester>
@@ -3907,6 +4088,28 @@
 								<!--BW_String-->
 							</size>
 						</slot>
+						<slot>
+							<slotType>insigniaOnGun</slotType>
+							<slotId>49001</slotId>
+							<rayStart>
+								0 0.034306 2.86
+								<!--BW_String-->
+							</rayStart>
+							<rayEnd>
+								0 0.034306 3.43
+								<!--BW_String-->
+							</rayEnd>
+							<rayUp>
+								0.14 0 0
+								<!--BW_String-->
+							</rayUp>
+							<compatibleModels>R148_Object_430_U_HO26_3Dst</compatibleModels>
+							<size>
+								0.57
+								<!--BW_String-->
+							</size>
+							<isUVProportional>false</isUVProportional>
+						</slot>
 					</customizationSlots>
 					<customization>
 						<customizableVehicleAreas>
@@ -3944,6 +4147,11 @@
 						<destroyed>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_BP8_3DSt/crash/lod0/Turret_01.model</destroyed>
 						<exploded>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_BP8_3DSt/crash/lod0/Turret_01.model</exploded>
 					</R148_Object_430_U_BP8_3DSt>
+					<R148_Object_430_U_HO26_3Dst>
+						<undamaged>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/normal/lod0/Turret_01.model</undamaged>
+						<destroyed>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/crash/lod0/Turret_01.model</destroyed>
+						<exploded>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/crash/lod0/Turret_01.model</exploded>
+					</R148_Object_430_U_HO26_3Dst>
 				</sets>
 			</models>
 			<hitTester>
@@ -3960,6 +4168,19 @@
 				<!--BW_String-->
 			</physicsShape>
 			<customizationSlots>
+				<slot>
+					<slotType>clan</slotType>
+					<slotId>30000</slotId>
+					<rayStart>-0.870261 0.434324 0.979128</rayStart>
+					<rayEnd>-0.769621 0.285188 0.891777</rayEnd>
+					<rayUp>0.860464 0.479099 0.173398</rayUp>
+					<compatibleModels>R148_Object_430_U_HO26_3Dst</compatibleModels>
+					<size>
+						0.5
+						<!--BW_String-->
+					</size>
+					<isUVProportional>false</isUVProportional>
+				</slot>
 				<slot>
 					<slotType>paint</slotType>
 					<slotId>31000</slotId>
@@ -3999,7 +4220,6 @@
 				<slot>
 					<slotType>player</slotType>
 					<slotId>33001</slotId>
-					<isMirrored>true</isMirrored>
 					<rayStart>
 						1.17818 0.21262 0.766345
 						<!--BW_String-->
@@ -4013,6 +4233,7 @@
 						0.217
 						<!--BW_String-->
 					</size>
+					<isMirrored>true</isMirrored>
 				</slot>
 				<slot>
 					<slotType>inscription</slotType>
@@ -4122,8 +4343,8 @@
 						<!--BW_String-->
 					</scale>
 					<showOn>256</showOn>
-					<clipAngle>0.817755</clipAngle>
 					<anchorShift>0.441203</anchorShift>
+					<clipAngle>0.817755</clipAngle>
 				</slot>
 				<slot>
 					<slotType>projectionDecal</slotType>
@@ -4337,8 +4558,8 @@
 					</scale>
 					<showOn>4352</showOn>
 					<clipAngle>0.940038</clipAngle>
-					<verticalMirror>true</verticalMirror>
 					<anchorShift>0.653203</anchorShift>
+					<verticalMirror>true</verticalMirror>
 				</slot>
 				<slot>
 					<slotType>projectionDecal</slotType>
@@ -4357,8 +4578,8 @@
 						<!--BW_String-->
 					</scale>
 					<showOn>256</showOn>
-					<clipAngle>0.014724</clipAngle>
 					<anchorShift>0.113141</anchorShift>
+					<clipAngle>0.014724</clipAngle>
 				</slot>
 				<slot>
 					<slotType>projectionDecal</slotType>
@@ -4572,9 +4793,9 @@
 						<!--BW_String-->
 					</scale>
 					<showOn>4352</showOn>
+					<anchorShift>0.441246</anchorShift>
 					<clipAngle>0.759082</clipAngle>
 					<verticalMirror>true</verticalMirror>
-					<anchorShift>0.441246</anchorShift>
 				</slot>
 				<slot>
 					<slotType>projectionDecal</slotType>
@@ -4655,9 +4876,9 @@
 						<!--BW_String-->
 					</scale>
 					<showOn>4352</showOn>
+					<anchorShift>0.441244</anchorShift>
 					<clipAngle>0.759082</clipAngle>
 					<verticalMirror>true</verticalMirror>
-					<anchorShift>0.441244</anchorShift>
 				</slot>
 				<slot>
 					<slotType>projectionDecal</slotType>
@@ -4735,9 +4956,9 @@
 						<!--BW_String-->
 					</scale>
 					<showOn>4352</showOn>
+					<anchorShift>0.441243</anchorShift>
 					<clipAngle>0.759082</clipAngle>
 					<verticalMirror>true</verticalMirror>
-					<anchorShift>0.441243</anchorShift>
 				</slot>
 				<slot>
 					<slotType>projectionDecal</slotType>
@@ -4775,8 +4996,8 @@
 						<!--BW_String-->
 					</scale>
 					<showOn>256</showOn>
-					<clipAngle>0.817755</clipAngle>
 					<anchorShift>0.441208</anchorShift>
+					<clipAngle>0.817755</clipAngle>
 				</slot>
 				<slot>
 					<slotType>projectionDecal</slotType>
@@ -4858,7 +5079,6 @@
 					<slotType>projectionDecal</slotType>
 					<slotId>35040</slotId>
 					<tags>formfactor_square</tags>
-					<compatibleModels>R148_Object_430_U_3Dst</compatibleModels>
 					<position>
 						-0.003969 1.92341 0.74052
 						<!--BW_String-->
@@ -4870,6 +5090,7 @@
 					<scale>0.537699 0.163573 0.537701</scale>
 					<showOn>256</showOn>
 					<anchorShift>0.079988</anchorShift>
+					<compatibleModels>R148_Object_430_U_3Dst</compatibleModels>
 				</slot>
 				<slot>
 					<slotType>projectionDecal</slotType>
@@ -4968,7 +5189,6 @@
 				<slot>
 					<slotType>projectionDecal</slotType>
 					<slotId>35046</slotId>
-					<tags>formfactor_rect1x2 mimic right direction_left_to_right</tags>
 					<position>
 						1.04538 1.72606 0.944777
 						<!--BW_String-->
@@ -4982,8 +5202,31 @@
 						<!--BW_String-->
 					</scale>
 					<hiddenForUser>true</hiddenForUser>
+					<tags>formfactor_rect1x2 mimic right direction_left_to_right</tags>
 					<showOn>256</showOn>
 					<anchorShift>-0.030141</anchorShift>
+				</slot>
+				<slot>
+					<slotType>projectionDecal</slotType>
+					<slotId>35047</slotId>
+					<position>0.012894 2.021097 0.624588</position>
+					<rotation>
+						0.032318 -0.001635 3.14151
+						<!--BW_String-->
+					</rotation>
+					<scale>
+						0.481549 0.315651 0.48156
+						<!--BW_String-->
+					</scale>
+					<tags>formfactor_square</tags>
+					<compatibleModels>R148_Object_430_U_HO26_3Dst</compatibleModels>
+					<showOn>4352</showOn>
+					<clipAngle>0.940038</clipAngle>
+					<verticalMirror>true</verticalMirror>
+					<anchorShift>
+						0.04
+						<!--BW_String-->
+					</anchorShift>
 				</slot>
 				<slot>
 					<slotType>attachment</slotType>
@@ -5017,9 +5260,9 @@
 					</position>
 					<rotation>-0 -0 0</rotation>
 					<scale>1 1 1</scale>
+					<enableVisTunnel>true</enableVisTunnel>
 					<applyType>gunMantlet</applyType>
 					<size>medium</size>
-					<enableVisTunnel>true</enableVisTunnel>
 					<hangerId>2</hangerId>
 				</slot>
 			</customizationSlots>

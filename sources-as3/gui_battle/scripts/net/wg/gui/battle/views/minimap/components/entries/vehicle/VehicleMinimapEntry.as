@@ -104,7 +104,7 @@ package net.wg.gui.battle.views.minimap.components.entries.vehicle
       
       private var _currentTextField:TextField = null;
       
-      private var _vehicleAnimations:Object;
+      protected var _vehicleAnimations:Object;
       
       private var _isFlagBearer:Boolean = false;
       
@@ -122,7 +122,7 @@ package net.wg.gui.battle.views.minimap.components.entries.vehicle
       
       private var _isExtendedInfoShown:Boolean = false;
       
-      private var _hpTypeMap:Object;
+      protected var _hpTypeMap:Object;
       
       private var _minimapEntryController:MinimapEntryController;
       

@@ -202,6 +202,8 @@ BATTLE_RESULTS = [
  (
   'piggyBank', int, 0, None, 'sum', ENTRY_TYPE.VEHICLE_SELF),
  (
+  'freeXPBankGain', int, 0, None, 'sum', ENTRY_TYPE.VEHICLE_SELF),
+ (
   'eventCredits', int, 0, None, 'sum', ENTRY_TYPE.VEHICLE_SELF),
  (
   'eventXP', int, 0, None, 'sum', ENTRY_TYPE.VEHICLE_SELF),
@@ -804,6 +806,10 @@ BATTLE_RESULTS = [
   'petSystemCredits', int, 0, None, 'sum', ENTRY_TYPE.VEHICLE_SELF),
  (
   'petSystemCreditsFactor100', int, 0, None, 'skip', ENTRY_TYPE.VEHICLE_SELF),
+ (
+  'petSystemXP', int, 0, None, 'sum', ENTRY_TYPE.VEHICLE_SELF),
+ (
+  'petSystemXPFactor100', int, 0, None, 'skip', ENTRY_TYPE.VEHICLE_SELF),
  (
   'isBattleRigged', bool, False, None, 'skip', ENTRY_TYPE.SERVER)]
 BATTLE_PASS_RESULTS = [

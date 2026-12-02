@@ -201,6 +201,10 @@ package
       
       public static const INFOPANEL_PREMIUM_BONSTEXT:String = "#vehicle_preview:infoPanel/premium/bonsText";
       
+      public static const INFOPANEL_PREMIUM_RESERVETITLE:String = "#vehicle_preview:infoPanel/premium/reserveTitle";
+      
+      public static const INFOPANEL_PREMIUM_RESERVETEXT:String = "#vehicle_preview:infoPanel/premium/reserveText";
+      
       public static const INFOPANEL_PREMIUM_BUILTINEQUPMENTTITLE:String = "#vehicle_preview:infoPanel/premium/builtInEqupmentTitle";
       
       public static const INFOPANEL_PREMIUM_BUILTINEQUPMENTTEXT:String = "#vehicle_preview:infoPanel/premium/builtInEqupmentText";

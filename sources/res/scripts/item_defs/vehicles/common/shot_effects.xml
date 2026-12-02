@@ -83632,6 +83632,13 @@
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</sand>
+			<paper>
+				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_fwd>
+				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion>
+				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_add>
+				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_snp>
+				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
+			</paper>
 			<water>
 				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion>
@@ -84018,6 +84025,13 @@
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</sand>
+			<paper>
+				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_sandHit.vfx</effect_explosion_fwd>
+				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit.vfx</effect_explosion>
+				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_add.vfx</effect_explosion_add>
+				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_snp.vfx</effect_explosion_snp>
+				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
+			</paper>
 			<water>
 				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion>
@@ -84401,6 +84415,13 @@
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</sand>
+			<paper>
+				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_sandHit.vfx</effect_explosion_fwd>
+				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit.vfx</effect_explosion>
+				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit_add.vfx</effect_explosion_add>
+				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit_snp.vfx</effect_explosion_snp>
+				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
+			</paper>
 			<water>
 				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_waterHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_waterHit.vfx</effect_explosion>
@@ -84789,6 +84810,13 @@
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</sand>
+			<paper>
+				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_sandHit.vfx</effect_explosion_fwd>
+				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit.vfx</effect_explosion>
+				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_add.vfx</effect_explosion_add>
+				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_snp.vfx</effect_explosion_snp>
+				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
+			</paper>
 			<water>
 				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion>
@@ -85169,6 +85197,13 @@
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</sand>
+			<paper>
+				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_sandHit.vfx</effect_explosion_fwd>
+				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit.vfx</effect_explosion>
+				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit_add.vfx</effect_explosion_add>
+				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit_snp.vfx</effect_explosion_snp>
+				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
+			</paper>
 			<water>
 				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_waterHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_waterHit.vfx</effect_explosion>
@@ -97696,6 +97731,13 @@
 				<effect_explosion_snp>particles/content_deferred/PFX/Shells_Eff/sandHit_HE_4.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</sand>
+			<paper>
+				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/sandHit_HE_4.vfx</effect_explosion_fwd>
+				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/sandHit_HE_4.vfx</effect_explosion>
+				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
+				<effect_explosion_snp>particles/content_deferred/PFX/Shells_Eff/sandHit_HE_4.vfx</effect_explosion_snp>
+				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
+			</paper>
 			<water>
 				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/waterHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/waterHit_HE_4.vfx</effect_explosion>
@@ -98073,6 +98115,13 @@
 				<effect_explosion_snp>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</sand>
+			<paper>
+				<effect_explosion_fwd>particles/content_forward/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_fwd>
+				<effect_explosion>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion>
+				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
+				<effect_explosion_snp>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_snp>
+				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
+			</paper>
 			<water>
 				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion>
@@ -98450,6 +98499,13 @@
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</sand>
+			<paper>
+				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_sandHit.vfx</effect_explosion_fwd>
+				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit.vfx</effect_explosion>
+				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_add.vfx</effect_explosion_add>
+				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_snp.vfx</effect_explosion_snp>
+				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
+			</paper>
 			<water>
 				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion>

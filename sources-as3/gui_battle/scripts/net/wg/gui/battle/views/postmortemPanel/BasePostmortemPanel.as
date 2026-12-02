@@ -140,6 +140,10 @@ package net.wg.gui.battle.views.postmortemPanel
          }
       }
       
+      protected function disableAnonymizerToolTip() : void
+      {
+      }
+      
       override protected function setDeadReasonInfo(param1:String, param2:Boolean, param3:String, param4:String, param5:String, param6:String, param7:UserVO) : void
       {
          this._deadReason = param1;
@@ -155,6 +159,7 @@ package net.wg.gui.battle.views.postmortemPanel
                this._userName = App.utils.classFactory.getComponent(Linkages.USER_NAME_FIELD,UserNameField);
                this._userName.addEventListener(Event.CHANGE,this.onDeadReasonChanged);
                this._userName.name = USER_NAME_FIELD_NAME;
+               this.disableAnonymizerToolTip();
                addChild(this._userName);
             }
             this._userName.userVO = this._userVO;

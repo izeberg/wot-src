@@ -459,6 +459,8 @@ package
       
       public static const MAPS_SHOP_KPI_CROW_BENEFITS:String = "../maps/shop/kpi/crow_benefits.png";
       
+      public static const MAPS_SHOP_KPI_FREEXP_RESERVE:String = "../maps/shop/kpi/freeXP_reserve.png";
+      
       public static const MAPS_SHOP_KPI_INFINITY_BENEFITS:String = "../maps/shop/kpi/infinity_benefits.png";
       
       public static const MAPS_SHOP_KPI_MONEY_BENEFITS:String = "../maps/shop/kpi/money_benefits.png";

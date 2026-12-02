@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<visibilityBox>
+		<min>
+			-77.919394 0.000000 -23.590019
+			<!--BW_String-->
+		</min>
+		<max>
+			77.919393 0.465887 23.590019
+			<!--BW_String-->
+		</max>
+	</visibilityBox>
+	<parent>content/Hangars/hangar_NewYear/Environment/h41_NY27_StationPlatform/normal/lod1/h41_NY27_StationPlatform_05_01</parent>
+	<extent>50.000000</extent>
+	<nodefullVisual>content/Hangars/hangar_NewYear/Environment/h41_NY27_StationPlatform/normal/lod0/h41_NY27_StationPlatform_05_01</nodefullVisual>
+</root>

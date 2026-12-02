@@ -1,0 +1,2 @@
+from __future__ import absolute_import
+DOORS_AVAILABLE_NOTIFICATION_NAME = 'AdventCalendarHODoorsAvailable'

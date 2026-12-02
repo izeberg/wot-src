@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/std_effects/PBS_tank.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						diffuseMap
+						<Texture>content/3D_Customization/Cus_343_HO_InvestigationKit/Cus_343_HO_InvestigationKit_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>content/3D_Customization/Cus_343_HO_InvestigationKit/Cus_343_HO_InvestigationKit_AO.dds</Texture>
+					</property>
+					<property>
+						g_defaultDetail
+						<Bool>false</Bool>
+					</property>
+					<property>
+						g_detailMetallicCutoff
+						<Float>1.000000</Float>
+					</property>
+					<property>
+						g_detailParams
+						<matrix>
+							<element>39919135</element>
+							<element>1020083784</element>
+							<element>241904640</element>
+							<element>1041498112</element>
+							<element>415378432</element>
+							<element>1030106518</element>
+							<element>643902464</element>
+							<element>1027419542</element>
+							<element>452930560</element>
+							<element>978452480</element>
+							<element>754723840</element>
+							<element>1015349248</element>
+							<element>545923072</element>
+							<element>1006632960</element>
+							<element>1384134656</element>
+							<element>1009331606</element>
+						</matrix>
+					</property>
+					<property>
+						g_detailUVTiling
+						<Vector4>3.500000 3.500000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_dirtLevel
+						<Float>0.300000</Float>
+					</property>
+					<property>
+						g_glossMax
+						<Float>0.846121</Float>
+					</property>
+					<property>
+						g_glossMin
+						<Float>0.113362</Float>
+					</property>
+					<property>
+						g_metallicDetailInfluence
+						<Float>0.160000</Float>
+					</property>
+					<property>
+						g_useDetailMetallic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicDetailMap
+						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/3D_Customization/Cus_343_HO_InvestigationKit/Cus_343_HO_InvestigationKit_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/3D_Customization/Cus_343_HO_InvestigationKit/Cus_343_HO_InvestigationKit_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>-0.215490 0.225233 0.008930</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-0.487991 0.003161 -0.726584</min>
+		<max>0.053904 0.448278 0.744443</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>120316</geometrySize>
+</root>

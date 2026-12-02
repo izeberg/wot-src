@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd1</identifier>
+					<fx>shaders/custom/emissive_playground.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						angleFalloffParams
+						<Vector4>0.060000 0.840000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						emissionMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_MegaDecoration_03/NY27_MegaDecoration_03_AM.dds</Texture>
+					</property>
+					<property>
+						g_contrast
+						<Float>5.000000</Float>
+					</property>
+					<property>
+						g_deferredMult
+						<Float>70.000000</Float>
+					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_offsetBlack
+						<Float>0.260000</Float>
+					</property>
+					<property>
+						g_tint
+						<Vector4>0.717647 0.415686 0.415686 1.000000</Vector4>
+					</property>
+					<property>
+						pattern
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_MegaDecoration_03/NY27_MegaDecoration_03_01_AM.dds</Texture>
+					</property>
+					<property>
+						patternFilteringMode
+						<Int>1</Int>
+					</property>
+					<property>
+						phaseMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_MegaDecoration_03/NY27_MegaDecoration_03_01_AM.dds</Texture>
+					</property>
+					<property>
+						speed
+						<Float>0.000000</Float>
+					</property>
+					<property>
+						srcBlend
+						<Int>3</Int>
+					</property>
+				</material>
+				<groupOrigin>2.137880 -7.737675 8.236237</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				1
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/std_effects/PBS_ext.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_MegaDecoration_03/NY27_MegaDecoration_03_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_MegaDecoration_03/NY27_MegaDecoration_03_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_MegaDecoration_03/NY27_MegaDecoration_03_ANM.dds</Texture>
+					</property>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>80</Int>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>2.125351 -7.732483 8.237438</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-29.595238 -36.713028 -52.467468</min>
+		<max>33.870998 19.952370 68.939941</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>32872</geometrySize>
+</root>

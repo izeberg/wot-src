@@ -218,8 +218,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> tank_small_platoon_squad </name>
-		<x> 2572 </x>
-		<y> 3254 </y>
+		<x> 3150 </x>
+		<y> 3380 </y>
 		<width> 21 </width>
 		<height> 10 </height>
 	</SubTexture>
@@ -1177,22 +1177,22 @@
 	</SubTexture>
 	<SubTexture>
 		<name> enemy_bot_vehicle_big </name>
+		<x> 1859 </x>
+		<y> 3344 </y>
+		<width> 17 </width>
+		<height> 17 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> enemy_bot_vehicle_big_blind </name>
 		<x> 1580 </x>
 		<y> 3419 </y>
 		<width> 17 </width>
 		<height> 17 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> enemy_bot_vehicle_big_blind </name>
-		<x> 1641 </x>
-		<y> 2852 </y>
-		<width> 17 </width>
-		<height> 17 </height>
-	</SubTexture>
-	<SubTexture>
 		<name> enemy_bot_vehicle_blind </name>
-		<x> 1859 </x>
-		<y> 3344 </y>
+		<x> 2996 </x>
+		<y> 3265 </y>
 		<width> 17 </width>
 		<height> 17 </height>
 	</SubTexture>
@@ -1282,29 +1282,29 @@
 	</SubTexture>
 	<SubTexture>
 		<name> minimap_3_Symbol </name>
-		<x> 1460 </x>
-		<y> 2605 </y>
-		<width> 8 </width>
-		<height> 10 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> minimap_4_Symbol </name>
-		<x> 3280 </x>
-		<y> 3043 </y>
-		<width> 8 </width>
-		<height> 10 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> minimap_5_Symbol </name>
 		<x> 2568 </x>
 		<y> 2485 </y>
 		<width> 8 </width>
 		<height> 10 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> minimap_6_Symbol </name>
+		<name> minimap_4_Symbol </name>
 		<x> 2558 </x>
 		<y> 2510 </y>
+		<width> 8 </width>
+		<height> 10 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> minimap_5_Symbol </name>
+		<x> 3280 </x>
+		<y> 3043 </y>
+		<width> 8 </width>
+		<height> 10 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> minimap_6_Symbol </name>
+		<x> 1460 </x>
+		<y> 2605 </y>
 		<width> 8 </width>
 		<height> 10 </height>
 	</SubTexture>
@@ -1331,8 +1331,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> minimap_A_Symbol </name>
-		<x> 2061 </x>
-		<y> 3377 </y>
+		<x> 3521 </x>
+		<y> 3276 </y>
 		<width> 8 </width>
 		<height> 10 </height>
 	</SubTexture>
@@ -1345,8 +1345,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> minimap_C_Symbol </name>
-		<x> 3521 </x>
-		<y> 3276 </y>
+		<x> 2061 </x>
+		<y> 3377 </y>
 		<width> 8 </width>
 		<height> 10 </height>
 	</SubTexture>
@@ -1366,8 +1366,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> minimap_F_Symbol </name>
-		<x> 1405 </x>
-		<y> 2830 </y>
+		<x> 1871 </x>
+		<y> 3007 </y>
 		<width> 8 </width>
 		<height> 10 </height>
 	</SubTexture>
@@ -1380,22 +1380,22 @@
 	</SubTexture>
 	<SubTexture>
 		<name> minimap_H_Symbol </name>
-		<x> 1871 </x>
-		<y> 3007 </y>
-		<width> 8 </width>
-		<height> 10 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> minimap_J_Symbol </name>
 		<x> 3856 </x>
 		<y> 3038 </y>
 		<width> 8 </width>
 		<height> 10 </height>
 	</SubTexture>
 	<SubTexture>
+		<name> minimap_J_Symbol </name>
+		<x> 1405 </x>
+		<y> 2830 </y>
+		<width> 8 </width>
+		<height> 10 </height>
+	</SubTexture>
+	<SubTexture>
 		<name> minimap_K_Symbol </name>
-		<x> 1650 </x>
-		<y> 2970 </y>
+		<x> 2629 </x>
+		<y> 2776 </y>
 		<width> 8 </width>
 		<height> 10 </height>
 	</SubTexture>
@@ -4285,36 +4285,36 @@
 	</SubTexture>
 	<SubTexture>
 		<name> rank_fourth_C_22x22 </name>
-		<x> 3700 </x>
-		<y> 3042 </y>
-		<width> 22 </width>
-		<height> 22 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> rank_fourth_D_22x22 </name>
-		<x> 4032 </x>
-		<y> 655 </y>
-		<width> 22 </width>
-		<height> 22 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> rank_fourth_E_22x22 </name>
 		<x> 2195 </x>
 		<y> 2887 </y>
 		<width> 22 </width>
 		<height> 22 </height>
 	</SubTexture>
 	<SubTexture>
+		<name> rank_fourth_D_22x22 </name>
+		<x> 3700 </x>
+		<y> 3042 </y>
+		<width> 22 </width>
+		<height> 22 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> rank_fourth_E_22x22 </name>
+		<x> 1828 </x>
+		<y> 2958 </y>
+		<width> 22 </width>
+		<height> 22 </height>
+	</SubTexture>
+	<SubTexture>
 		<name> rank_second_A_22x22 </name>
-		<x> 2289 </x>
-		<y> 2836 </y>
+		<x> 4032 </x>
+		<y> 655 </y>
 		<width> 22 </width>
 		<height> 22 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> rank_second_B_22x22 </name>
-		<x> 1828 </x>
-		<y> 2958 </y>
+		<x> 2289 </x>
+		<y> 2836 </y>
 		<width> 22 </width>
 		<height> 22 </height>
 	</SubTexture>
@@ -4334,15 +4334,15 @@
 	</SubTexture>
 	<SubTexture>
 		<name> rank_second_E_22x22 </name>
-		<x> 3454 </x>
-		<y> 3005 </y>
+		<x> 3356 </x>
+		<y> 3252 </y>
 		<width> 22 </width>
 		<height> 22 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> rank_sixth_A_22x22 </name>
-		<x> 3356 </x>
-		<y> 3252 </y>
+		<x> 3454 </x>
+		<y> 3005 </y>
 		<width> 22 </width>
 		<height> 22 </height>
 	</SubTexture>
@@ -4362,22 +4362,22 @@
 	</SubTexture>
 	<SubTexture>
 		<name> rank_third_C_22x22 </name>
-		<x> 1936 </x>
-		<y> 2994 </y>
-		<width> 22 </width>
-		<height> 22 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> rank_third_D_22x22 </name>
 		<x> 1863 </x>
 		<y> 3143 </y>
 		<width> 22 </width>
 		<height> 22 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> rank_third_E_22x22 </name>
+		<name> rank_third_D_22x22 </name>
 		<x> 3746 </x>
 		<y> 2776 </y>
+		<width> 22 </width>
+		<height> 22 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> rank_third_E_22x22 </name>
+		<x> 1936 </x>
+		<y> 2994 </y>
 		<width> 22 </width>
 		<height> 22 </height>
 	</SubTexture>
@@ -5944,15 +5944,15 @@
 	</SubTexture>
 	<SubTexture>
 		<name> playersPanelSwitchBt_full </name>
-		<x> 2402 </x>
-		<y> 3238 </y>
+		<x> 1847 </x>
+		<y> 2789 </y>
 		<width> 18 </width>
 		<height> 18 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> playersPanelSwitchBt_hidden </name>
-		<x> 1847 </x>
-		<y> 2789 </y>
+		<x> 2402 </x>
+		<y> 3238 </y>
 		<width> 18 </width>
 		<height> 18 </height>
 	</SubTexture>
@@ -6035,15 +6035,15 @@
 	</SubTexture>
 	<SubTexture>
 		<name> squad_gold_11 </name>
-		<x> 1929 </x>
-		<y> 2724 </y>
+		<x> 2507 </x>
+		<y> 2436 </y>
 		<width> 18 </width>
 		<height> 20 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> squad_gold_12 </name>
-		<x> 2507 </x>
-		<y> 2436 </y>
+		<x> 1929 </x>
+		<y> 2724 </y>
 		<width> 18 </width>
 		<height> 20 </height>
 	</SubTexture>
@@ -6070,22 +6070,22 @@
 	</SubTexture>
 	<SubTexture>
 		<name> squad_gold_3 </name>
+		<x> 1905 </x>
+		<y> 2808 </y>
+		<width> 18 </width>
+		<height> 20 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> squad_gold_4 </name>
 		<x> 2649 </x>
 		<y> 2472 </y>
 		<width> 18 </width>
 		<height> 20 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> squad_gold_4 </name>
+		<name> squad_gold_5 </name>
 		<x> 3096 </x>
 		<y> 3289 </y>
-		<width> 18 </width>
-		<height> 20 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> squad_gold_5 </name>
-		<x> 1905 </x>
-		<y> 2808 </y>
 		<width> 18 </width>
 		<height> 20 </height>
 	</SubTexture>
@@ -6112,15 +6112,15 @@
 	</SubTexture>
 	<SubTexture>
 		<name> squad_gold_9 </name>
-		<x> 3747 </x>
-		<y> 3255 </y>
+		<x> 3050 </x>
+		<y> 3339 </y>
 		<width> 18 </width>
 		<height> 20 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> squad_silver_1 </name>
-		<x> 3050 </x>
-		<y> 3339 </y>
+		<x> 3747 </x>
+		<y> 3255 </y>
 		<width> 18 </width>
 		<height> 20 </height>
 	</SubTexture>
@@ -6266,15 +6266,15 @@
 	</SubTexture>
 	<SubTexture>
 		<name> level3 </name>
-		<x> 2072 </x>
-		<y> 2994 </y>
+		<x> 3231 </x>
+		<y> 3026 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> level4 </name>
-		<x> 3231 </x>
-		<y> 3026 </y>
+		<x> 2072 </x>
+		<y> 2994 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -6294,8 +6294,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> level7 </name>
-		<x> 2334 </x>
-		<y> 3371 </y>
+		<x> 2384 </x>
+		<y> 3390 </y>
 		<width> 20 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -6308,8 +6308,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> level9 </name>
-		<x> 3121 </x>
-		<y> 3313 </y>
+		<x> 1711 </x>
+		<y> 3297 </y>
 		<width> 18 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -6462,8 +6462,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> icon_toxic_chat_off </name>
-		<x> 1529 </x>
-		<y> 2817 </y>
+		<x> 1612 </x>
+		<y> 2902 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -16520,562 +16520,569 @@
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_26 </name>
+		<name> badge_253 </name>
 		<x> 2997 </x>
 		<y> 3314 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_27 </name>
+		<name> badge_26 </name>
 		<x> 3022 </x>
 		<y> 3314 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_28 </name>
+		<name> badge_27 </name>
 		<x> 3047 </x>
 		<y> 3314 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_29 </name>
+		<name> badge_28 </name>
 		<x> 3072 </x>
 		<y> 3338 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_3 </name>
+		<name> badge_29 </name>
 		<x> 3097 </x>
 		<y> 3355 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_30 </name>
+		<name> badge_3 </name>
 		<x> 3122 </x>
 		<y> 3355 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_31 </name>
+		<name> badge_30 </name>
 		<x> 3147 </x>
 		<y> 3355 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_32 </name>
+		<name> badge_31 </name>
 		<x> 3172 </x>
 		<y> 3367 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_33 </name>
+		<name> badge_32 </name>
 		<x> 3197 </x>
 		<y> 3368 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_34 </name>
+		<name> badge_33 </name>
 		<x> 3222 </x>
 		<y> 3368 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_35 </name>
+		<name> badge_34 </name>
 		<x> 3247 </x>
 		<y> 3368 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_36 </name>
+		<name> badge_35 </name>
 		<x> 3272 </x>
 		<y> 3368 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_37 </name>
+		<name> badge_36 </name>
 		<x> 2625 </x>
 		<y> 3308 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_38 </name>
+		<name> badge_37 </name>
 		<x> 2585 </x>
 		<y> 3332 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_39 </name>
+		<name> badge_38 </name>
 		<x> 2535 </x>
 		<y> 3340 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_4 </name>
+		<name> badge_39 </name>
 		<x> 2560 </x>
 		<y> 3340 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_40 </name>
+		<name> badge_4 </name>
 		<x> 2495 </x>
 		<y> 3354 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_41 </name>
+		<name> badge_40 </name>
 		<x> 2457 </x>
 		<y> 3360 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_42 </name>
+		<name> badge_41 </name>
 		<x> 2432 </x>
 		<y> 3369 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_43 </name>
+		<name> badge_42 </name>
 		<x> 2405 </x>
 		<y> 3382 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_44 </name>
+		<name> badge_43 </name>
 		<x> 2359 </x>
 		<y> 3390 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_45 </name>
+		<name> badge_44 </name>
 		<x> 2322 </x>
 		<y> 3413 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_46 </name>
+		<name> badge_45 </name>
 		<x> 2287 </x>
 		<y> 3421 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_47 </name>
+		<name> badge_46 </name>
 		<x> 2246 </x>
 		<y> 3429 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_48 </name>
+		<name> badge_47 </name>
 		<x> 2186 </x>
 		<y> 3437 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_49 </name>
+		<name> badge_48 </name>
 		<x> 2211 </x>
 		<y> 3437 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_5 </name>
+		<name> badge_49 </name>
 		<x> 2150 </x>
 		<y> 3461 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_50 </name>
+		<name> badge_5 </name>
 		<x> 2125 </x>
 		<y> 3468 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_51 </name>
+		<name> badge_50 </name>
 		<x> 2093 </x>
 		<y> 3484 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_52 </name>
+		<name> badge_51 </name>
 		<x> 2056 </x>
 		<y> 3507 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_56 </name>
+		<name> badge_52 </name>
 		<x> 2019 </x>
 		<y> 3515 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_57 </name>
+		<name> badge_56 </name>
 		<x> 1931 </x>
 		<y> 3527 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_58 </name>
+		<name> badge_57 </name>
 		<x> 1889 </x>
 		<y> 3531 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_59 </name>
+		<name> badge_58 </name>
 		<x> 1855 </x>
 		<y> 3537 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_6 </name>
+		<name> badge_59 </name>
 		<x> 1956 </x>
 		<y> 3527 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_60 </name>
+		<name> badge_6 </name>
 		<x> 1981 </x>
 		<y> 3527 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_61 </name>
+		<name> badge_60 </name>
 		<x> 2650 </x>
 		<y> 3308 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_62 </name>
+		<name> badge_61 </name>
 		<x> 2675 </x>
 		<y> 3308 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_63 </name>
+		<name> badge_62 </name>
 		<x> 2700 </x>
 		<y> 3308 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_64 </name>
+		<name> badge_63 </name>
 		<x> 2725 </x>
 		<y> 3308 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_65 </name>
+		<name> badge_64 </name>
 		<x> 2750 </x>
 		<y> 3308 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_66 </name>
+		<name> badge_65 </name>
 		<x> 2775 </x>
 		<y> 3308 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_67 </name>
+		<name> badge_66 </name>
 		<x> 2800 </x>
 		<y> 3308 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_68 </name>
+		<name> badge_67 </name>
 		<x> 2825 </x>
 		<y> 3308 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_69 </name>
+		<name> badge_68 </name>
 		<x> 2850 </x>
 		<y> 3308 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_7 </name>
+		<name> badge_69 </name>
 		<x> 2875 </x>
 		<y> 3315 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_70 </name>
+		<name> badge_7 </name>
 		<x> 2900 </x>
 		<y> 3315 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_71 </name>
+		<name> badge_70 </name>
 		<x> 2925 </x>
 		<y> 3315 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_72 </name>
+		<name> badge_71 </name>
 		<x> 2950 </x>
 		<y> 3333 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_73 </name>
+		<name> badge_72 </name>
 		<x> 2975 </x>
 		<y> 3339 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_74 </name>
+		<name> badge_73 </name>
 		<x> 3000 </x>
 		<y> 3339 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_75 </name>
+		<name> badge_74 </name>
 		<x> 3025 </x>
 		<y> 3339 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_76 </name>
+		<name> badge_75 </name>
 		<x> 3050 </x>
 		<y> 3363 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_77 </name>
+		<name> badge_76 </name>
 		<x> 3075 </x>
 		<y> 3380 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_78 </name>
+		<name> badge_77 </name>
 		<x> 3100 </x>
 		<y> 3380 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_79 </name>
+		<name> badge_78 </name>
 		<x> 3125 </x>
 		<y> 3380 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_8 </name>
+		<name> badge_79 </name>
 		<x> 3150 </x>
 		<y> 3392 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_80 </name>
+		<name> badge_8 </name>
 		<x> 2610 </x>
 		<y> 3333 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_81 </name>
+		<name> badge_80 </name>
 		<x> 2585 </x>
 		<y> 3357 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_82 </name>
+		<name> badge_81 </name>
 		<x> 2520 </x>
 		<y> 3365 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_83 </name>
+		<name> badge_82 </name>
 		<x> 2482 </x>
 		<y> 3379 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_84 </name>
+		<name> badge_83 </name>
 		<x> 2457 </x>
 		<y> 3385 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_85 </name>
+		<name> badge_84 </name>
 		<x> 2430 </x>
 		<y> 3394 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_86 </name>
+		<name> badge_85 </name>
 		<x> 2545 </x>
 		<y> 3365 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_87 </name>
+		<name> badge_86 </name>
 		<x> 2384 </x>
 		<y> 3407 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_88 </name>
+		<name> badge_87 </name>
 		<x> 2347 </x>
 		<y> 3415 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_89 </name>
+		<name> badge_88 </name>
 		<x> 2312 </x>
 		<y> 3438 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_9 </name>
+		<name> badge_89 </name>
 		<x> 2271 </x>
 		<y> 3446 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_90 </name>
+		<name> badge_9 </name>
 		<x> 2236 </x>
 		<y> 3454 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_90_gold </name>
+		<name> badge_90 </name>
 		<x> 2175 </x>
 		<y> 3462 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_91 </name>
+		<name> badge_90_gold </name>
 		<x> 2150 </x>
 		<y> 3486 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_92 </name>
+		<name> badge_91 </name>
 		<x> 2118 </x>
 		<y> 3493 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_93 </name>
+		<name> badge_92 </name>
 		<x> 2200 </x>
 		<y> 3462 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_94 </name>
+		<name> badge_93 </name>
 		<x> 2081 </x>
 		<y> 3509 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_95 </name>
+		<name> badge_94 </name>
 		<x> 2044 </x>
 		<y> 3532 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_96 </name>
+		<name> badge_95 </name>
 		<x> 2006 </x>
 		<y> 3540 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_97 </name>
+		<name> badge_96 </name>
 		<x> 1914 </x>
 		<y> 3552 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_98 </name>
+		<name> badge_97 </name>
 		<x> 1880 </x>
 		<y> 3556 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> badge_99 </name>
+		<name> badge_98 </name>
 		<x> 1939 </x>
 		<y> 3552 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> override_badge_1 </name>
+		<name> badge_99 </name>
 		<x> 1964 </x>
 		<y> 3552 </y>
+		<width> 24 </width>
+		<height> 24 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> override_badge_1 </name>
+		<x> 2635 </x>
+		<y> 3333 </y>
 		<width> 24 </width>
 		<height> 24 </height>
 	</SubTexture>
@@ -17235,8 +17242,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_airstrike_enemy_16x16 </name>
-		<x> 1612 </x>
-		<y> 2902 </y>
+		<x> 1529 </x>
+		<y> 2817 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -17263,64 +17270,64 @@
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_airstrike_eq_enemy_16x16Blind </name>
+		<x> 3121 </x>
+		<y> 3313 </y>
+		<width> 16 </width>
+		<height> 16 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> damageLog_artillery_16x16 </name>
 		<x> 2791 </x>
 		<y> 2496 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> damageLog_artillery_16x16 </name>
-		<x> 1711 </x>
-		<y> 3297 </y>
-		<width> 16 </width>
-		<height> 16 </height>
-	</SubTexture>
-	<SubTexture>
 		<name> damageLog_artillery_enemy_16x16 </name>
-		<x> 2384 </x>
-		<y> 3390 </y>
-		<width> 16 </width>
-		<height> 16 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> damageLog_artillery_enemy_16x16Blind </name>
 		<x> 1914 </x>
 		<y> 3531 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> damageLog_artillery_eq_16x16 </name>
-		<x> 2284 </x>
-		<y> 3337 </y>
-		<width> 16 </width>
-		<height> 16 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> damageLog_artillery_eq_enemy_16x16 </name>
+		<name> damageLog_artillery_enemy_16x16Blind </name>
 		<x> 2309 </x>
 		<y> 3354 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
+		<name> damageLog_artillery_eq_16x16 </name>
+		<x> 2334 </x>
+		<y> 3371 </y>
+		<width> 16 </width>
+		<height> 16 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> damageLog_artillery_eq_enemy_16x16 </name>
+		<x> 2284 </x>
+		<y> 3337 </y>
+		<width> 16 </width>
+		<height> 16 </height>
+	</SubTexture>
+	<SubTexture>
 		<name> damageLog_artillery_eq_enemy_16x16Blind </name>
-		<x> 2996 </x>
-		<y> 3265 </y>
+		<x> 1641 </x>
+		<y> 2852 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_art_16x16 </name>
-		<x> 1629 </x>
-		<y> 2456 </y>
+		<x> 3075 </x>
+		<y> 3363 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_assist_16x16 </name>
-		<x> 3714 </x>
-		<y> 3238 </y>
+		<x> 1629 </x>
+		<y> 2456 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -17340,8 +17347,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_by_mine_field_16x16 </name>
-		<x> 3075 </x>
-		<y> 3363 </y>
+		<x> 3714 </x>
+		<y> 3238 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -17354,78 +17361,78 @@
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_by_smoke_16x16 </name>
-		<x> 1718 </x>
-		<y> 2399 </y>
-		<width> 16 </width>
-		<height> 16 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> damageLog_by_spawned_bot_16x16 </name>
 		<x> 2950 </x>
 		<y> 3315 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
+		<name> damageLog_by_spawned_bot_16x16 </name>
+		<x> 1718 </x>
+		<y> 2399 </y>
+		<width> 16 </width>
+		<height> 16 </height>
+	</SubTexture>
+	<SubTexture>
 		<name> damageLog_cling_brander_16x16 </name>
-		<x> 2622 </x>
-		<y> 3265 </y>
-		<width> 16 </width>
-		<height> 16 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> damageLog_cling_brander_enemy_16x16 </name>
-		<x> 2123 </x>
-		<y> 3012 </y>
-		<width> 16 </width>
-		<height> 16 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> damageLog_coordinate_16x16 </name>
-		<x> 1789 </x>
-		<y> 3471 </y>
-		<width> 16 </width>
-		<height> 16 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> damageLog_corroding_shot_16x16 </name>
 		<x> 3097 </x>
 		<y> 3338 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> damageLog_corroding_shot_enemy_16x16 </name>
+		<name> damageLog_cling_brander_enemy_16x16 </name>
 		<x> 2103 </x>
 		<y> 3135 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
+		<name> damageLog_coordinate_16x16 </name>
+		<x> 2123 </x>
+		<y> 3012 </y>
+		<width> 16 </width>
+		<height> 16 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> damageLog_corroding_shot_16x16 </name>
+		<x> 1789 </x>
+		<y> 3471 </y>
+		<width> 16 </width>
+		<height> 16 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> damageLog_corroding_shot_enemy_16x16 </name>
+		<x> 2622 </x>
+		<y> 3265 </y>
+		<width> 16 </width>
+		<height> 16 </height>
+	</SubTexture>
+	<SubTexture>
 		<name> damageLog_critical_16x16 </name>
-		<x> 1879 </x>
-		<y> 3325 </y>
+		<x> 1921 </x>
+		<y> 3281 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_critical_enemy_16x16 </name>
+		<x> 2435 </x>
+		<y> 2413 </y>
+		<width> 16 </width>
+		<height> 16 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> damageLog_critical_enemy_16x16Blind </name>
 		<x> 2169 </x>
 		<y> 2794 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> damageLog_critical_enemy_16x16Blind </name>
+		<name> damageLog_damage_16x16 </name>
 		<x> 2309 </x>
 		<y> 3206 </y>
-		<width> 16 </width>
-		<height> 16 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> damageLog_damage_16x16 </name>
-		<x> 1921 </x>
-		<y> 3281 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -17445,8 +17452,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_damage_enemy_16x16 </name>
-		<x> 2435 </x>
-		<y> 2413 </y>
+		<x> 1879 </x>
+		<y> 3325 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -17466,15 +17473,15 @@
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_death_zone_16x16 </name>
-		<x> 2972 </x>
-		<y> 3290 </y>
+		<x> 2137 </x>
+		<y> 2869 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_destroyer_16x16 </name>
-		<x> 2137 </x>
-		<y> 2869 </y>
+		<x> 2972 </x>
+		<y> 3290 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -17494,22 +17501,22 @@
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_fire_16x16 </name>
+		<x> 1448 </x>
+		<y> 3163 </y>
+		<width> 16 </width>
+		<height> 16 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> damageLog_fire_circle_16x16 </name>
 		<x> 1382 </x>
 		<y> 3354 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> damageLog_fire_circle_16x16 </name>
+		<name> damageLog_fire_circle_enemy_16x16 </name>
 		<x> 2197 </x>
 		<y> 3188 </y>
-		<width> 16 </width>
-		<height> 16 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> damageLog_fire_circle_enemy_16x16 </name>
-		<x> 1448 </x>
-		<y> 3163 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -17522,8 +17529,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_fire_enemy_16x16Blind </name>
-		<x> 1657 </x>
-		<y> 2548 </y>
+		<x> 2805 </x>
+		<y> 3003 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -17536,8 +17543,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_heavy_16x16 </name>
-		<x> 2805 </x>
-		<y> 3003 </y>
+		<x> 1657 </x>
+		<y> 2548 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -17578,15 +17585,15 @@
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_light_16x16 </name>
-		<x> 4079 </x>
-		<y> 2345 </y>
+		<x> 3158 </x>
+		<y> 3222 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> damageLog_middle_16x16 </name>
-		<x> 3158 </x>
-		<y> 3222 </y>
+		<x> 4079 </x>
+		<y> 2345 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -17676,57 +17683,57 @@
 	</SubTexture>
 	<SubTexture>
 		<name> goldBlackCenter </name>
-		<x> 2580 </x>
-		<y> 3104 </y>
+		<x> 3370 </x>
+		<y> 2595 </y>
 		<width> 1 </width>
 		<height> 14 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> goldBlackEdge </name>
-		<x> 1443 </x>
-		<y> 3214 </y>
-		<width> 4 </width>
-		<height> 14 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> goldCenter </name>
-		<x> 1902 </x>
-		<y> 2350 </y>
-		<width> 1 </width>
-		<height> 14 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> goldEdge </name>
-		<x> 1931 </x>
-		<y> 1933 </y>
-		<width> 4 </width>
-		<height> 14 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> whiteBlackCenter </name>
-		<x> 3289 </x>
-		<y> 2785 </y>
-		<width> 1 </width>
-		<height> 14 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> whiteBlackEdge </name>
 		<x> 1565 </x>
 		<y> 3370 </y>
 		<width> 4 </width>
 		<height> 14 </height>
 	</SubTexture>
 	<SubTexture>
+		<name> goldCenter </name>
+		<x> 2580 </x>
+		<y> 3104 </y>
+		<width> 1 </width>
+		<height> 14 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> goldEdge </name>
+		<x> 1443 </x>
+		<y> 3214 </y>
+		<width> 4 </width>
+		<height> 14 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> whiteBlackCenter </name>
+		<x> 1902 </x>
+		<y> 2350 </y>
+		<width> 1 </width>
+		<height> 14 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> whiteBlackEdge </name>
+		<x> 1931 </x>
+		<y> 1933 </y>
+		<width> 4 </width>
+		<height> 14 </height>
+	</SubTexture>
+	<SubTexture>
 		<name> whiteCenter </name>
-		<x> 1729 </x>
-		<y> 2795 </y>
+		<x> 3289 </x>
+		<y> 2785 </y>
 		<width> 1 </width>
 		<height> 14 </height>
 	</SubTexture>
 	<SubTexture>
 		<name> whiteEdge </name>
-		<x> 2617 </x>
-		<y> 3290 </y>
+		<x> 2842 </x>
+		<y> 2396 </y>
 		<width> 4 </width>
 		<height> 14 </height>
 	</SubTexture>
@@ -17795,29 +17802,29 @@
 	</SubTexture>
 	<SubTexture>
 		<name> whiteIconMediumTank_elite16x16 </name>
-		<x> 3118 </x>
-		<y> 2900 </y>
-		<width> 16 </width>
-		<height> 16 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> whiteIconSPG16x16 </name>
-		<x> 3135 </x>
-		<y> 2900 </y>
-		<width> 16 </width>
-		<height> 16 </height>
-	</SubTexture>
-	<SubTexture>
-		<name> whiteIconSPG_elite16x16 </name>
 		<x> 3880 </x>
 		<y> 2251 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
 	<SubTexture>
-		<name> ls_damageLog_alpha_16x16 </name>
+		<name> whiteIconSPG16x16 </name>
 		<x> 3897 </x>
 		<y> 2251 </y>
+		<width> 16 </width>
+		<height> 16 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> whiteIconSPG_elite16x16 </name>
+		<x> 3118 </x>
+		<y> 2900 </y>
+		<width> 16 </width>
+		<height> 16 </height>
+	</SubTexture>
+	<SubTexture>
+		<name> ls_damageLog_alpha_16x16 </name>
+		<x> 3135 </x>
+		<y> 2900 </y>
 		<width> 16 </width>
 		<height> 16 </height>
 	</SubTexture>
@@ -18614,8 +18621,8 @@
 	</SubTexture>
 	<SubTexture>
 		<name> ls_mapIconSoul </name>
-		<x> 3291 </x>
-		<y> 2720 </y>
+		<x> 2470 </x>
+		<y> 3319 </y>
 		<width> 14 </width>
 		<height> 14 </height>
 	</SubTexture>

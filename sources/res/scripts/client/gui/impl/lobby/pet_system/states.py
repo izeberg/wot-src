@@ -78,9 +78,9 @@ class PetStorageState(SFViewLobbyState, EventsHandler, SubhangarStateGroupConfig
         return True
 
     @classmethod
-    def goTo(cls, moveInstantly=True):
+    def goTo(cls, moveInstantly=True, ctx=None):
         inHangar = cls.__petController.canInteractInHangar
-        super(PetStorageState, cls).goTo(inHangar=inHangar)
+        super(PetStorageState, cls).goTo(inHangar=inHangar, ctx=ctx)
 
     def _onEntered(self, event):
         super(PetStorageState, self)._onEntered(event)

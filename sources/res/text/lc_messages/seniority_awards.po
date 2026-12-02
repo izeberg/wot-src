@@ -15,7 +15,7 @@ msgid "#PluralForms"
 msgstr "nplurals=2; plural=(n != 1);"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "Claim Rewards"
@@ -27,9 +27,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Select"
 
 msgid "notifications/selectVehicles/title"
-msgstr ""
-"Vehicle Available For Years\n"
-"of Service"
+msgstr "Vehicle Available For Years of Service"
 
 msgid "notifications/tokens/button"
 msgstr "To Store"
@@ -44,7 +42,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Acknowledged!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Exchange your Tokens for rewards in the Store."
+msgstr "Exchange your Tokens for rewards in the Store"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "View in Garage"
@@ -52,20 +50,21 @@ msgstr "View in Garage"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "To Store"
 
-msgid "rewardsView/info"
-msgstr "More about ranks"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "More Rewards!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "More Rewards! ({count})"
+msgstr "More Rewards! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}} vehicle available for years of service"
 
-msgid "rewardsView/selection/received"
-msgstr "REWARD RECEIVED"
+msgid "rewardsView/subTitle/info"
+msgstr ""
+"You’ve already spent some time on the battlefield, and we’re glad to have "
+"you with us. To celebrate your journey so far, we’ve prepared a few rewards "
+"just for you. Enjoy them, and here’s to many more epic battles, powerful "
+"vehicles, and exciting moments ahead. Good luck out there!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "You also received:"
@@ -89,7 +88,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "LEGEND"
 
 msgid "rewardsView/subTitle/text"
-msgstr "{rank} RANK ACHIEVED"
+msgstr "{{rank}} RANK ACHIEVED"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "WELCOME TO WORLD OF TANKS!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "YEAR OF SERVICE"
+msgstr[1] "YEARS OF SERVICE"
+msgstr[2] "YEARS OF SERVICE"
 
 msgid "rewardsView/textButton/select"
 msgstr "Select"
@@ -97,8 +105,14 @@ msgstr "Select"
 msgid "rewardsView/title"
 msgstr "CONGRATULATIONS!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "To Branch Selection!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "To Rewards!"
 
 msgid "specialItem/body"
 msgstr ""
@@ -175,7 +189,21 @@ msgid "tooltip/segment/ctg5"
 msgstr "10–14 years"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 years"
+msgstr "15+ years"
+
+msgid "tooltip/umg/description/main"
+msgstr ""
+"Claim annual rewards based on your years of service, including Tokens, "
+"valuable in-game items, and a brand-new Tier VII German tank destroyer: the "
+"Jagdpanzer 7 Pfanne."
+
+msgid "tooltip/umg/inactive/text"
+msgstr ""
+"Claiming is unavailable when you are in a Platoon, in the queue to join a "
+"battle, customizing your vehicle, or in a training room."
+
+msgid "tooltip/umg/title"
+msgstr "Well-Deserved Reward"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr ""
@@ -190,6 +218,18 @@ msgstr ""
 "although this affects its dynamics and maneuverability. The tank is somewhat"
 " clunky, which makes it extremely effective when ramming light-armored "
 "vehicles."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr ""
+"This medium tank with moderate mobility boasts a powerful gun that has a "
+"good maximum depression angle and can penetrate the armor of even the most "
+"powerful opponents from the front."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr ""
+"This agile light tank features a unique four-shell magazine with a quick "
+"reload. Its exceptional mobility and solid damage output make it perfect for"
+" hit-and-run tactics."
 
 msgid "vehicle/R160_T_50_2"
 msgstr ""

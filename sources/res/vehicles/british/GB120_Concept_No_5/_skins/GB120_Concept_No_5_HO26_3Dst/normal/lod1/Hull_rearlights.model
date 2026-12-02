@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/normal/lod1/Hull_rearlights</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/normal/lod2/Hull_rearlights</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-1.523210 0.076200 -3.313710</min>
+		<max>1.523210 0.434560 -3.146950</max>
+	</visibilityBox>
+</root>
