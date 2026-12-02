@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>MARKSShape.vertices</vertices>
+			<stream>MARKSShape.colour</stream>
+			<primitive>MARKSShape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_ng0</identifier>
+					<fx>shaders/custom/vector_animation_2.fx</fx>
+					<materialKind>0</materialKind>
+					<collisionFlags>255</collisionFlags>
+					<property>
+						alphaFadeAmountSoft
+						<Vector4>0.000000 0.000000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>particles/content_deferred/GFX_models/tank_customization/A97_M41_Bulldog_02_3Dst_01/A97_Marks.dds</Texture>
+					</property>
+					<property>
+						diffuseUVSpeedAlphaOffset
+						<Vector4>0.000000 0.000000 2.000000 -0.500000</Vector4>
+					</property>
+					<property>
+						lightMultipliers
+						<Vector4>20.000000 1.000000 1.000000 0.000000</Vector4>
+					</property>
+					<property>
+						srcBlend
+						<Int>2</Int>
+					</property>
+					<property>
+						TintlColor
+						<Vector4>1.000000 0.576471 0.376471 1.000000</Vector4>
+					</property>
+					<property>
+						g_useTime
+						<Bool>false</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.000348 0.007633 0.961987</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-0.094866 -0.038569 0.915569</min>
+		<max>0.094169 0.053835 1.008406</max>
+	</boundingBox>
+	<geometrySize>1336</geometrySize>
+	<minUVDensity>36.157497</minUVDensity>
+</root>

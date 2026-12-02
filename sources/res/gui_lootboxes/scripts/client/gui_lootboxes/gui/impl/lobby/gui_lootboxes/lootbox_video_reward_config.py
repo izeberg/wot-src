@@ -34,4 +34,34 @@ REWARD_VIDEO_CONFIG = {'common': {'vehicles': {'hasFooter': True,
                                   'videos': [
                                            {'videoResName': None, 
                                               'duration': 13, 
-                                              'showFooterTiming': 1}]}}}
+                                              'showFooterTiming': 1}]}}, 
+   'ny_2027_big': {'vehicles': {'hasFooter': True, 
+                                'videos': [
+                                         {'videoResName': 'intro', 
+                                            'duration': 21},
+                                         {'videoResName': None, 
+                                            'duration': 16, 
+                                            'showFooterTiming': 2, 
+                                            'overridesDuration': {'R250_NST_130_03': 21}}]}, 
+                   'lootBoxToken': {'hasFooter': True, 
+                                    'videos': [
+                                             {'videoResName': 'intro', 
+                                                'duration': 21},
+                                             {'videoResName': 'ny_2027_tanks', 
+                                                'duration': 15, 
+                                                'showFooterTiming': 2}]}, 
+                   'customizations': {'hasFooter': True, 
+                                      'videos': [
+                                               {'videoResName': None, 
+                                                  'duration': 26, 
+                                                  'showFooterTiming': 2}]}}, 
+   'ny_2027_tanks': {'vehicles': {'hasFooter': True, 
+                                  'videos': [
+                                           {'videoResName': None, 
+                                              'duration': 7, 
+                                              'showFooterTiming': 2}]}}, 
+   'ny_2027_tanks_test': {'vehicles': {'hasFooter': True, 
+                                       'videos': [
+                                                {'videoResName': None, 
+                                                   'duration': 7, 
+                                                   'showFooterTiming': 2}]}}}

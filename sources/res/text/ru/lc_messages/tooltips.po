@@ -1523,6 +1523,24 @@ msgstr "Выбранный экипаж будет непрерывно нака
 msgid "awardItem/idle_crew_xp/header"
 msgstr "Курс подготовки экипажа"
 
+msgid "awardItem/nyractiv/body"
+msgstr "Любимая игрушка енота. Заполняет шкалу «Активность»."
+
+msgid "awardItem/nyractiv/header"
+msgstr "Мячик"
+
+msgid "awardItem/nyrfood/body"
+msgstr "Любимый продукт питания енота. Заполняет шкалу «Сытость»."
+
+msgid "awardItem/nyrfood/header"
+msgstr "Яблоко"
+
+msgid "awardItem/nyrfun/body"
+msgstr "Любимый предмет личной гигиены енота. Заполняет шкалу «Комфорт»."
+
+msgid "awardItem/nyrfun/header"
+msgstr "Расчёска"
+
 msgid "awardItem/oneof/body"
 msgstr "Количество наград и их ценность зависят от позиции в ладдере."
 
@@ -1610,15 +1628,6 @@ msgstr "Вы сможете купить товары из раздела «То
 msgid "awardItem/ranked_202203_access/header"
 msgstr "Доступ к покупке"
 
-msgid "awardItem/razlom_coin/body"
-msgstr ""
-"Находясь в мире Разлома, вы сможете зарабатывать особые монеты, которые "
-"можно обменять на ценные предметы в Пункте снабжения. Монеты можно получить "
-"в награду за закрытие этапов Разлома или найти внутри особых наборов."
-
-msgid "awardItem/razlom_coin/header"
-msgstr "Монета Разлома"
-
 msgid "awardItem/rewardsSlots/body1"
 msgstr ""
 "Это четвёртый слот, и он позволяет исключить выбранную карту из ротации "
@@ -1649,6 +1658,9 @@ msgstr ""
 
 msgid "awardItem/sacoin/header"
 msgstr "Жетоны ветерана"
+
+msgid "awardItem/sacoin/headerCounter"
+msgstr "%(count)s шт. жетонов за выслугу лет"
 
 msgid "awardItem/slots/body"
 msgstr "Дополнительный свободный слот для новой машины в Ангаре."
@@ -5864,6 +5876,29 @@ msgstr ""
 msgid "hangar/unlockButton/header"
 msgstr "Исследовать"
 
+msgid "hangar/vehicleDifficulty/1/body"
+msgstr "Эта машина проста в освоении и использовании. Подойдёт любому игроку."
+
+msgid "hangar/vehicleDifficulty/1/header"
+msgstr "Сложность техники"
+
+msgid "hangar/vehicleDifficulty/2/body"
+msgstr ""
+"Эта машина имеет оптимальную сложность освоения. Подойдёт большинству "
+"игроков, но требует понимания механик игры."
+
+msgid "hangar/vehicleDifficulty/2/header"
+msgstr "Сложность техники"
+
+msgid "hangar/vehicleDifficulty/3/body"
+msgstr ""
+"Большой потенциал, но высокая цена ошибки. Эта машина требует глубокого "
+"знания механик игры. Игровой процесс может отличаться от привычных моделей "
+"поведения."
+
+msgid "hangar/vehicleDifficulty/3/header"
+msgstr "Сложность техники"
+
 msgid "hangarCamCheckbox/body"
 msgstr ""
 "Включение анимированной обратной связи Ангара\n"
@@ -7246,7 +7281,10 @@ msgid "multiselection/alert/header"
 msgstr "Техника не выбрана"
 
 msgid "newbie_restrictions/condition/battlesCountThreshold"
-msgstr "Провести %(battlesCount)s боёв в режиме «Случайный бой»."
+msgid_plural "battlesCountThreshold"
+msgstr[0] "Провести %(battlesCount)s полноценный бой в игровых режимах."
+msgstr[1] "Провести %(battlesCount)s полноценных боя в игровых режимах."
+msgstr[2] "Провести %(battlesCount)s полноценных боёв в игровых режимах."
 
 msgid "newbie_restrictions/condition/isInClan"
 msgstr "Вступить в клан."
@@ -7258,7 +7296,7 @@ msgid "newbie_restrictions/condition/separator"
 msgstr "или"
 
 msgid "newbie_restrictions/condition/vehicleLevelThreshold"
-msgstr "Получить любую машину %(level)s уровня или выше (кроме арендной)."
+msgstr "Владеть техникой %(level)s уровня или выше."
 
 msgid "newbie_restrictions/footer/arcade/desc"
 msgstr ""
@@ -7272,14 +7310,12 @@ msgstr "Об Аркаде"
 
 msgid "newbie_restrictions/footer/chats/desc"
 msgstr ""
-"Получив доступ, вы сможете общаться в общем и боевом чатах с игроками, "
-"а также получать и писать личные сообщения игрокам, находящимся вне вашего "
-"списка контактов. До получения доступа вы можете использовать чат взвода, "
-"чат клана и личные сообщения от списка контактов, а также от вашего "
-"командира по реферальной программе."
+"• Полноценным боем в игровом режиме считается завершённый с любым результатом бой, проведённый в таких режимах как: Случайный бой, Генеральное сражение, Натиск, Ранговый бой, Укрепрайоны (Вылазки и Спринты), Стальной охотник, Полигон, бои на Глобальной карте.\n"
+"\n"
+"• Владение техникой означает наличие в Ангаре машин, которые не попадают под определение арендных, доступных по подписке, тестовой, а также выдаваемых для специального игрового события."
 
 msgid "newbie_restrictions/footer/chats/title"
-msgstr "Об игровых чатах"
+msgstr "Об условиях получения доступа"
 
 msgid "newbie_restrictions/footer/comp7/desc"
 msgstr ""
@@ -8583,6 +8619,124 @@ msgstr ""
 
 msgid "notrecruitedtankman/ny26_terentij/label"
 msgstr "Наш Новый год 2026"
+
+msgid "notrecruitedtankman/ny27_celeb_b_1/desc"
+msgstr ""
+"Всё, что вы знаете про Гарика, можно смело умножать на десять — и это будет "
+"лишь половина от его портрета... Так, получилось немного сложно, но в общих "
+"чертах вы поняли. В конце концов любому празднику нужно немного "
+"контролируемого безумия, и Харламов для этого — идеальный вариант."
+
+msgid "notrecruitedtankman/ny27_celeb_b_1/label"
+msgstr "Новый год 2027"
+
+msgid "notrecruitedtankman/ny27_celeb_b_2/desc"
+msgstr ""
+"Тот редкий случай, когда в мешке у Деда Мороза может оказаться что угодно. "
+"Вот вообще всё, начиная от (Саня, удали) и заканчивая (Саня, удали, говорю)."
+" За что точно можно поручиться, так это за отличное настроение. "
+"А в остальном... Ну вы ведь готовы к самым неожиданным сюрпризам, "
+"не правда ли?"
+
+msgid "notrecruitedtankman/ny27_celeb_b_2/label"
+msgstr "Новый год 2027"
+
+msgid "notrecruitedtankman/ny27_celeb_b_3/desc"
+msgstr ""
+"Настоящий тёмный рыцарь, которого заслуживает этот город. Чертовски "
+"харизматичен, остроумен, абсолютно непредсказуем и неконтролируем. Способен "
+"заболтать любого до состояния, при котором цель не может ничего, кроме "
+"как молить о пощаде. Это и есть тот самый бесконтактный бой: суровый и... "
+"Суровый, в общем."
+
+msgid "notrecruitedtankman/ny27_celeb_b_3/label"
+msgstr "Новый год 2027"
+
+msgid "notrecruitedtankman/ny27_celeb_g_1/desc"
+msgstr ""
+"Комедийная актриса театра и кино, модель и телеведущая. Яркий лучик света "
+"в эти праздничные дни, который дарит улыбки, тепло и хорошее настроение. "
+"Говорят, нахождение её в экипаже прибавляет 10 очков к морали, но это "
+"не точно."
+
+msgid "notrecruitedtankman/ny27_celeb_g_1/label"
+msgstr "Новый год 2027"
+
+msgid "notrecruitedtankman/ny27_celeb_g_2/desc"
+msgstr ""
+"Какой Новый год без Снегурочки? Особенно без той, от образа которой в общем "
+"забываешь, зачем, собственно, сюда зашёл. И если вы не можете понять, почему"
+" утратили контроль над когнитивными функциями — это всё волшебство "
+"прекрасной Снегурочки."
+
+msgid "notrecruitedtankman/ny27_celeb_g_2/label"
+msgstr "Новый год 2027"
+
+msgid "notrecruitedtankman/ny27_celeb_g_3/desc"
+msgstr ""
+"Какое главное оружие настоящего супергероя? Сюрикены? Антиматериальные "
+"винтовки? Крылья или невидимость? Нет, это всё оставьте для комиксов, ведь "
+"что может быть лучше, чем обаятельная улыбка и магнетический взгляд? "
+"Правильно: главное оружие не то, которое наносит урон, но то, которое... "
+"обезоруживает."
+
+msgid "notrecruitedtankman/ny27_celeb_g_3/label"
+msgstr "Новый год 2027"
+
+msgid "notrecruitedtankman/ny27_celeb_s_1/desc"
+msgstr ""
+"Вечно недовольный, невыспавшийся и голодный пёс, который ворчит даже во сне."
+" Любит ложиться на спину и подставлять пузико для чесания, однако с годами "
+"перевернуться обратно на лапы без посторонней помощи становится всё сложнее."
+
+msgid "notrecruitedtankman/ny27_celeb_s_1/label"
+msgstr "Новый год 2027"
+
+msgid "notrecruitedtankman/ny27_celeb_s_2/desc"
+msgstr ""
+"«В любой непонятной ситуации — ешь, спи, точи когти» — эпиграф к седьмому "
+"тому мемуаров донны Рамоны Каталины де ла Каса де Альба Рутения, коносидо "
+"комо Кусилья, которая не признаёт, что при сиамском происхождении не нужно "
+"придумывать испанское имя."
+
+msgid "notrecruitedtankman/ny27_celeb_s_2/label"
+msgstr "Новый год 2027"
+
+msgid "notrecruitedtankman/ny27_snowmaiden_1/desc"
+msgstr ""
+"Выдавалась в награду за определённые действия в рамках события «Новый год "
+"2027». У девушки изучено «Боевое братство», а также достаточно опыта на "
+"дополнительный навык на выбор."
+
+msgid "notrecruitedtankman/ny27_snowmaiden_1/label"
+msgstr "Новый год 2027"
+
+msgid "notrecruitedtankman/ny27_snowmaiden_2/desc"
+msgstr ""
+"Выдавалась в награду за определённые действия в рамках события «Новый год "
+"2027». У девушки изучено «Боевое братство», а также достаточно опыта на "
+"дополнительный навык на выбор."
+
+msgid "notrecruitedtankman/ny27_snowmaiden_2/label"
+msgstr "Новый год 2027"
+
+msgid "notrecruitedtankman/ny27_snowmaiden_3/desc"
+msgstr ""
+"Выдавалась в награду за определённые действия в рамках события «Новый год "
+"2027». У девушки изучено «Боевое братство», а также достаточно опыта на "
+"дополнительный навык на выбор."
+
+msgid "notrecruitedtankman/ny27_snowmaiden_3/label"
+msgstr "Новый год 2027"
+
+msgid "notrecruitedtankman/ny27_snowmaiden_4/desc"
+msgstr ""
+"Выдавалась в награду за определённые действия в рамках события «Новый год "
+"2027». У девушки изучено «Боевое братство», а также достаточно опыта на "
+"дополнительный навык на выбор."
+
+msgid "notrecruitedtankman/ny27_snowmaiden_4/label"
+msgstr "Новый год 2027"
 
 msgid "notrecruitedtankman/offspring_commander/desc"
 msgstr ""

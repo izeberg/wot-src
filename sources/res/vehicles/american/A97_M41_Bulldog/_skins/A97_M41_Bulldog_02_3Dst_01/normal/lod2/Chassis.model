@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/american/A97_M41_Bulldog/_skins/A97_M41_Bulldog_02_3Dst_01/normal/lod2/Chassis</nodefullVisual>
+	<parent>vehicles/american/A97_M41_Bulldog/_skins/A97_M41_Bulldog_02_3Dst_01/normal/lod3/Chassis</parent>
+	<tank>true</tank>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-1.530570 0.000533 -2.699956</min>
+		<max>1.530570 1.173271 2.587494</max>
+	</visibilityBox>
+</root>

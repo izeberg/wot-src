@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>0.033333</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Light</name>
+		<type>model</type>
+		<resource>particles/content_deferred/GFX_models/tank_customization/A97_M41_Bulldog_02_3Dst_01/A97_Light.model</resource>
+		<castsShadow>false</castsShadow>
+		<track>
+			<name>material property color</name>
+			<type>vector4</type>
+			<identifier>s_nd0</identifier>
+			<property>TintlColor</property>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.000000 0.341176 0.286275 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000 29.999998</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 29.999998</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>1.000000 0.341176 0.286275 1.000000</value>
+				<inTangent>-0.000000 -0.000000 -0.000000 29.999998</inTangent>
+				<outTangent>-0.000000 -0.000000 -0.000000 29.999998</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

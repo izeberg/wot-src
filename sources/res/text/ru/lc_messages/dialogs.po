@@ -1481,6 +1481,11 @@ msgstr "Ваш аккаунт заблокирован до %(expiryTime)s.%(rea
 msgid "disconnected/messageKick"
 msgstr "Связь с сервером потеряна.%(reason)s"
 
+msgid "disconnected/messageNoNetwork"
+msgstr ""
+"Нет доступа к интернету.\n"
+"Вероятная проблема в соединении или на стороне провайдера. Проверьте подключение к сети и попробуйте снова."
+
 msgid "disconnected/reason"
 msgstr ""
 " \n"
@@ -2438,6 +2443,18 @@ msgstr "ОК"
 
 msgid "moneyTransferRestriction/title"
 msgstr "Перевод золота запрещён."
+
+msgid "newYear/buyToy/cancel"
+msgstr "Отменить"
+
+msgid "newYear/buyToy/message"
+msgstr "Купить украшение за %(price)s?"
+
+msgid "newYear/buyToy/submit"
+msgstr "Купить"
+
+msgid "newYear/buyToy/title"
+msgstr "Подтверждение операции"
 
 msgid "nextBattleOptionConfirmation/cancel"
 msgstr "Нет"

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<params>
+		<param>
+			<name>health</name>
+			<type>float</type>
+		</param>
+	</params>
+	<node>
+		<name>basic TV</name>
+		<type>sequence</type>
+		<resource>particles/content_deferred/GFX_models/tank_customization/A97_M41_Bulldog_02_3Dst_01/A97_TV.seq</resource>
+		<isLoop>true</isLoop>
+		<loop>-1</loop>
+		<transition>
+			<to>Sequence Node</to>
+			<blendDuration>0.000000</blendDuration>
+			<conditions>
+				<condition>
+					<type>float</type>
+					<name>health</name>
+					<rangeStart>-inf</rangeStart>
+					<rangeEnd>0.200000</rangeEnd>
+				</condition>
+			</conditions>
+		</transition>
+		<uiPosition>-164.000000 -171.000000 0.000000</uiPosition>
+	</node>
+	<node>
+		<name>Sequence Node</name>
+		<type>sequence</type>
+		<resource>particles/content_deferred/GFX_models/tank_customization/A97_M41_Bulldog_02_3Dst_01/A97_TV_HP.seq</resource>
+		<isLoop>true</isLoop>
+		<loop>1</loop>
+		<transition>
+			<to>basic TV</to>
+			<blendDuration>0.000000</blendDuration>
+			<conditions>
+				<condition>
+					<type>float</type>
+					<name>health</name>
+					<rangeStart>0.200000</rangeStart>
+					<rangeEnd>inf</rangeEnd>
+				</condition>
+			</conditions>
+		</transition>
+		<uiPosition>-164.000000 -96.000000 0.000000</uiPosition>
+	</node>
+</root>

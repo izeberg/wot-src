@@ -1,16 +1,16 @@
 <version.xml>
 	<appname>	#menu:login/version	</appname>
-	<version> v.1.46.0.0 #2320 </version>
+	<version> v.1.47.0.0 #2333 </version>
 	<showLicense> 42 </showLicense>
 	<ingameHelpVersion>	1	</ingameHelpVersion>
 	<meta>
-		<client> 2382730 </client>
+		<client> 2391422 </client>
 		<overrides> 8220 RU </overrides>
-		<localization> 27355 </localization>
+		<localization> 27376 </localization>
 		<target_region> RU </target_region>
 		<realm> RU </realm>
 		<build_profile> RU </build_profile>
-		<branch> 1.46 </branch>
-		<buildScriptsRevision> 2372989 </buildScriptsRevision>
+		<branch> 1.47 </branch>
+		<buildScriptsRevision> 2381923 </buildScriptsRevision>
 	</meta>
 </version.xml>

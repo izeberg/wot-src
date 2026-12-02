@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<params>
+		<param>
+			<name>start</name>
+			<type>trigger</type>
+		</param>
+		<param>
+			<name>stop</name>
+			<type>trigger</type>
+		</param>
+	</params>
+	<node>
+		<name>Sleep Node</name>
+		<type>sleep</type>
+		<time>1.000000 1.000000</time>
+		<transition>
+			<to>forward</to>
+			<blendDuration>0.000000</blendDuration>
+			<conditions>
+				<condition>
+					<type>trigger</type>
+					<name>start</name>
+				</condition>
+			</conditions>
+		</transition>
+		<uiPosition>-168.000000 -177.000000 0.000000</uiPosition>
+	</node>
+	<node>
+		<name>forward</name>
+		<type>sequence</type>
+		<resource>particles/content_deferred/GFX_models/tank_customization/A97_M41_Bulldog_02_3Dst_01/A97_exhaust.seq</resource>
+		<isLoop>false</isLoop>
+		<loop>-1</loop>
+		<transition>
+			<to>Sleep Node</to>
+			<blendDuration>0.000000</blendDuration>
+			<conditions>
+				<condition>
+					<type>trigger</type>
+					<name>stop</name>
+				</condition>
+			</conditions>
+		</transition>
+		<uiPosition>-168.000000 -98.000000 0.000000</uiPosition>
+	</node>
+</root>

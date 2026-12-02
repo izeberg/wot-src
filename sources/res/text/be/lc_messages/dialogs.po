@@ -1481,6 +1481,11 @@ msgstr "Ваш акаўнт заблакіраваны да %(expiryTime)s з п
 msgid "disconnected/messageKick"
 msgstr "Злучэнне з серверам абарвалася.%(reason)s"
 
+msgid "disconnected/messageNoNetwork"
+msgstr ""
+"Нет доступа к интернету.\n"
+"Вероятная проблема в соединении или на стороне провайдера. Проверьте подключение к сети и попробуйте снова."
+
 msgid "disconnected/reason"
 msgstr ""
 " \n"
@@ -2434,6 +2439,18 @@ msgstr "Добра"
 
 msgid "moneyTransferRestriction/title"
 msgstr "Перавод золата забаронены."
+
+msgid "newYear/buyToy/cancel"
+msgstr "Скасаваць"
+
+msgid "newYear/buyToy/message"
+msgstr "Купить украшение за %(price)s?"
+
+msgid "newYear/buyToy/submit"
+msgstr "Купіць"
+
+msgid "newYear/buyToy/title"
+msgstr "Пацвярджэнне аперацыі"
 
 msgid "nextBattleOptionConfirmation/cancel"
 msgstr "Не"

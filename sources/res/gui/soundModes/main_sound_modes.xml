@@ -1172,6 +1172,51 @@
 				<bank>WDR26/crew3/voiceover.bnk</bank>
 			</wwbanks>
 		</mode>
+		<mode>
+			<name>ny27_girl</name>
+			<wwise_language>NY2027/girl</wwise_language>
+			<description/>
+			<invisible>True</invisible>
+			<wwbanks>
+				<bank>NY2027/girl/voiceover.bnk</bank>
+			</wwbanks>
+		</mode>
+		<mode>
+			<name>ny27_boy</name>
+			<wwise_language>NY2027/boy</wwise_language>
+			<description/>
+			<invisible>True</invisible>
+			<wwbanks>
+				<bank>NY2027/boy/voiceover.bnk</bank>
+			</wwbanks>
+		</mode>
+		<mode>
+			<name>ny27_cat</name>
+			<wwise_language>NY2027/cat</wwise_language>
+			<description/>
+			<invisible>True</invisible>
+			<wwbanks>
+				<bank>NY2027/cat/voiceover.bnk</bank>
+			</wwbanks>
+		</mode>
+		<mode>
+			<name>ny27_dog</name>
+			<wwise_language>NY2027/dog</wwise_language>
+			<description/>
+			<invisible>True</invisible>
+			<wwbanks>
+				<bank>NY2027/dog/voiceover.bnk</bank>
+			</wwbanks>
+		</mode>
+		<mode>
+			<name>ny27_all_crew</name>
+			<wwise_language>NY2027/all_crew</wwise_language>
+			<description/>
+			<invisible>True</invisible>
+			<wwbanks>
+				<bank>NY2027/all_crew/voiceover.bnk</bank>
+			</wwbanks>
+		</mode>
 	</modes>
 	<nationalPresets>
 		<preset>

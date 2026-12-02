@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/american/A97_M41_Bulldog/_skins/A97_M41_Bulldog_02_3Dst_01/crash/lod2/Hull</nodefullVisual>
+	<parent>vehicles/american/A97_M41_Bulldog/_skins/A97_M41_Bulldog_02_3Dst_01/crash/lod3/Hull</parent>
+	<tank>true</tank>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-1.724089 -0.913039 -3.179366</min>
+		<max>1.723926 0.648003 2.904463</max>
+	</visibilityBox>
+</root>
