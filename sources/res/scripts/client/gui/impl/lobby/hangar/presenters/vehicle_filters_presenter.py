@@ -58,6 +58,7 @@ class VehicleFiltersDataProvider(ViewComponent[VehicleFilterModel]):
          FILTER_KEYS.PREMIUM,
          FILTER_KEYS.ELITE,
          FILTER_KEYS.CRYSTALS,
+         FILTER_KEYS.FREE_XP_RESERVE,
          FILTER_KEYS.OWN_3D_STYLE,
          FILTER_KEYS.CAN_INSTALL_ATTACHMENTS,
          FILTER_KEYS.RENTED]

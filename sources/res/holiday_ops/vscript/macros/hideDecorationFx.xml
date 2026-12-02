@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<info>
+		<name>hideDecorationFx</name>
+		<isMacro>true</isMacro>
+		<version>0</version>
+		<aspect>
+			<compatibles>HANGAR</compatibles>
+		</aspect>
+		<blocks>
+			<block>
+				<class>MacroInput</class>
+				<id>MacroInput_1</id>
+				<params>
+					<param>
+						in
+						<name>Input Name</name>
+						<type>StringT</type>
+					</param>
+					<param>
+						EventT
+						<name>Input Type</name>
+						<type>TypeT</type>
+					</param>
+					<param>
+						Default
+						<name>Input Editor</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>MacroInput</class>
+				<id>MacroInput_2</id>
+				<params>
+					<param>
+						tag
+						<name>Input Name</name>
+						<type>StringT</type>
+					</param>
+					<param>
+						StringT
+						<name>Input Type</name>
+						<type>TypeT</type>
+					</param>
+					<param>
+						Default
+						<name>Input Editor</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>MacroInput</class>
+				<id>MacroInput_3</id>
+				<params>
+					<param>
+						nodeName
+						<name>Input Name</name>
+						<type>StringT</type>
+					</param>
+					<param>
+						StringT
+						<name>Input Type</name>
+						<type>TypeT</type>
+					</param>
+					<param>
+						Default
+						<name>Input Editor</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>Macro</class>
+				<id>Macro_1</id>
+				<params>
+					<param>
+						FindNewYearTag
+						<name>Macro Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>FindFirstNode</class>
+				<id>FindFirstNode_1</id>
+				<slots>
+					<slot>
+						<name>includingInactive</name>
+						<const>\true\</const>
+					</slot>
+				</slots>
+			</block>
+			<block>
+				<class>DeactivateGameObject</class>
+				<id>DeactivateGameObject_1</id>
+			</block>
+			<block>
+				<class>MacroOutput</class>
+				<id>MacroOutput_1</id>
+				<params>
+					<param>
+						out
+						<name>Output Name</name>
+						<type>StringT</type>
+					</param>
+					<param>
+						EventT
+						<name>Output Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+		</blocks>
+		<connections>
+			<connection>
+				<from>MacroInput_1</from>
+				<input>in</input>
+				<to>Macro_1</to>
+				<output>in</output>
+			</connection>
+			<connection>
+				<from>MacroInput_2</from>
+				<input>tag</input>
+				<to>Macro_1</to>
+				<output>tag</output>
+			</connection>
+			<connection>
+				<from>Macro_1</from>
+				<input>gameObject</input>
+				<to>FindFirstNode_1</to>
+				<output>gameObject</output>
+			</connection>
+			<connection>
+				<from>MacroInput_3</from>
+				<input>name</input>
+				<to>FindFirstNode_1</to>
+				<output>nodeName</output>
+			</connection>
+			<connection>
+				<from>Macro_1</from>
+				<input>in</input>
+				<to>DeactivateGameObject_1</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>FindFirstNode_1</from>
+				<input>gameObject</input>
+				<to>DeactivateGameObject_1</to>
+				<output>node</output>
+			</connection>
+			<connection>
+				<from>DeactivateGameObject_1</from>
+				<input>out</input>
+				<to>MacroOutput_1</to>
+				<output>out</output>
+			</connection>
+		</connections>
+		<macros/>
+		<curves/>
+	</info>
+</root>

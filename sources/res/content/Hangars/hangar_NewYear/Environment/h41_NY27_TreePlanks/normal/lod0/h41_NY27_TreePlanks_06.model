@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<visibilityBox>
+		<min>
+			-127.215676 0.000000 -231.659292
+			<!--BW_String-->
+		</min>
+		<max>
+			127.215675 103.802095 231.659292
+			<!--BW_String-->
+		</max>
+	</visibilityBox>
+	<nodefullVisual>content/Hangars/hangar_NewYear/Environment/h41_NY27_TreePlanks/normal/lod0/h41_NY27_TreePlanks_06</nodefullVisual>
+	<parent>content/Hangars/hangar_NewYear/Environment/h41_NY27_TreePlanks/normal/lod1/h41_NY27_TreePlanks_06</parent>
+	<extent>48.000000</extent>
+</root>

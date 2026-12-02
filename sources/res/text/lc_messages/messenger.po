@@ -2458,6 +2458,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Credit and Gold Reserves Opened!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "The Currency Reserve is open!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Auction"
 
@@ -2510,10 +2513,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Anniversary Coins received"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Free Experience received"
+msgstr "Free Experience earned"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Gold received"
+msgstr "Gold earned"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Hero of Our Time Award"
@@ -2830,6 +2833,11 @@ msgid "serviceChannelMessages/fortificationStartUp"
 msgstr ""
 "%(defResCount)s units of Industrial Resource added to the Command Center "
 "storage."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr ""
+"Your Free Experience Reserve is full. You cannot accumulate any more Free "
+"Experience"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Go to Event"

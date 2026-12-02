@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<htmlTemplatesSimple>
+		<adventNYGP>&lt;font color=&apos;#8C8C7E&apos;&gt;_(#advent_calendar_ho.advent_calendar_ho:notification/ny_gp/title): &lt;font color=&apos;#C9C9B6&apos;&gt;%(count)s&lt;/font&gt;&lt;/font&gt;</adventNYGP>
+		<adventNyTerminalToken>&lt;font color=&apos;#8C8C7E&apos;&gt;_(#advent_calendar_ho.advent_calendar_ho:notification/nyTerminalToken/title): %(count)s&lt;/font&gt;</adventNyTerminalToken>
+	</htmlTemplatesSimple>
+	<htmlTemplates>
+		<AdventCalendarHODoorsAvailable>
+			<groupID>offer</groupID>
+			<priority>medium</priority>
+			<gfViewName>AdventCalendarHODoorsAvailable</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</AdventCalendarHODoorsAvailable>
+	</htmlTemplates>
+</root>

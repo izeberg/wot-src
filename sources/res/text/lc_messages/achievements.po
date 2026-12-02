@@ -179,6 +179,17 @@ msgstr ""
 msgid "15YearsOfService_descr"
 msgstr "You have been in the game since %(regDate)s"
 
+msgid "16YearsOfService"
+msgstr "For 16 years of service"
+
+msgid "16YearsOfService_condition"
+msgstr ""
+"Awarded to players for their invaluable contribution to the evolution of "
+"World of Tanks."
+
+msgid "16YearsOfService_descr"
+msgstr "You have been in the game since %(regDate)s"
+
 msgid "BPReserveAchievement_4"
 msgstr "BP Reserve Achievement 4"
 
@@ -1053,6 +1064,26 @@ msgstr "You completed all missions in the Halloween 2017 event."
 
 msgid "HE17A3_notification"
 msgstr "You completed all missions in the Halloween 2017 event!"
+
+msgid "HO27_AtmsphrLevel"
+msgstr "Sparkle and Shine"
+
+msgid "HO27_AtmsphrLevel_condition"
+msgstr ""
+"• You can enhance the Festive Atmosphere by increasing the object Levels in your Village.\n"
+"• Awarded to all players who fulfill the respective condition during Holiday Ops 2027."
+
+msgid "HO27_AtmsphrLevel_descr"
+msgstr ""
+"Reach Festive Atmosphere Level X by participating in Holiday Ops 2027."
+
+msgid "HO27_CelebChallenge"
+msgstr "Cult Classic"
+
+msgid "HO27_CelebChallenge_descr"
+msgstr ""
+"Awarded for completing the corresponding Mission From Steve during Holiday "
+"Ops 2027."
 
 msgid "LunarNY2026CN"
 msgstr "Auspicious Coin"
@@ -2774,6 +2805,17 @@ msgstr ""
 
 msgid "grinch_medal_2026_descr"
 msgstr "Complete the Winter Raid mode Progression."
+
+msgid "grinch_medal_2027"
+msgstr "Festive Frenzy"
+
+msgid "grinch_medal_2027_condition"
+msgstr ""
+"Awarded to all players who fulfill the required conditions in the special "
+"game event."
+
+msgid "grinch_medal_2027_descr"
+msgstr "Complete the Winter Raid mode Progression during Holiday Ops 2027."
 
 msgid "guardsman"
 msgstr "Guardsman %(rank)s"

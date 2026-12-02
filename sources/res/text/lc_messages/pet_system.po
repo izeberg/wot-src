@@ -46,10 +46,10 @@ msgstr "Show off your loyal companion to the world!"
 msgid "bonus/showoff/title"
 msgstr "Showcase"
 
-msgid "bonus/tankmenXP/description"
+msgid "bonus/tankXP/description"
 msgstr "Get a Combat Experience bonus to gain more in battle!"
 
-msgid "bonus/tankmenXP/title"
+msgid "bonus/tankXP/title"
 msgstr "Combat XP"
 
 msgid "breedName/dog_1"
@@ -57,6 +57,9 @@ msgstr "German shepherd"
 
 msgid "breedName/dog_2"
 msgstr "Labrador"
+
+msgid "breedName/dog_3"
+msgstr "Husky"
 
 msgid "eventView/button"
 msgstr "Affirmative"
@@ -104,6 +107,13 @@ msgstr ""
 "barks approvingly at the sound of human laughter and wags his tail when "
 "making new friends. Rumor has it he's been seen in two places at once, "
 "though nobody has yet worked out how."
+
+msgid "petDescription/dog_3"
+msgstr ""
+"This spirited Husky is a loyal companion who's always ready for "
+"adventure...as long as it's on their terms. Earn their trust, and you’ll "
+"have a steadfast friend at your side. Just be warned that convincing them to"
+" obey your commands is an adventure in itself."
 
 msgid "petEventTooltip/body"
 msgstr "%(petName)s found something while you were gone! Go check it out!"

@@ -55,6 +55,10 @@
 						enableLighting
 						<Bool>true</Bool>
 					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
 				</material>
 				<groupOrigin>0.074919 1.403995 0.781529</groupOrigin>
 			</primitiveGroup>

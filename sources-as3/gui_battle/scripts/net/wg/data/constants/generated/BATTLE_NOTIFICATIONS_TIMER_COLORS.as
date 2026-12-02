@@ -17,9 +17,11 @@ package net.wg.data.constants.generated
       
       public static const GRAY:String = "gray";
       
-      public static const CUSTOM:String = "custom";
-      
       public static const LIGHT_BLUE:String = "light_blue";
+      
+      public static const WHITE:String = "white";
+      
+      public static const CUSTOM:String = "custom";
        
       
       public function BATTLE_NOTIFICATIONS_TIMER_COLORS()

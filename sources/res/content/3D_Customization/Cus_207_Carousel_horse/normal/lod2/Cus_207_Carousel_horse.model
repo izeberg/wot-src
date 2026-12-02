@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_207_Carousel_horse/normal/lod3/Cus_207_Carousel_horse</parent>
+	<extent>96.000000</extent>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-0.648979 -0.003807 -0.433854</min>
+		<max>0.151974 0.355000 0.439457</max>
+	</visibilityBox>
+	<nodefullVisual>content/3D_Customization/Cus_207_Carousel_horse/normal/lod2/Cus_207_Carousel_horse</nodefullVisual>
+</root>

@@ -9597,6 +9597,25 @@
 			</exclude>
 		</vehicleFilter>
 		<decal>
+			<id>1375</id>
+			<texture>gui/maps/vehicles/decals/player_stickers/special/sticker_893.dds</texture>
+			<userString>#vehicle_customization:emblem/special/sticker_893</userString>
+			<mirror>false</mirror>
+		</decal>
+		<name>Well Deserved Award 2026</name>
+		<type>EMBLEM</type>
+	</itemGroup>
+	<itemGroup>
+		<userString>#vehicle_customization:emblem/special</userString>
+		<season>ALL</season>
+		<historical>1</historical>
+		<priceGroup>emblems 50g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<decal>
 			<id>1392</id>
 			<texture>gui/maps/vehicles/decals/player_stickers/special/sticker_894.dds</texture>
 			<userString>#vehicle_customization:emblem/special/sticker_894</userString>
@@ -18469,6 +18488,80 @@
 			<texture>gui/maps/vehicles/decals/inscriptions/special/inscription_887.dds</texture>
 			<userString>#vehicle_customization:inscription/special/special_887</userString>
 		</decal>
+	</itemGroup>
+	<itemGroup>
+		<season>ALL</season>
+		<historical>1</historical>
+		<userString>#vehicle_customization:inscription/special</userString>
+		<priceGroup>inscriptions 50g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<decal>
+			<id>1376</id>
+			<mirror>false</mirror>
+			<texture>gui/maps/vehicles/decals/inscriptions/special/inscription_891.dds</texture>
+			<userString>#vehicle_customization:inscription/special/special_891</userString>
+		</decal>
+		<name>Well Deserved Award 2026</name>
+		<type>INSCRIPTION</type>
+	</itemGroup>
+	<itemGroup>
+		<season>ALL</season>
+		<historical>1</historical>
+		<userString>#vehicle_customization:inscription/special</userString>
+		<priceGroup>inscriptions 50g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<decal>
+			<id>1377</id>
+			<mirror>false</mirror>
+			<texture>gui/maps/vehicles/decals/inscriptions/special/inscription_892.dds</texture>
+			<userString>#vehicle_customization:inscription/special/special_892</userString>
+		</decal>
+		<decal>
+			<id>1378</id>
+			<mirror>false</mirror>
+			<texture>gui/maps/vehicles/decals/inscriptions/special/inscription_893.dds</texture>
+			<userString>#vehicle_customization:inscription/special/special_893</userString>
+		</decal>
+		<decal>
+			<id>1379</id>
+			<mirror>false</mirror>
+			<texture>gui/maps/vehicles/decals/inscriptions/special/inscription_894.dds</texture>
+			<userString>#vehicle_customization:inscription/special/special_894</userString>
+		</decal>
+		<decal>
+			<id>1380</id>
+			<mirror>false</mirror>
+			<texture>gui/maps/vehicles/decals/inscriptions/special/inscription_895.dds</texture>
+			<userString>#vehicle_customization:inscription/special/special_895</userString>
+		</decal>
+		<decal>
+			<id>1381</id>
+			<mirror>false</mirror>
+			<texture>gui/maps/vehicles/decals/inscriptions/special/inscription_896.dds</texture>
+			<userString>#vehicle_customization:inscription/special/special_896</userString>
+		</decal>
+		<decal>
+			<id>1382</id>
+			<mirror>false</mirror>
+			<texture>gui/maps/vehicles/decals/inscriptions/special/inscription_897.dds</texture>
+			<userString>#vehicle_customization:inscription/special/special_897</userString>
+		</decal>
+		<decal>
+			<id>1383</id>
+			<mirror>false</mirror>
+			<texture>gui/maps/vehicles/decals/inscriptions/special/inscription_898.dds</texture>
+			<userString>#vehicle_customization:inscription/special/special_898</userString>
+		</decal>
+		<name>NY boxes 2026</name>
+		<type>INSCRIPTION</type>
 	</itemGroup>
 	<itemGroup>
 		<userString>#vehicle_customization:inscription/IGR</userString>

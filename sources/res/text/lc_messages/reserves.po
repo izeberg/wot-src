@@ -1,0 +1,134 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: World Of Tanks\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2010-06-01 10:00+0300\n"
+"PO-Revision-Date: 2010-06-01 10:00+0300\n"
+"Last-Translator: WoT Translator <noreply@wargaming.net>\n"
+"Language-Team: WoT Team <noreply@wargaming.net>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "currency_reserves/buttonText"
+msgstr "Purchase"
+
+msgid "currency_reserves/description/credit"
+msgstr "WoT Premium Account Benefit"
+
+msgid "currency_reserves/description/freeXP"
+msgstr "Tier X Premium Vehicle Benefit"
+
+msgid "currency_reserves/description/gold"
+msgstr "WoT Plus Benefit"
+
+msgid "currency_reserves/header/active"
+msgstr ""
+"The Reserves open at the same time {{@ style (color #EDE6D9E5)}}every 7 "
+"days{{/}}"
+
+msgid "currency_reserves/header/inactive"
+msgstr ""
+"A place where currency is temporarily stored before being credited to the "
+"player. The Reserves open at the same time {{@ style (color "
+"#EDE6D9E5)}}every 7 days{{/}}."
+
+msgid "currency_reserves/inactive/common/description/credit"
+msgstr "WoT Premium Account"
+
+msgid "currency_reserves/inactive/common/description/freeXP"
+msgstr "Tier X Premium Vehicle"
+
+msgid "currency_reserves/inactive/common/description/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/description/credit"
+msgstr ""
+"Activate {{@ style (color #FFE4C0)}}WoT Premium Account{{/}} and receive up "
+"to {{currency}} every 7 days"
+
+msgid "currency_reserves/inactive/description/freeXP"
+msgstr ""
+"Obtain a {{@ style (color #FFE4C0)}}Tier X Premium{{/}} vehicle and receive "
+"up to {{currency}} every 7 days"
+
+msgid "currency_reserves/inactive/description/gold"
+msgstr ""
+"Activate {{@ style (color #FFE4C0)}}WoT Plus{{/}} and receive up to "
+"{{currency}} every 7 days"
+
+msgid "currency_reserves/inactive/link/credit"
+msgstr "WoT Premium Account"
+
+msgid "currency_reserves/inactive/link/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/text/credit"
+msgstr "The Credit Reserve is replenished only with an active {{link}}"
+
+msgid "currency_reserves/inactive/text/freeXP"
+msgstr "Obtain a Tier X Premium vehicle"
+
+msgid "currency_reserves/inactive/text/gold"
+msgstr ""
+"The Gold Reserve is replenished only with an active {{link}} subscription"
+
+msgid "currency_reserves/notifications/freXP_reserve/button"
+msgstr "To Reserve"
+
+msgid "currency_reserves/notifications/freXP_reserve/description"
+msgstr ""
+"You obtained a vehicle eligible for Free Experience accumulation in the "
+"Currency Reserve."
+
+msgid "currency_reserves/notifications/freXP_reserve/title"
+msgstr "Earn Free Experience for the Currency Reserve!"
+
+msgid "currency_reserves/title/credit"
+msgstr "Credit Reserve"
+
+msgid "currency_reserves/title/freeXP"
+msgstr "Free Experience Reserve"
+
+msgid "currency_reserves/title/gold"
+msgstr "Gold Reserve"
+
+msgid "currency_reserves/tooltips/freeXP/description"
+msgstr ""
+"Fight battles in Tier X Premium vehicles to earn Free Experience and store "
+"it in the Currency Reserve. Once a week, all accumulated Free Experience is "
+"automatically credited to your account."
+
+msgid "currency_reserves/tooltips/freeXP/title"
+msgstr ""
+"All Tier X Premium vehicles earn Free Experience for the Currency Reserve"
+
+msgid "currency_reserves/unavailable"
+msgstr "Temporarily unavailable"
+
+msgid "currency_reserves/zero"
+msgstr "0"
+
+msgid "rewards/footer"
+msgstr "Affirmative!"
+
+msgid "rewards/title"
+msgstr "THE CURRENCY RESERVE IS OPEN!"
+
+msgid "rewards/warning/credits/link"
+msgstr "WoT Premium Account"
+
+msgid "rewards/warning/credits/text"
+msgstr "Credit accumulation paused. Activate {{link}} to continue."
+
+msgid "rewards/warning/freeXP/link"
+msgstr "Tier X Premium vehicles"
+
+msgid "rewards/warning/freeXP/text"
+msgstr "Fight battles in {{link}} to accumulate more Free XP."
+
+msgid "rewards/warning/gold/link"
+msgstr "WoT Plus"
+
+msgid "rewards/warning/gold/text"
+msgstr "Gold accumulation paused. Activate {{link}} to continue."

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd1</identifier>
+					<fx>shaders/custom/emissive_playground.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						angleFalloffParams
+						<Vector4>0.470000 0.750000 4.000000 0.000000</Vector4>
+					</property>
+					<property>
+						animationMode
+						<Int>1</Int>
+					</property>
+					<property>
+						destBlend
+						<Int>2</Int>
+					</property>
+					<property>
+						emissionMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Gifts/NY27_Gifts_01/NY27_Gifts_01_AM.dds</Texture>
+					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_tint
+						<Vector4>0.854902 0.811765 0.788235 1.000000</Vector4>
+					</property>
+					<property>
+						speed
+						<Float>0.000000</Float>
+					</property>
+					<property>
+						g_deferredMult
+						<Float>0.200000</Float>
+					</property>
+				</material>
+				<groupOrigin>0.000000 22.055851 1.786341</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				1
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/std_effects/PBS_ext.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>167</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Gifts/NY27_Gifts_01/NY27_Gifts_01_AM.dds</Texture>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Gifts/NY27_Gifts_01/NY27_Gifts_01_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Celebrity/Gifts/NY27_Gifts_01/NY27_Gifts_01_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>0.000000 22.055851 1.786341</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-32.105286 -3.410826 -20.127287</min>
+		<max>32.105286 47.522530 23.699968</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>142208</geometrySize>
+</root>

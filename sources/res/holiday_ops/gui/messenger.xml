@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<htmlTemplatesSimple>
+		<toysAccruedInvoiceReceived>&lt;font color=&apos;#8C8C7E&apos;&gt;_(#holiday_ops.messenger.extend:serviceChannelMessages/invoiceReceived/toysAccruedInvoiceReceived)&lt;font color=&apos;#8C8C7E&apos;&gt;&lt;b&gt;%(toysList)s&lt;/b&gt;&lt;/font&gt;&lt;/font&gt;</toysAccruedInvoiceReceived>
+		<toysDebitedInvoiceReceived>&lt;font color=&apos;#8C8C7E&apos;&gt;_(#holiday_ops.messenger.extend:serviceChannelMessages/invoiceReceived/toysDebitedInvoiceReceived) &lt;font color=&apos;#8C8C7E&apos;&gt;&lt;b&gt;%(toysList)s&lt;/b&gt;&lt;/font&gt;&lt;/font&gt;</toysDebitedInvoiceReceived>
+		<celebrityChallengeAchievements>&lt;font color=&apos;#8C8C7E&apos;&gt;_(#holiday_ops.messenger.extend:serviceChannelMessages/holidayOps/celebrityChallenge/achievements): &lt;font color=&apos;#D6D7D4&apos;&gt;%(achievements)s&lt;/font&gt;&lt;/font&gt;</celebrityChallengeAchievements>
+		<celebrityChallengeOptDevices>&lt;font color=&apos;#8C8C7E&apos;&gt;_(#holiday_ops.messenger.extend:serviceChannelMessages/holidayOps/celebrityChallenge/optDevices): &lt;font color=&apos;#D6D7D4&apos;&gt;%(names)s&lt;/font&gt;&lt;/font&gt;</celebrityChallengeOptDevices>
+	</htmlTemplatesSimple>
+	<htmlTemplates>
+		<marketplaceAvailable>
+			<type>grey</type>
+			<icon>InformationIcon</icon>
+			<priority>low</priority>
+			<message>&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&gt;_(#holiday_ops.holiday_ops:notification/marketplace/available/header)&lt;/font&gt;&lt;br/&gt;&lt;font face=&quot;$FieldFont&quot; size=&quot;14&quot; color=&quot;#8C8C7E&quot;&gt;_(#holiday_ops.holiday_ops:notification/marketplace/available/body)&lt;/font&gt;</message>
+			<buttonsLayout>
+				<button>
+					<type>submit</type>
+					<label>_(#holiday_ops.holiday_ops:notification/marketplace/available/button)</label>
+					<action>toMarketplace</action>
+					<width>120</width>
+				</button>
+			</buttonsLayout>
+		</marketplaceAvailable>
+		<levelUpRewardsReceived>
+			<type>grey</type>
+			<priority>medium</priority>
+			<icon>InformationIcon</icon>
+			<message>&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&gt;_(#holiday_ops:notification/levelUp/rewards/header)&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;%(text)s</message>
+		</levelUpRewardsReceived>
+		<celebrityReward>
+			<type>grey</type>
+			<priority>medium</priority>
+			<icon>InformationIcon</icon>
+			<message>&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&gt;%(title)s&lt;/font&gt;&lt;br/&gt;%(rewards)s</message>
+		</celebrityReward>
+		<NewYearGiftMachineAvailableSysMessage>
+			<type>grey</type>
+			<icon>InformationIcon</icon>
+			<priority>low</priority>
+			<message>&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&gt;_(#holiday_ops.holiday_ops:notification/giftMachine/available/header)&lt;/font&gt;&lt;br/&gt;_(#holiday_ops.holiday_ops:notification/giftMachine/available/body)&lt;br/&gt;%(text)s</message>
+			<buttonsLayout>
+				<button>
+					<type>submit</type>
+					<label>_(#holiday_ops.holiday_ops:notification/giftMachine/available/button)</label>
+					<action>toGiftMachine</action>
+					<width>120</width>
+				</button>
+			</buttonsLayout>
+		</NewYearGiftMachineAvailableSysMessage>
+		<resourcesConvertedMessage>
+			<priority>low</priority>
+			<type>grey</type>
+			<icon>ny_crystal</icon>
+			<message>&lt;textformat leading=&quot;1&quot;&gt;&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&gt;%(header)s&lt;/font&gt;&lt;br/&gt;&lt;font size=&quot;14&quot; color=&apos;#8C8C7E&apos;&gt;%(text)s&lt;/font&gt;&lt;/textformat&gt;</message>
+		</resourcesConvertedMessage>
+		<currencyFinancialOperationMessage>
+			<priority>medium</priority>
+			<type>grey</type>
+			<icon>ny_crystal</icon>
+			<message>&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&gt;_(#messenger:serviceChannelMessages/currencyUpdate/financial_transaction)&lt;/font&gt;&lt;br/&gt;&lt;font color=&apos;#8C8C7E&apos;&gt;%(itemBought)s&lt;br&gt;%(spent)s&lt;/font&gt;</message>
+		</currencyFinancialOperationMessage>
+		<resourceCollectingMessage>
+			<priority>medium</priority>
+			<type>grey</type>
+			<icon>InformationIcon</icon>
+			<message>&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&gt;%(header)s&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;&lt;font color=&apos;#8C8C7E&apos;&gt;%(text)s&lt;/font&gt;</message>
+		</resourceCollectingMessage>
+		<NyFinalCollectingMessage>
+			<priority>medium</priority>
+			<type>grey</type>
+			<icon>CreditsIcon</icon>
+			<message>&lt;font  face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&gt;%(header)s&lt;/font&gt;&lt;br/&gt;&lt;font color=&apos;#8C8C7E&apos;&gt;%(text)s&lt;/font&gt;</message>
+		</NyFinalCollectingMessage>
+		<NyBuyToyCreditsSysMessage>
+			<type>yellow</type>
+			<icon>CreditsIcon</icon>
+			<message>&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&apos;&gt;_(#messenger:serviceChannelMessages/holidayOps/buyToy/header)&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;&lt;font color=&apos;#8C8C7E&apos;&gt;%(text)s&lt;br/&gt;%(spent_text)s&lt;/font&gt;</message>
+		</NyBuyToyCreditsSysMessage>
+		<NyBuyToyGoldSysMessage>
+			<type>yellow</type>
+			<icon>GoldIcon</icon>
+			<message>&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&apos;&gt;_(#messenger:serviceChannelMessages/holidayOps/buyToy/header)&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;&lt;font color=&apos;#8C8C7E&apos;&gt;%(text)s&lt;br/&gt;%(spent_text)s&lt;/font&gt;</message>
+		</NyBuyToyGoldSysMessage>
+		<HOResourcesReminder>
+			<gfViewName>HOResourcesReminder</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</HOResourcesReminder>
+		<sackBoughtCreditMessage>
+			<type>nySackBought</type>
+			<priority>low</priority>
+			<icon>CreditsIcon</icon>
+			<message>&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&gt;_(#holiday_ops.system_messages.extend:holidayOps/bought/header)&lt;/font&gt;&lt;br/&gt;&lt;font face=&quot;$FieldFont&quot; size=&quot;14&quot; color=&apos;#8C8C7E&apos;&gt;%(body)s&lt;br/&gt;%(currency)s&lt;/font&gt;</message>
+		</sackBoughtCreditMessage>
+		<sackBoughtGoldMessage>
+			<type>nySackBoughtGold</type>
+			<priority>low</priority>
+			<icon>GoldIcon</icon>
+			<message>&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&gt;_(#holiday_ops.system_messages.extend:holidayOps/bought/header)&lt;/font&gt;&lt;br/&gt;&lt;font face=&quot;$FieldFont&quot; size=&quot;14&quot; color=&apos;#8C8C7E&apos;&gt;%(body)s&lt;br/&gt;%(currency)s&lt;/font&gt;</message>
+		</sackBoughtGoldMessage>
+		<HOSackOwnerReminder>
+			<type>HOSackOwnerReminder</type>
+			<gfViewName>HOSackOwnerReminder</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</HOSackOwnerReminder>
+		<HOSackOwnerMissionCompleted>
+			<priority>medium</priority>
+			<gfViewName>HOSackOwnerMissionCompleted</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</HOSackOwnerMissionCompleted>
+		<HOSackRareLoot>
+			<priority>medium</priority>
+			<gfViewName>HOSackRareLoot</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</HOSackRareLoot>
+		<HONewRewardKit>
+			<type>nyBoxes</type>
+			<priority>high</priority>
+			<gfViewName>HONewRewardKit</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</HONewRewardKit>
+		<HOReceivingAwards>
+			<groupID>offer</groupID>
+			<priority>high</priority>
+			<gfViewName>HOReceivingAwards</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</HOReceivingAwards>
+		<HOChallengeRewards>
+			<groupID>offer</groupID>
+			<priority>high</priority>
+			<gfViewName>HOChallengeRewards</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</HOChallengeRewards>
+		<HOMasteryRewards>
+			<groupID>offer</groupID>
+			<priority>high</priority>
+			<gfViewName>HOMasteryRewards</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</HOMasteryRewards>
+		<HOQuestRewards>
+			<groupID>offer</groupID>
+			<priority>high</priority>
+			<gfViewName>HOQuestRewards</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</HOQuestRewards>
+		<HOPiggyBankSingleReward>
+			<groupID>offer</groupID>
+			<priority>high</priority>
+			<gfViewName>HOPiggyBankSingleReward</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</HOPiggyBankSingleReward>
+		<HOPiggyBankMultipleRewards>
+			<groupID>offer</groupID>
+			<priority>high</priority>
+			<gfViewName>HOPiggyBankMultipleRewards</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</HOPiggyBankMultipleRewards>
+		<HOAttached3DRewards>
+			<groupID>offer</groupID>
+			<priority>high</priority>
+			<gfViewName>HOAttached3DRewards</gfViewName>
+			<linkage>GamefaceNotification</linkage>
+		</HOAttached3DRewards>
+		<MasteryRewardPurchasedMessage>
+			<type>masteryPurchased</type>
+			<priority>low</priority>
+			<icon>GoldIcon</icon>
+			<message>&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&gt;_(#holiday_ops.system_messages.extend:holidayOps/bought/header)&lt;/font&gt;&lt;br/&gt;&lt;font face=&quot;$FieldFont&quot; size=&quot;14&quot; color=&apos;#8C8C7E&apos;&gt;%(body)s&lt;br/&gt;%(currency)s&lt;/font&gt;</message>
+		</MasteryRewardPurchasedMessage>
+		<sackBundleRewardsMessage>
+			<type>sackBundleRewards</type>
+			<priority>low</priority>
+			<icon>InformationIcon</icon>
+			<message>&lt;font face=&quot;$TitleFont&quot; size=&quot;15&quot; color=&quot;#E9E2BF&quot;&gt;%(title)s&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;%(rewards)s</message>
+		</sackBundleRewardsMessage>
+	</htmlTemplates>
+</root>

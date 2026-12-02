@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/custom/emissive_playground_vtxanim.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>117</materialKind>
+					<property>
+						vtxAnimX
+						<Vector4>2.000000 1.000000 0.000000 0.100000</Vector4>
+					</property>
+					<property>
+						vtxAnimY
+						<Vector4>2.000000 1.000000 0.000000 0.100000</Vector4>
+					</property>
+					<property>
+						vtxAnimZ
+						<Vector4>2.000000 1.000000 0.000000 0.100000</Vector4>
+					</property>
+					<property>
+						angleFalloffParams
+						<Vector4>1.000000 0.310000 5.000000 0.000000</Vector4>
+					</property>
+					<property>
+						emissionMap
+						<Texture>content/Environment/hd_env_UNI_243_PaperRocket/hd_env_UNI_243_Trail_01_AM.dds</Texture>
+					</property>
+					<property>
+						g_offsetBlack
+						<Float>0.850000</Float>
+					</property>
+					<property>
+						pattern
+						<Texture>content/Environment/hd_env_UNI_243_PaperRocket/hd_env_UNI_243_Trail_01_AM.dds</Texture>
+					</property>
+					<property>
+						g_deferredMult
+						<Float>48.830002</Float>
+					</property>
+					<property>
+						g_tint
+						<Vector4>1.000000 0.474510 0.200000 1.000000</Vector4>
+					</property>
+				</material>
+				<groupOrigin>-376.424927 1.080200 364.868286</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-752.315002 -14.295642 -9.695178</min>
+		<max>-0.534860 16.456041 737.505676</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>3928</geometrySize>
+</root>

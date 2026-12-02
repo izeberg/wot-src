@@ -1,0 +1,3627 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+		<node>
+			<identifier>root_pogs</identifier>
+			<transform>
+				<row0>1.000000 0.000000 0.000000</row0>
+				<row1>0.000000 1.000000 0.000000</row1>
+				<row2>0.000000 0.000000 1.000000</row2>
+				<row3>0.000000 0.000000 0.000000</row3>
+			</transform>
+			<node>
+				<identifier>joint_0001</identifier>
+				<transform>
+					<row0>-0.992984 -0.000102 -0.118249</row0>
+					<row1>-0.000102 1.000000 -0.000007</row1>
+					<row2>0.118249 0.000005 -0.992984</row2>
+					<row3>-0.180424 0.001244 -0.469448</row3>
+				</transform>
+				<node>
+					<identifier>joint_0001_BlendBone</identifier>
+					<transform>
+						<row0>-0.992984 -0.000102 0.118249</row0>
+						<row1>-0.000102 1.000000 0.000005</row1>
+						<row2>0.118249 0.000007 0.992984</row2>
+						<row3>-0.234670 -0.001266 -0.444819</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0002</identifier>
+				<transform>
+					<row0>0.530643 -0.000019 -0.847595</row0>
+					<row1>-0.000125 1.000000 -0.000101</row1>
+					<row2>0.847595 0.000160 0.530643</row2>
+					<row3>-0.178623 0.003736 -0.470853</row3>
+				</transform>
+				<node>
+					<identifier>joint_0002_BlendBone</identifier>
+					<transform>
+						<row0>0.530643 -0.000125 0.847595</row0>
+						<row1>-0.000019 1.000000 0.000160</row1>
+						<row2>0.847595 0.000101 -0.530643</row2>
+						<row3>-0.304308 -0.003805 0.401254</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0003</identifier>
+				<transform>
+					<row0>0.473965 0.000394 0.880544</row0>
+					<row1>-0.000421 1.000000 -0.000221</row1>
+					<row2>-0.880543 -0.000267 0.473965</row2>
+					<row3>-0.180041 0.006226 -0.471111</row3>
+				</transform>
+				<node>
+					<identifier>joint_0003_BlendBone</identifier>
+					<transform>
+						<row0>0.473965 -0.000421 -0.880543</row0>
+						<row1>0.000394 1.000000 -0.000267</row1>
+						<row2>-0.880543 0.000221 -0.473965</row2>
+						<row3>0.500164 -0.006406 0.064757</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0004</identifier>
+				<transform>
+					<row0>0.378737 0.000552 -0.925504</row0>
+					<row1>-0.000981 1.000000 0.000195</row1>
+					<row2>0.925504 0.000834 0.378738</row2>
+					<row3>-0.179384 0.008716 -0.472032</row3>
+				</transform>
+				<node>
+					<identifier>joint_0004_BlendBone</identifier>
+					<transform>
+						<row0>0.378737 -0.000981 0.925504</row0>
+						<row1>0.000552 0.999999 0.000834</row1>
+						<row2>0.925504 -0.000195 -0.378738</row2>
+						<row3>-0.368933 -0.008800 0.344789</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0005</identifier>
+				<transform>
+					<row0>-0.998717 -0.001200 0.050634</row0>
+					<row1>-0.001196 0.999999 0.000109</row1>
+					<row2>-0.050634 0.000048 -0.998717</row2>
+					<row3>-0.179246 0.011210 -0.470963</row3>
+				</transform>
+				<node>
+					<identifier>joint_0005_BlendBone</identifier>
+					<transform>
+						<row0>-0.998717 -0.001196 -0.050634</row0>
+						<row1>-0.001200 0.999999 0.000048</row1>
+						<row2>-0.050634 -0.000109 0.998717</row2>
+						<row3>-0.155156 -0.011373 -0.479436</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0006</identifier>
+				<transform>
+					<row0>0.785003 0.001230 -0.619490</row0>
+					<row1>-0.001291 0.999999 0.000351</row1>
+					<row2>0.619490 0.000524 0.785004</row2>
+					<row3>-0.180180 0.013702 -0.471842</row3>
+				</transform>
+				<node>
+					<identifier>joint_0006_BlendBone</identifier>
+					<transform>
+						<row0>0.785003 -0.001291 0.619490</row0>
+						<row1>0.001230 0.999999 0.000524</row1>
+						<row2>0.619490 -0.000351 -0.785004</row2>
+						<row3>-0.150876 -0.013769 0.482010</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0007</identifier>
+				<transform>
+					<row0>0.886418 0.000935 0.462885</row0>
+					<row1>-0.001301 0.999999 0.000470</row1>
+					<row2>-0.462884 -0.001019 0.886418</row2>
+					<row3>-0.181736 0.016196 -0.470424</row3>
+				</transform>
+				<node>
+					<identifier>joint_0007_BlendBone</identifier>
+					<transform>
+						<row0>0.886418 -0.001301 -0.462884</row0>
+						<row1>0.000935 0.999999 -0.001019</row1>
+						<row2>-0.462885 -0.000470 -0.886418</row2>
+						<row3>0.378831 -0.016211 0.332886</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0008</identifier>
+				<transform>
+					<row0>0.564036 0.000309 0.825750</row0>
+					<row1>-0.001274 0.999999 0.000496</row1>
+					<row2>-0.825749 -0.001331 0.564036</row2>
+					<row3>-0.178388 0.018699 -0.469922</row3>
+				</transform>
+				<node>
+					<identifier>joint_0008_BlendBone</identifier>
+					<transform>
+						<row0>0.564036 -0.001274 -0.825749</row0>
+						<row1>0.000309 0.999999 -0.001331</row1>
+						<row2>-0.825750 -0.000496 -0.564036</row2>
+						<row3>0.488649 -0.018693 0.117774</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0009</identifier>
+				<transform>
+					<row0>-0.992960 0.000095 -0.118453</row0>
+					<row1>0.000083 1.000000 0.000103</row1>
+					<row2>0.118453 0.000092 -0.992960</row2>
+					<row3>-0.234153 0.001237 -0.428373</row3>
+				</transform>
+				<node>
+					<identifier>joint_0009_BlendBone</identifier>
+					<transform>
+						<row0>-0.992960 0.000083 0.118453</row0>
+						<row1>0.000095 1.000000 0.000092</row1>
+						<row2>0.118453 -0.000103 0.992960</row2>
+						<row3>-0.283247 -0.001174 -0.397621</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0010</identifier>
+				<transform>
+					<row0>0.530600 0.000311 -0.847623</row0>
+					<row1>-0.000156 1.000000 0.000269</row1>
+					<row2>0.847623 -0.000010 0.530600</row2>
+					<row3>-0.232371 0.003718 -0.429773</row3>
+				</transform>
+				<node>
+					<identifier>joint_0010_BlendBone</identifier>
+					<transform>
+						<row0>0.530600 -0.000156 0.847623</row0>
+						<row1>0.000311 1.000000 -0.000010</row1>
+						<row2>0.847623 -0.000269 -0.530600</row2>
+						<row3>-0.240990 -0.003639 0.425001</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0011</identifier>
+				<transform>
+					<row0>0.473939 0.000180 0.880557</row0>
+					<row1>-0.000412 1.000000 0.000017</row1>
+					<row2>-0.880557 -0.000371 0.473939</row2>
+					<row3>-0.233812 0.006194 -0.430049</row3>
+				</transform>
+				<node>
+					<identifier>joint_0011_BlendBone</identifier>
+					<transform>
+						<row0>0.473939 -0.000412 -0.880557</row0>
+						<row1>0.000180 1.000000 -0.000371</row1>
+						<row2>-0.880558 -0.000017 -0.473939</row2>
+						<row3>0.489494 -0.006283 -0.002066</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0012</identifier>
+				<transform>
+					<row0>0.378693 0.000912 -0.925522</row0>
+					<row1>-0.000199 1.000000 0.000904</row1>
+					<row2>0.925522 -0.000158 0.378693</row2>
+					<row3>-0.233217 0.008668 -0.430957</row3>
+				</transform>
+				<node>
+					<identifier>joint_0012_BlendBone</identifier>
+					<transform>
+						<row0>0.378693 -0.000199 0.925522</row0>
+						<row1>0.000912 1.000000 -0.000158</row1>
+						<row2>0.925522 -0.000904 -0.378693</row2>
+						<row3>-0.310550 -0.008325 0.379049</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0013</identifier>
+				<transform>
+					<row0>-0.998711 0.000075 0.050748</row0>
+					<row1>0.000136 0.999999 0.001207</row1>
+					<row2>-0.050748 0.001213 -0.998711</row2>
+					<row3>-0.233032 0.011136 -0.429829</row3>
+				</transform>
+				<node>
+					<identifier>joint_0013_BlendBone</identifier>
+					<transform>
+						<row0>-0.998712 0.000136 -0.050748</row0>
+						<row1>0.000075 0.999999 0.001213</row1>
+						<row2>-0.050748 -0.001207 0.998711</row2>
+						<row3>-0.210920 -0.010585 -0.441114</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0014</identifier>
+				<transform>
+					<row0>0.784787 0.000935 -0.619765</row0>
+					<row1>-0.000079 0.999999 0.001408</row1>
+					<row2>0.619765 -0.001056 0.784787</row2>
+					<row3>-0.233954 0.013620 -0.430668</row3>
+				</transform>
+				<node>
+					<identifier>joint_0014_BlendBone</identifier>
+					<transform>
+						<row0>0.784787 -0.000079 0.619765</row0>
+						<row1>0.000935 0.999999 -0.001056</row1>
+						<row2>0.619765 -0.001408 -0.784787</row2>
+						<row3>-0.083321 -0.013032 0.482993</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0015</identifier>
+				<transform>
+					<row0>0.886618 0.000625 0.462503</row0>
+					<row1>-0.001188 0.999999 0.000927</row1>
+					<row2>-0.462502 -0.001371 0.886617</row2>
+					<row3>-0.235527 0.016092 -0.429255</row3>
+				</transform>
+				<node>
+					<identifier>joint_0015_BlendBone</identifier>
+					<transform>
+						<row0>0.886617 -0.001188 -0.462502</row0>
+						<row1>0.000625 0.999999 -0.001371</row1>
+						<row2>-0.462503 -0.000927 -0.886617</row2>
+						<row3>0.407344 -0.015974 0.271676</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0016</identifier>
+				<transform>
+					<row0>0.563929 -0.000090 0.825824</row0>
+					<row1>-0.001625 0.999998 0.001218</row1>
+					<row2>-0.825822 -0.002029 0.563927</row2>
+					<row3>-0.232192 0.018579 -0.428708</row3>
+				</transform>
+				<node>
+					<identifier>joint_0016_BlendBone</identifier>
+					<transform>
+						<row0>0.563929 -0.001625 -0.825822</row0>
+						<row1>-0.000090 0.999998 -0.002029</row1>
+						<row2>-0.825824 -0.001218 -0.563927</row2>
+						<row3>0.484979 -0.018434 0.050049</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0017</identifier>
+				<transform>
+					<row0>-0.763745 -0.001849 0.645515</row0>
+					<row1>-0.001374 0.999998 0.001238</row1>
+					<row2>-0.645517 0.000058 -0.763746</row2>
+					<row3>-0.232077 0.021066 -0.429263</row3>
+				</transform>
+				<node>
+					<identifier>joint_0017_BlendBone</identifier>
+					<transform>
+						<row0>-0.763745 -0.001374 -0.645517</row0>
+						<row1>-0.001849 0.999998 0.000058</row1>
+						<row2>-0.645515 -0.001238 0.763746</row2>
+						<row3>0.099887 -0.020853 -0.477659</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0018</identifier>
+				<transform>
+					<row0>-0.759631 -0.000212 -0.650355</row0>
+					<row1>-0.001323 0.999998 0.001220</row1>
+					<row2>0.650353 0.001787 -0.759630</row2>
+					<row3>-0.235135 0.023552 -0.430429</row3>
+				</transform>
+				<node>
+					<identifier>joint_0018_BlendBone</identifier>
+					<transform>
+						<row0>-0.759631 -0.001323 0.650353</row0>
+						<row1>-0.000212 0.999998 0.001787</row1>
+						<row2>0.650355 -0.001220 0.759630</row2>
+						<row3>-0.458542 -0.023338 -0.174087</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0019</identifier>
+				<transform>
+					<row0>-0.789445 -0.000849 -0.613820</row0>
+					<row1>-0.001722 0.999998 0.000831</row1>
+					<row2>0.613818 0.001713 -0.789445</row2>
+					<row3>-0.235938 0.026034 -0.428797</row3>
+				</transform>
+				<node>
+					<identifier>joint_0019_BlendBone</identifier>
+					<transform>
+						<row0>-0.789445 -0.001722 0.613818</row0>
+						<row1>-0.000849 0.999998 0.001713</row1>
+						<row2>0.613820 -0.000831 0.789445</row2>
+						<row3>-0.449442 -0.026084 -0.193733</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0020</identifier>
+				<transform>
+					<row0>-0.581302 -0.001833 0.813686</row0>
+					<row1>-0.001798 0.999998 0.000968</row1>
+					<row2>-0.813686 -0.000900 -0.581304</row2>
+					<row3>-0.233516 0.028529 -0.428441</row3>
+				</transform>
+				<node>
+					<identifier>joint_0020_BlendBone</identifier>
+					<transform>
+						<row0>-0.581302 -0.001798 -0.813686</row0>
+						<row1>-0.001833 0.999998 -0.000900</row1>
+						<row2>-0.813686 -0.000968 0.581304</row2>
+						<row3>0.212926 -0.028534 -0.439037</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0021</identifier>
+				<transform>
+					<row0>-0.153891 0.000758 -0.988088</row0>
+					<row1>-0.001801 0.999998 0.001047</row1>
+					<row2>0.988086 0.001941 -0.153889</row2>
+					<row3>-0.234384 0.031022 -0.431159</row3>
+				</transform>
+				<node>
+					<identifier>joint_0021_BlendBone</identifier>
+					<transform>
+						<row0>-0.153891 -0.001801 0.988086</row0>
+						<row1>0.000758 0.999998 0.001941</row1>
+						<row2>0.988088 -0.001047 0.153889</row2>
+						<row3>-0.462116 -0.030993 0.165180</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0022</identifier>
+				<transform>
+					<row0>0.987409 0.001546 0.158178</row0>
+					<row1>-0.001718 0.999998 0.000950</row1>
+					<row2>-0.158176 -0.001209 0.987410</row2>
+					<row3>-0.234181 0.033518 -0.430922</row3>
+				</transform>
+				<node>
+					<identifier>joint_0022_BlendBone</identifier>
+					<transform>
+						<row0>0.987409 -0.001718 -0.158176</row0>
+						<row1>0.001546 0.999998 -0.001209</row1>
+						<row2>-0.158178 -0.000950 -0.987410</row2>
+						<row3>0.299343 -0.033511 0.388496</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0023</identifier>
+				<transform>
+					<row0>0.841924 0.000882 0.539595</row0>
+					<row1>-0.001714 0.999998 0.001041</row1>
+					<row2>-0.539593 -0.001802 0.841924</row2>
+					<row3>-0.233267 0.036014 -0.430100</row3>
+				</transform>
+				<node>
+					<identifier>joint_0023_BlendBone</identifier>
+					<transform>
+						<row0>0.841924 -0.001714 -0.539594</row0>
+						<row1>0.000882 0.999998 -0.001802</row1>
+						<row2>-0.539596 -0.001041 -0.841924</row2>
+						<row3>0.428441 -0.035966 0.236308</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0024</identifier>
+				<transform>
+					<row0>-0.727559 -0.000596 -0.686044</row0>
+					<row1>-0.001845 0.999998 0.001087</row1>
+					<row2>0.686042 0.002057 -0.727559</row2>
+					<row3>-0.235809 0.038506 -0.429773</row3>
+				</transform>
+				<node>
+					<identifier>joint_0024_BlendBone</identifier>
+					<transform>
+						<row0>-0.727559 -0.001845 0.686042</row0>
+						<row1>-0.000596 0.999998 0.002057</row1>
+						<row2>0.686045 -0.001087 0.727559</row2>
+						<row3>-0.466386 -0.038473 -0.150989</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0025</identifier>
+				<transform>
+					<row0>-0.993024 0.000706 -0.117911</row0>
+					<row1>0.000690 1.000000 0.000179</row1>
+					<row2>0.117911 0.000096 -0.993024</row2>
+					<row3>-0.091954 0.001230 -0.464004</row3>
+				</transform>
+				<node>
+					<identifier>joint_0025_BlendBone</identifier>
+					<transform>
+						<row0>-0.993024 0.000690 0.117911</row0>
+						<row1>0.000706 1.000000 0.000096</row1>
+						<row2>0.117911 -0.000179 0.993024</row2>
+						<row3>-0.146025 -0.001083 -0.449925</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0026</identifier>
+				<transform>
+					<row0>0.530339 -0.000281 -0.847786</row0>
+					<row1>0.001086 0.999999 0.000348</row1>
+					<row2>0.847785 -0.001105 0.530339</row2>
+					<row3>-0.090135 0.003689 -0.465366</row3>
+				</transform>
+				<node>
+					<identifier>joint_0026_BlendBone</identifier>
+					<transform>
+						<row0>0.530339 0.001086 0.847785</row0>
+						<row1>-0.000281 0.999999 -0.001105</row1>
+						<row2>0.847786 -0.000348 -0.530339</row2>
+						<row3>-0.346728 -0.003429 0.323221</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0027</identifier>
+				<transform>
+					<row0>0.473455 0.000502 0.880818</row0>
+					<row1>0.001424 0.999998 -0.001335</row1>
+					<row2>-0.880817 0.001886 0.473454</row2>
+					<row3>-0.091577 0.006137 -0.465634</row3>
+				</transform>
+				<node>
+					<identifier>joint_0027_BlendBone</identifier>
+					<transform>
+						<row0>0.473455 0.001424 -0.880817</row0>
+						<row1>0.000502 0.999998 0.001886</row1>
+						<row2>-0.880818 0.001335 -0.473454</row2>
+						<row3>0.453494 -0.006628 0.139782</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0028</identifier>
+				<transform>
+					<row0>0.378036 -0.001484 -0.925790</row0>
+					<row1>0.002021 0.999998 -0.000778</row1>
+					<row2>0.925789 -0.001577 0.378039</row2>
+					<row3>-0.090946 0.008592 -0.466608</row3>
+				</transform>
+				<node>
+					<identifier>joint_0028_BlendBone</identifier>
+					<transform>
+						<row0>0.378036 0.002021 0.925789</row0>
+						<row1>-0.001484 0.999998 -0.001577</row1>
+						<row2>0.925790 0.000778 -0.378039</row2>
+						<row3>-0.397587 -0.008771 0.260606</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0029</identifier>
+				<transform>
+					<row0>-0.998654 0.001765 0.051838</row0>
+					<row1>0.001744 0.999998 -0.000435</row1>
+					<row2>-0.051838 -0.000344 -0.998655</row2>
+					<row3>-0.090822 0.011068 -0.465454</row3>
+				</transform>
+				<node>
+					<identifier>joint_0029_BlendBone</identifier>
+					<transform>
+						<row0>-0.998654 0.001744 -0.051838</row0>
+						<row1>0.001765 0.999998 -0.000344</row1>
+						<row2>-0.051838 0.000435 0.998655</row2>
+						<row3>-0.066591 -0.011112 -0.469532</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0030</identifier>
+				<transform>
+					<row0>0.784338 -0.001822 -0.620331</row0>
+					<row1>0.001987 0.999998 -0.000425</row1>
+					<row2>0.620331 -0.000899 0.784340</row2>
+					<row3>-0.091780 0.013525 -0.466286</row3>
+				</transform>
+				<node>
+					<identifier>joint_0030_BlendBone</identifier>
+					<transform>
+						<row0>0.784338 0.001987 0.620331</row0>
+						<row1>-0.001822 0.999998 -0.000899</row1>
+						<row2>0.620331 0.000425 -0.784340</row2>
+						<row3>-0.217240 -0.013541 0.422673</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0031</identifier>
+				<transform>
+					<row0>0.887227 -0.001131 0.461332</row0>
+					<row1>0.001440 0.999999 -0.000319</row1>
+					<row2>-0.461331 0.000947 0.887227</row2>
+					<row3>-0.093356 0.016002 -0.464799</row3>
+				</transform>
+				<node>
+					<identifier>joint_0031_BlendBone</identifier>
+					<transform>
+						<row0>0.887227 0.001440 -0.461331</row0>
+						<row1>-0.001131 0.999999 0.000947</row1>
+						<row2>-0.461332 0.000319 -0.887227</row2>
+						<row3>0.297273 -0.016016 0.369299</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0032</identifier>
+				<transform>
+					<row0>0.564882 -0.000830 0.825171</row0>
+					<row1>0.001917 0.999998 -0.000306</row1>
+					<row2>-0.825170 0.001754 0.564883</row2>
+					<row3>-0.090011 0.018467 -0.464348</row3>
+				</transform>
+				<node>
+					<identifier>joint_0032_BlendBone</identifier>
+					<transform>
+						<row0>0.564882 0.001917 -0.825170</row0>
+						<row1>-0.000830 0.999998 0.001754</row1>
+						<row2>-0.825171 0.000306 -0.564883</row2>
+						<row3>0.434028 -0.018436 0.187996</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0033</identifier>
+				<transform>
+					<row0>-0.762649 0.000454 0.646812</row0>
+					<row1>0.000948 0.999999 0.000415</row1>
+					<row2>-0.646812 0.000930 -0.762649</row2>
+					<row3>-0.089863 0.020938 -0.464941</row3>
+				</transform>
+				<node>
+					<identifier>joint_0033_BlendBone</identifier>
+					<transform>
+						<row0>-0.762649 0.000948 -0.646812</row0>
+						<row1>0.000454 1.000000 0.000930</row1>
+						<row2>-0.646812 -0.000415 0.762649</row2>
+						<row3>0.232186 -0.020660 -0.412731</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0034</identifier>
+				<transform>
+					<row0>-0.760268 0.000979 -0.649608</row0>
+					<row1>0.001065 0.999999 0.000260</row1>
+					<row2>0.649608 -0.000495 -0.760269</row2>
+					<row3>-0.092856 0.023416 -0.466118</row3>
+				</transform>
+				<node>
+					<identifier>joint_0034_BlendBone</identifier>
+					<transform>
+						<row0>-0.760268 0.001065 0.649608</row0>
+						<row1>0.000979 0.999999 -0.000495</row1>
+						<row2>0.649608 -0.000260 0.760269</row2>
+						<row3>-0.373413 -0.023196 -0.294043</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0035</identifier>
+				<transform>
+					<row0>-0.790417 0.001452 -0.612568</row0>
+					<row1>0.000715 0.999999 0.001448</row1>
+					<row2>0.612569 0.000706 -0.790417</row2>
+					<row3>-0.093663 0.025882 -0.464465</row3>
+				</transform>
+				<node>
+					<identifier>joint_0035_BlendBone</identifier>
+					<transform>
+						<row0>-0.790417 0.000715 0.612569</row0>
+						<row1>0.001452 0.999999 0.000706</row1>
+						<row2>0.612568 -0.001448 0.790417</row2>
+						<row3>-0.358586 -0.025143 -0.309764</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0036</identifier>
+				<transform>
+					<row0>-0.579936 -0.000269 0.814662</row0>
+					<row1>0.000500 1.000000 0.000686</row1>
+					<row2>-0.814662 0.000805 -0.579936</row2>
+					<row3>-0.091279 0.028354 -0.464091</row3>
+				</transform>
+				<node>
+					<identifier>joint_0036_BlendBone</identifier>
+					<transform>
+						<row0>-0.579936 0.000500 -0.814662</row0>
+						<row1>-0.000269 1.000000 0.000805</row1>
+						<row2>-0.814662 -0.000686 0.579936</row2>
+						<row3>0.325149 -0.027990 -0.343527</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0037</identifier>
+				<transform>
+					<row0>-0.154989 0.001315 -0.987915</row0>
+					<row1>0.001389 0.999998 0.001113</row1>
+					<row2>0.987915 -0.001200 -0.154990</row2>
+					<row3>-0.092181 0.030832 -0.466797</row3>
+				</transform>
+				<node>
+					<identifier>joint_0037_BlendBone</identifier>
+					<transform>
+						<row0>-0.154989 0.001389 0.987915</row0>
+						<row1>0.001315 0.999999 -0.001200</row1>
+						<row2>0.987915 -0.001113 0.154990</row2>
+						<row3>-0.475484 -0.030184 0.018755</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0038</identifier>
+				<transform>
+					<row0>0.987570 -0.001599 0.157172</row0>
+					<row1>0.001544 0.999999 0.000472</row1>
+					<row2>-0.157172 -0.000224 0.987571</row2>
+					<row3>-0.091903 0.033309 -0.466603</row3>
+				</transform>
+				<node>
+					<identifier>joint_0038_BlendBone</identifier>
+					<transform>
+						<row0>0.987570 0.001544 -0.157172</row0>
+						<row1>-0.001599 0.999999 -0.000224</row1>
+						<row2>-0.157172 -0.000472 -0.987571</row2>
+						<row3>0.164151 -0.032946 0.446366</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0039</identifier>
+				<transform>
+					<row0>0.842633 -0.001525 0.538486</row0>
+					<row1>0.001544 0.999999 0.000416</row1>
+					<row2>-0.538486 0.000481 0.842634</row2>
+					<row3>-0.091013 0.035789 -0.465718</row3>
+				</transform>
+				<node>
+					<identifier>joint_0039_BlendBone</identifier>
+					<transform>
+						<row0>0.842633 0.001544 -0.538486</row0>
+						<row1>-0.001525 0.999999 0.000481</row1>
+						<row2>-0.538486 -0.000416 -0.842634</row2>
+						<row3>0.327527 -0.035455 0.343403</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0040</identifier>
+				<transform>
+					<row0>-0.722560 0.001813 -0.691306</row0>
+					<row1>0.001635 0.999998 0.000914</row1>
+					<row2>0.691306 -0.000469 -0.722562</row2>
+					<row3>-0.093601 0.038278 -0.465386</row3>
+				</transform>
+				<node>
+					<identifier>joint_0040_BlendBone</identifier>
+					<transform>
+						<row0>-0.722560 0.001635 0.691306</row0>
+						<row1>0.001813 0.999998 -0.000469</row1>
+						<row2>0.691306 -0.000914 0.722562</row2>
+						<row3>-0.389426 -0.037699 -0.271546</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0041</identifier>
+				<transform>
+					<row0>-0.098167 -0.000454 0.995170</row0>
+					<row1>0.001585 0.999999 0.000613</row1>
+					<row2>-0.995169 0.001638 -0.098166</row2>
+					<row3>-0.093522 0.040762 -0.465616</row3>
+				</transform>
+				<node>
+					<identifier>joint_0041_BlendBone</identifier>
+					<transform>
+						<row0>-0.098167 0.001585 -0.995169</row0>
+						<row1>-0.000454 0.999999 0.001638</row1>
+						<row2>-0.995170 -0.000613 0.098166</row2>
+						<row3>0.454204 -0.040328 -0.138844</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0042</identifier>
+				<transform>
+					<row0>0.983533 -0.001642 -0.180721</row0>
+					<row1>0.001770 0.999998 0.000542</row1>
+					<row2>0.180720 -0.000853 0.983534</row2>
+					<row3>-0.093701 0.043249 -0.463828</row3>
+				</transform>
+				<node>
+					<identifier>joint_0042_BlendBone</identifier>
+					<transform>
+						<row0>0.983533 0.001770 0.180720</row0>
+						<row1>-0.001642 0.999998 -0.000853</row1>
+						<row2>0.180721 -0.000542 -0.983534</row2>
+						<row3>0.008406 -0.042832 0.473161</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0043</identifier>
+				<transform>
+					<row0>0.830302 -0.001170 0.557313</row0>
+					<row1>0.001336 0.999999 0.000108</row1>
+					<row2>-0.557313 0.000655 0.830302</row2>
+					<row3>-0.090964 0.045732 -0.465084</row3>
+				</transform>
+				<node>
+					<identifier>joint_0043_BlendBone</identifier>
+					<transform>
+						<row0>0.830302 0.001336 -0.557313</row0>
+						<row1>-0.001170 0.999999 0.000655</row1>
+						<row2>-0.557313 -0.000108 -0.830302</row2>
+						<row3>0.334779 -0.045560 0.335435</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0044</identifier>
+				<transform>
+					<row0>-0.999688 0.001533 0.024948</row0>
+					<row1>0.001540 0.999999 0.000259</row1>
+					<row2>-0.024948 0.000297 -0.999689</row2>
+					<row3>-0.089937 0.048222 -0.465523</row3>
+				</transform>
+				<node>
+					<identifier>joint_0044_BlendBone</identifier>
+					<transform>
+						<row0>-0.999688 0.001540 -0.024948</row0>
+						<row1>0.001533 0.999999 0.000297</row1>
+						<row2>-0.024948 -0.000259 0.999689</row2>
+						<row3>-0.078369 -0.047963 -0.467636</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0045</identifier>
+				<transform>
+					<row0>-0.727016 0.001814 -0.686618</row0>
+					<row1>0.002426 0.999997 0.000073</row1>
+					<row2>0.686616 -0.001612 -0.727019</row2>
+					<row3>-0.093367 0.050716 -0.462929</row3>
+				</transform>
+				<node>
+					<identifier>joint_0045_BlendBone</identifier>
+					<transform>
+						<row0>-0.727017 0.002426 0.686616</row0>
+						<row1>0.001814 0.999997 -0.001612</row1>
+						<row2>0.686618 -0.000073 0.727019</row2>
+						<row3>-0.385826 -0.050455 -0.272369</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0046</identifier>
+				<transform>
+					<row0>0.957507 -0.002212 0.288401</row0>
+					<row1>0.002396 0.999997 -0.000287</row1>
+					<row2>-0.288399 0.000966 0.957510</row2>
+					<row3>-0.091383 0.053207 -0.463333</row3>
+				</transform>
+				<node>
+					<identifier>joint_0046_BlendBone</identifier>
+					<transform>
+						<row0>0.957507 0.002396 -0.288399</row0>
+						<row1>-0.002212 0.999997 0.000966</row1>
+						<row2>-0.288401 0.000287 -0.957510</row2>
+						<row3>0.221243 -0.053121 0.417239</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0047</identifier>
+				<transform>
+					<row0>-0.948627 0.001705 -0.316392</row0>
+					<row1>0.001917 0.999998 -0.000357</row1>
+					<row2>0.316391 -0.000946 -0.948628</row2>
+					<row3>-0.090646 0.055699 -0.463829</row3>
+				</transform>
+				<node>
+					<identifier>joint_0047_BlendBone</identifier>
+					<transform>
+						<row0>-0.948627 0.001917 0.316391</row0>
+						<row1>0.001705 0.999998 -0.000946</row1>
+						<row2>0.316392 0.000357 0.948628</row2>
+						<row3>-0.232836 -0.055691 -0.411270</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0048</identifier>
+				<transform>
+					<row0>0.946709 -0.001775 0.322087</row0>
+					<row1>0.001964 0.999998 -0.000263</row1>
+					<row2>-0.322086 0.000882 0.946710</row2>
+					<row3>-0.090009 0.058196 -0.466867</row3>
+				</transform>
+				<node>
+					<identifier>joint_0048_BlendBone</identifier>
+					<transform>
+						<row0>0.946709 0.001964 -0.322086</row0>
+						<row1>-0.001775 0.999998 0.000882</row1>
+						<row2>-0.322087 0.000263 -0.946710</row2>
+						<row3>0.235688 -0.058142 0.412946</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0049</identifier>
+				<transform>
+					<row0>-0.992957 0.000025 -0.118477</row0>
+					<row1>0.000012 1.000000 0.000113</row1>
+					<row2>0.118477 0.000111 -0.992957</row2>
+					<row3>-0.279710 0.001241 -0.518628</row3>
+				</transform>
+				<node>
+					<identifier>joint_0049_BlendBone</identifier>
+					<transform>
+						<row0>-0.992957 0.000012 0.118477</row0>
+						<row1>0.000025 1.000000 0.000111</row1>
+						<row2>0.118477 -0.000113 0.992957</row2>
+						<row3>-0.339186 -0.001179 -0.481836</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0050</identifier>
+				<transform>
+					<row0>0.530854 0.000166 -0.847463</row0>
+					<row1>0.000035 1.000000 0.000218</row1>
+					<row2>0.847463 -0.000146 0.530854</row2>
+					<row3>-0.277906 0.003727 -0.520033</row3>
+				</transform>
+				<node>
+					<identifier>joint_0050_BlendBone</identifier>
+					<transform>
+						<row0>0.530854 0.000035 0.847463</row0>
+						<row1>0.000166 1.000000 -0.000146</row1>
+						<row2>0.847463 -0.000218 -0.530854</row2>
+						<row3>-0.293181 -0.003603 0.511578</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0051</identifier>
+				<transform>
+					<row0>0.473730 -0.000551 0.880670</row0>
+					<row1>0.000422 1.000000 0.000399</row1>
+					<row2>-0.880670 0.000183 0.473730</row2>
+					<row3>-0.279336 0.006214 -0.520272</row3>
+				</transform>
+				<node>
+					<identifier>joint_0051_BlendBone</identifier>
+					<transform>
+						<row0>0.473730 0.000422 -0.880670</row0>
+						<row1>-0.000551 1.000000 0.000183</row1>
+						<row2>-0.880670 -0.000399 -0.473730</row2>
+						<row3>0.590521 -0.005888 0.000465</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0052</identifier>
+				<transform>
+					<row0>0.378800 0.000817 -0.925478</row0>
+					<row1>0.000405 0.999999 0.001048</row1>
+					<row2>0.925478 -0.000772 0.378800</row2>
+					<row3>-0.278640 0.008696 -0.521181</row3>
+				</transform>
+				<node>
+					<identifier>joint_0052_BlendBone</identifier>
+					<transform>
+						<row0>0.378800 0.000405 0.925478</row0>
+						<row1>0.000817 0.999999 -0.000772</row1>
+						<row2>0.925478 -0.001048 -0.378800</row2>
+						<row3>-0.376799 -0.008037 0.455305</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0053</identifier>
+				<transform>
+					<row0>-0.998744 0.000513 0.050098</row0>
+					<row1>0.000560 0.999999 0.000916</row1>
+					<row2>-0.050098 0.000943 -0.998744</row2>
+					<row3>-0.278506 0.011184 -0.520119</row3>
+				</transform>
+				<node>
+					<identifier>joint_0053_BlendBone</identifier>
+					<transform>
+						<row0>-0.998744 0.000560 -0.050098</row0>
+						<row1>0.000513 1.000000 0.000943</row1>
+						<row2>-0.050098 -0.000916 0.998744</row2>
+						<row3>-0.252105 -0.010551 -0.533429</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0054</identifier>
+				<transform>
+					<row0>0.785154 -0.000210 -0.619300</row0>
+					<row1>0.000517 1.000000 0.000315</row1>
+					<row2>0.619300 -0.000568 0.785154</row2>
+					<row3>-0.279415 0.013665 -0.520981</row3>
+				</transform>
+				<node>
+					<identifier>joint_0054_BlendBone</identifier>
+					<transform>
+						<row0>0.785154 0.000517 0.619300</row0>
+						<row1>-0.000210 1.000000 -0.000568</row1>
+						<row2>0.619300 -0.000315 -0.785154</row2>
+						<row3>-0.103257 -0.013356 0.582100</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0055</identifier>
+				<transform>
+					<row0>0.886193 -0.000549 0.463316</row0>
+					<row1>0.000513 1.000000 0.000203</row1>
+					<row2>-0.463316 0.000058 0.886193</row2>
+					<row3>-0.280944 0.016156 -0.519511</row3>
+				</transform>
+				<node>
+					<identifier>joint_0055_BlendBone</identifier>
+					<transform>
+						<row0>0.886193 0.000513 -0.463317</row0>
+						<row1>-0.000549 1.000000 0.000058</row1>
+						<row2>-0.463316 -0.000203 -0.886193</row2>
+						<row3>0.489677 -0.015907 0.330220</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0056</identifier>
+				<transform>
+					<row0>0.563782 -0.000437 0.825924</row0>
+					<row1>0.000437 1.000000 0.000231</row1>
+					<row2>-0.825924 0.000231 0.563782</row2>
+					<row3>-0.277594 0.018647 -0.519029</row3>
+				</transform>
+				<node>
+					<identifier>joint_0056_BlendBone</identifier>
+					<transform>
+						<row0>0.563782 0.000437 -0.825924</row0>
+						<row1>-0.000437 1.000000 0.000231</row1>
+						<row2>-0.825924 -0.000231 -0.563782</row2>
+						<row3>0.585189 -0.018406 0.063343</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0057</identifier>
+				<transform>
+					<row0>-0.763790 0.000291 0.645465</row0>
+					<row1>0.000482 1.000000 0.000119</row1>
+					<row2>-0.645464 0.000402 -0.763790</row2>
+					<row3>-0.277455 0.021139 -0.519602</row3>
+				</transform>
+				<node>
+					<identifier>joint_0057_BlendBone</identifier>
+					<transform>
+						<row0>-0.763790 0.000482 -0.645464</row0>
+						<row1>0.000291 1.000000 0.000402</row1>
+						<row2>-0.645465 -0.000119 0.763790</row2>
+						<row3>0.123461 -0.020943 -0.575962</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0058</identifier>
+				<transform>
+					<row0>-0.758950 0.000605 -0.651149</row0>
+					<row1>0.000579 1.000000 0.000254</row1>
+					<row2>0.651149 -0.000184 -0.758950</row2>
+					<row3>-0.280509 0.023636 -0.520756</row3>
+				</transform>
+				<node>
+					<identifier>joint_0058_BlendBone</identifier>
+					<transform>
+						<row0>-0.758950 0.000579 0.651149</row0>
+						<row1>0.000605 1.000000 -0.000184</row1>
+						<row2>0.651149 -0.000254 0.758950</row2>
+						<row3>-0.551996 -0.023341 -0.212570</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0059</identifier>
+				<transform>
+					<row0>-0.789404 0.000529 -0.613874</row0>
+					<row1>0.000561 1.000000 0.000140</row1>
+					<row2>0.613874 -0.000233 -0.789404</row2>
+					<row3>-0.281265 0.026133 -0.519134</row3>
+				</transform>
+				<node>
+					<identifier>joint_0059_BlendBone</identifier>
+					<transform>
+						<row0>-0.789404 0.000561 0.613874</row0>
+						<row1>0.000529 1.000000 -0.000233</row1>
+						<row2>0.613874 -0.000140 0.789404</row2>
+						<row3>-0.540729 -0.025903 -0.237139</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>joint_0060</identifier>
+				<transform>
+					<row0>-0.580915 0.000287 0.813964</row0>
+					<row1>0.000723 1.000000 0.000163</row1>
+					<row2>-0.813964 0.000683 -0.580915</row2>
+					<row3>-0.278858 0.028630 -0.518750</row3>
+				</transform>
+				<node>
+					<identifier>joint_0060_BlendBone</identifier>
+					<transform>
+						<row0>-0.580915 0.000723 -0.813964</row0>
+						<row1>0.000287 1.000000 0.000683</row1>
+						<row2>-0.813964 -0.000163 0.580915</row2>
+						<row3>0.260243 -0.028344 -0.528349</row3>
+					</transform>
+				</node>
+			</node>
+		</node>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0060_BlendBone</node>
+		<geometry>
+			<vertices>s0_15_59Shape.vertices</vertices>
+			<primitive>s0_15_59Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.279010 0.028630 0.518740</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0059_BlendBone</node>
+		<geometry>
+			<vertices>s0_12_58Shape.vertices</vertices>
+			<primitive>s0_12_58Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.283134 0.026134 0.518210</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0058_BlendBone</node>
+		<geometry>
+			<vertices>s0_03_57Shape.vertices</vertices>
+			<primitive>s0_03_57Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.280532 0.023636 0.520272</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0057_BlendBone</node>
+		<geometry>
+			<vertices>s0_13_56Shape.vertices</vertices>
+			<primitive>s0_13_56Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.279290 0.021139 0.519331</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0056_BlendBone</node>
+		<geometry>
+			<vertices>s0_15_55Shape.vertices</vertices>
+			<primitive>s0_15_55Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.275260 0.018646 0.518846</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0055_BlendBone</node>
+		<geometry>
+			<vertices>s0_16_54Shape.vertices</vertices>
+			<primitive>s0_16_54Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.280843 0.016156 0.518876</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0054_BlendBone</node>
+		<geometry>
+			<vertices>s0_06_53Shape.vertices</vertices>
+			<primitive>s0_06_53Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.279004 0.013666 0.523090</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0053_BlendBone</node>
+		<geometry>
+			<vertices>s0_14_52Shape.vertices</vertices>
+			<primitive>s0_14_52Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.278551 0.011185 0.521196</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0052_BlendBone</node>
+		<geometry>
+			<vertices>s0_09_51Shape.vertices</vertices>
+			<primitive>s0_09_51Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.276464 0.008696 0.521443</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0051_BlendBone</node>
+		<geometry>
+			<vertices>s0_15_50Shape.vertices</vertices>
+			<primitive>s0_15_50Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.278604 0.006213 0.519832</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0050_BlendBone</node>
+		<geometry>
+			<vertices>s0_13_49Shape.vertices</vertices>
+			<primitive>s0_13_49Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.276892 0.003726 0.518315</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0049_BlendBone</node>
+		<geometry>
+			<vertices>s0_16_48Shape.vertices</vertices>
+			<primitive>s0_16_48Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.279040 0.001241 0.517166</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0048_BlendBone</node>
+		<geometry>
+			<vertices>s0_14_47Shape.vertices</vertices>
+			<primitive>s0_14_47Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.090903 0.058197 0.467438</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0047_BlendBone</node>
+		<geometry>
+			<vertices>s0_09_46Shape.vertices</vertices>
+			<primitive>s0_09_46Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.092644 0.055704 0.462438</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0046_BlendBone</node>
+		<geometry>
+			<vertices>s0_12_45Shape.vertices</vertices>
+			<primitive>s0_12_45Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.092505 0.053209 0.465141</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0045_BlendBone</node>
+		<geometry>
+			<vertices>s0_08_44Shape.vertices</vertices>
+			<primitive>s0_08_44Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.093019 0.050715 0.461975</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0044_BlendBone</node>
+		<geometry>
+			<vertices>s0_07_43Shape.vertices</vertices>
+			<primitive>s0_07_43Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.090160 0.048223 0.467400</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0043_BlendBone</node>
+		<geometry>
+			<vertices>s0_11_42Shape.vertices</vertices>
+			<primitive>s0_11_42Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.091398 0.045733 0.467436</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0042_BlendBone</node>
+		<geometry>
+			<vertices>s0_13_41Shape.vertices</vertices>
+			<primitive>s0_13_41Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.093671 0.043249 0.464513</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0041_BlendBone</node>
+		<geometry>
+			<vertices>s0_11_40Shape.vertices</vertices>
+			<primitive>s0_11_40Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.093289 0.040761 0.465146</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0040_BlendBone</node>
+		<geometry>
+			<vertices>s0_13_39Shape.vertices</vertices>
+			<primitive>s0_13_39Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.092432 0.038275 0.465137</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0039_BlendBone</node>
+		<geometry>
+			<vertices>s0_16_38Shape.vertices</vertices>
+			<primitive>s0_16_38Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.091994 0.035790 0.465115</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0038_BlendBone</node>
+		<geometry>
+			<vertices>s0_09_37Shape.vertices</vertices>
+			<primitive>s0_09_37Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.092147 0.033310 0.468164</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0037_BlendBone</node>
+		<geometry>
+			<vertices>s0_08_36Shape.vertices</vertices>
+			<primitive>s0_08_36Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.092326 0.030830 0.465060</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0036_BlendBone</node>
+		<geometry>
+			<vertices>s0_12_35Shape.vertices</vertices>
+			<primitive>s0_12_35Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.090101 0.028354 0.464841</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0035_BlendBone</node>
+		<geometry>
+			<vertices>s0_06_34Shape.vertices</vertices>
+			<primitive>s0_06_34Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.094421 0.025883 0.464874</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0034_BlendBone</node>
+		<geometry>
+			<vertices>s0_17_33Shape.vertices</vertices>
+			<primitive>s0_17_33Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.091700 0.023414 0.464930</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0033_BlendBone</node>
+		<geometry>
+			<vertices>s0_16_32Shape.vertices</vertices>
+			<primitive>s0_16_32Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.090534 0.020939 0.465983</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0032_BlendBone</node>
+		<geometry>
+			<vertices>s0_07_31Shape.vertices</vertices>
+			<primitive>s0_07_31Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.087937 0.018462 0.464734</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0031_BlendBone</node>
+		<geometry>
+			<vertices>s0_12_30Shape.vertices</vertices>
+			<primitive>s0_12_30Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.092478 0.016001 0.463616</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0030_BlendBone</node>
+		<geometry>
+			<vertices>s0_07_29Shape.vertices</vertices>
+			<primitive>s0_07_29Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.092629 0.013528 0.464186</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0029_BlendBone</node>
+		<geometry>
+			<vertices>s0_10_28Shape.vertices</vertices>
+			<primitive>s0_10_28Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.092261 0.011071 0.466060</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0028_BlendBone</node>
+		<geometry>
+			<vertices>s0_14_27Shape.vertices</vertices>
+			<primitive>s0_14_27Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.092638 0.008595 0.467175</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0027_BlendBone</node>
+		<geometry>
+			<vertices>s0_14_26Shape.vertices</vertices>
+			<primitive>s0_14_26Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.092826 0.006141 0.464068</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0026_BlendBone</node>
+		<geometry>
+			<vertices>s0_06_25Shape.vertices</vertices>
+			<primitive>s0_06_25Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.091249 0.003690 0.466258</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0025_BlendBone</node>
+		<geometry>
+			<vertices>s0_09_24Shape.vertices</vertices>
+			<primitive>s0_09_24Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.091034 0.001229 0.461911</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0024_BlendBone</node>
+		<geometry>
+			<vertices>s0_08_23Shape.vertices</vertices>
+			<primitive>s0_08_23Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.238393 0.038501 0.429501</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0023_BlendBone</node>
+		<geometry>
+			<vertices>s0_10_22Shape.vertices</vertices>
+			<primitive>s0_10_22Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.232950 0.036013 0.428618</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0022_BlendBone</node>
+		<geometry>
+			<vertices>s0_07_21Shape.vertices</vertices>
+			<primitive>s0_07_21Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.234087 0.033517 0.429330</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0021_BlendBone</node>
+		<geometry>
+			<vertices>s0_03_20Shape.vertices</vertices>
+			<primitive>s0_03_20Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.232221 0.031025 0.429896</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0020_BlendBone</node>
+		<geometry>
+			<vertices>s0_07_19Shape.vertices</vertices>
+			<primitive>s0_07_19Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.234088 0.028526 0.426510</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0019_BlendBone</node>
+		<geometry>
+			<vertices>s0_15_18Shape.vertices</vertices>
+			<primitive>s0_15_18Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.236720 0.026033 0.429098</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0018_BlendBone</node>
+		<geometry>
+			<vertices>s0_08_17Shape.vertices</vertices>
+			<primitive>s0_08_17Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.232985 0.023554 0.429938</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0017_BlendBone</node>
+		<geometry>
+			<vertices>s0_11_16Shape.vertices</vertices>
+			<primitive>s0_11_16Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.230249 0.021069 0.429826</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0016_BlendBone</node>
+		<geometry>
+			<vertices>s0_09_15Shape.vertices</vertices>
+			<primitive>s0_09_15Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.232862 0.018580 0.430489</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0015_BlendBone</node>
+		<geometry>
+			<vertices>s0_14_14Shape.vertices</vertices>
+			<primitive>s0_14_14Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.234544 0.016093 0.429546</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0014_BlendBone</node>
+		<geometry>
+			<vertices>s0_06_13Shape.vertices</vertices>
+			<primitive>s0_06_13Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.235070 0.013621 0.431766</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0013_BlendBone</node>
+		<geometry>
+			<vertices>s0_08_12Shape.vertices</vertices>
+			<primitive>s0_08_12Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.232516 0.011134 0.428065</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0012_BlendBone</node>
+		<geometry>
+			<vertices>s0_05_11Shape.vertices</vertices>
+			<primitive>s0_05_11Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.232192 0.008668 0.431005</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0011_BlendBone</node>
+		<geometry>
+			<vertices>s0_08_10Shape.vertices</vertices>
+			<primitive>s0_08_10Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.235215 0.006193 0.431521</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0010_BlendBone</node>
+		<geometry>
+			<vertices>s0_13_9Shape.vertices</vertices>
+			<primitive>s0_13_9Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.233943 0.003718 0.429320</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0009_BlendBone</node>
+		<geometry>
+			<vertices>s0_14_8Shape.vertices</vertices>
+			<primitive>s0_14_8Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.235959 0.001237 0.428674</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0008_BlendBone</node>
+		<geometry>
+			<vertices>s0_13_7Shape.vertices</vertices>
+			<primitive>s0_13_7Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.177986 0.018698 0.468170</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0007_BlendBone</node>
+		<geometry>
+			<vertices>s0_09_6Shape.vertices</vertices>
+			<primitive>s0_09_6Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.183303 0.016194 0.471047</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0006_BlendBone</node>
+		<geometry>
+			<vertices>s0_12_5Shape.vertices</vertices>
+			<primitive>s0_12_5Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.181069 0.013701 0.472742</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0005_BlendBone</node>
+		<geometry>
+			<vertices>s0_09_4Shape.vertices</vertices>
+			<primitive>s0_09_4Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.179992 0.011209 0.470546</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0004_BlendBone</node>
+		<geometry>
+			<vertices>s0_17_3Shape.vertices</vertices>
+			<primitive>s0_17_3Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.180487 0.008715 0.473167</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0003_BlendBone</node>
+		<geometry>
+			<vertices>s0_16_2Shape.vertices</vertices>
+			<primitive>s0_16_2Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.179596 0.006226 0.471390</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0002_BlendBone</node>
+		<geometry>
+			<vertices>s0_04_1Shape.vertices</vertices>
+			<primitive>s0_04_1Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.178120 0.003735 0.472177</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0001_BlendBone</node>
+		<geometry>
+			<vertices>s0_03_0Shape.vertices</vertices>
+			<primitive>s0_03_0Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/NY27_CatToys_02_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						alphaReference
+						<Int>97</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_enableAO
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.179882 0.001244 0.470516</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<constraints/>
+	<boundingBox>
+		<min>-0.305632 -0.000037 -0.545501</min>
+		<max>-0.065575 0.059492 -0.404021</max>
+	</boundingBox>
+	<geometrySize>243360</geometrySize>
+</root>

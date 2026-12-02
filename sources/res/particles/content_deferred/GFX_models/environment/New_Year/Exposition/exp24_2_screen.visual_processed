@@ -51,6 +51,10 @@
 						diffuseUVSpeedAlphaOffset
 						<Vector4>0.000000 0.660000 0.000000 0.000000</Vector4>
 					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
 				</material>
 				<groupOrigin>-0.911302 2.597922 0.578107</groupOrigin>
 			</primitiveGroup>

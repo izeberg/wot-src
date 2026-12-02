@@ -258,6 +258,8 @@ package net.wg.data.constants.generated
       public static const BR_SHAMROCK_SIDEBAR:String = "ShamrockSideBar";
       
       public static const BR_SHAMROCK_COLLECT:String = "ShamrockCollect";
+      
+      public static const GRINCH_HUD:String = "grinchHud";
        
       
       public function BATTLE_VIEW_ALIASES()

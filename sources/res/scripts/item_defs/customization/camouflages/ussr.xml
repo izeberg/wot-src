@@ -34526,4 +34526,51 @@
 			</tilingSettings>
 		</camouflage>
 	</itemGroup>
+	<itemGroup>
+		<userString>#vehicle_customization:camouflage/opaque</userString>
+		<season>desert</season>
+		<historical>0</historical>
+		<priceGroup>camouflages 50g notInShop</priceGroup>
+		<vehicleFilter>
+			<include>
+				<vehicles>ussr:R148_Object_430_U</vehicles>
+			</include>
+		</vehicleFilter>
+		<camouflage>
+			<id>1207</id>
+			<texture>vehicles/russian/Camouflage/R148_Object_430_U_HO26_3Dst.dds</texture>
+			<description>#vehicle_customization:camouflage/empty/description</description>
+			<scales>
+				1.2 1 0.7
+				<!--BW_String-->
+			</scales>
+			<userString>#vehicle_customization:camouflage/R148_Object_430_U_HO26_3Dst/label</userString>
+			<tags>hiddenInUI</tags>
+			<invisibilityFactor>1</invisibilityFactor>
+			<rotation>
+				<HULL>-0.320617</HULL>
+				<TURRET>-0.320617</TURRET>
+				<GUN>-0.320617</GUN>
+			</rotation>
+			<tilingSettings>
+				<type>relativewithfactor</type>
+				<factor>
+					1.69 1.69
+					<!--BW_String-->
+				</factor>
+				<offset>
+					-0.33 0.24
+					<!--BW_String-->
+				</offset>
+			</tilingSettings>
+			<palettes>
+				<palette>
+					<c0>38 27 24 255</c0>
+					<c1>166 159 149 255</c1>
+					<c2>140 116 63 255</c2>
+					<c3>0 0 0 0</c3>
+				</palette>
+			</palettes>
+		</camouflage>
+	</itemGroup>
 </root>

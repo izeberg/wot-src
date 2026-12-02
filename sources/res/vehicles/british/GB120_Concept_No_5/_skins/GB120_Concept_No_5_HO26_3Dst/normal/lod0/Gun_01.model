@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-0.350002 -0.302125 0.194726</min>
+		<max>0.350000 0.297484 5.428768</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/normal/lod0/Gun_01</nodefullVisual>
+	<parent>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/normal/lod1/Gun_01</parent>
+	<extent>32.000000</extent>
+</root>

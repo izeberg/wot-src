@@ -84,6 +84,8 @@ package net.wg.gui.components.controls
       
       private var _isFrozen:Boolean = false;
       
+      private var _showAnonymizerToolTip:Boolean = true;
+      
       public function UserNameField()
       {
          this._toolTipMgr = App.toolTipMgr;
@@ -512,13 +514,24 @@ package net.wg.gui.components.controls
          return this._userVO && this._userVO.isAnonymized;
       }
       
+      public function set showAnonymizerToolTip(param1:Boolean) : void
+      {
+         if(this._showAnonymizerToolTip != param1)
+         {
+            this._showAnonymizerToolTip = param1;
+         }
+      }
+      
       protected function onMouseRollOverHandler(param1:MouseEvent) : void
       {
          if(this._showToolTip)
          {
             if(this.isAnonymized)
             {
-               this._toolTipMgr.showComplexWithParams(TOOLTIPS.ANONYMIZER_TEAMSTATS,this._tooltipParams);
+               if(this._showAnonymizerToolTip)
+               {
+                  this._toolTipMgr.showComplexWithParams(TOOLTIPS.ANONYMIZER_TEAMSTATS,this._tooltipParams);
+               }
             }
             else if(this._altToolTip)
             {

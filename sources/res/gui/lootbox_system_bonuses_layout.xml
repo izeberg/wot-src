@@ -249,24 +249,67 @@
 	<newYear_premium>
 		<customizations>
 			<style3D>
-				<rarity>rare</rarity>
+				<rarity>epic</rarity>
+				<override>
+					<id>1399</id>
+					<priority>374</priority>
+					<rarity>rare</rarity>
+				</override>
 			</style3D>
 			<attachment>
 				<override>
-					<id>1096 1098 1100 1101 1107 1108</id>
+					<id>1270 1271 2056 2058 2066 2068</id>
 					<rarity>rare</rarity>
+				</override>
+				<override>
+					<id>1272 1273 1274 2057 2059 2060 2067 2069 2070</id>
+					<priority>330</priority>
 				</override>
 			</attachment>
 		</customizations>
 		<vehicles>
+			<priority>340</priority>
 			<rarity>common</rarity>
 			<override>
-				<id>10545 6305 52593 59201 32785 55425</id>
+				<id>65617 70689 70209 55185 53921 67601</id>
+				<priority>450</priority>
 				<rarity>epic</rarity>
 			</override>
 		</vehicles>
-		<ny26Toys>
-			<priority>30</priority>
-		</ny26Toys>
+		<gold>
+			<priority>325</priority>
+		</gold>
+		<premium_plus>
+			<priority>350</priority>
+		</premium_plus>
+		<credits>
+			<priority>345</priority>
+		</credits>
+		<currencies>
+			<ny_crystal>
+				<priority>305</priority>
+			</ny_crystal>
+			<ny_emerald>
+				<priority>305</priority>
+			</ny_emerald>
+			<ny_amber>
+				<priority>305</priority>
+			</ny_amber>
+			<ny_iron>
+				<priority>305</priority>
+			</ny_iron>
+		</currencies>
+		<hoRandomResource>
+			<priority>310</priority>
+		</hoRandomResource>
+		<ho27Toys>
+			<priority>315</priority>
+		</ho27Toys>
+		<hoToys>
+			<priority>315</priority>
+		</hoToys>
+		<hoTreeColors>
+			<priority>315</priority>
+		</hoTreeColors>
 	</newYear_premium>
 </root>

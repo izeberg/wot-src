@@ -1,0 +1,2440 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>30.000002</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Model 1</name>
+		<type>model</type>
+		<resource>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/normal/lod0/NY27_Mega_Train_01_anim.model</resource>
+		<track>
+			<name>animation</name>
+			<type>animation</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<resourceID>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/animations/NY27_Mega_Train_01_anim_01_arrive.fbx</resourceID>
+				<clipName/>
+				<speed>1.000000</speed>
+				<layer>0</layer>
+				<blendIn>constant</blendIn>
+				<blendOut>constant</blendOut>
+				<blendInTime>0.000000</blendInTime>
+				<blendOutTime>0.000000</blendOutTime>
+				<clipStartTime>0.000000</clipStartTime>
+				<clipEndTime>30.000000</clipEndTime>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>187.491989 0.325000 -85.161102</value>
+				<inTangent>-12.352429 0.000000 -3.010483</inTangent>
+				<outTangent>-12.352429 0.000000 -3.010483</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>187.080994 0.325000 -85.261505</value>
+				<inTangent>-12.352429 0.000000 -3.017233</inTangent>
+				<outTangent>-12.352346 0.000000 -3.017212</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.066667</startTime>
+				<value>186.668015 0.325000 -85.362305</value>
+				<inTangent>-12.419901 0.000000 -3.032976</inTangent>
+				<outTangent>-12.419901 0.000000 -3.028476</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.166667</startTime>
+				<value>185.423004 0.325000 -85.666199</value>
+				<inTangent>-12.528386 0.000000 -3.058358</inTangent>
+				<outTangent>-12.528457 0.000000 -3.058376</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.533333</startTime>
+				<value>180.801987 0.325000 -86.794502</value>
+				<inTangent>-12.608849 0.000000 -3.078427</inTangent>
+				<outTangent>-12.608849 0.000000 -3.078427</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.800000</startTime>
+				<value>164.824005 0.325000 -90.695496</value>
+				<inTangent>-12.415195 0.000000 -3.031224</inTangent>
+				<outTangent>-12.415195 0.000000 -3.031224</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.800000</startTime>
+				<value>152.606995 0.325000 -93.678200</value>
+				<inTangent>-11.965113 0.000000 -2.921435</inTangent>
+				<outTangent>-11.965113 0.000000 -2.921435</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>3.833330</startTime>
+				<value>140.502991 0.325000 -96.633499</value>
+				<inTangent>-11.409019 0.000000 -2.785826</inTangent>
+				<outTangent>-11.410792 0.000000 -2.785770</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.066670</startTime>
+				<value>126.804001 0.325000 -99.977898</value>
+				<inTangent>-10.790079 0.000000 -2.634384</inTangent>
+				<outTangent>-10.790292 0.000000 -2.633846</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.133330</startTime>
+				<value>115.632996 0.325000 -102.705002</value>
+				<inTangent>-10.121694 0.000000 -2.470305</inTangent>
+				<outTangent>-10.123331 0.000000 -2.472082</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.800000</startTime>
+				<value>108.970001 0.325000 -104.332001</value>
+				<inTangent>-9.788695 0.000000 -2.388392</inTangent>
+				<outTangent>-9.788695 0.000000 -2.391486</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.600000</startTime>
+				<value>101.300995 0.325000 -106.205002</value>
+				<inTangent>-9.402219 0.000000 -2.296010</inTangent>
+				<outTangent>-9.402560 0.000000 -2.294305</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.800000</startTime>
+				<value>90.460899 0.325000 -108.850998</value>
+				<inTangent>-8.757587 0.000000 -2.137483</inTangent>
+				<outTangent>-8.757822 0.000000 -2.137483</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.600000</startTime>
+				<value>83.675194 0.325000 -110.507996</value>
+				<inTangent>-8.276330 0.000000 -2.021998</inTangent>
+				<outTangent>-8.276330 0.000000 -2.018985</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>10.300000</startTime>
+				<value>78.026001 0.325000 -111.887001</value>
+				<inTangent>-7.855379 0.000000 -1.917434</inTangent>
+				<outTangent>-7.855608 0.000000 -1.917490</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>11.166700</startTime>
+				<value>71.404198 0.325000 -113.504005</value>
+				<inTangent>-7.426786 0.000000 -1.812899</inTangent>
+				<outTangent>-7.426786 0.000000 -1.812899</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>11.866700</startTime>
+				<value>66.355202 0.325000 -114.735992</value>
+				<inTangent>-7.016332 0.000000 -1.711683</inTangent>
+				<outTangent>-7.018536 0.000000 -1.715363</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>12.600000</startTime>
+				<value>61.352402 0.325000 -115.958000</value>
+				<inTangent>-6.599388 0.000000 -1.611915</inTangent>
+				<outTangent>-6.599388 0.000000 -1.611915</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.500000</startTime>
+				<value>55.612900 0.325000 -117.359001</value>
+				<inTangent>-6.096545 0.000000 -1.488042</inTangent>
+				<outTangent>-6.096545 0.000000 -1.488042</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.666700</startTime>
+				<value>48.828197 0.325000 -119.015999</value>
+				<inTangent>-5.539593 0.000000 -1.352941</inTangent>
+				<outTangent>-5.539819 0.000000 -1.350679</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.533300</startTime>
+				<value>44.266499 0.325000 -120.129005</value>
+				<inTangent>-5.033369 0.000000 -1.228814</inTangent>
+				<outTangent>-5.031771 0.000000 -1.228488</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.366699</startTime>
+				<value>40.264801 0.325000 -121.105995</value>
+				<inTangent>-4.548159 0.000000 -1.109486</inTangent>
+				<outTangent>-4.549268 0.000000 -1.112195</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>17.400000</startTime>
+				<value>35.826401 0.325000 -122.190002</value>
+				<inTangent>-4.040966 0.000000 -0.987564</inTangent>
+				<outTangent>-4.040966 0.000000 -0.987564</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>18.233299</startTime>
+				<value>32.669998 0.325000 -122.960999</value>
+				<inTangent>-3.502014 0.000000 -0.854969</inTangent>
+				<outTangent>-3.502014 0.000000 -0.854969</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>19.500000</startTime>
+				<value>28.596201 0.325000 -123.955002</value>
+				<inTangent>-2.838466 0.000000 -0.692988</inTangent>
+				<outTangent>-2.838630 0.000000 -0.692988</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>20.333300</startTime>
+				<value>26.390800 0.325000 -124.494003</value>
+				<inTangent>-2.437424 0.000000 -0.595383</inTangent>
+				<outTangent>-2.436684 0.000000 -0.595202</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>21.000000</startTime>
+				<value>24.905300 0.325000 -124.855995</value>
+				<inTangent>-1.988076 0.000000 -0.485095</inTangent>
+				<outTangent>-1.987805 0.000000 -0.487805</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.100000</startTime>
+				<value>22.982599 0.325000 -125.325996</value>
+				<inTangent>-1.412467 0.000000 -0.345278</inTangent>
+				<outTangent>-1.412654 0.000000 -0.345278</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.733299</startTime>
+				<value>22.177601 0.325000 -125.520996</value>
+				<inTangent>-1.086633 0.000000 -0.267343</inTangent>
+				<outTangent>-1.086604 0.000000 -0.263870</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>23.433300</startTime>
+				<value>21.546001 0.325000 -125.677002</value>
+				<inTangent>-0.704427 0.000000 -0.183610</inTangent>
+				<outTangent>-0.704097 0.000000 -0.181643</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>24.233299</startTime>
+				<value>21.157200 0.325000 -125.772003</value>
+				<inTangent>-0.348101 0.000000 -0.084388</inTangent>
+				<outTangent>-0.347857 0.000000 -0.077301</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>24.433300</startTime>
+				<value>21.115200 0.325000 -125.779999</value>
+				<inTangent>-0.150470 0.000000 -0.031348</inTangent>
+				<outTangent>-0.150313 0.000000 -0.041754</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>24.666700</startTime>
+				<value>21.094000 0.325000 -125.785995</value>
+				<inTangent>-0.002762 0.000000 -0.011050</inTangent>
+				<outTangent>-0.002762 0.000000 -0.011050</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>26.266701</startTime>
+				<value>21.093700 0.325000 -125.787003</value>
+				<inTangent>0.000000 0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 0.000000 -0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+			<frame>
+				<startTime>30.000000</startTime>
+				<value>21.093700 0.325000 -125.787003</value>
+				<inTangent>0.000000 0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 0.000000 -0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.000000 76.279701 -0.000000</value>
+				<inTangent>-0.000000 -0.000000 0.000000</inTangent>
+				<outTangent>-0.000000 -0.000000 0.000000</outTangent>
+				<tangentMode>66307</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Model 4</name>
+		<type>model</type>
+		<resource>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/normal/lod0/NY27_Mega_Train_04_anim.model</resource>
+		<track>
+			<name>animation</name>
+			<type>animation</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<resourceID>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/animations/NY27_Mega_Train_02_anim_01_arrive.fbx</resourceID>
+				<clipName/>
+				<speed>1.000000</speed>
+				<layer>0</layer>
+				<blendIn>constant</blendIn>
+				<blendOut>constant</blendOut>
+				<blendInTime>0.000000</blendInTime>
+				<blendOutTime>0.000000</blendOutTime>
+				<clipStartTime>0.000000</clipStartTime>
+				<clipEndTime>30.000000</clipEndTime>
+			</frame>
+		</track>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>0.000000 0.000000 15.030000</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Model 3</name>
+		<type>model</type>
+		<resource>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/normal/lod0/NY27_Mega_Train_03_anim.model</resource>
+		<track>
+			<name>animation</name>
+			<type>animation</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<resourceID>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/animations/NY27_Mega_Train_02_anim_01_arrive.fbx</resourceID>
+				<clipName/>
+				<speed>1.000000</speed>
+				<layer>0</layer>
+				<blendIn>constant</blendIn>
+				<blendOut>constant</blendOut>
+				<blendInTime>0.000000</blendInTime>
+				<blendOutTime>0.000000</blendOutTime>
+				<clipStartTime>0.000000</clipStartTime>
+				<clipEndTime>30.000000</clipEndTime>
+			</frame>
+		</track>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>0.000000 0.000000 28.049999</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Model 5</name>
+		<type>model</type>
+		<resource>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/normal/lod0/NY27_Mega_Train_05_anim.model</resource>
+		<track>
+			<name>animation</name>
+			<type>animation</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<resourceID>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/animations/NY27_Mega_Train_02_anim_01_arrive.fbx</resourceID>
+				<clipName/>
+				<speed>1.000000</speed>
+				<layer>0</layer>
+				<blendIn>constant</blendIn>
+				<blendOut>constant</blendOut>
+				<blendInTime>0.000000</blendInTime>
+				<blendOutTime>0.000000</blendOutTime>
+				<clipStartTime>0.000000</clipStartTime>
+				<clipEndTime>30.000000</clipEndTime>
+			</frame>
+		</track>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>0.000000 0.000000 41.070000</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Model 2</name>
+		<type>model</type>
+		<resource>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/normal/lod0/NY27_Mega_Train_02_anim.model</resource>
+		<track>
+			<name>animation</name>
+			<type>animation</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<resourceID>content/Hangars/hangar_NewYear/Hangar_Customization/Megadecorations/NY27_Mega_Train/animations/NY27_Mega_Train_02_anim_01_arrive.fbx</resourceID>
+				<clipName/>
+				<speed>1.000000</speed>
+				<layer>0</layer>
+				<blendIn>constant</blendIn>
+				<blendOut>constant</blendOut>
+				<blendInTime>0.000000</blendInTime>
+				<blendOutTime>0.000000</blendOutTime>
+				<clipStartTime>0.000000</clipStartTime>
+				<clipEndTime>30.000000</clipEndTime>
+			</frame>
+		</track>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>0.000000 0.000000 54.099998</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>headlight</name>
+		<type>model</type>
+		<resource>particles/content_deferred/GFX_models/New_Year/h41_NY27_Snowmobile_headlight.model</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000229 3.552740 -7.523050</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000036 179.876007 -0.000003</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>scale</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>2.546790 2.546790 2.546790</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>material property vector4</name>
+			<type>vector4</type>
+			<identifier>raysFlash_0_ncl1_1</identifier>
+			<property>lightMultipliers</property>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.110000 0.000000 0.000000 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>material property vector4</name>
+			<type>vector4</type>
+			<identifier>rays_0_ncl1_1</identifier>
+			<property>lightMultipliers</property>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.100000 0.000000 0.000000 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>steam</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_train_steam.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.343971 4.643236 1.146687</value>
+				<inTangent>0.002804 -0.009077 0.001626</inTangent>
+				<outTangent>0.002804 -0.009077 0.001626</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.000000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>27.800001</startTime>
+				<value>1.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-0.295454</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>30.000002</startTime>
+				<value>0.350000</value>
+				<inTangent>-0.295454</inTangent>
+				<outTangent>-0.234375</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>distortion</name>
+		<type>particle</type>
+		<resource>particles/new_year/effects/ny27_heat_distortion.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.023079 4.429916 -5.938452</value>
+				<inTangent>0.002183 0.003850 0.003984</inTangent>
+				<outTangent>0.002183 0.003850 0.003984</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.000000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>27.800001</startTime>
+				<value>1.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-0.295454</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>30.000002</startTime>
+				<value>0.350000</value>
+				<inTangent>-0.295454</inTangent>
+				<outTangent>-0.234375</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_01</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.816460 0.104896 -6.081564</value>
+				<inTangent>-0.038512 0.004948 -0.286866</inTangent>
+				<outTangent>-0.038512 0.004948 -0.286866</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -100.000000 0.000000</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000024</inTangent>
+				<outTangent>0.000024</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.500002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.440250</inTangent>
+				<outTangent>-0.440250</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_02</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.795662 0.107140 -6.088224</value>
+				<inTangent>0.037531 0.005054 -0.287180</inTangent>
+				<outTangent>0.037531 0.005054 -0.287180</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000017 -80.000000 -0.000006</value>
+				<inTangent>-0.000001 1.055599 -0.000000</inTangent>
+				<outTangent>-0.000001 1.055599 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>-0.000007</inTangent>
+				<outTangent>-0.000007</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.500002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.593651</inTangent>
+				<outTangent>-0.593651</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_03</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.807076 0.110265 -3.993723</value>
+				<inTangent>-0.038070 0.005201 -0.188383</inTangent>
+				<outTangent>-0.038070 0.005201 -0.188383</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.000000 -100.000000 0.000001</value>
+				<inTangent>-0.000000 -4.245283 0.000000</inTangent>
+				<outTangent>-0.000000 -4.245283 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000010</inTangent>
+				<outTangent>0.000010</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.500002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.588294</inTangent>
+				<outTangent>-0.588294</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_04</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.803200 0.105633 -3.990341</value>
+				<inTangent>0.037887 0.004983 -0.188224</inTangent>
+				<outTangent>0.037887 0.004983 -0.188224</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.000002 -80.000000 0.000006</value>
+				<inTangent>-0.000000 -4.245283 0.000000</inTangent>
+				<outTangent>-0.000000 -4.245283 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000044</inTangent>
+				<outTangent>0.000044</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.500002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.593384</inTangent>
+				<outTangent>-0.593384</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_05</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.803719 0.104868 -1.917068</value>
+				<inTangent>-0.037911 0.004947 -0.090428</inTangent>
+				<outTangent>-0.037911 0.004947 -0.090428</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.000001 -100.000000 -0.000008</value>
+				<inTangent>-0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>-0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>-0.000059</inTangent>
+				<outTangent>-0.000059</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.500002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.574666</inTangent>
+				<outTangent>-0.574666</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_06</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.809212 0.108542 -1.905027</value>
+				<inTangent>0.038170 0.005120 -0.089860</inTangent>
+				<outTangent>0.038170 0.005120 -0.089860</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.000000 -80.000000 0.000000</value>
+				<inTangent>-0.000000 -4.245283 0.000000</inTangent>
+				<outTangent>-0.000000 -4.245283 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>16.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>-0.000011</inTangent>
+				<outTangent>-0.000011</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.500002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.520589</inTangent>
+				<outTangent>-0.520589</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_07</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.805283 0.107670 2.559015</value>
+				<inTangent>-0.037985 0.005079 0.120708</inTangent>
+				<outTangent>-0.037985 0.005079 0.120708</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -100.000000 0.000006</value>
+				<inTangent>0.000000 -4.245283 0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.000001</startTime>
+				<value>1.500000</value>
+				<inTangent>-0.000002</inTangent>
+				<outTangent>-0.000002</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.451057</inTangent>
+				<outTangent>-0.451057</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_08</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.808052 0.106382 2.549011</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.000000 -80.000000 0.000002</value>
+				<inTangent>-0.000000 -4.245283 0.000000</inTangent>
+				<outTangent>-0.000000 -4.245283 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.000001</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000042</inTangent>
+				<outTangent>0.000042</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.460361</inTangent>
+				<outTangent>-0.460361</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_09</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.802513 0.109358 4.662146</value>
+				<inTangent>-0.037854 0.005158 0.219913</inTangent>
+				<outTangent>-0.037854 0.005158 0.219913</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000 -100.000000 0.000000</value>
+				<inTangent>0.000000 -4.245283 0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.000001</startTime>
+				<value>1.500000</value>
+				<inTangent>-0.000002</inTangent>
+				<outTangent>-0.000002</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.530413</inTangent>
+				<outTangent>-0.530413</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_10</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.808052 0.106382 4.645479</value>
+				<inTangent>0.038116 0.005018 0.219126</inTangent>
+				<outTangent>0.038116 0.005018 0.219126</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -80.000000 -0.000002</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.000001</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000052</inTangent>
+				<outTangent>0.000052</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.539281</inTangent>
+				<outTangent>-0.539281</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_11</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.806808 0.112298 6.754660</value>
+				<inTangent>-0.038057 0.005297 0.318616</inTangent>
+				<outTangent>-0.038057 0.005297 0.318616</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000005 -100.000000 0.000004</value>
+				<inTangent>0.000000 -4.245283 0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.000001</startTime>
+				<value>1.500000</value>
+				<inTangent>-0.000016</inTangent>
+				<outTangent>-0.000016</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.538760</inTangent>
+				<outTangent>-0.538760</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_12</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.808052 0.106382 6.746443</value>
+				<inTangent>0.038116 0.005018 0.318228</inTangent>
+				<outTangent>0.038116 0.005018 0.318228</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -80.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.000001</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000031</inTangent>
+				<outTangent>0.000031</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.536831</inTangent>
+				<outTangent>-0.536831</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_13</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.806816 0.112298 10.359240</value>
+				<inTangent>-0.000000 -0.000000 0.172468</inTangent>
+				<outTangent>-0.000000 -0.000000 0.172468</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -90.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.000001</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000047</inTangent>
+				<outTangent>0.000047</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.495435</inTangent>
+				<outTangent>-0.495435</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_14</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.808044 0.106382 10.323721</value>
+				<inTangent>-0.000000 -0.000000 0.171162</inTangent>
+				<outTangent>-0.000000 -0.000000 0.171162</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -80.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.000001</startTime>
+				<value>1.500000</value>
+				<inTangent>-0.000039</inTangent>
+				<outTangent>-0.000039</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.493147</inTangent>
+				<outTangent>-0.493147</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_15</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.806824 0.112298 12.724710</value>
+				<inTangent>-0.000000 -0.000000 0.113589</inTangent>
+				<outTangent>-0.000000 -0.000000 0.113589</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -90.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.000001</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000010</inTangent>
+				<outTangent>0.000010</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.420405</inTangent>
+				<outTangent>-0.420405</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_16</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.808044 0.106382 12.724825</value>
+				<inTangent>-0.000000 -0.000000 0.286047</inTangent>
+				<outTangent>-0.000000 -0.000000 0.286047</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -80.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.000001</startTime>
+				<value>1.500000</value>
+				<inTangent>-0.000103</inTangent>
+				<outTangent>-0.000103</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.549379</inTangent>
+				<outTangent>-0.549379</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_17</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.807762 0.106381 20.524593</value>
+				<inTangent>-0.122101 -0.000000 0.589403</inTangent>
+				<outTangent>-0.122101 -0.000000 0.589403</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -100.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.000001</startTime>
+				<value>1.500000</value>
+				<inTangent>-0.002230</inTangent>
+				<outTangent>-0.002230</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.511681</inTangent>
+				<outTangent>-0.511681</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_18</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.823288 0.113220 25.590168</value>
+				<inTangent>0.015660 0.000517 0.010952</inTangent>
+				<outTangent>0.015660 0.000517 0.010952</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -80.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.250000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.500001</startTime>
+				<value>1.250000</value>
+				<inTangent>-0.003576</inTangent>
+				<outTangent>-0.003576</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>21.500002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.467575</inTangent>
+				<outTangent>-0.467575</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_19</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.821396 0.106381 25.571056</value>
+				<inTangent>-0.123131 -0.000000 0.970748</inTangent>
+				<outTangent>-0.123131 -0.000000 0.970748</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -100.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.250000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.500001</startTime>
+				<value>1.250000</value>
+				<inTangent>-0.000048</inTangent>
+				<outTangent>-0.000048</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>21.500002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.398656</inTangent>
+				<outTangent>-0.398656</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_20</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.817856 0.106380 33.706284</value>
+				<inTangent>0.000741 -0.000000 1.585501</inTangent>
+				<outTangent>0.000741 -0.000000 1.585501</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -80.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.000000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.000001</startTime>
+				<value>1.000000</value>
+				<inTangent>-0.000035</inTangent>
+				<outTangent>-0.000035</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>21.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.339310</inTangent>
+				<outTangent>-0.339310</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_21</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.796669 0.106381 33.711205</value>
+				<inTangent>-0.121263 -0.000000 1.585872</inTangent>
+				<outTangent>-0.121263 -0.000000 1.585872</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -100.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.000000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>14.000001</startTime>
+				<value>1.000000</value>
+				<inTangent>-0.000030</inTangent>
+				<outTangent>-0.000030</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>21.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.300177</inTangent>
+				<outTangent>-0.300177</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_22</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.826431 0.106381 20.513500</value>
+				<inTangent>0.001389 -0.000000 0.588565</inTangent>
+				<outTangent>0.001389 -0.000000 0.588565</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -80.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>15.000001</startTime>
+				<value>1.500000</value>
+				<inTangent>0.000022</inTangent>
+				<outTangent>0.000022</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>22.000002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.463293</inTangent>
+				<outTangent>-0.463293</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_23</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>-0.826553 0.106381 46.567726</value>
+				<inTangent>-0.001786 -0.000000 0.768318</inTangent>
+				<outTangent>-0.001786 -0.000000 0.768318</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -100.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.000000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.500001</startTime>
+				<value>1.000000</value>
+				<inTangent>-0.000043</inTangent>
+				<outTangent>-0.000043</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>20.500002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.306363</inTangent>
+				<outTangent>-0.306363</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>snow_24</name>
+		<type>particle</type>
+		<resource>particles/New_Year/effects/NY27_snow_wheels.eff</resource>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000000</duration>
+				<value>Model 1|root_train_1</value>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.820908 0.106379 46.582550</value>
+				<inTangent>0.000182 -0.000000 0.769498</inTangent>
+				<outTangent>0.000182 -0.000000 0.769498</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000001 -80.000000 -0.000003</value>
+				<inTangent>0.000000 -4.245283 -0.000000</inTangent>
+				<outTangent>0.000000 -4.245283 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.000000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>13.500001</startTime>
+				<value>1.000000</value>
+				<inTangent>0.000040</inTangent>
+				<outTangent>0.000040</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>20.500002</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.300763</inTangent>
+				<outTangent>-0.300763</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>particleSize</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.200000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Sound 0</name>
+		<type>sound</type>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>30.000002</duration>
+				<value>Model 1|</value>
+			</frame>
+		</track>
+		<track>
+			<name>Sound</name>
+			<type>sound</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>23.966667</duration>
+				<sequenceSound>hangar_newyear_ambient_train_bridge</sequenceSound>
+				<type>play_till_end</type>
+				<fade>3.000000</fade>
+			</frame>
+		</track>
+		<track>
+			<name>Sound</name>
+			<type>sound</type>
+			<frame>
+				<startTime>21.500002</startTime>
+				<duration>0.033333</duration>
+				<sequenceSound>hangar_newyear_ambient_train_steam_burst</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>22.100000</startTime>
+				<duration>0.033335</duration>
+				<sequenceSound>hangar_newyear_ambient_train_whistle</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>22.533335</startTime>
+				<duration>0.033333</duration>
+				<sequenceSound>hangar_newyear_ambient_train_steam_burst</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>24.100000</startTime>
+				<duration>0.033333</duration>
+				<sequenceSound>hangar_newyear_ambient_train_steam_burst</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>24.700001</startTime>
+				<duration>0.033333</duration>
+				<sequenceSound>hangar_newyear_ambient_train_whistle</sequenceSound>
+				<type>one_shot</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+		<track>
+			<name>Sound</name>
+			<type>sound</type>
+			<frame>
+				<startTime>23.433334</startTime>
+				<duration>6.566668</duration>
+				<sequenceSound>hangar_newyear_ambient_train_station</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

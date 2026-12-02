@@ -122,12 +122,14 @@ def addClientUnitCmd(extClientUnitCmd, personality):
     CMD_NAMES.update({value:attr for attr, value in viewitems(extraAttrs)})
 
 
-def addAttackReasonTypesFromExtension(extAttackReasonType, personality):
+def addAttackReasonTypesFromExtension(extAttackReasonType, personality, afterDeathBattleFeedbackReasons=None):
     extraAttrs = extAttackReasonType.getExtraAttrs()
     extraValues = sorted(viewvalues(extraAttrs))
     extAttackReasonType.inject(personality)
     ATTACK_REASONS.extend(extraValues)
     ATTACK_REASON_INDICES.update(dict((value, index) for index, value in enumerate(ATTACK_REASONS)))
+    if afterDeathBattleFeedbackReasons:
+        constants.BATTLE_FEEDBACK_REASONS_AFTER_DEATH.update(afterDeathBattleFeedbackReasons)
 
 
 def addDamageResistanceReasonsFromExtension(extDmgResistReasonType, personality):
@@ -1042,6 +1044,10 @@ class AbstractBattleMode(object):
     def registerDevReplayMode(self):
         if not IS_DEVELOPMENT:
             self.registerNonReplayMode()
+
+    def registerQueueCtrlMatchmakerStatsName(self, matchmakerStatsSectionName):
+        from battle_modes.QueueController import registerMatchmakerStatsName
+        registerMatchmakerStatsName(self._QUEUE_TYPE, matchmakerStatsSectionName)
 
     def registerControlModes(self):
         from AvatarInputHandler import OVERWRITE_CTRLS_DESC_MAP, addEmptyIfNotExits

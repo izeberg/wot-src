@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0</identifier>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>117</materialKind>
+					<fx>shaders/std_effects/PBS_ext.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/Outland/hd_out_UNI_064_Constellation/hd_out_UNI_064_Constellation_05_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Outland/hd_out_UNI_064_Constellation/hd_out_UNI_064_Constellation_05_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/Outland/hd_out_UNI_064_Constellation/hd_out_UNI_064_Constellation_05_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>-0.000005 0.000000 0.000025</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				1
+				<material>
+					<identifier>s_nd1</identifier>
+					<fx>shaders/custom/emissive_playground.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>117</materialKind>
+					<property>
+						angleFalloffParams
+						<Vector4>4.000000 6.500000 0.500000 0.000000</Vector4>
+					</property>
+					<property>
+						destBlend
+						<Int>2</Int>
+					</property>
+					<property>
+						doubleSided
+						<Bool>true</Bool>
+					</property>
+					<property>
+						emissionMap
+						<Texture>content/Outland/hd_out_UNI_064_Constellation/hd_out_UNI_064_Constellation_05_emissive.dds</Texture>
+					</property>
+					<property>
+						g_contrast
+						<Float>5.000000</Float>
+					</property>
+					<property>
+						g_offsetBlack
+						<Float>0.880000</Float>
+					</property>
+					<property>
+						g_tint
+						<Vector4>1.000000 0.572549 0.200000 1.000000</Vector4>
+					</property>
+					<property>
+						g_zeroPhaseLum
+						<Float>0.840000</Float>
+					</property>
+					<property>
+						pattern
+						<Texture>content/Outland/hd_out_UNI_064_Constellation/hd_out_UNI_064_Constellation_05_emissive.dds</Texture>
+					</property>
+					<property>
+						patternFilteringMode
+						<Int>1</Int>
+					</property>
+					<property>
+						phaseMap
+						<Texture>content/Outland/hd_out_UNI_064_Constellation/hd_out_UNI_064_Constellation_05_controlmap.dds</Texture>
+					</property>
+					<property>
+						speed
+						<Float>0.500000</Float>
+					</property>
+					<property>
+						srcBlend
+						<Int>3</Int>
+					</property>
+					<property>
+						usePhaseMap
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.000005 0.000000 0.000029</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-4.960049 -41.143360 -41.143330</min>
+		<max>4.960039 41.143360 41.143387</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>15488</geometrySize>
+</root>

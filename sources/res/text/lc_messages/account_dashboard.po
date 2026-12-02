@@ -207,11 +207,32 @@ msgstr ""
 msgid "premiumQuests/heading"
 msgstr "Premium Missions"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Credit Reserve"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Free XP Reserve"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Tier X Premium vehicle required"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Gold Reserve"
+
+msgid "reserveStock/premiumRequired"
+msgstr "WoT Premium Account required"
+
+msgid "reserveStock/reserveFull"
+msgstr "Reserve Full"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Temporarily unavailable"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "WoT Plus required"
 
 msgid "temporarilyUnavailable"
 msgstr "Temporarily unavailable"

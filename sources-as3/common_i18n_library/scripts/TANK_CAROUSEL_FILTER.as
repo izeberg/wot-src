@@ -75,6 +75,10 @@ package
       
       public static const TOOLTIP_CRYSTALS_BODY:String = "#tank_carousel_filter:tooltip/crystals/body";
       
+      public static const TOOLTIP_FREEXPRESERVE_HEADER:String = "#tank_carousel_filter:tooltip/freeXpReserve/header";
+      
+      public static const TOOLTIP_FREEXPRESERVE_BODY:String = "#tank_carousel_filter:tooltip/freeXpReserve/body";
+      
       public static const TOOLTIP_CLANRENTED_HEADER:String = "#tank_carousel_filter:tooltip/clanRented/header";
       
       public static const TOOLTIP_CLANRENTED_BODY:String = "#tank_carousel_filter:tooltip/clanRented/body";

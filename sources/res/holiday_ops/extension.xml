@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<FeatureName>holiday_ops</FeatureName>
+	<IsEnabled>true</IsEnabled>
+	<Personality>HolidayOpsPersonality</Personality>
+	<Components>
+		<StaticComponents>
+			<HolidayOpsComponent/>
+		</StaticComponents>
+	</Components>
+	<Entities/>
+	<cgf>
+		<script>
+			<module>client.holiday_ops_client_cgf_module</module>
+		</script>
+	</cgf>
+</root>

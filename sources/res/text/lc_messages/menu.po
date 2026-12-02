@@ -1318,14 +1318,14 @@ msgstr "BONDS FOR EVENTS"
 
 msgid "crystals/info/tab/earn/level/description"
 msgstr ""
-"Bonds are earned in %(level10And11) researchable vehicles and %(level9) Premium vehicles\n"
+"Bonds are earned in %(level10And11) researchable vehicles and %(level9And10) Premium vehicles\n"
 "with an active indicator in the following mode:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "Tier X-XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "Tier IX"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "Tier IX–X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr ""
@@ -1369,12 +1369,18 @@ msgstr "Victory"
 
 msgid "crystals/info/tab/get/description"
 msgstr ""
-"Fight in Random Battles in vehicles with an active indicator for earning "
+"Fight in %(randomBattles)s in vehicles with an active indicator for earning "
 "bonds. The higher your position in the battle results by base experience "
 "earned, the more bonds you receive for the battle."
 
-msgid "crystals/info/tab/get/random"
-msgstr "RANDOM BATTLE"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Random Battles"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Tier IX Premium and Tier X–XI Researchable Vehicles"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Tier X Premium Vehicles"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Conditions for Receiving"

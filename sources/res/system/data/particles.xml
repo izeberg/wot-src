@@ -3150,6 +3150,10 @@
 		</preload>
 		<preload>
 			<shader>\data\shaders\ps.fx</shader>
+			<texture>particles/content_deferred/PFX_textures/eff_tex_hangar_v4.dds</texture>
+		</preload>
+		<preload>
+			<shader>\data\shaders\ps.fx</shader>
 			<texture>particles/content_deferred/PFX_textures/105_germany_smoke.dds</texture>
 		</preload>
 		<preload>
@@ -3173,8 +3177,12 @@
 			<texture>particles/content_deferred/PFX_textures/eff_tex_fog.dds</texture>
 		</preload>
 		<preload>
+			<shader>\data\shaders\ps_long.fx</shader>
+			<texture>particles/content_deferred/PFX_textures/grinch_atlas.dds</texture>
+		</preload>
+		<preload>
 			<shader>\data\shaders\ps.fx</shader>
-			<texture>particles/content_deferred/PFX_textures/eff_tex_hangar_v4.dds</texture>
+			<texture>particles/content_deferred/PFX_textures/flame_03.dds</texture>
 		</preload>
 		<preload>
 			<shader>\data\shaders\ps.fx</shader>
@@ -3187,6 +3195,14 @@
 		<preload>
 			<shader>\data\shaders\ps.fx</shader>
 			<texture>particles/content_deferred/PFX_textures/smoke.dds</texture>
+		</preload>
+		<preload>
+			<shader>\data\shaders\ps.fx</shader>
+			<texture>particles/content_deferred/PFX_textures/grinch_paper_01.dds</texture>
+		</preload>
+		<preload>
+			<shader>\data\shaders\ps.fx</shader>
+			<texture>particles/content_deferred/PFX_textures/pencil_rinds.dds</texture>
 		</preload>
 		<fn_effect_bin>particles/tank/customization/It36_Progetto_C45_mod_71_M/it36_movement_sand.eff</fn_effect_bin>
 		<fn_effect_bin>particles/tank/customization/It36_Progetto_C45_mod_71_M/it36_idle_sand.eff</fn_effect_bin>
@@ -3267,10 +3283,6 @@
 		<fn_effect_bin>particles/Tank/mechanics/heatmech_ac_distortion.eff</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/mechanics/heatmech_ac_smoke_gun.eff</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/mechanics/coolingmech_smoke_gun.eff</fn_effect_bin>
-		<fn_effect_bin>particles/Tank/mechanics/charge_quickshot_gorilla.eff</fn_effect_bin>
-		<fn_effect_bin>particles/Tank/mechanics/start_exhaust_diesel_bwmt.eff</fn_effect_bin>
-		<fn_effect_bin>particles/Tank/mechanics/start_exhaust_fire_bwmt.eff</fn_effect_bin>
-		<fn_effect_bin>particles/Tank/mechanics/idle_exhaust_diesel_bwmt.eff</fn_effect_bin>
 		<fn_effect_bin>particles/tank/customization/A158_T832_BX_T_3DSt/A158_T832_BX_T_3DSt_eye_glow.eff</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/customization/A83_T110E4_Dl_22_3Dst/A83_T110E4_Dl_22_3Dst_brazier.eff</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/customization/GB133_Charioteer_MkVII_HBP_3DSt/GB133_Charioteer_MkVII_HBP_3DSt_smoke.eff</fn_effect_bin>
@@ -3373,10 +3385,6 @@
 		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/heatmech_ac_distortion.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/heatmech_ac_smoke_gun.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/coolingmech_smoke_gun.vfx</fn_effect_bin>
-		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/charge_quickshot_gorilla.vfx</fn_effect_bin>
-		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/start_exhaust_diesel_bwmt.vfx</fn_effect_bin>
-		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/start_exhaust_fire_bwmt.vfx</fn_effect_bin>
-		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/idle_exhaust_diesel_bwmt.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/customization/Ch62_BZ_75_M/Ch62_hull_hit.eff</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/customization/Ch62_BZ_75_M/Ch62_steam.eff</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/customization/Ch62_BZ_75_M/Ch62_steam_smoke.eff</fn_effect_bin>
@@ -3403,12 +3411,6 @@
 		<fn_effect_bin>particles/content_deferred/PFX/Tank/customization/A176_M103_110_HBP_3Dst/Torch_Default.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/Tank/customization/A176_M103_110_HBP_3Dst/Torch_Move.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/Tank/customization/A176_M103_110_HBP_3Dst/Torch_Stop.vfx</fn_effect_bin>
-		<fn_effect_bin>particles/Tank/mechanics/extinguisher_base_steam.eff</fn_effect_bin>
-		<fn_effect_bin>particles/Tank/mechanics/extinguisher_steam_single.eff</fn_effect_bin>
-		<fn_effect_bin>particles/Tank/mechanics/heat_coil.eff</fn_effect_bin>
-		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/extinguisher_base_steam.vfx</fn_effect_bin>
-		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/extinguisher_steam_single.vfx</fn_effect_bin>
-		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/heat_coil.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/mechanics/chamber_shot_tiny.eff</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/chamber_shot_tiny.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/mechanics/chamber_shot.eff</fn_effect_bin>
@@ -3498,6 +3500,10 @@
 		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_111_Celestial_Chest/cus_111_chest_hit.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/3D_Customization/Cus_138_BP18_Locker/Cus_138_BP18_Locker_dust.eff</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_138_BP18_Locker/Cus_138_BP18_Locker_dust.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/3D_Customization/Cus_271_Space_CrewStuff/Cus_271_Space_CrewStuff_steam.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_271_Space_CrewStuff/Cus_271_Space_CrewStuff_steam.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/3D_Customization/Cus_271_Space_CrewStuff/Cus_271_Space_CrewStuff_steam_idle.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_271_Space_CrewStuff/Cus_271_Space_CrewStuff_steam_idle.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/tank/rocket_accelerator/idle_fire_big01.eff</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/Tank/rocket_accelerator/idle_fire_big01.vfx</fn_effect_bin>
 		<preloadVisual>particles/gpu_mesh/mesh/metal_sheet_medium_02.visual</preloadVisual>
@@ -3525,6 +3531,10 @@
 		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_103_A15_Mouse_Mascot/Cus_103_killed_1.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/3D_Customization/Cus_103_A15_Mouse_Mascot/Cus_103_killed_3.eff</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_103_A15_Mouse_Mascot/Cus_103_killed_3.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/3D_Customization/Cus_296_Takeout_Popcorn/Cus_296_Takeout_Popcorn_Steam.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_296_Takeout_Popcorn/Cus_296_Takeout_Popcorn_Steam.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/3D_Customization/Cus_296_Takeout_Popcorn/Cus_296_Takeout_Popcorn.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_296_Takeout_Popcorn/Cus_296_Takeout_Popcorn.vfx</fn_effect_bin>
 		<preloadVisual>particles/Tank/mechanics/ion_engine_arc.visual</preloadVisual>
 		<preloadVisual>particles/Tank/mechanics/ion_engine_arc_sparks.visual</preloadVisual>
 		<preloadVisual>particles/Tank/mechanics/ion_engine_dots.visual</preloadVisual>
@@ -3561,13 +3571,6 @@
 		<fn_effect_bin>particles/3D_Customization/Cus_171_Lunar_Fireworks/cus_171_fireworks_trail_big.eff</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_171_Lunar_Fireworks/cus_171_fireworks_trail_big.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_171_Lunar_Fireworks/cus_171_fireworks_secondary_s.vfx</fn_effect_bin>
-		<fn_effect_bin>particles/3D_Customization/Cus_216_LS_GasBaloons/Cus_216_LS_GasBaloons_Smoke.eff</fn_effect_bin>
-		<fn_effect_bin>particles/3D_Customization/Cus_113_Historical_M129/Cus_113_Historical_M129.eff</fn_effect_bin>
-		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_113_Historical_M129/Cus_113_Historical_M129.vfx</fn_effect_bin>
-		<fn_effect_bin>particles/3D_Customization/Cus_229_Challenges_Insignia/Cus_229_Challenges_Insignia_fire.eff</fn_effect_bin>
-		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_229_Challenges_Insignia/Cus_229_Challenges_Insignia_fire.vfx</fn_effect_bin>
-		<fn_effect_bin>particles/3D_Customization/Cus_233_Challenges_Armor/cus_233_challenges_armor_smoke.eff</fn_effect_bin>
-		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_233_Challenges_Armor/cus_233_challenges_armor_smoke.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/customization/Ch47_BZ_176_KS_3Dst/Ch47_BZ_176_KS_3Dst_smoke_idle.eff</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/Tank/customization/Ch47_BZ_176_KS_3Dst/Ch47_BZ_176_KS_3Dst_smoke_idle.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/customization/Ch47_BZ_176_KS_3Dst/Ch47_BZ_176_KS_3Dst_smoke_trigger.eff</fn_effect_bin>
@@ -3589,6 +3592,7 @@
 		<preloadVisual>particles/3D_Customization/Cus_284_FCN_Totem/Cus_284_FCN_Totem_eyes.visual</preloadVisual>
 		<preloadVisual>particles/3D_Customization/Cus_284_FCN_Totem/Cus_284_FCN_Totem_smoke.visual</preloadVisual>
 		<preloadVisual>particles/3D_Customization/Cus_284_FCN_Totem/Cus_284_FCN_Totem_idle.visual</preloadVisual>
+		<preloadVisual>particles/3D_Customization/Cus_274_Polar_Lights/Cus_274_Polar_Lights_lights.visual</preloadVisual>
 		<fn_effect_bin>particles/3D_Customization/Cus_284_FCN_Totem/Cus_284_glow.eff</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_284_FCN_Totem/Cus_284_glow.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/3D_Customization/Cus_254_BP21_R_Machinegun/Cus_254_shot_12mm.eff</fn_effect_bin>
@@ -3787,10 +3791,124 @@
 		<fn_effect_bin>particles/3D_Customization/Cus_304_BP21_Demon/Cus_304_BP21_demon_eye.eff</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_304_BP21_Demon/Cus_304_BP21_Demon_charge.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_304_BP21_Demon/Cus_304_BP21_demon_eye.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/mechanics/charge_quickshot_gorilla.eff</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/mechanics/start_exhaust_diesel_bwmt.eff</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/mechanics/start_exhaust_fire_bwmt.eff</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/mechanics/idle_exhaust_diesel_bwmt.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/charge_quickshot_gorilla.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/start_exhaust_diesel_bwmt.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/start_exhaust_fire_bwmt.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/idle_exhaust_diesel_bwmt.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/mechanics/extinguisher_base_steam.eff</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/mechanics/extinguisher_steam_single.eff</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/mechanics/heat_coil.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/extinguisher_base_steam.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/extinguisher_steam_single.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/mechanics/heat_coil.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Environment/winter_raid_26/abilities/ability_guided_missiles_explosion_01.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Environment/winter_raid_26/abilities/ability_guided_missiles_explosion_01.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/rocket_accelerator/ra_paper_loop_2.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/rocket_accelerator/ra_paper_loop_2.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/rocket_accelerator/ra_paper_in.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/rocket_accelerator/ra_paper_in.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/rocket_accelerator/ra_paper_out.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/rocket_accelerator/ra_paper_out.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Environment/winter_raid_26/abilities/ability_ram_02.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Environment/winter_raid_26/abilities/ability_ram_02.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Environment/winter_raid_26/abilities/ability_sonar_blast.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Environment/winter_raid_26/abilities/ability_sonar_blast.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Environment/winter_raid_26/abilities/ability_dart_splash.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Environment/winter_raid_26/abilities/ability_dart_splash.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/tank/auto_shoot/hits/grinch_hit_paper_small_ac.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/tank/auto_shoot/hits/grinch_hit_paper_small_ac.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/auto_shoot/hits/quality_set_0_grinch_hit_paper_small_ac.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/auto_shoot/hits/forcefieldHit_grinch_hit_paper_small_ac.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/tank/auto_shoot/shots/grinch_shot_ac.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/tank/auto_shoot/shots/grinch_shot_ac.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/auto_shoot/shots/grinch_shot_ac_ForceField.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/tank/auto_shoot/shots/grinch_shot_ac_end.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/tank/auto_shoot/shots/grinch_shot_ac_end.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/tank/auto_shoot/shots/grinch_shot_ac_start.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/tank/auto_shoot/shots/grinch_shot_ac_start.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/auto_shoot/shots/grinch_shot_ac_start_ForceField_start.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/tank/destruction/grinch_destruction_large.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/tank/destruction/grinch_destruction_large.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/destruction/quality_set_0_grinch_destruction_large.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/tank/destruction/grinch_destruction_medium.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/tank/destruction/grinch_destruction_medium.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/destruction/quality_set_0_grinch_destruction_medium.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/tank/destruction/grinch_destruction_small.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/tank/destruction/grinch_destruction_small.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/destruction/quality_set_0_grinch_destruction_small.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/tank/destruction/grinch_destruction_turret.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/tank/destruction/grinch_destruction_turret.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/destruction/quality_set_0_grinch_destruction_turret.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/destruction/grinch_destruction_ice_capture.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/destruction/grinch_destruction_ice_capture.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/destruction/quality_set_0_grinch_destruction_ice_capture.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/tank/shots/grinch_shot_medium.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/tank/shots/grinch_shot_medium.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/shots/grinch_shot_medium_ForceField.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/tank/shots/grinch_shot_small.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/tank/shots/grinch_shot_small.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/shots/grinch_shot_small_ForceField.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/tank/shots/grinch_shot_large.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/tank/shots/grinch_shot_large.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/shots/grinch_shot_large_ForceField.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/shells_eff/grinch_hit_paper_large.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/shells_eff/grinch_hit_paper_large.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Shells_Eff/forcefieldHit_grinch_hit_paper_large.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Shells_Eff/quality_set_0_grinch_hit_paper_large.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/shells_eff/grinch_hit_paper_medium.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/shells_eff/grinch_hit_paper_medium.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Shells_Eff/quality_set_0_grinch_hit_paper_medium.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Shells_Eff/forcefieldHit_grinch_hit_paper_medium.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/shells_eff/grinch_hit_paper_small.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/shells_eff/grinch_hit_paper_small.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Shells_Eff/quality_set_0_grinch_hit_paper_small.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Shells_Eff/forcefieldHit_grinch_hit_paper_small.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Environment/interior/226_gift_attack_paper_health_02.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Environment/interior/226_gift_attack_paper_health_02.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Environment/interior/226_gift_attack_paper_snow_fall_02.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Environment/interior/226_gift_attack_paper_snow_fall_02.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Shells_Eff/grinch_trace_large.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Shells_Eff/grinch_trace_large.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Shells_Eff/grinch_trace_main.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Shells_Eff/grinch_trace_main.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Shells_Eff/grinch_hit_paper_glue_large.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Strike_Eff/grinch_hit_paper_glue_large.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Shells_Eff/fep_ny_shellFall_large_HE.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Shells_Eff/fep_ny_shellFall_large_he.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/environment/interior/226_gift_attack_snow_dust_04.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Environment/interior/226_gift_attack_snow_dust_04.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/environment/winter_raid_26/map/jumper_platform.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Environment/winter_raid_26/map/jumper_platform.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/environment/winter_raid_26/map/jumper_platform_splash.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Environment/winter_raid_26/map/jumper_platform_splash.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/environment/winter_raid_26/abilities/ability_jump_jump_pad.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Environment/winter_raid_26/abilities/ability_jump_jump_pad.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/null.eff</fn_effect_bin>
+		<fn_effect_bin>particles/environment/winter_raid_26/abilities/ability_goo_shot_muzzle_splash.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Environment/winter_raid_26/abilities/ability_goo_shot_muzzle_splash.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Environment/winter_raid_26/abilities/ability_sonar_marked.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Environment/winter_raid_26/abilities/ability_sonar_marked.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/tank_collision_paper.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/tank_collision_paper.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/Tank/tank_collision_paper_big.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/Tank/tank_collision_paper_big.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/3D_Customization/Cus_216_LS_GasBaloons/Cus_216_LS_GasBaloons_Smoke.eff</fn_effect_bin>
+		<fn_effect_bin>particles/3D_Customization/Cus_113_Historical_M129/Cus_113_Historical_M129.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_113_Historical_M129/Cus_113_Historical_M129.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/3D_Customization/Cus_229_Challenges_Insignia/Cus_229_Challenges_Insignia_fire.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_229_Challenges_Insignia/Cus_229_Challenges_Insignia_fire.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/3D_Customization/Cus_233_Challenges_Armor/cus_233_challenges_armor_smoke.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_233_Challenges_Armor/cus_233_challenges_armor_smoke.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/customization/GB130_FV225_Collector_DMC_3Dst/GB130_FV225_Collector_DMC_3Dst_saw_sparks.eff</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/Tank/customization/GB130_FV225_Collector_DMC_3Dst/GB130_FV225_Collector_DMC_3Dst_saw_sparks.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/Tank/customization/G165_Erich_Konzept_I_NC_3Dst/g165_mgun_shooting.eff</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/Tank/customization/G165_Erich_Konzept_I_NC_3Dst/g165_mgun_shooting.vfx</fn_effect_bin>
+		<fn_effect_bin>particles/3D_Customization/Cus_166_ArmiesGB_Machinegun/Cus_166_ArmiesGB_Machinegun.eff</fn_effect_bin>
+		<fn_effect_bin>particles/content_deferred/PFX/3D_Customization/Cus_166_ArmiesGB_Machinegun/Cus_166_ArmiesGB_Machinegun.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/Environment/Battle_Royal/Afterburning/br_nitro_gearup.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/Environment/Battle_Royal/Afterburning/br_nitro_idle.vfx</fn_effect_bin>
 		<fn_effect_bin>particles/content_deferred/PFX/Environment/Battle_Royal/Afterburning/br_nitro_load.vfx</fn_effect_bin>

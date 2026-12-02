@@ -1,0 +1,157 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: World Of Tanks\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2010-06-01 10:00+0300\n"
+"PO-Revision-Date: 2010-06-01 10:00+0300\n"
+"Last-Translator: WoT Translator <noreply@wargaming.net>\n"
+"Language-Team: WoT Team <noreply@wargaming.net>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "bonusName/ny_gp"
+msgstr "Gift Coins"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr ""
+"Use resources to open doors and receive gifts every day through {{date}}. You will be able to open\n"
+"the final door for December 31 free of charge."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr ""
+"Resources can be obtained for completing missions, collected daily from your"
+" Village and in your Best Friends' Villages, or received in Large Boxes."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Not Enough Resources"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr ""
+"Open the remaining Advent Calendar doors using Holiday Ops resources by "
+"{{date}}."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Gift Terminal Token added"
+
+msgid "notification/ny_gp/title"
+msgstr "Gift Coins added"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D attachments"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Random tree color"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Credits"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Gold"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Tier VIII–X vehicle"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Random resources"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Tier II–V Premium vehicle"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Warm Amber"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Rock Crystal"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Pure Emerald"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Meteoric Iron"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Days of WoT Premium Account"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Random decoration"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D styles for Tier IX–X vehicles"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Large New Year Box"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "EACH BOX CONTAINS"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr ""
+"Drop chance of items from the list: {{@ style (color "
+"#FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural ""
+"plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] ""
+"Open {{@ style (color #FFE4C0)}} {{count}} more Calendar door{{/}} to "
+"receive this gift."
+msgstr[1] ""
+"Open {{@ style (color #FFE4C0)}} {{count}} more Calendar doors{{/}} to "
+"receive this gift."
+msgstr[2] ""
+"Open {{@ style (color #FFE4C0)}} {{count}} more Calendar doors{{/}} to "
+"receive this gift."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Gift not claimed in time"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Not received"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Receive the previous gift in the Progression to unlock."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Received"
+
+msgid "purchaseView/cancel"
+msgstr "Cancel"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr ""
+"Resources can be obtained for completing missions,\n"
+"collected daily from your Village and in your Best Friends' Villages, or received in Large Boxes."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Not Enough Resources"
+
+msgid "purchaseView/open"
+msgstr "Open"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "To Boxes"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Click to go to Large Boxes"
+
+msgid "server_error"
+msgstr ""
+"The operation is temporarily unavailable due to technical reasons. Please "
+"try again later."
