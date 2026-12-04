@@ -181,7 +181,7 @@ class BonusProbabilitiesView(ViewImpl):
     def __closeStorageView(self):
         view = self.__guiLoader.windowsManager.getViewByLayoutID(R.views.gui_lootboxes.lobby.gui_lootboxes.StorageView())
         if view:
-            view.destroy()
+            view.destroyWindow()
 
     @replaceNoneKwargsModel
     def __update(self, model=None):

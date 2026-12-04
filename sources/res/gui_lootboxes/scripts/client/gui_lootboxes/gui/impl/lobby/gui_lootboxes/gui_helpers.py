@@ -1,3 +1,4 @@
+import typing
 from collections import namedtuple
 from gui.impl.gen import R
 from gui.impl.lobby.loot_box.loot_box_helper import getLootBoxIDFromToken
@@ -7,11 +8,12 @@ from gui_lootboxes.gui.impl.gen.view_models.views.lobby.gui_lootboxes.lb_bonus_t
 from helpers import dependency
 from shared_utils import first
 from skeletons.gui.shared import IItemsCache
-from constants import LOOTBOX_TOKEN_PREFIX
 from gui_lootboxes.gui.shared.events import LootBoxesEvent
 from gui_lootboxes.gui.impl.gen.view_models.views.lobby.gui_lootboxes.lootbox_key_view_model import LootboxKeyViewModel
 from gui.shared import g_eventBus, EVENT_BUS_SCOPE
-from gui.shared.gui_items.loot_box import LootBoxKey
+if typing.TYPE_CHECKING:
+    from typing import Optional, Dict
+    from gui.shared.gui_items.loot_box import LootBox, LootBoxKey
 VEHICLES_BONUS_NAME = 'vehicles'
 _VideoRewardData = namedtuple('_VideoRewardData', ('bonus', 'video', 'isGuaranteed',
                                                    'lootbox'))
@@ -55,8 +57,13 @@ def getVideoResForLootbox(lootboxToken, itemsCache=None):
 
 
 @dependency.replace_none_kwargs(itemsCache=IItemsCache)
-def getOpenedLootBoxFromRewards(rewards, itemsCache=None):
-    return first(itemsCache.items.tokens.getLootBoxByTokenID(tID) for tID, tData in rewards.get('tokens', {}).iteritems() if tID.startswith(LOOTBOX_TOKEN_PREFIX) and tData.get('count', 0) < 0)
+def getOpenedLootBoxFromRewards(resultData, itemsCache=None):
+    openedLootBoxes = resultData.get('extData', {}).get('openedLootBoxes', {})
+    if not openedLootBoxes:
+        return None
+    else:
+        boxID = first(openedLootBoxes.keys())
+        return itemsCache.items.tokens.getLootBoxByID(boxID)
 
 
 def _videoRewardsSortOrder(rewards, order):

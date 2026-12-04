@@ -127,6 +127,8 @@
 			</teamBasePositions>
 		</maps_training>
 		<comp7>
+			<winnerIfTimeout>1</winnerIfTimeout>
+			<winnerIfExtermination>1</winnerIfExtermination>
 			<visualScript>
 				<server>
 					<plan>PointsOfInterest/pointsOfInterest</plan>
