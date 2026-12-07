@@ -27,7 +27,8 @@ class NyTamagotchiRaid(object):
         cache = diff.get('cache', {})
         raidDiff = cache.get(SyncDataKeys.NY_TAMAGOTCHI_RAID)
         if raidDiff is not None:
-            if not raidDiff.get('currentRaid', {}):
+            currentRaidDiff = raidDiff.get('currentRaid')
+            if currentRaidDiff is not None and not currentRaidDiff:
                 self.__cache['currentRaid'] = {}
             synchronizeDicts(raidDiff, self.__cache)
         return
