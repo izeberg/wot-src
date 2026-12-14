@@ -935,11 +935,11 @@
 			<rotationSpeed>65</rotationSpeed>
 			<shotDispersionFactors>
 				<vehicleMovement>
-					0.1
+					0.13
 					<!--BW_String-->
 				</vehicleMovement>
 				<vehicleRotation>
-					0.1
+					0.13
 					<!--BW_String-->
 				</vehicleRotation>
 			</shotDispersionFactors>
@@ -1483,7 +1483,7 @@
 			<primaryArmor>armor_2 armor_3 armor_4</primaryArmor>
 			<weight>4000</weight>
 			<maxHealth>300</maxHealth>
-			<rotationSpeed>50</rotationSpeed>
+			<rotationSpeed>46</rotationSpeed>
 			<turretRotatorHealth>
 				<maxHealth>150</maxHealth>
 				<maxRegenHealth>75</maxRegenHealth>
@@ -1554,7 +1554,7 @@
 					</clip>
 					<shotDispersionFactors>
 						<turretRotation>
-							0.08
+							0.1
 							<!--BW_String-->
 						</turretRotation>
 						<afterShot>
@@ -2396,7 +2396,6 @@
 							</rollingFriction>
 						</firm>
 					</grounds>
-					<burnout/>
 				</Chassis_GB123_GSOR_1006_v7_2_02>
 			</chassis>
 		</detailed>

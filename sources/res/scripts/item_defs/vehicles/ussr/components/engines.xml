@@ -5085,16 +5085,16 @@
 			<id>31092</id>
 			<userString>#ussr_vehicles:V_54_R259</userString>
 			<tags>diesel</tags>
-			<level>8</level>
-			<price>55000</price>
+			<level>9</level>
+			<price>85000</price>
 			<notInShop>true</notInShop>
 			<wwsoundPC>eng_V2K_pc</wwsoundPC>
 			<wwsoundNPC>eng_V2K_npc</wwsoundNPC>
-			<power>520</power>
+			<power>593</power>
 			<weight>895</weight>
-			<maxHealth>260</maxHealth>
-			<maxRegenHealth>130</maxRegenHealth>
-			<repairCost>8</repairCost>
+			<maxHealth>360</maxHealth>
+			<maxRegenHealth>180</maxRegenHealth>
+			<repairCost>10</repairCost>
 			<fireStartingChance>
 				0.15
 				<!--BW_String-->

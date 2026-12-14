@@ -1061,6 +1061,10 @@ class PlayerAccount(BigWorld.Entity, ClientChat):
     def logClientSessionStats(self, stats):
         self.base.logClientSessionStats(stats)
 
+    def logVccError(self, errorCode, channelID):
+        self._doCmdIntStr(AccountCommands.CMD_LOG_VCC_ERROR, errorCode, channelID, None)
+        return
+
     def logMemoryCriticalEvent(self, memCritEvent):
         self.base.logMemoryCriticalEvent(memCritEvent)
 

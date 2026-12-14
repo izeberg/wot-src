@@ -1133,7 +1133,7 @@
 			</terrainResistance>
 			<brakeForce>45500</brakeForce>
 			<rotationIsAroundCenter>true</rotationIsAroundCenter>
-			<rotationSpeed>38</rotationSpeed>
+			<rotationSpeed>43</rotationSpeed>
 			<shotDispersionFactors>
 				<vehicleMovement>
 					0.16
@@ -2988,7 +2988,7 @@
 			<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
 			<weight>6800</weight>
 			<maxHealth>350</maxHealth>
-			<rotationSpeed>35</rotationSpeed>
+			<rotationSpeed>39</rotationSpeed>
 			<turretRotatorHealth>
 				<maxHealth>140</maxHealth>
 				<maxRegenHealth>70</maxRegenHealth>

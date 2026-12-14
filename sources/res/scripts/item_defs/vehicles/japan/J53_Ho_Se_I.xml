@@ -60,12 +60,9 @@
 			</invisibilityBonus>
 		</trophyUpgradedAdditionalInvisibilityDevice>
 	</optDevsOverrides>
-	<repairCost>
-		6.0
-		<!--BW_String-->
-	</repairCost>
+	<repairCost>10</repairCost>
 	<premiumVehicleXPFactor>
-		0.1
+		0.05
 		<!--BW_String-->
 	</premiumVehicleXPFactor>
 	<crewXpFactor>
@@ -74,7 +71,7 @@
 	</crewXpFactor>
 	<camouflage>
 		<priceFactor>
-			1.6
+			1.8
 			<!--BW_String-->
 		</priceFactor>
 		<density>1.111479 1.111479</density>
@@ -97,10 +94,10 @@
 		</armor>
 		<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
 		<weight>22195</weight>
-		<maxHealth>1000</maxHealth>
+		<maxHealth>1200</maxHealth>
 		<ammoBayHealth>
-			<maxHealth>200</maxHealth>
-			<maxRegenHealth>135</maxRegenHealth>
+			<maxHealth>240</maxHealth>
+			<maxRegenHealth>160</maxRegenHealth>
 			<repairCost>
 				1.0
 				<!--BW_String-->
@@ -1146,8 +1143,8 @@
 				3.0
 				<!--BW_String-->
 			</bulkHealthFactor>
-			<maxHealth>200</maxHealth>
-			<maxRegenHealth>150</maxRegenHealth>
+			<maxHealth>220</maxHealth>
+			<maxRegenHealth>160</maxRegenHealth>
 			<repairCost>
 				5.0
 				<!--BW_String-->
@@ -2460,7 +2457,7 @@
 				<aoTextureSize>1024 512</aoTextureSize>
 			</camouflage>
 			<repairTime>
-				5.71428585
+				4.57142878
 				<!--BW_String-->
 			</repairTime>
 		</Chassis_J53_Ho_Se_I>
@@ -2484,20 +2481,20 @@
 			</armor>
 			<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
 			<weight>9000</weight>
-			<maxHealth>250</maxHealth>
-			<rotationSpeed>20</rotationSpeed>
+			<maxHealth>350</maxHealth>
+			<rotationSpeed>28</rotationSpeed>
 			<turretRotatorHealth>
-				<maxHealth>100</maxHealth>
-				<maxRegenHealth>50</maxRegenHealth>
+				<maxHealth>170</maxHealth>
+				<maxRegenHealth>85</maxRegenHealth>
 				<repairCost>
 					1.0
 					<!--BW_String-->
 				</repairCost>
 			</turretRotatorHealth>
-			<circularVisionRadius>380</circularVisionRadius>
+			<circularVisionRadius>390</circularVisionRadius>
 			<surveyingDeviceHealth>
-				<maxHealth>100</maxHealth>
-				<maxRegenHealth>50</maxRegenHealth>
+				<maxHealth>120</maxHealth>
+				<maxRegenHealth>60</maxRegenHealth>
 				<repairCost>
 					1.0
 					<!--BW_String-->
@@ -2559,7 +2556,7 @@
 						<!--BW_String-->
 					</invisibilityFactorAtShot>
 					<reloadTime>
-						14.2
+						11.3
 						<!--BW_String-->
 					</reloadTime>
 					<aimingTime>
@@ -2581,7 +2578,7 @@
 						</whileGunDamaged>
 					</shotDispersionFactors>
 					<shotDispersionRadius>
-						0.36
+						0.34
 						<!--BW_String-->
 					</shotDispersionRadius>
 					<customizationSlots>
@@ -3502,19 +3499,19 @@
 					<grounds>
 						<soft>
 							<rollingFriction>
-								0.2415
+								0.2053
 								<!--BW_String-->
 							</rollingFriction>
 						</soft>
 						<medium>
 							<rollingFriction>
-								0.12075
+								0.1087
 								<!--BW_String-->
 							</rollingFriction>
 						</medium>
 						<firm>
 							<rollingFriction>
-								0.0966
+								0.0918
 								<!--BW_String-->
 							</rollingFriction>
 						</firm>

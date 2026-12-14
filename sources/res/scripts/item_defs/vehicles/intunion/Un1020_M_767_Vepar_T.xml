@@ -2942,7 +2942,7 @@
 					<pitchLimits>
 						<minPitch>0 -15 1 -15</minPitch>
 						<maxPitch>
-							0 6 0.34 6 0.40 1 0.60 1 0.66 6 1 6
+							0 8 0.34 8 0.40 1 0.60 1 0.66 8 1 8
 							<!--BW_String-->
 						</maxPitch>
 					</pitchLimits>
@@ -2976,13 +2976,13 @@
 					<clip>
 						<count>3</count>
 						<rate>
-							9.23
+							8.57
 							<!--BW_String-->
 						</rate>
 					</clip>
 					<autoreload>
 						<reloadTime>
-							13.6 13.2 13
+							15 14.6 13.8
 							<!--BW_String-->
 						</reloadTime>
 					</autoreload>

@@ -2323,6 +2323,10 @@ class PlayerAvatar(BigWorld.Entity, ClientChat, CombatEquipmentManager, AvatarOb
         self._doCmdIntArrStrArr(AccountCommands.CMD_LOG_CLIENT_XMPP_EVENTS, intArr, strArr, None)
         return
 
+    def logVccError(self, errorCode, channelID):
+        self._doCmdIntStr(AccountCommands.CMD_LOG_VCC_ERROR, errorCode, channelID, None)
+        return
+
     def logMemoryCriticalEvent(self, memCritEvent):
         self.base.logMemoryCriticalEvent(memCritEvent)
 

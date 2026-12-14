@@ -108,7 +108,7 @@
 		</armor>
 		<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
 		<weight>29280</weight>
-		<maxHealth>1600</maxHealth>
+		<maxHealth>1500</maxHealth>
 		<ammoBayHealth>
 			<maxHealth>260</maxHealth>
 			<maxRegenHealth>180</maxRegenHealth>
@@ -3143,7 +3143,7 @@
 			<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
 			<weight>12000</weight>
 			<maxHealth>400</maxHealth>
-			<rotationSpeed>34</rotationSpeed>
+			<rotationSpeed>24</rotationSpeed>
 			<turretRotatorHealth>
 				<maxHealth>120</maxHealth>
 				<maxRegenHealth>74</maxRegenHealth>
@@ -3200,7 +3200,7 @@
 						<gun>50</gun>
 					</armor>
 					<shotDispersionRadius>
-						0.38
+						0.43
 						<!--BW_String-->
 					</shotDispersionRadius>
 					<reloadTime>
@@ -3208,7 +3208,7 @@
 						<!--BW_String-->
 					</reloadTime>
 					<aimingTime>
-						2.5
+						2.3
 						<!--BW_String-->
 					</aimingTime>
 					<shotDispersionFactors>

@@ -2604,12 +2604,12 @@
 		<shortDescriptionSpecial>#ussr_vehicles:R259_PST_100_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#ussr_vehicles:R259_PST_100_long_special</longDescriptionSpecial>
 		<price>
-			11000
+			17500
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>mediumTank role_MT_universal HD improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user secret testTank lockOutfit</tags>
-		<level>8</level>
+		<tags>mediumTank role_MT_sniper HD improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user earn_crystals secret testTank lockOutfit</tags>
+		<level>9</level>
 	</R259_PST_100>
 	<R25_GAZ-74b>
 		<id>27</id>

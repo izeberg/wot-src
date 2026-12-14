@@ -21,11 +21,9 @@ class NewYearLeaderboardTankRewardController(EventsHandler):
         self.__subscribeSafe()
 
     def onDisconnected(self):
-        self.__isPresenting = False
         self.__unsubscribeSafe()
 
     def onAvatarBecomePlayer(self):
-        self.__isPresenting = False
         self.__unsubscribeSafe()
 
     def onAccountBecomePlayer(self):

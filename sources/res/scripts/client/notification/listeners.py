@@ -3123,8 +3123,10 @@ class ParagonsCoinsListener(_NotificationListener):
     def __init__(self):
         super(ParagonsCoinsListener, self).__init__()
         self.__entityId = 1
+        self.__isFirstEntry = False
 
     def start(self, model):
+        self.__isFirstEntry = model.getFirstEntry()
         model = super(ParagonsCoinsListener, self).start(model)
         self.__paragonsController.onProgressPointsChanged += self.__handle
         self.__paragonsController.onAvailabilityChanged += self.__onAvailabilityChanged
@@ -3156,8 +3158,11 @@ class ParagonsCoinsListener(_NotificationListener):
         model = self._model()
         prevNotification = model.getNotification(NOTIFICATION_TYPE.PARAGONS_COINS, self.__entityId)
         if prevNotification is None:
-            newNotification = ParagonsCoinsCustomMessageDecorator(self.__entityId, count, self.isParagonsEntryPointAvailable, model)
-            model.addNotification(newNotification)
+            newNotification = ParagonsCoinsCustomMessageDecorator(self.__entityId, count, self.isParagonsEntryPointAvailable, model, self.__isFirstEntry)
+            if self.__isFirstEntry:
+                model.addNotification(newNotification)
+            else:
+                model.collection.addItem(newNotification)
         else:
             prevNotification.updateCount(count)
             prevNotification.updateAvailability(self.isParagonsEntryPointAvailable)

@@ -246,3 +246,6 @@ class VOIPSingleton(VOIPHandler):
 
     def onParticipantUpdated(self, data):
         self.__impl.onParticipantUpdated(data)
+
+    def onVccError(self, data):
+        self.__impl.onVccError(data)

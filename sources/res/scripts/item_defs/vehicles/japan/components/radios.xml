@@ -505,17 +505,14 @@
 			<id>31010</id>
 			<userString>#japan_vehicles:_Type_A_J53</userString>
 			<tags/>
-			<level>8</level>
-			<price>25000</price>
+			<level>9</level>
+			<price>45000</price>
 			<notInShop>true</notInShop>
 			<weight>20</weight>
-			<distance>650</distance>
-			<maxHealth>140</maxHealth>
-			<maxRegenHealth>84</maxRegenHealth>
-			<repairCost>
-				0.5
-				<!--BW_String-->
-			</repairCost>
+			<distance>700</distance>
+			<maxHealth>160</maxHealth>
+			<maxRegenHealth>96</maxRegenHealth>
+			<repairCost>3</repairCost>
 		</_Type_A_J53>
 	</shared>
 </root>

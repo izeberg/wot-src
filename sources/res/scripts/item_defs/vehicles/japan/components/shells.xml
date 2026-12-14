@@ -1476,13 +1476,13 @@
 	<_127mm_Type5B_J53>
 		<id>31021</id>
 		<userString>#japan_vehicles:_127mm_Type5B_J53</userString>
-		<icon>ap_cr_premium</icon>
+		<icon>ap_premium</icon>
 		<price>5200</price>
 		<improved>true</improved>
-		<kind>ARMOR_PIERCING_CR</kind>
+		<kind>ARMOR_PIERCING</kind>
 		<caliber>127</caliber>
 		<isTracer>true</isTracer>
-		<effects>largeAPCR</effects>
+		<effects>largeArmorPiercing</effects>
 		<damage>
 			<armor>500</armor>
 			<devices>178</devices>

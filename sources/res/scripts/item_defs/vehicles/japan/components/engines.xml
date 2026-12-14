@@ -683,15 +683,15 @@
 			<id>31010</id>
 			<userString>#japan_vehicles:_HA_9_V_J53</userString>
 			<tags>gasoline</tags>
-			<level>8</level>
-			<price>45000</price>
+			<level>9</level>
+			<price>85000</price>
 			<notInShop>true</notInShop>
 			<wwsoundPC>eng_Ford_GAA_pc</wwsoundPC>
 			<wwsoundNPC>eng_Ford_GAA_npc</wwsoundNPC>
 			<power>700</power>
 			<weight>510</weight>
-			<maxHealth>260</maxHealth>
-			<maxRegenHealth>130</maxRegenHealth>
+			<maxHealth>320</maxHealth>
+			<maxRegenHealth>160</maxRegenHealth>
 			<repairCost>8</repairCost>
 			<fireStartingChance>
 				0.2

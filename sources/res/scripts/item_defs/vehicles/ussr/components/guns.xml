@@ -1794,8 +1794,8 @@
 			<id>31093</id>
 			<userString>#ussr_vehicles:_100mm_D10T_R259</userString>
 			<tags/>
-			<level>8</level>
-			<price>100000</price>
+			<level>9</level>
+			<price>200000</price>
 			<notInShop>true</notInShop>
 			<impulse>
 				0.44
@@ -1836,8 +1836,8 @@
 				<!--BW_String-->
 			</aimingTime>
 			<weight>1930</weight>
-			<maxHealth>148</maxHealth>
-			<maxRegenHealth>74</maxRegenHealth>
+			<maxHealth>194</maxHealth>
+			<maxRegenHealth>97</maxRegenHealth>
 			<repairCost>8</repairCost>
 			<invisibilityFactorAtShot>
 				0.1
@@ -1867,20 +1867,20 @@
 						0.95
 						<!--BW_String-->
 					</defaultPortion>
-					<speed>895</speed>
+					<speed>950</speed>
 					<gravity>
 						9.81
 						<!--BW_String-->
 					</gravity>
 					<maxDistance>720</maxDistance>
-					<piercingPower>221 212</piercingPower>
+					<piercingPower>252 232</piercingPower>
 				</_100mm_BR_412D_R259>
 				<_100mm_ZBM8_R259>
 					<defaultPortion>
 						0.0
 						<!--BW_String-->
 					</defaultPortion>
-					<speed>895</speed>
+					<speed>950</speed>
 					<gravity>
 						9.81
 						<!--BW_String-->
@@ -1893,7 +1893,7 @@
 						0.05
 						<!--BW_String-->
 					</defaultPortion>
-					<speed>895</speed>
+					<speed>950</speed>
 					<gravity>
 						9.81
 						<!--BW_String-->

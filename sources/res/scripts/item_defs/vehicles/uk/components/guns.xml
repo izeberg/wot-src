@@ -5565,26 +5565,26 @@
 						0.95
 						<!--BW_String-->
 					</defaultPortion>
-					<speed>1240</speed>
-					<gravity>
-						9.81
-						<!--BW_String-->
-					</gravity>
-					<maxDistance>720</maxDistance>
-					<piercingPower>248 225</piercingPower>
-				</_105mm_MV_AP_02>
-				<_105mm_MV_APDS_02>
-					<defaultPortion>
-						0.0
-						<!--BW_String-->
-					</defaultPortion>
 					<speed>1080</speed>
 					<gravity>
 						9.81
 						<!--BW_String-->
 					</gravity>
 					<maxDistance>720</maxDistance>
-					<piercingPower>300 300</piercingPower>
+					<piercingPower>234 225</piercingPower>
+				</_105mm_MV_AP_02>
+				<_105mm_MV_APDS_02>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>940</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>290 290</piercingPower>
 				</_105mm_MV_APDS_02>
 				<_105mm_MV_HE_02>
 					<defaultPortion>

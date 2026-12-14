@@ -3071,26 +3071,26 @@
 						0.85
 						<!--BW_String-->
 					</defaultPortion>
-					<speed>825</speed>
-					<gravity>
-						9.81
-						<!--BW_String-->
-					</gravity>
-					<maxDistance>720</maxDistance>
-					<piercingPower>262 248</piercingPower>
-				</_127mm_Type4_J53>
-				<_127mm_Type5B_J53>
-					<defaultPortion>
-						0.00
-						<!--BW_String-->
-					</defaultPortion>
 					<speed>1030</speed>
 					<gravity>
 						9.81
 						<!--BW_String-->
 					</gravity>
 					<maxDistance>720</maxDistance>
-					<piercingPower>308 292</piercingPower>
+					<piercingPower>278 260</piercingPower>
+				</_127mm_Type4_J53>
+				<_127mm_Type5B_J53>
+					<defaultPortion>
+						0.00
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>850</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>308 278</piercingPower>
 				</_127mm_Type5B_J53>
 				<_127mm_Type0_J53>
 					<defaultPortion>
