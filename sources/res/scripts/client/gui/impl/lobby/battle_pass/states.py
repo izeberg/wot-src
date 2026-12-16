@@ -290,6 +290,7 @@ class HolidayFinalBattlePassState(_BattlePassPresenterState):
         from gui.impl.lobby.vehicle_hub.states import VehicleHubState
         lsm = self.getMachine()
         self.addNavigationTransition(lsm.getStateByCls(BuyPassBattlePassState))
+        self.addNavigationTransition(lsm.getStateByCls(BuyPassRewardsBattlePassState))
         self.addNavigationTransition(lsm.getStateByCls(TankmenBattlePassState))
         self.addNavigationTransition(lsm.getStateByCls(StylePreviewState))
         self.addNavigationTransition(lsm.getStateByCls(ConfigurableVehiclePreviewState))

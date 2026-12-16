@@ -17,7 +17,7 @@ msgid "currency_reserves/description/credit"
 msgstr "《坦克世界》高级账号福利"
 
 msgid "currency_reserves/description/freeXP"
-msgstr "X级特种坦克福利"
+msgstr "X级金币坦克福利"
 
 msgid "currency_reserves/description/gold"
 msgstr "坦克世界Plus福利"
@@ -32,7 +32,7 @@ msgid "currency_reserves/inactive/common/description/credit"
 msgstr "《坦克世界》高级账号"
 
 msgid "currency_reserves/inactive/common/description/freeXP"
-msgstr "X级特种坦克"
+msgstr "X级金币坦克"
 
 msgid "currency_reserves/inactive/common/description/gold"
 msgstr "坦克世界Plus"
@@ -41,7 +41,7 @@ msgid "currency_reserves/inactive/description/credit"
 msgstr "激活{{@ style (color #FFE4C0)}}《坦克世界》高级账号{{/}}，每7天最多可获得{{currency}}"
 
 msgid "currency_reserves/inactive/description/freeXP"
-msgstr "获取一辆{{@ style (color #FFE4C0)}}X级特种{{/}}坦克，每7天最多可获得{{currency}}"
+msgstr "获取一辆{{@ style (color #FFE4C0)}}X级金币{{/}}坦克，每7天最多可获得{{currency}}"
 
 msgid "currency_reserves/inactive/description/gold"
 msgstr "激活{{@ style (color #FFE4C0)}}坦克世界Plus{{/}}，每7天最多可获得{{currency}}"
@@ -56,7 +56,7 @@ msgid "currency_reserves/inactive/text/credit"
 msgstr "只有激活{{link}}时，银币储备库才能累积银币"
 
 msgid "currency_reserves/inactive/text/freeXP"
-msgstr "获取一辆X级特种坦克"
+msgstr "获取一辆X级金币坦克"
 
 msgid "currency_reserves/inactive/text/gold"
 msgstr "只有激活{{link}}订阅时，金币储备库才能累积金币"
@@ -80,7 +80,7 @@ msgid "currency_reserves/title/gold"
 msgstr "金币储备库"
 
 msgid "currency_reserves/tooltips/freeXP/description"
-msgstr "驾驶X级特种坦克参加战斗，以在货币储备库中累积全局经验。每周一次，所有累积的全局经验都会自动发放至您的账号。"
+msgstr "驾驶X级金币坦克参加战斗，以在货币储备库中累积全局经验。每周一次，所有累积的全局经验都会自动发放至您的账号。"
 
 msgid "currency_reserves/tooltips/freeXP/title"
 msgstr "大多数X级金币坦克都能为货币储备库累积全局经验"
@@ -104,7 +104,7 @@ msgid "rewards/warning/credits/text"
 msgstr "银币储备库已停用。激活{{link}}以继续累积银币。"
 
 msgid "rewards/warning/freeXP/link"
-msgstr "X级特种坦克"
+msgstr "X级金币坦克"
 
 msgid "rewards/warning/freeXP/text"
 msgstr "驾驶{{link}}参加战斗以累积更多全局经验。"

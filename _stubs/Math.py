@@ -488,6 +488,7 @@ class Vector2(pybind11_object):
 	def flatDistSqrTo(self, *args, **kwargs): pass
 	def flatDistTo(self, *args, **kwargs): pass
 	def getVector(self, *args, **kwargs): pass
+	def isFinite(self, *args, **kwargs): pass
 	isReference = property(lambda self: None)
 	length = property(lambda self: None)
 	lengthSquared = property(lambda self: None)
@@ -551,6 +552,7 @@ class Vector3(pybind11_object):
 	def flatDistSqrTo(self, *args, **kwargs): pass
 	def flatDistTo(self, *args, **kwargs): pass
 	def getVector(self, *args, **kwargs): pass
+	def isFinite(self, *args, **kwargs): pass
 	isReference = property(lambda self: None)
 	def isZero(self, *args, **kwargs): pass
 	length = property(lambda self: None)
@@ -617,6 +619,7 @@ class Vector4(pybind11_object):
 	def flatDistSqrTo(self, *args, **kwargs): pass
 	def flatDistTo(self, *args, **kwargs): pass
 	def getVector(self, *args, **kwargs): pass
+	def isFinite(self, *args, **kwargs): pass
 	isReference = property(lambda self: None)
 	length = property(lambda self: None)
 	lengthSquared = property(lambda self: None)

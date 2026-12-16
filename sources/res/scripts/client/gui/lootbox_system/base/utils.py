@@ -9,6 +9,7 @@ from adisp import adisp_async, adisp_process
 from constants import REROLL_STOP_TOKEN_PREFIX
 from gui import GUI_SETTINGS, SystemMessages
 from gui.Scaleform.daapi.view.lobby.store.browser.shop_helpers import getShopURL
+from gui.game_control.links import URLMacros
 from gui.impl import backport
 from gui.lootbox_system.base.awards_manager import AwardsManager
 from gui.lootbox_system.base.common import COUNTRY_CODES_FOR_EXTERNAL_LOOT_LIST, REROLLABLE_BOX_OPEN_COUNT, getTextResource
@@ -172,9 +173,21 @@ def isCountryForShowingExternalLootList():
     return BigWorld.player().spaFlags.getCountry() in COUNTRY_CODES_FOR_EXTERNAL_LOOT_LIST
 
 
-def openExternalLootList():
-    if isCountryForShowingExternalLootList():
-        g_eventBus.handleEvent(events.OpenLinkEvent(events.OpenLinkEvent.LOOT_BOXES_LIST))
+def getExternalLootListUrl(eventName):
+    urls = getSystemSettings('infoPage').get('lootBoxesListURL') or {}
+    return urls.get(eventName) or ''
+
+
+def hasExternalLootList(eventName):
+    return isCountryForShowingExternalLootList() and bool(getExternalLootListUrl(eventName))
+
+
+@adisp_process
+def openExternalLootList(eventName):
+    if not hasExternalLootList(eventName):
+        return
+    url = yield URLMacros().parse(getExternalLootListUrl(eventName))
+    g_eventBus.handleEvent(events.OpenLinkEvent(events.OpenLinkEvent.SPECIFIED, url=url))
 
 
 @dependency.replace_none_kwargs(lootBoxes=ILootBoxSystemController)

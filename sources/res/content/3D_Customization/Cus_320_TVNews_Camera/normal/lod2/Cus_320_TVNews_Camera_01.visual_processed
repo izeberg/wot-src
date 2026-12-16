@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/std_effects/PBS_tank.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						diffuseMap
+						<Texture>content/3D_Customization/Cus_320_TVNews_Camera/Cus_320_TVNews_Camera_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>content/3D_Customization/Cus_320_TVNews_Camera/Cus_320_TVNews_Camera_AO.dds</Texture>
+					</property>
+					<property>
+						g_defaultDetail
+						<Bool>false</Bool>
+					</property>
+					<property>
+						g_detailParams
+						<matrix>
+							<element>56696832</element>
+							<element>1020081200</element>
+							<element>1468022784</element>
+							<element>1006632960</element>
+							<element>1367359488</element>
+							<element>1006632960</element>
+							<element>1367359488</element>
+							<element>1006632960</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>422789120</element>
+							<element>1006632960</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+						</matrix>
+					</property>
+					<property>
+						g_detailUVTiling
+						<Vector4>1.850000 1.850000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_heatColorGradient
+						<Texture>particles/content_deferred/GFX_models/GFX_textures/Gradients/heatmech_red_orange_01_HCG.dds</Texture>
+					</property>
+					<property>
+						g_heatEmissionCoefficient
+						<Float>16.000000</Float>
+					</property>
+					<property>
+						g_heatMap
+						<Texture>content/3D_Customization/Cus_320_TVNews_Camera/Cus_320_TVNews_Camera_HM.dds</Texture>
+					</property>
+					<property>
+						g_heatPercentage
+						<Float>0.660000</Float>
+					</property>
+					<property>
+						g_metallicDetailInfluence
+						<Float>0.700000</Float>
+					</property>
+					<property>
+						g_useDetailMetallic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_useOverheatMechanic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicDetailMap
+						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/3D_Customization/Cus_320_TVNews_Camera/Cus_320_TVNews_Camera_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/3D_Customization/Cus_320_TVNews_Camera/Cus_320_TVNews_Camera_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>0.000146 0.365878 0.236255</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-0.143887 0.005704 -0.392956</min>
+		<max>0.144178 0.726053 0.865465</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>25430</geometrySize>
+</root>

@@ -9477,5 +9477,45 @@
 				<_3403>wdr26_5.png</_3403>
 			</icons>
 		</wdr26_5>
+		<tankmen_bp1007_1>
+			<groupID>412</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>male</sex>
+			<notInShop>true</notInShop>
+			<tags>commander passportReplacementForbidden tankmen_bp1007_1</tags>
+			<roles>commander</roles>
+			<firstNames>
+				<_3397>#czech_crew:names/tankmen_bp1007_1_n</_3397>
+			</firstNames>
+			<lastNames>
+				<_3397>#czech_crew:names/tankmen_bp1007_1</_3397>
+			</lastNames>
+			<icons>
+				<_3397>tankmen_bp1007_1.png</_3397>
+			</icons>
+		</tankmen_bp1007_1>
+		<tankmen_bp1007_2>
+			<groupID>413</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>male</sex>
+			<notInShop>true</notInShop>
+			<tags>commander passportReplacementForbidden tankmen_bp1007_2</tags>
+			<roles>commander</roles>
+			<firstNames>
+				<_3398>#czech_crew:names/tankmen_bp1007_2_n</_3398>
+			</firstNames>
+			<lastNames>
+				<_3398>#czech_crew:names/tankmen_bp1007_2</_3398>
+			</lastNames>
+			<icons>
+				<_3398>tankmen_bp1007_2.png</_3398>
+			</icons>
+		</tankmen_bp1007_2>
 	</premiumGroups>
 </root>

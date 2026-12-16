@@ -1092,6 +1092,20 @@
 		</insignia>
 	</itemGroup>
 	<itemGroup>
+		<name>F106_Panhard_EBR_75_Mle1954_CFE_W</name>
+		<userString>#vehicle_customization:insignias/special</userString>
+		<season>ALL</season>
+		<historical>2</historical>
+		<priceGroup>insignias 50g notInShop</priceGroup>
+		<tags>hiddenInUI</tags>
+		<insignia>
+			<id>114</id>
+			<atlas>gui/maps/vehicles/decals/insignia/custom/gun_f106.dds</atlas>
+			<alphabet>gui/maps/vehicles/decals/insignia/custom/gun_f106.xml</alphabet>
+			<texture>gui/maps/vehicles/decals/insignia/custom/gun_f106_3.dds</texture>
+		</insignia>
+	</itemGroup>
+	<itemGroup>
 		<name>Battle Pass 2026</name>
 		<userString>#vehicle_customization:insignias/special</userString>
 		<season>ALL</season>

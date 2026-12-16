@@ -828,6 +828,13 @@
 			<attachmentLogic>prefab</attachmentLogic>
 		</attachment>
 		<attachment>
+			<id>176</id>
+			<name>F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst</name>
+			<modelName>particles/Tank/customization/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst.prefab</modelName>
+			<hangarModelName>particles/Tank/customization/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_hangar.prefab</hangarModelName>
+			<attachmentLogic>prefab</attachmentLogic>
+		</attachment>
+		<attachment>
 			<id>177</id>
 			<name>GB142_FV230_Canopener_KS_3Dst</name>
 			<modelName>particles/Tank/customization/GB142_FV230_Canopener_KS_3Dst/GB142_FV230_Canopener_KS_3Dst.prefab</modelName>
@@ -5415,6 +5422,153 @@
 			<rarity>rare</rarity>
 			<priceGroup>attachments 650g notInShop</priceGroup>
 			<userString>#vehicle_customization:attachment/The_Coldstone_Files/Cus_343_HO_InvestigationKit</userString>
+		</attachment>
+	</itemGroup>
+	<itemGroup>
+		<name>News Crew</name>
+		<userString>#vehicle_customization:attachment/News_Crew</userString>
+		<season>ALL</season>
+		<historical>2</historical>
+		<attachment>
+			<id>2061</id>
+			<name>Cus_319_TVNews_Satellite</name>
+			<modelName>content/CGFPrefabs/3D_Customization/Cus_319_TVNews_Satellite/Cus_319_TVNews_Satellite.prefab</modelName>
+			<hangarModelName>content/CGFPrefabs/3D_Customization/Cus_319_TVNews_Satellite/Cus_319_TVNews_Satellite.prefab</hangarModelName>
+			<crashModelName/>
+			<attachmentLogic>prefab</attachmentLogic>
+			<applyType>gunMantlet</applyType>
+			<size>medium</size>
+			<rarity>rare</rarity>
+			<priceGroup>attachments 650g notInShop</priceGroup>
+			<userString>#vehicle_customization:attachment/News_Crew/Cus_319_TVNews_Satellite</userString>
+		</attachment>
+		<attachment>
+			<id>2062</id>
+			<name>Cus_320_TVNews_Camera</name>
+			<modelName>content/CGFPrefabs/3D_Customization/Cus_320_TVNews_Camera/Cus_320_TVNews_Camera.prefab</modelName>
+			<hangarModelName>content/CGFPrefabs/3D_Customization/Cus_320_TVNews_Camera/Cus_320_TVNews_Camera_hangar.prefab</hangarModelName>
+			<crashModelName/>
+			<attachmentLogic>prefab</attachmentLogic>
+			<applyType>turret</applyType>
+			<size>medium</size>
+			<rarity>legendary</rarity>
+			<priceGroup>attachments 2795g notInShop</priceGroup>
+			<userString>#vehicle_customization:attachment/News_Crew/Cus_320_TVNews_Camera</userString>
+			<description>#vehicle_customization:attachment/News_Crew/Cus_320_TVNews_Camera/description</description>
+			<tags>battleEffect</tags>
+		</attachment>
+		<attachment>
+			<id>2063</id>
+			<name>Cus_323_TVNews_Equipment3</name>
+			<modelName>content/CGFPrefabs/3D_Customization/Cus_323_TVNews_Equipment3/Cus_323_TVNews_Equipment3.prefab</modelName>
+			<hangarModelName>content/CGFPrefabs/3D_Customization/Cus_323_TVNews_Equipment3/Cus_323_TVNews_Equipment3.prefab</hangarModelName>
+			<crashModelName/>
+			<attachmentLogic>prefab</attachmentLogic>
+			<applyType>universal</applyType>
+			<size>medium</size>
+			<rarity>epic</rarity>
+			<priceGroup>attachments 1300g notInShop</priceGroup>
+			<userString>#vehicle_customization:attachment/News_Crew/Cus_323_TVNews_Equipment3</userString>
+		</attachment>
+		<attachment>
+			<id>2064</id>
+			<name>Cus_321_TVNews_Equipment1</name>
+			<modelName>content/CGFPrefabs/3D_Customization/Cus_321_TVNews_Equipment1/Cus_321_TVNews_Equipment1.prefab</modelName>
+			<hangarModelName>content/CGFPrefabs/3D_Customization/Cus_321_TVNews_Equipment1/Cus_321_TVNews_Equipment1.prefab</hangarModelName>
+			<crashModelName/>
+			<attachmentLogic>prefab</attachmentLogic>
+			<applyType>universal</applyType>
+			<size>medium</size>
+			<rarity>rare</rarity>
+			<priceGroup>attachments 650g notInShop</priceGroup>
+			<userString>#vehicle_customization:attachment/News_Crew/Cus_321_TVNews_Equipment1</userString>
+		</attachment>
+		<attachment>
+			<id>2065</id>
+			<name>Cus_322_TVNews_Equipment2</name>
+			<modelName>content/CGFPrefabs/3D_Customization/Cus_322_TVNews_Equipment2/Cus_322_TVNews_Equipment2.prefab</modelName>
+			<hangarModelName>content/CGFPrefabs/3D_Customization/Cus_322_TVNews_Equipment2/Cus_322_TVNews_Equipment2.prefab</hangarModelName>
+			<crashModelName/>
+			<attachmentLogic>prefab</attachmentLogic>
+			<applyType>universal</applyType>
+			<size>medium</size>
+			<rarity>rare</rarity>
+			<priceGroup>attachments 650g notInShop</priceGroup>
+			<userString>#vehicle_customization:attachment/News_Crew/Cus_322_TVNews_Equipment2</userString>
+		</attachment>
+	</itemGroup>
+	<itemGroup>
+		<name>Santa Rocks</name>
+		<userString>#vehicle_customization:attachment/Santa_Rocks</userString>
+		<season>ALL</season>
+		<historical>2</historical>
+		<attachment>
+			<id>2073</id>
+			<name>Cus_329_SantaRocks_Husky</name>
+			<modelName>content/CGFPrefabs/3D_Customization/Cus_329_SantaRocks_Husky/Cus_329_SantaRocks_Husky.prefab</modelName>
+			<hangarModelName>content/CGFPrefabs/3D_Customization/Cus_329_SantaRocks_Husky/Cus_329_SantaRocks_Husky.prefab</hangarModelName>
+			<crashModelName/>
+			<attachmentLogic>prefab</attachmentLogic>
+			<applyType>gunMantlet</applyType>
+			<size>medium</size>
+			<rarity>epic</rarity>
+			<priceGroup>attachments 1300g notInShop</priceGroup>
+			<userString>#vehicle_customization:attachment/Santa_Rocks/Cus_329_SantaRocks_Husky</userString>
+			<tags>battleEffect</tags>
+		</attachment>
+		<attachment>
+			<id>2074</id>
+			<name>Cus_330_SantaRocks_XmasTree</name>
+			<modelName>content/CGFPrefabs/3D_Customization/Cus_330_SantaRocks_XmasTree/Cus_330_SantaRocks_XmasTree.prefab</modelName>
+			<hangarModelName>content/CGFPrefabs/3D_Customization/Cus_330_SantaRocks_XmasTree/Cus_330_SantaRocks_XmasTree.prefab</hangarModelName>
+			<crashModelName/>
+			<attachmentLogic>prefab</attachmentLogic>
+			<applyType>turret</applyType>
+			<size>medium</size>
+			<rarity>legendary</rarity>
+			<priceGroup>attachments 2795g notInShop</priceGroup>
+			<userString>#vehicle_customization:attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree</userString>
+			<description>#vehicle_customization:attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description</description>
+			<tags>battleEffect</tags>
+		</attachment>
+		<attachment>
+			<id>2075</id>
+			<name>Cus_331_SantaRocks_XmasBoxes</name>
+			<modelName>content/CGFPrefabs/3D_Customization/Cus_331_SantaRocks_XmasBoxes/Cus_331_SantaRocks_XmasBoxes.prefab</modelName>
+			<hangarModelName>content/CGFPrefabs/3D_Customization/Cus_331_SantaRocks_XmasBoxes/Cus_331_SantaRocks_XmasBoxes.prefab</hangarModelName>
+			<crashModelName/>
+			<attachmentLogic>prefab</attachmentLogic>
+			<applyType>universal</applyType>
+			<size>medium</size>
+			<rarity>rare</rarity>
+			<priceGroup>attachments 650g notInShop</priceGroup>
+			<userString>#vehicle_customization:attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes</userString>
+		</attachment>
+		<attachment>
+			<id>2076</id>
+			<name>Cus_332_SantaRocks_Snowman</name>
+			<modelName>content/CGFPrefabs/3D_Customization/Cus_332_SantaRocks_Snowman/Cus_332_SantaRocks_Snowman.prefab</modelName>
+			<hangarModelName>content/CGFPrefabs/3D_Customization/Cus_332_SantaRocks_Snowman/Cus_332_SantaRocks_Snowman.prefab</hangarModelName>
+			<crashModelName/>
+			<attachmentLogic>prefab</attachmentLogic>
+			<applyType>universal</applyType>
+			<size>medium</size>
+			<rarity>rare</rarity>
+			<priceGroup>attachments 650g notInShop</priceGroup>
+			<userString>#vehicle_customization:attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman</userString>
+		</attachment>
+		<attachment>
+			<id>2077</id>
+			<name>Cus_333_SantaRocks_Candy</name>
+			<modelName>content/CGFPrefabs/3D_Customization/Cus_333_SantaRocks_Candy/Cus_333_SantaRocks_Candy.prefab</modelName>
+			<hangarModelName>content/CGFPrefabs/3D_Customization/Cus_333_SantaRocks_Candy/Cus_333_SantaRocks_Candy.prefab</hangarModelName>
+			<crashModelName/>
+			<attachmentLogic>prefab</attachmentLogic>
+			<applyType>universal</applyType>
+			<size>medium</size>
+			<rarity>rare</rarity>
+			<priceGroup>attachments 650g notInShop</priceGroup>
+			<userString>#vehicle_customization:attachment/Santa_Rocks/Cus_333_SantaRocks_Candy</userString>
 		</attachment>
 	</itemGroup>
 	<itemGroup>

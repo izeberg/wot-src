@@ -1391,6 +1391,21 @@
 		<tags>heavyTank role_HT_universal HD heavyTank1 improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals</tags>
 		<level>9</level>
 	</F139_Terrifiant>
+	<F106_Panhard_EBR_75_Mle1954_CFE_W>
+		<id>267</id>
+		<userString>#france_vehicles:F106_Panhard_EBR_75_Mle1954_CFE_W</userString>
+		<shortUserString>#france_vehicles:F106_Panhard_EBR_75_Mle1954_CFE_W_short</shortUserString>
+		<description>#france_vehicles:F106_Panhard_EBR_75_Mle1954_CFE_W_descr</description>
+		<shortDescriptionSpecial>#france_vehicles:F106_Panhard_EBR_75_Mle1954_CFE_W_short_special</shortDescriptionSpecial>
+		<longDescriptionSpecial>#france_vehicles:F106_Panhard_EBR_75_Mle1954_CFE_W_long_special</longDescriptionSpecial>
+		<price>
+			6100
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>lightTank role_LT_scout HD wheeledVehicle magneticAutoAim speedometer siegeMode scout improvedVentilation_class3_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_light_user MM_LT_wheeled lockOutfit restoreWithStyle</tags>
+		<level>8</level>
+	</F106_Panhard_EBR_75_Mle1954_CFE_W>
 	<F137_LEOX>
 		<id>268</id>
 		<userString>#france_vehicles:F137_LEOX</userString>

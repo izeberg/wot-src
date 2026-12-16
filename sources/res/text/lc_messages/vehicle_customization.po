@@ -333,6 +333,27 @@ msgstr "家族补给"
 msgid "attachment/Mafia_Tommys_story/Cus_184_BP19_RacingKit"
 msgstr "表面公平"
 
+msgid "attachment/News_Crew"
+msgstr "新闻团队"
+
+msgid "attachment/News_Crew/Cus_319_TVNews_Satellite"
+msgstr "卫星天线"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera"
+msgstr "转播摄像机"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera/description"
+msgstr "无论是会议室还是客厅，敬请收看《时事新闻》——值得您信赖的新闻: 每小时整点播报。我们率先抵达现场，助您第一时间掌握最新资讯。"
+
+msgid "attachment/News_Crew/Cus_321_TVNews_Equipment1"
+msgstr "控制台机架"
+
+msgid "attachment/News_Crew/Cus_322_TVNews_Equipment2"
+msgstr "录制设备组"
+
+msgid "attachment/News_Crew/Cus_323_TVNews_Equipment3"
+msgstr "制作人工作台"
+
 msgid "attachment/Nostalgia_Overload"
 msgstr "怀旧感爆棚"
 
@@ -434,6 +455,27 @@ msgstr "节日船锚"
 
 msgid "attachment/River_Race_Revelry/Cus_228_DB_Boat"
 msgstr "贡船"
+
+msgid "attachment/Santa_Rocks"
+msgstr "圣诞超赞"
+
+msgid "attachment/Santa_Rocks/Cus_329_SantaRocks_Husky"
+msgstr "摇头哈士奇"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree"
+msgstr "重金属圣诞树"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description"
+msgstr "以冰冷钢铁铸就的象征，寓意坚不可摧的节日精神，非常适合在假日行动及未来的日子里传递火爆的节日欢乐。"
+
+msgid "attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes"
+msgstr "酷炫圣诞礼物"
+
+msgid "attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman"
+msgstr "膨胀雪人哥"
+
+msgid "attachment/Santa_Rocks/Cus_333_SantaRocks_Candy"
+msgstr "钢铁糖果棒"
 
 msgid "attachment/Search_and_Destroy"
 msgstr "搜索并摧毁"
@@ -3773,6 +3815,12 @@ msgstr "方位角"
 msgid "camouflage/bp2025_s19_usa/label"
 msgstr "电波猎手"
 
+msgid "camouflage/bp2026_december_1/label"
+msgstr "摇滚圣诞"
+
+msgid "camouflage/bp2026_december_2/label"
+msgstr "时事新闻"
+
 msgid "camouflage/bp2026_june_1/label"
 msgstr "舍比沙丘"
 
@@ -5599,6 +5647,9 @@ msgstr "涂装由不规则形状的多色斑点组成，隐藏了坦克轮廓。
 
 msgid "camouflage/gift_camouflage_winter/label"
 msgstr "雪地大斑点"
+
+msgid "camouflage/gift_ny_27/label"
+msgstr "假日经典"
 
 msgid "camouflage/girls_und_panzer_2024_jatkosota/description"
 msgstr "?empty?"
@@ -17181,8 +17232,17 @@ msgstr "我这人比较老派"
 msgid "inscription/special/special_898"
 msgstr "别做噩梦"
 
+msgid "inscription/special/special_899"
+msgstr "圣诞超赞！"
+
 msgid "inscription/special/special_90"
 msgstr "2017年总决赛，莫斯科"
+
+msgid "inscription/special/special_900"
+msgstr "圣诞狂欢"
+
+msgid "inscription/special/special_901"
+msgstr "正在播出"
 
 msgid "inscription/special/special_906"
 msgstr "阿罗哈"
@@ -21062,6 +21122,15 @@ msgstr "金属战争的史诗胜利"
 
 msgid "projection_decals/special/projection_decal_115/description"
 msgstr "发放给领土战工业黎明活动中，军团连胜场次最多的军团的成员。"
+
+msgid "projection_decals/special/projection_decal_1153"
+msgstr "圣诞老人炫技"
+
+msgid "projection_decals/special/projection_decal_1154"
+msgstr "百强榜"
+
+msgid "projection_decals/special/projection_decal_1155"
+msgstr "称霸排行榜"
 
 msgid "projection_decals/special/projection_decal_116"
 msgstr "群星闪耀"
@@ -27612,6 +27681,24 @@ msgstr "工程师的工具箱"
 msgid "special_style/EngineersToolkit_desc"
 msgstr "一款可在最终兵器:终焉活动期间获得的全地形风格。"
 
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst"
+msgstr "烽轮凌霄"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc"
+msgstr "应用这款风格，尽显哪吒烈烈风火之英姿。"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc/long"
+msgstr ""
+"\"珠降陈塘，莲塑仙躯，容如琼玉，气贯苍旻。\n"
+"\n"
+"少时轻狂，违逆苍穹，搅沧溟而惊水族，历剔骨之惨劫；孰料劫消运转，借荷叶以重凝血肉，超凡入圣，登列仙班。\n"
+"\n"
+"足踏风火双轮，寄电掣星驰之迅；肩绕混天红绫，呈卷浪缚魔之能；手执火尖锋刃，芒寒九天，曜彩逾日；腕悬乾坤金圈，辉映周身，力敌万钧，器魂相契，内外无间。\n"
+"\n"
+"镇海除妖，安靖黎元，荡邪诛祟，息乱宁疆。抱赤忱，存铮骨，性桀骜，志凌霄，不惮雷霆威，敢为正道先。\n"
+"\n"
+"百代相传，宇内共仰，古语有云：\"双轮踏火冲云表，我命由己不由天！\"今兹三坛海会大神，英名赫奕，助君驰骋旷野，战无不胜，奏凯荣归！\""
+
 msgid "special_style/F108_Panhard_EBR_105_MDXXIII4_3DSt"
 msgstr "狂飙"
 
@@ -30361,6 +30448,37 @@ msgstr ""
 "\"我不知道我们在这里会发现什么，但我已经掌握了我需要的所有情报: "
 "有一个信号，我们来这里就是为了追踪它。装备很可靠，地形就不那么友好了，天气也在尽力把一切掩埋。但这都是工作的一部分。我在更糟的环境下工作过，我愿将生命托付给我的团队...但愿别到那一步。无论如何，不管那里有谁，他们都在和某人通信——在查明真相之前，我们不能回家。\""
 
+msgid "special_style/bp2026_december_1"
+msgstr "摇滚圣诞"
+
+msgid "special_style/bp2026_december_1_desc"
+msgstr "一款喧闹的全地形风格，献给准备用摇滚点燃假日的玩家。"
+
+msgid "special_style/bp2026_december_1_desc/long"
+msgstr ""
+"圣诞前夜，整栋屋子里，\n"
+"万籁俱寂，连老鼠都一动不动。\n"
+"精灵们小心翼翼地走来，在壁炉旁堆起音箱；\n"
+"因为摇滚乐的雷鸣声即将响彻云霄。\n"
+"一位身穿红衣的客人从壁炉里走了出来；\n"
+"他接上吉他，然后开始激情弹奏。\n"
+"圣诞树在颤抖，糖果棒在摇晃；\n"
+"睡眼惺忪的一家人冲下楼来一探究竟。\n"
+"当送礼人演奏时，他们震惊地睁大了双眼；\n"
+"听着他洪亮的副歌: 圣诞节超级赞，圣诞老人最棒了！"
+
+msgid "special_style/bp2026_december_2"
+msgstr "时事新闻"
+
+msgid "special_style/bp2026_december_2_desc"
+msgstr "一款实用的全地形风格，为报道前线头条新闻而打造。"
+
+msgid "special_style/bp2026_december_2_desc/long"
+msgstr ""
+"有线新闻节目《时事新闻》今天揭晓了其首个\"履带上的演播室\"：一辆前卫的载具——转播卡车与坦克的混合体，其电视台老板承诺将让这个热门节目\"在年底大放异彩\"。\n"
+"\n"
+"在与媒体分享的一份声明中，首席执行官哈特利表示，这辆独一无二的坦克将使其记者能够安全地在高风险地区(\"其他电视台连碰都不敢碰的地方\")进行报道，并呼吁观众在假日季收看每日快讯，帮助《时事新闻》\"称霸收视率\"，他信誓旦旦地保证，这个假日季将\"充满劲爆独家\"。"
+
 msgid "special_style/bp2026_june_1"
 msgstr "舍比沙丘"
 
@@ -32257,6 +32375,26 @@ msgstr "这是一款独特的地形风格，在2019年假日行动期间完成�
 
 msgid "special_style/gift_NY_2019_desc/long"
 msgstr "独特的全地形风格，在2019年假日行动期间完成魔法新年收藏。它使你的车库恢复了节日的气氛。没有系别限制。"
+
+msgid "special_style/gift_ny_27"
+msgstr "假日经典"
+
+msgid "special_style/gift_ny_27_desc"
+msgstr "应用这款优雅喜庆的全地形风格，感受温暖。"
+
+msgid "special_style/gift_ny_27_desc/long"
+msgstr ""
+"啊，原来在这儿！多美妙的景象: \n"
+"一大堆精心包装的礼物，\n"
+"上面有冬青、精灵和装满礼物的圣诞袜。\n"
+"我想，里面等着我的是数不尽的惊喜: \n"
+"陀螺、巧克力、别致的睡衣...\n"
+"这些都很好，但我还想要更多。\n"
+"因为你我都知道，最好的礼物，\n"
+"是那种配备火炮和车长塔的！\n"
+"或许还有履带，最好再配上瞄准镜，\n"
+"如果要求不过分的话，里面还要装满银币...\n"
+"这才叫令人难忘的礼物！"
 
 msgid "special_style/girls_und_panzer"
 msgstr "大洗女子学园"

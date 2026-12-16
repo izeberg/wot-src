@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_321_TVNews_Equipment1/normal/lod3/Cus_321_TVNews_Equipment1_01</parent>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-0.509732 -0.004401 -0.954379</min>
+		<max>0.042055 0.417487 1.000369</max>
+	</visibilityBox>
+	<nodefullVisual>content/3D_Customization/Cus_321_TVNews_Equipment1/normal/lod2/Cus_321_TVNews_Equipment1_01</nodefullVisual>
+	<tank>true</tank>
+</root>

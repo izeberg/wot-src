@@ -2477,6 +2477,22 @@
 		<normalizationAngle>2</normalizationAngle>
 		<ricochetAngle>70</ricochetAngle>
 	</_75mm_OFL_mle_54>
+	<_75mm_OFL_mle_54_CFE_W>
+		<id>226</id>
+		<userString>#france_vehicles:_75mm_OFL_mle_54_CFE_W</userString>
+		<icon>ap_cr</icon>
+		<price>230</price>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>75</caliber>
+		<isTracer>true</isTracer>
+		<effects>mediumAPCR</effects>
+		<damage>
+			<armor>175</armor>
+			<devices>100</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_75mm_OFL_mle_54_CFE_W>
 	<_75mm_OFL_mle_54_Lynx>
 		<id>2169</id>
 		<userString>#france_vehicles:_75mm_OFL_mle_54_Lynx</userString>
@@ -2513,6 +2529,26 @@
 			<!--BW_String-->
 		</piercingPowerLossFactorByDistance>
 	</_75mm_OCC_mle_54>
+	<_75mm_OCC_mle_54_CFE_W>
+		<id>227</id>
+		<userString>#france_vehicles:_75mm_OCC_mle_54_CFE_W</userString>
+		<icon>hc_premium</icon>
+		<price>3200</price>
+		<improved>true</improved>
+		<kind>HOLLOW_CHARGE</kind>
+		<caliber>75</caliber>
+		<isTracer>true</isTracer>
+		<effects>mediumHollowCharge</effects>
+		<damage>
+			<armor>175</armor>
+			<devices>100</devices>
+		</damage>
+		<ricochetAngle>85</ricochetAngle>
+		<piercingPowerLossFactorByDistance>
+			0.05
+			<!--BW_String-->
+		</piercingPowerLossFactorByDistance>
+	</_75mm_OCC_mle_54_CFE_W>
 	<_75mm_OCC_mle_54_Lynx>
 		<id>2170</id>
 		<userString>#france_vehicles:_75mm_OCC_mle_54_Lynx</userString>
@@ -2563,6 +2599,36 @@
 			</damage>
 		</armorSpalls>
 	</_75mm_OE_mle_54>
+	<_75mm_OE_mle_54_CFE_W>
+		<id>228</id>
+		<userString>#france_vehicles:_75mm_OE_mle_54_CFE_W</userString>
+		<icon>he_modern</icon>
+		<price>280</price>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>75</caliber>
+		<explosionRadius>
+			1.06
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>mediumHighExplosive</effects>
+		<damage>
+			<armor>260</armor>
+			<devices>100</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				1.06
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>130</armor>
+				<devices>50</devices>
+			</damage>
+		</armorSpalls>
+	</_75mm_OE_mle_54_CFE_W>
 	<_75mm_OE_mle_54_Lynx>
 		<id>2171</id>
 		<userString>#france_vehicles:_75mm_OE_mle_54_Lynx</userString>

@@ -285,6 +285,9 @@ msgstr "战斗通行证"
 msgid "chapter/fullName/10021"
 msgstr "猎牛之歌"
 
+msgid "chapter/fullName/10071"
+msgstr "圣诞阴谋"
+
 msgid "chapter/fullName/1114"
 msgstr "猎牛之歌"
 
@@ -302,6 +305,9 @@ msgstr "沉稳战士"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "猎牛之歌"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "圣诞阴谋"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "猎牛之歌"
@@ -501,7 +507,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "购买高级通行证"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "购买高级通行证后，您将立即获得1辆拥有独特3D风格的金币坦克和全部高级通行证奖励。"
+msgstr "购买高级通行证后，您将立即获得一名独特乘员和全部高级通行证奖励。"
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "其他奖励: %(count)s"
@@ -759,7 +765,7 @@ msgid "navigation/chapterChoice"
 msgstr "战斗通行证赛季%(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "战斗通行证"
+msgstr "战斗通行证：圣诞阴谋"
 
 msgid "navigation/intro"
 msgstr "战斗通行证赛季%(seasonNum)s"
@@ -768,7 +774,7 @@ msgid "navigation/postProgression"
 msgstr "战斗通行证精英征程"
 
 msgid "navigation/progression"
-msgstr "战斗通行证章节"
+msgstr "战斗通行证：圣诞阴谋"
 
 msgid "navigation/tankmenScreen"
 msgstr "独特乘员"
@@ -1154,11 +1160,17 @@ msgstr "战斗通行证: \"%(chapter)s\"章节，阶段%(level)s"
 msgid "season/fullName/1002"
 msgstr "猎牛之歌"
 
+msgid "season/fullName/1007"
+msgstr "圣诞阴谋"
+
 msgid "season/fullName/21"
 msgstr "稳扎稳打"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "猎牛之歌"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "圣诞阴谋"
 
 msgid "season/fullNameUppercased/21"
 msgstr "稳扎稳打"

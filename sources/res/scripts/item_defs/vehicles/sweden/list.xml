@@ -522,6 +522,21 @@
 		<tags>lightTank HD improvedVentilation_class3_user extraHealthReserve_class3_user</tags>
 		<level>3</level>
 	</S39_Strv_m31>
+	<S40_Tornrigg>
+		<id>257</id>
+		<userString>#sweden_vehicles:S40_Tornrigg</userString>
+		<shortUserString>#sweden_vehicles:S40_Tornrigg_short</shortUserString>
+		<description>#sweden_vehicles:S40_Tornrigg_descr</description>
+		<shortDescriptionSpecial>#sweden_vehicles:S40_Tornrigg_short_special</shortDescriptionSpecial>
+		<longDescriptionSpecial>#sweden_vehicles:S40_Tornrigg_long_special</longDescriptionSpecial>
+		<price>
+			5
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>mediumTank role_MT_universal HD special mediumTank1 improvedVentilation_class2_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_light_user</tags>
+		<level>9</level>
+	</S40_Tornrigg>
 	<S42_Strv_T_fm_53>
 		<id>258</id>
 		<userString>#sweden_vehicles:S42_Strv_T_fm_53</userString>
