@@ -29,10 +29,10 @@ class _Equipment(object):
         self.__guiItemType = guiItemType
         self._proxy = proxy
         if args:
+            self._storage = []
             if len(args) != self.getCapacity():
                 _logger.warning('Length of arguments is not valid, args: %s for equipment: %s', args, self)
                 args = args[:self.getCapacity()]
-            self._storage = []
             for item in args:
                 if fromRawData:
                     self._storage.append(item)
