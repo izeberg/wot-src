@@ -5,6 +5,7 @@ from frameworks.wulf import WindowFlags
 from gui.impl.gen.view_models.views.lobby.lootbox_system.box_model import BoxModel
 from gui.impl.lobby.lootbox_system.base.info_page import InfoPage as BaseInfoPage
 from gui.impl.pub import WindowImpl
+from gui.shared.gui_items.loot_box import NewYearLootBoxes
 from helpers import dependency
 from holiday_ops.gui.impl.lobby.lootbox_system.bonus_packers import getHolidayOpsLootBoxesBonusPacker
 from holiday_ops.gui.impl.lobby.lootbox_system.decorators import createHOTooltipContentDecorator
@@ -25,7 +26,7 @@ class InfoPage(BaseInfoPage):
         return super(InfoPage, self)._setLootBoxSlot(probability, bonuses)
 
     def _setLootBox(self, box):
-        if not self.__hoController.isEnabled():
+        if not self.__hoController.isEnabled() or box.getType() != NewYearLootBoxes.PREMIUM:
             return super(InfoPage, self)._setLootBox(box)
         boxInfo = self.__lootBoxes.getBoxInfo(box.getID())
         boxModel = BoxModel()

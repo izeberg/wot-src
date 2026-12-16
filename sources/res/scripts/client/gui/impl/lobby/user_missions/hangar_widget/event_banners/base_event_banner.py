@@ -24,9 +24,14 @@ class BaseEventBanner(object):
     def playAppearAnim(self):
         return False
 
+    @property
+    def hasTooltip(self):
+        return True
+
     def fillModel(self, model):
         model.setName(self.NAME)
         model.setShowTimerBeforeEventEnd(self.showTimerBeforeEventEnd)
+        model.setHasTooltip(self.hasTooltip)
 
     def createToolTipContent(self, event):
         return

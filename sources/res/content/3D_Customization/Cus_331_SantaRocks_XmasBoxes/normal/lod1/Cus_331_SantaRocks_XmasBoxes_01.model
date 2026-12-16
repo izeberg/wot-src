@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_331_SantaRocks_XmasBoxes/normal/lod2/Cus_331_SantaRocks_XmasBoxes_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.396425 -0.025077 -0.540851</min>
+		<max>0.056779 0.402912 0.536784</max>
+	</visibilityBox>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_331_SantaRocks_XmasBoxes/normal/lod1/Cus_331_SantaRocks_XmasBoxes_01</nodefullVisual>
+</root>

@@ -420,6 +420,7 @@ class RES_SHOP_EXT(object):
                           'gui/maps/shop/vehicles/180x135/F08_AMX_50_100.png', 'gui/maps/shop/vehicles/180x135/F09_AMX_50_120.png',
                           'gui/maps/shop/vehicles/180x135/F100_Panhard_EBR_90.png',
                           'gui/maps/shop/vehicles/180x135/F106_Panhard_EBR_75_Mle1954.png',
+                          'gui/maps/shop/vehicles/180x135/F106_Panhard_EBR_75_Mle1954_CFE_W.png',
                           'gui/maps/shop/vehicles/180x135/F107_Hotchkiss_EBR.png',
                           'gui/maps/shop/vehicles/180x135/F108_Panhard_EBR_105.png',
                           'gui/maps/shop/vehicles/180x135/F109_AMD_Panhard_178B.png',
@@ -990,7 +991,8 @@ class RES_SHOP_EXT(object):
                           'gui/maps/shop/vehicles/180x135/S34_Lago_M38.png', 'gui/maps/shop/vehicles/180x135/S35_Stridsyxa.png',
                           'gui/maps/shop/vehicles/180x135/S36_Strv_107_12.png', 'gui/maps/shop/vehicles/180x135/S37_Ambassador.png',
                           'gui/maps/shop/vehicles/180x135/S38_Huggorm.png', 'gui/maps/shop/vehicles/180x135/S39_Strv_m31.png',
-                          'gui/maps/shop/vehicles/180x135/S41_BV_111.png', 'gui/maps/shop/vehicles/180x135/S42_Strv_T_fm_53.png',
+                          'gui/maps/shop/vehicles/180x135/S40_Tornrigg.png', 'gui/maps/shop/vehicles/180x135/S41_BV_111.png',
+                          'gui/maps/shop/vehicles/180x135/S42_Strv_T_fm_53.png',
                           'gui/maps/shop/vehicles/360x270/A01_T1_Cunningham.png',
                           'gui/maps/shop/vehicles/360x270/A02_M2_lt.png', 'gui/maps/shop/vehicles/360x270/A03_M3_Stuart.png',
                           'gui/maps/shop/vehicles/360x270/A04_M3_Grant.png', 'gui/maps/shop/vehicles/360x270/A05_M4_Sherman.png',
@@ -1188,6 +1190,7 @@ class RES_SHOP_EXT(object):
                           'gui/maps/shop/vehicles/360x270/F08_AMX_50_100.png', 'gui/maps/shop/vehicles/360x270/F09_AMX_50_120.png',
                           'gui/maps/shop/vehicles/360x270/F100_Panhard_EBR_90.png',
                           'gui/maps/shop/vehicles/360x270/F106_Panhard_EBR_75_Mle1954.png',
+                          'gui/maps/shop/vehicles/360x270/F106_Panhard_EBR_75_Mle1954_CFE_W.png',
                           'gui/maps/shop/vehicles/360x270/F107_Hotchkiss_EBR.png',
                           'gui/maps/shop/vehicles/360x270/F108_Panhard_EBR_105.png',
                           'gui/maps/shop/vehicles/360x270/F109_AMD_Panhard_178B.png',
@@ -1758,7 +1761,8 @@ class RES_SHOP_EXT(object):
                           'gui/maps/shop/vehicles/360x270/S34_Lago_M38.png', 'gui/maps/shop/vehicles/360x270/S35_Stridsyxa.png',
                           'gui/maps/shop/vehicles/360x270/S36_Strv_107_12.png', 'gui/maps/shop/vehicles/360x270/S37_Ambassador.png',
                           'gui/maps/shop/vehicles/360x270/S38_Huggorm.png', 'gui/maps/shop/vehicles/360x270/S39_Strv_m31.png',
-                          'gui/maps/shop/vehicles/360x270/S41_BV_111.png', 'gui/maps/shop/vehicles/360x270/S42_Strv_T_fm_53.png',
+                          'gui/maps/shop/vehicles/360x270/S40_Tornrigg.png', 'gui/maps/shop/vehicles/360x270/S41_BV_111.png',
+                          'gui/maps/shop/vehicles/360x270/S42_Strv_T_fm_53.png',
                           'gui/maps/shop/vehicles/600x450/A01_T1_Cunningham.png',
                           'gui/maps/shop/vehicles/600x450/A02_M2_lt.png', 'gui/maps/shop/vehicles/600x450/A03_M3_Stuart.png',
                           'gui/maps/shop/vehicles/600x450/A04_M3_Grant.png', 'gui/maps/shop/vehicles/600x450/A05_M4_Sherman.png',
@@ -1956,6 +1960,7 @@ class RES_SHOP_EXT(object):
                           'gui/maps/shop/vehicles/600x450/F08_AMX_50_100.png', 'gui/maps/shop/vehicles/600x450/F09_AMX_50_120.png',
                           'gui/maps/shop/vehicles/600x450/F100_Panhard_EBR_90.png',
                           'gui/maps/shop/vehicles/600x450/F106_Panhard_EBR_75_Mle1954.png',
+                          'gui/maps/shop/vehicles/600x450/F106_Panhard_EBR_75_Mle1954_CFE_W.png',
                           'gui/maps/shop/vehicles/600x450/F107_Hotchkiss_EBR.png',
                           'gui/maps/shop/vehicles/600x450/F108_Panhard_EBR_105.png',
                           'gui/maps/shop/vehicles/600x450/F109_AMD_Panhard_178B.png',
@@ -2526,7 +2531,8 @@ class RES_SHOP_EXT(object):
                           'gui/maps/shop/vehicles/600x450/S34_Lago_M38.png', 'gui/maps/shop/vehicles/600x450/S35_Stridsyxa.png',
                           'gui/maps/shop/vehicles/600x450/S36_Strv_107_12.png', 'gui/maps/shop/vehicles/600x450/S37_Ambassador.png',
                           'gui/maps/shop/vehicles/600x450/S38_Huggorm.png', 'gui/maps/shop/vehicles/600x450/S39_Strv_m31.png',
-                          'gui/maps/shop/vehicles/600x450/S41_BV_111.png', 'gui/maps/shop/vehicles/600x450/S42_Strv_T_fm_53.png'))
+                          'gui/maps/shop/vehicles/600x450/S40_Tornrigg.png', 'gui/maps/shop/vehicles/600x450/S41_BV_111.png',
+                          'gui/maps/shop/vehicles/600x450/S42_Strv_T_fm_53.png'))
 
     @classmethod
     def getArtefactIcon(cls, size, name):

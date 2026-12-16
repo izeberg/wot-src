@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/sweden/S40_Tornrigg/crash/lod2/Chassis</nodefullVisual>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-1.420000 -0.000060 -3.165607</min>
+		<max>1.420002 0.905456 3.022096</max>
+	</visibilityBox>
+	<parent>vehicles/sweden/S40_Tornrigg/crash/lod3/Chassis</parent>
+	<extent>96.000000</extent>
+</root>

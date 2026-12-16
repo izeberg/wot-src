@@ -8877,6 +8877,22 @@
 				</conditions>
 			</achievement>
 			<achievement>
+				<id>499</id>
+				<deprecated>true</deprecated>
+				<UI>
+					<stringKey>S40_Tornrigg</stringKey>
+					<background>vehicles</background>
+				</UI>
+				<stages>
+					<stage>
+						<value>1</value>
+					</stage>
+				</stages>
+				<conditions>
+					<vehicle>sweden:S40_Tornrigg</vehicle>
+				</conditions>
+			</achievement>
+			<achievement>
 				<id>419</id>
 				<deprecated>true</deprecated>
 				<UI>

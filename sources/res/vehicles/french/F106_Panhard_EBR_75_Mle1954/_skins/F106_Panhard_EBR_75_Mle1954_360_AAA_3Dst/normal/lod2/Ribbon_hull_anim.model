@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/normal/lod3/Ribbon_hull_anim</parent>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-1.162275 0.943303 -1.808525</min>
+		<max>1.194956 1.595361 2.518538</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/normal/lod2/Ribbon_hull_anim</nodefullVisual>
+</root>

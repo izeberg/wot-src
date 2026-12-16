@@ -9,7 +9,7 @@ class EventBannerModel(ViewModel):
     BG_SIZE_MEDIUM = 'medium'
     BG_SIZE_SMALL = 'small'
 
-    def __init__(self, properties=17, commands=0):
+    def __init__(self, properties=18, commands=0):
         super(EventBannerModel, self).__init__(properties=properties, commands=commands)
 
     def getName(self):
@@ -114,6 +114,12 @@ class EventBannerModel(ViewModel):
     def setShowTimerBeforeEventEnd(self, value):
         self._setNumber(16, value)
 
+    def getHasTooltip(self):
+        return self._getBool(17)
+
+    def setHasTooltip(self, value):
+        self._setBool(17, value)
+
     def _initialize(self):
         super(EventBannerModel, self)._initialize()
         self._addStringProperty('name', '')
@@ -133,3 +139,4 @@ class EventBannerModel(ViewModel):
         self._addNumberProperty('eventEndDate', 0)
         self._addStringProperty('appearAnimationState', '')
         self._addNumberProperty('showTimerBeforeEventEnd', 0)
+        self._addBoolProperty('hasTooltip', True)

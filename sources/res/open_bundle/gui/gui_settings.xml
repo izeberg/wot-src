@@ -5,8 +5,13 @@
 		<macros>AUTH_REALM</macros>
 		<value>
 			<item>
-				https://wotgame.cn/$LANGUAGE_CODE/news/news/double-eleven-2025/
+				https://wotgame.cn/$LANGUAGE_CODE/news/news/spirit-pearl-advent/
 				<name>default</name>
+				<type>url</type>
+			</item>
+			<item>
+				https://worldoftanks.asia/$LANGUAGE_CODE/news/specials/advent-of-the-spirit-pearl-december-2026/
+				<name>ASIA</name>
 				<type>url</type>
 			</item>
 		</value>

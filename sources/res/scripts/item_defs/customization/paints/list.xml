@@ -12299,6 +12299,36 @@
 			<userString>#vehicle_customization:special_style/bp2026_november_3</userString>
 			<tags>hiddenInUI</tags>
 		</paint>
+		<paint>
+			<id>717</id>
+			<texture>gui/maps/vehicles/repaints/custom_color_30.png</texture>
+			<color>52 57 58 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/bp2026_december_1</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>718</id>
+			<texture>gui/maps/vehicles/repaints/custom_color_29.png</texture>
+			<color>191 191 191 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/bp2026_december_2</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
 	</itemGroup>
 	<itemGroup>
 		<name>LS 26.1</name>
@@ -13308,6 +13338,36 @@
 				<!--BW_String-->
 			</metallic>
 			<userString>#vehicle_customization:special_style/bp2026_october_3</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+	</itemGroup>
+	<itemGroup>
+		<name>Advent Calendar 2026</name>
+		<userString>#vehicle_customization:repaint/color_group_04</userString>
+		<season>ALL</season>
+		<historical>1</historical>
+		<priceGroup>paints 20g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<vehicles>china:Ch01_Type59_Gold germany:G114_Rheinmetall_Skorpian germany:G119_Panzer58_BF usa:A13_T34_hvy_BF ussr:R61_Object252_BF</vehicles>
+			</exclude>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<paint>
+			<id>693</id>
+			<texture>gui/maps/vehicles/repaints/japan_base_color.png</texture>
+			<color>74 102 83 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/gift_ny_27</userString>
 			<tags>hiddenInUI</tags>
 		</paint>
 	</itemGroup>

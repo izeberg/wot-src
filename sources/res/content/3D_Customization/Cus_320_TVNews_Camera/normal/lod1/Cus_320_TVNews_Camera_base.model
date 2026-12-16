@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_320_TVNews_Camera/normal/lod2/Cus_320_TVNews_Camera_base</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.055697 -0.070004 -0.063235</min>
+		<max>0.055814 0.161531 0.063301</max>
+	</visibilityBox>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_320_TVNews_Camera/normal/lod1/Cus_320_TVNews_Camera_base</nodefullVisual>
+</root>

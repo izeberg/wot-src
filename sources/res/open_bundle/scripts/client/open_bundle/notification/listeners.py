@@ -1,5 +1,6 @@
 from __future__ import absolute_import
 import uuid
+from account_helpers.settings_core.settings_constants import NewYearStorageKeys
 from gui.impl import backport
 from gui.impl.lobby.gf_notifications.cache import getCache
 from helpers import dependency
@@ -11,34 +12,59 @@ from open_bundle.helpers.account_settings import isReminderNotificationShown, is
 from open_bundle.helpers.resources import getTextResource
 from open_bundle.notification.decorators import OpenBundleStartDecorator, OpenBundleReminderDecorator
 from open_bundle.skeletons.open_bundle_controller import IOpenBundleController
+from skeletons.account_helpers.settings_core import ISettingsCore
+from skeletons.gui.game_control import IOverlayController
+from skeletons.gui.shared.utils import IHangarSpace
 
 class OpenBundleListener(_NotificationListener):
     __openBundle = dependency.descriptor(IOpenBundleController)
+    __hangarSpace = dependency.descriptor(IHangarSpace)
+    __overlay = dependency.descriptor(IOverlayController)
+    __settingsCore = dependency.descriptor(ISettingsCore)
     __ENTITY_ID = 0
 
     def __init__(self):
         super(OpenBundleListener, self).__init__()
         self.__openingCtx = {}
+        self.__isWaitingForNYIntro = False
 
     def start(self, model):
         result = super(OpenBundleListener, self).start(model)
         self.__openBundle.onStatusChanged += self.__onStatusChanged
         self.__openBundle.onSettingsChanged += self.__tryNotify
+        self.__overlay.onStateChanged += self.__onOverlayStateChanged
         if result:
             self.__tryNotify()
         return True
 
     def stop(self):
+        self.__overlay.onStateChanged -= self.__onOverlayStateChanged
         self.__openBundle.onSettingsChanged -= self.__tryNotify
         self.__openBundle.onStatusChanged -= self.__onStatusChanged
         super(OpenBundleListener, self).stop()
 
     def __tryNotify(self):
+        self.__isWaitingForNYIntro = self.__isNYIntroPending()
+        if self.__isWaitingForNYIntro:
+            return
         for bundleID in self.__openBundle.bundleIDs:
             self.__pushEventNotification(bundleID)
 
     def __onStatusChanged(self, bundleID):
-        self.__pushEventNotification(bundleID)
+        if self.__isWaitingForNYIntro or self.__isNYIntroPending():
+            self.__tryNotify()
+        else:
+            self.__pushEventNotification(bundleID)
+
+    def __onOverlayStateChanged(self):
+        if self.__isWaitingForNYIntro:
+            self.__tryNotify()
+
+    def __isNYIntroPending(self):
+        if not self.__hangarSpace.spaceInited or 'newyear' not in self.__hangarSpace.spacePath:
+            return False
+        nyStorage = self.__settingsCore.serverSettings.getNewYearStorage()
+        return not nyStorage.get(NewYearStorageKeys.NY_INTRO_SHOWN, False)
 
     def __pushEventNotification(self, bundleID):
         if self.__openBundle.isBundleActive(bundleID) and not self.__openBundle.isAllBundleCellsReceived(bundleID):

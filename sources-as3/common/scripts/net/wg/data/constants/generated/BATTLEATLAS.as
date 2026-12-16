@@ -2141,6 +2141,8 @@ package net.wg.data.constants.generated
       
       public static const FRANCE_F106_PANHARD_EBR_75_MLE1954:String = "france-F106_Panhard_EBR_75_Mle1954";
       
+      public static const FRANCE_F106_PANHARD_EBR_75_MLE1954_CFE_W:String = "france-F106_Panhard_EBR_75_Mle1954_CFE_W";
+      
       public static const FRANCE_F107_HOTCHKISS_EBR:String = "france-F107_Hotchkiss_EBR";
       
       public static const FRANCE_F108_PANHARD_EBR_105:String = "france-F108_Panhard_EBR_105";
@@ -3222,6 +3224,8 @@ package net.wg.data.constants.generated
       public static const SWEDEN_S38_HUGGORM:String = "sweden-S38_Huggorm";
       
       public static const SWEDEN_S39_STRV_M31:String = "sweden-S39_Strv_m31";
+      
+      public static const SWEDEN_S40_TORNRIGG:String = "sweden-S40_Tornrigg";
       
       public static const SWEDEN_S41_BV_111:String = "sweden-S41_BV_111";
       

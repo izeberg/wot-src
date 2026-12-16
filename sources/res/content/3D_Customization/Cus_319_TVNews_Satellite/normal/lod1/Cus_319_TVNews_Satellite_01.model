@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_319_TVNews_Satellite/normal/lod2/Cus_319_TVNews_Satellite_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.268954 -0.070000 -0.216764</min>
+		<max>0.269786 0.625625 0.502457</max>
+	</visibilityBox>
+	<nodefullVisual>content/3D_Customization/Cus_319_TVNews_Satellite/normal/lod1/Cus_319_TVNews_Satellite_01</nodefullVisual>
+	<tank>true</tank>
+</root>
