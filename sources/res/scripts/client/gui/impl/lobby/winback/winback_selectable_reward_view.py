@@ -1,8 +1,9 @@
 from __future__ import absolute_import
+import typing
 from collections import OrderedDict
 from copy import deepcopy
+from future.utils import viewitems, viewvalues, iteritems, itervalues
 from logging import getLogger
-import typing
 from AccountCommands import RES_SUCCESS
 from PlayerEvents import g_playerEvents
 from frameworks.wulf import ViewFlags, ViewSettings, WindowFlags, ViewStatus
@@ -166,7 +167,7 @@ class WinbackSelectableRewardView(ViewImpl):
 
     def onClaimRewards(self):
         selectedRewards = self.__getSelectedRewards()
-        rewardsToChoose = [ (self.__bonuses[tabName]['selectableBonus'], [reward['id']]) for tabName, reward in selectedRewards.iteritems()
+        rewardsToChoose = [ (self.__bonuses[tabName]['selectableBonus'], [reward['id']]) for tabName, reward in iteritems(selectedRewards)
                           ]
         self._selectableRewardManager.chooseRewards(rewardsToChoose, _showRewardView)
 
@@ -179,7 +180,7 @@ class WinbackSelectableRewardView(ViewImpl):
             level = int(getLevelFromSelectableToken(first(bonus.getValue())))
             self.__bonuses[level] = self._createTabBonuses(level, bonus)
 
-        self.__bonuses = OrderedDict(sorted(self.__bonuses.iteritems(), key=lambda item: item[0]))
+        self.__bonuses = OrderedDict(sorted(iteritems(self.__bonuses), key=lambda item: item[0]))
         return
 
     def _createTabBonuses(self, level, bonus):
@@ -189,7 +190,7 @@ class WinbackSelectableRewardView(ViewImpl):
         tabType = RewardName.SELECTABLE_VEHICLE_FOR_GIFT.value if bonusType == SelectableTypes.VEHICLE else RewardName.SELECTABLE_VEHICLE_DISCOUNT.value
         if bonusType == SelectableTypes.BLUEPRINTS:
             gifts = self._selectableRewardManager.getBonusOptions(bonus)
-            currentTabBonuses['bonuses'] = OrderedDict(sorted([ self.__createBlueprintItem(giftId, gift) for giftId, gift in gifts.iteritems() ], key=lambda item: GUI_NATIONS.index(item[0])))
+            currentTabBonuses['bonuses'] = OrderedDict(sorted([ self.__createBlueprintItem(giftId, gift) for giftId, gift in viewitems(gifts) ], key=lambda item: GUI_NATIONS.index(item[0])))
             compensationToken = tokenName
             tokenName = getNonCompensationToken(tokenName)
             if tokenName is None:
@@ -198,7 +199,7 @@ class WinbackSelectableRewardView(ViewImpl):
                 tabType = RewardName.SELECTABLE_VEHICLE_FOR_GIFT.value
         else:
             raw = deepcopy(self._selectableRewardManager.getRawBonusOptions(bonus))
-            result = [ self.__createVehicleItem(giftId, opt, *self.__getOption(bonusType, opt)) for giftId, opt in raw.iteritems()
+            result = [ self.__createVehicleItem(giftId, opt, *self.__getOption(bonusType, opt)) for giftId, opt in viewitems(raw)
                      ]
             currentTabBonuses['bonuses'] = OrderedDict(_sortAndClearVehicles(result))
         currentTabBonuses['isDiscount'] = tabType == RewardName.SELECTABLE_VEHICLE_DISCOUNT.value
@@ -246,7 +247,7 @@ class WinbackSelectableRewardView(ViewImpl):
         if deselectName is not None:
             self.__bonuses[self.__selectedTab]['bonuses'][deselectName]['isSelected'] = False
         else:
-            for reward in self.__bonuses[self.__selectedTab]['bonuses'].itervalues():
+            for reward in itervalues(self.__bonuses[self.__selectedTab]['bonuses']):
                 reward['isSelected'] = False
 
         if selectedName == deselectName:
@@ -272,7 +273,7 @@ class WinbackSelectableRewardView(ViewImpl):
         self.viewModel.setSelectedRewardsCount(selectedRewardsCount)
 
     def __getSelectedRewards(self):
-        return OrderedDict(sorted([ (tabName, reward) for tabName, tabContent in self.__bonuses.iteritems() for reward in tabContent['bonuses'].itervalues() if reward['isSelected']
+        return OrderedDict(sorted([ (tabName, reward) for tabName, tabContent in iteritems(self.__bonuses) for reward in itervalues(tabContent['bonuses']) if reward['isSelected']
                                   ], key=lambda item: item[0]))
 
     def __getOption(self, bonusType, opt):
@@ -306,7 +307,7 @@ class WinbackSelectableRewardView(ViewImpl):
         with self.viewModel.transaction() as (tx):
             with tx.getCategories().transaction() as (tabs):
                 tabs.clear()
-                for tabLevel, tabContent in self.__bonuses.iteritems():
+                for tabLevel, tabContent in iteritems(self.__bonuses):
                     newTab = tx.getCategoriesType()()
                     newTab.setVehicleLevel(int(tabLevel))
                     newTab.setIsDiscount(tabContent['isDiscount'])
@@ -330,7 +331,7 @@ class WinbackSelectableRewardView(ViewImpl):
 
                 bonuses = self.__bonuses[self.__selectedTab]['bonuses']
                 rewards.clear()
-                options = [ giftData['option'] for giftData in bonuses.itervalues() if needToApplyFilter and __isMatchFilter(giftData['vehicle']) or not needToApplyFilter
+                options = [ giftData['option'] for giftData in itervalues(bonuses) if needToApplyFilter and __isMatchFilter(giftData['vehicle']) or not needToApplyFilter
                           ]
                 selectedIdx, selectedName = self.__getSelected(bonuses, options)
                 self.__tooltipData = {}
@@ -341,7 +342,7 @@ class WinbackSelectableRewardView(ViewImpl):
 
     @staticmethod
     def __getSelected(bonuses, options):
-        for bonusName, bonus in bonuses.iteritems():
+        for bonusName, bonus in iteritems(bonuses):
             if bonus['isSelected']:
                 try:
                     selectedIdx = options.index(bonus['option'])
@@ -353,7 +354,7 @@ class WinbackSelectableRewardView(ViewImpl):
         return (-1, None)
 
     def __getSelectedCount(self, tabName):
-        return sum(gift['isSelected'] for gift in self.__bonuses[tabName]['bonuses'].itervalues())
+        return sum(gift['isSelected'] for gift in viewvalues(self.__bonuses[tabName]['bonuses']))
 
     @staticmethod
     def __createBlueprintItem(giftId, gift):
@@ -381,7 +382,7 @@ class WinbackSelectableRewardView(ViewImpl):
                 'isSelected': False})
 
     def __isFilterEmpty(self, key):
-        return not any(value for value in self.__filters[key].itervalues())
+        return not any(value for value in viewvalues(self.__filters[key]))
 
     def __nationFit(self, veh):
         return self.__filters[_NATIONS_KEY_NAME][veh.nationName]

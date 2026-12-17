@@ -10,7 +10,8 @@ from gui.shared.notifications import NotificationPriorityLevel
 from helpers import dependency
 from notification.listeners import _NotificationListener
 from resource_well.gui.feature.constants import PurchaseMode
-from resource_well.gui.feature.resource_well_helpers import isStartNotificationShown, isFinishNotificationShown, setStartNotificationShown, setFinishNotificationShown
+from resource_well.gui.feature.resource_well_helpers import isStartNotificationShown, isFinishNotificationShown, setStartNotificationShown, setFinishNotificationShown, getRewardProductType
+from resource_well.gui.impl.gen.view_models.views.lobby.enums import ProductType
 from resource_well.notification.decorators import ResourceWellStartDecorator
 from shared_utils import first
 from skeletons.gui.resource_well import IResourceWellController
@@ -103,7 +104,14 @@ class ResourceWellListener(_NotificationListener):
         rewardID = first(self.__resourceWell.config.rewards)
         vehicle = self.__resourceWell.getRewardVehicle(rewardID)
         vehicleName = text_styles.crystal(vehicle.shortUserName if vehicle is not None else '')
-        return backport.text(R.strings.messenger.serviceChannelMessages.resourceWell.oneVehicleStart.text(), vehicle=vehicleName)
+        if self.__hasAttachmentProduct():
+            textResID = self.__RESOURCE_WELL_MESSAGES.oneVehicleAttachmentStart.text()
+        else:
+            textResID = self.__RESOURCE_WELL_MESSAGES.oneVehicleStart.text()
+        return backport.text(textResID, vehicle=vehicleName)
+
+    def __hasAttachmentProduct(self):
+        return any(getRewardProductType(rewardID, resourceWell=self.__resourceWell) is ProductType.ATTACHMENT for rewardID in self.__resourceWell.config.rewards)
 
     def __getTwoVehiclesText(self):
         rewardIDs = list(self.__resourceWell.config.rewards)

@@ -1,6 +1,7 @@
-import logging
+from __future__ import absolute_import
+import logging, typing
 from collections import defaultdict
-import typing
+from future.utils import viewvalues
 from dog_tags_common.components_config import componentConfigAdapter as componentConfig
 from advanced_achievements_client.getters import getAchievementByID
 from dog_tags_common.config.common import ComponentViewType, ComponentPurpose
@@ -36,7 +37,7 @@ class AnimatedDogTagComposer(DogTagComposerLobby):
         counter = 0
         isEmptyCounter = False
         if self._limitedUIController.isRuleCompleted(LUI_RULES.DogTagHangarHint):
-            counter = len(self._dtHelper.getUnseenCoupledComps()) / 2
+            counter = len(self._dtHelper.getUnseenCoupledComps()) // 2
             animatedDogTagsVisited = userSettings.getDogTagsSettings().animatedDogTagsVisited
             isEmptyCounter = counter == 0 and not animatedDogTagsVisited
             if isEmptyCounter:
@@ -81,7 +82,7 @@ class AnimatedDogTagComposer(DogTagComposerLobby):
 
     def _fillItemsArray(self, itemsArray, components, unlockedIds):
         componentsCouples = defaultdict(dict)
-        for comp in components.itervalues():
+        for comp in viewvalues(components):
             purpose = comp.purpose
             if purpose != ComponentPurpose.COUPLED:
                 continue
@@ -90,7 +91,7 @@ class AnimatedDogTagComposer(DogTagComposerLobby):
             else:
                 componentsCouples[comp.coupledComponentId][ComponentViewType.ENGRAVING] = comp
 
-        for couple in [ componentsCouples[key] for key in sorted(componentsCouples.iterkeys()) ]:
+        for couple in [ componentsCouples[key] for key in sorted(componentsCouples) ]:
             backgroundId = couple[ComponentViewType.BACKGROUND].componentId
             engravingId = couple[ComponentViewType.ENGRAVING].componentId
             isUnlocked = backgroundId in unlockedIds and engravingId in unlockedIds

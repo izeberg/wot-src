@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.gen.resources import R
 from gui.impl import backport
 from gui.server_events import recruit_helper

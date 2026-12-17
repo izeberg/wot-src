@@ -70,6 +70,8 @@ _LOBBY_TOOLTIPS_BUILDERS_PATHS = [
  (
   'gui.Scaleform.daapi.view.tooltips.tankman_builders', _TOOLTIPS.TANKMAN_SET),
  (
+  'gui.Scaleform.daapi.view.tooltips.challenges_builders', _TOOLTIPS.CHALLENGE_ACCESS_TOKEN_SET),
+ (
   'gui.Scaleform.daapi.view.tooltips.crew_skin_builders', _TOOLTIPS.CREW_SKIN_SET),
  (
   'gui.Scaleform.daapi.view.tooltips.crew_book_builders', _TOOLTIPS.CREW_BOOK_SET),

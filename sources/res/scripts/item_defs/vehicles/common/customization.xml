@@ -11,7 +11,6 @@
 	<xmlns:japan>japan</xmlns:japan>
 	<xmlns:sweden>sweden</xmlns:sweden>
 	<xmlns:italy>italy</xmlns:italy>
-	<armorColor>15 36 36 0</armorColor>
 	<inscriptionColors>
 		<c0>0 0 0 4</c0>
 		<c1>0 0 0 5</c1>
@@ -182,12 +181,6 @@
 			</inscriptions>
 		</WGFEST2017>
 	</inscriptions>
-	<insigniaOnGun>
-		<insignia>
-			<id>1</id>
-			<texName>gui/maps/vehicles/decals/insignia/gun_ussr_1.dds</texName>
-		</insignia>
-	</insigniaOnGun>
 	<camouflageGroups/>
 	<camouflages/>
 </root>

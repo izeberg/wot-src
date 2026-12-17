@@ -14,7 +14,7 @@ from gui.impl.lobby.user_missions.hangar_widget.services import IMissionsContain
 from gui.impl.pub.view_component import ViewComponent
 from helpers import dependency
 if typing.TYPE_CHECKING:
-    from typing import Optional
+    from typing import Optional, Type
     from frameworks.wulf import Array
 INVALID_GROUP_INDEX = -1
 
@@ -28,8 +28,8 @@ class UserMissionsPresenter(ViewComponent[UserMissionsWidgetModel]):
     _WIDGET_SLIDER_ID = 'missionsSlider'
     _DEFAULT_SLIDE_ID = 'missions'
 
-    def __init__(self):
-        super(UserMissionsPresenter, self).__init__(model=UserMissionsWidgetModel)
+    def __init__(self, model=UserMissionsWidgetModel):
+        super(UserMissionsPresenter, self).__init__(model=model)
 
     @property
     def viewModel(self):

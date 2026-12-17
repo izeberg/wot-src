@@ -26,7 +26,6 @@ from gui.shared.items_parameters.params_helper import SimplifiedBarVO
 from gui.shared.missions.packers.conditions import getDefaultMissionsBonusConditionsFormatter, getDefaultPostBattleCondFormatter, getDefaultVehicleCondFormatter
 from gui.shared.tooltips import formatters, TOOLTIP_TYPE
 from gui.shared.tooltips.common import BlocksTooltipData, makePriceBlock, CURRENCY_SETTINGS
-from gui.shared.utils.graphics import isRendererPipelineDeferred
 from shared_utils import first
 from helpers import dependency, int2roman, time_utils
 from helpers.i18n import makeString as _ms
@@ -177,6 +176,8 @@ class ElementTooltip(BlocksTooltipData):
     NON_EDITABLE_ICON = 'non_editable'
     PROGRESSION_REWIND_ICON = 'progression_rewind'
     SERIAL_NUMBER_ICON = 'serial_number'
+    SERIAL_NUMBER_TEXT_KEYS = {GUI_ITEM_TYPE.STYLE: 'styleSerialNumber', 
+       GUI_ITEM_TYPE.ATTACHMENT: 'attachmentSerialNumber'}
     QUEST_PROGRESSION_ICON = 'questProgression'
     OPENED_ICON = 'opened'
     SPECIAL_EFFECT_ICON = 'special_effect'
@@ -245,9 +246,6 @@ class ElementTooltip(BlocksTooltipData):
                 suitableBlock = self._packSuitableBlock()
                 if suitableBlock is not None:
                     items.append(suitableBlock)
-                block = self._packUnsupportedBlock()
-                if block is not None:
-                    items.append(block)
                 progressStateBlock = self._packProgressStateBlock()
                 if progressStateBlock is not None:
                     items.append(progressStateBlock)
@@ -322,9 +320,6 @@ class ElementTooltip(BlocksTooltipData):
             block = self._packSpecialBlock()
             if block is not None:
                 items.append(block)
-        block = self._packUnsupportedBlock()
-        if block is not None:
-            items.append(block)
         block = self._packStatusBlock()
         if block:
             items.append(block)
@@ -489,8 +484,9 @@ class ElementTooltip(BlocksTooltipData):
                 if not rCharacteristics.level.dyn(levelText):
                     levelText = 'progression'
                 blocks.append(formatters.packCustomizationCharacteristicBlockData(text=text_styles.main(backport.text(rCharacteristics.level.dyn(levelText).text(), value=text_styles.stats(int2roman(currentLevel)))), padding=formatters.packPadding(top=-2), icon=icon.format(currentLevel), isWideOffset=isWideOffset))
-        if self._item.itemTypeID == GUI_ITEM_TYPE.STYLE and self._item.isWithSerialNumber and self._item.serialNumber:
-            blocks.append(formatters.packCustomizationCharacteristicBlockData(text=text_styles.main(backport.text(R.strings.vehicle_customization.customization.tooltip.characteristics.serialNumber(), number=text_styles.stats(self._item.serialNumber))), padding=formatters.packPadding(top=-2), icon=self.SERIAL_NUMBER_ICON, isWideOffset=isWideOffset))
+        serialNumberTextKey = self.SERIAL_NUMBER_TEXT_KEYS.get(self._item.itemTypeID)
+        if serialNumberTextKey is not None and self._item.isWithSerialNumber and self._item.serialNumber:
+            blocks.append(formatters.packCustomizationCharacteristicBlockData(text=text_styles.main(backport.text(rCharacteristics.dyn(serialNumberTextKey)(), number=text_styles.stats(self._item.serialNumber))), padding=formatters.packPadding(top=-2), icon=self.SERIAL_NUMBER_ICON, isWideOffset=isWideOffset))
         if self._item.isRentable:
             blocks.append(formatters.packCustomizationCharacteristicBlockData(text=text_styles.main(backport.text(rCharacteristics.rentable())), padding=formatters.packPadding(top=-2), icon=self.RENTABLE_ICON, isWideOffset=isWideOffset))
         if self._item.itemTypeID == GUI_ITEM_TYPE.STYLE:
@@ -783,16 +779,6 @@ class ElementTooltip(BlocksTooltipData):
         if blocks:
             return formatters.packBuildUpBlockData(blocks, gap=-6, padding=formatters.packPadding(bottom=-5))
         else:
-            return
-
-    def _packUnsupportedBlock(self):
-        if isRendererPipelineDeferred():
-            return
-        else:
-            hasGMTexture = self._item.itemTypeID == GUI_ITEM_TYPE.PROJECTION_DECAL and self._item.descriptor.glossTexture
-            if self._item.itemTypeID == GUI_ITEM_TYPE.MODIFICATION or self._item.itemTypeID == GUI_ITEM_TYPE.ATTACHMENT or hasGMTexture:
-                desc = backport.text(R.strings.vehicle_customization.customization.tooltip.warning.title())
-                return formatters.packImageTextBlockData(img=backport.image(R.images.gui.maps.icons.library.alertIcon()), imgPadding=formatters.packPadding(top=3, right=3), desc=text_styles.alert(desc))
             return
 
     def _packProgressBlock(self):

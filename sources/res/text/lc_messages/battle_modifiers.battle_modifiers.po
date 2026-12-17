@@ -56,6 +56,22 @@ msgstr "Комплекс параметров, влияющих на спосо�
 msgid "domain/damageDealing/name"
 msgstr "Нанесение урона"
 
+msgid "domain/hotNColdCold/description"
+msgstr ""
+"Каждая машина начинает бой в холодном состоянии и возвращается в него, когда"
+" заканчивается горячее состояние."
+
+msgid "domain/hotNColdCold/name"
+msgstr "Холодное состояние"
+
+msgid "domain/hotNColdHot/description"
+msgstr ""
+"При получении урона машина получает уровень нагрева, и с каждым новым "
+"уровнем усиливаются получаемые бонусы."
+
+msgid "domain/hotNColdHot/name"
+msgstr "Горячее состояние"
+
 msgid "domain/mobility/description"
 msgstr ""
 "Комплекс параметров, влияющих на динамические и скоростные характеристики."
@@ -174,6 +190,12 @@ msgstr "Прочность орудия"
 
 msgid "modifier/name/gunRotationSpeed"
 msgstr "Скорость перевода орудия в неподвижной рубке"
+
+msgid "modifier/name/hotNColdCold"
+msgstr "Параметры машины в холодном состоянии"
+
+msgid "modifier/name/hotNColdHot"
+msgstr "Параметры машины на каждом уровне нагрева"
 
 msgid "modifier/name/invisibilityOnMove"
 msgstr "Маскировка в движении"

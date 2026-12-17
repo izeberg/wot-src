@@ -4,10 +4,12 @@ from builtins import range, zip
 from future.utils import iteritems, iterkeys, lzip, viewitems, viewkeys, viewvalues
 import constants
 from adisp import adisp_async, adisp_process
+from challenges_common import ChallengeTokenPrefixes
 from collections_common import g_collectionsRelatedItems
 from exchange.personal_discounts_constants import EXCHANGE_RATE_FREE_XP_NAME, EXCHANGE_RATE_GOLD_NAME
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.Scaleform.locale.TOOLTIPS import TOOLTIPS
+from gui.challenges.challenges_helpers import getChallengeAccessTokenRewardText
 from gui.dog_tag_composer import dogTagComposer
 from gui.impl import backport
 from gui.impl.backport import TooltipData, createTooltipData
@@ -21,7 +23,7 @@ from gui.ranked_battles.constants import YEAR_POINTS_TOKEN
 from gui.server_events.bonuses import TmanTemplateTokensBonus
 from gui.server_events.recruit_helper import getRecruitInfo
 from gui.server_events.finders import isPMPoints, PM_POINTS_TOKEN
-from gui.server_events.bonuses import AttachmentsSetTokenBonus, parseAttachmentsSetToken
+from gui.server_events.bonuses import AttachmentsSetTokenBonus, ChallengeAccessTokenBonus, parseAttachmentsSetToken
 from gui.server_events.awards_formatters import AWARDS_SIZES, BATTLE_BONUS_X5_TOKEN, GOLD_MISSION, ItemsBonusFormatter, TOKEN_SIZES, TokenBonusFormatter, formatCountLabel, CREW_BONUS_X3_TOKEN
 from gui.server_events.formatters import COMPLEX_TOKEN, TokenComplex, parseComplexToken
 from gui.shared.gui_items.crew_skin import localizedFullName
@@ -50,7 +52,9 @@ if typing.TYPE_CHECKING:
     from gui.shared.gui_items.fitting_item import FittingItem
     from gui.shared.gui_items.Vehicle import Vehicle
 _logger = logging.getLogger(__name__)
-WEEKLY_REWARDS_ORDER = ('battlePassPoints', 'personal_missions_points')
+WEEKLY_REWARDS_ORDER = (
+ 'battlePassPoints',
+ 'personal_missions_points')
 
 def weeklyBonusSortKey(bonus):
     return _bonusSortKey(WEEKLY_REWARDS_ORDER, bonus)
@@ -120,7 +124,8 @@ def getDefaultBonusPackersMap():
        constants.WoTPlusBonusType.PRO_BOOST: wotPlusBonusPacker, 
        constants.WoTPlusBonusType.SERVICE_RECORD_CUSTOMIZATION: wotPlusBonusPacker, 
        constants.WoTPlusBonusType.BATTLE_PASS_PLUS: wotPlusBonusPacker, 
-       AttachmentsSetTokenBonus.NAME: AttachmentsSetTokenBonusPacker()}
+       AttachmentsSetTokenBonus.NAME: AttachmentsSetTokenBonusPacker(), 
+       ChallengeAccessTokenBonus.NAME: tokenBonusPacker}
     bonusPackers.update(collectBonusPackers())
     return bonusPackers
 
@@ -278,7 +283,8 @@ class TokenBonusUIPacker(BaseBonusUIPacker):
            YEAR_POINTS_TOKEN: cls.__packRankedToken, 
            GOLD_MISSION: cls.__packGoldMissionToken, 
            PM_POINTS_TOKEN: cls.__packBonusQuestToken(cls._PM_POINTS_TOKEN_SOURCE), 
-           EXCHANGE_RATE_TOKEN: cls.__packExchangeRateToken}
+           EXCHANGE_RATE_TOKEN: cls.__packExchangeRateToken, 
+           ChallengeAccessTokenBonus.NAME: cls.__packChallengeAccessToken}
 
     @classmethod
     def _packToken(cls, bonusPacker, bonus, *args):
@@ -302,6 +308,8 @@ class TokenBonusUIPacker(BaseBonusUIPacker):
             return GOLD_MISSION
         if tokenID.startswith(EXCHANGE_RATE_FREE_XP_NAME) or tokenID.startswith(EXCHANGE_RATE_GOLD_NAME):
             return EXCHANGE_RATE_TOKEN
+        if tokenID.startswith(ChallengeTokenPrefixes.ACCESS):
+            return ChallengeAccessTokenBonus.NAME
         return ''
 
     @classmethod
@@ -312,7 +320,8 @@ class TokenBonusUIPacker(BaseBonusUIPacker):
            YEAR_POINTS_TOKEN: cls.__getRankedPointToolTip, 
            GOLD_MISSION: cls.__getGoldMissionTooltip, 
            PM_POINTS_TOKEN: cls.__getPMPointsTooltip, 
-           EXCHANGE_RATE_TOKEN: cls.__getExchangeRateTooltip}
+           EXCHANGE_RATE_TOKEN: cls.__getExchangeRateTooltip, 
+           ChallengeAccessTokenBonus.NAME: cls.__getChallengeAccessTooltip}
 
     @classmethod
     def __packComplexToken(cls, model, bonus, complexToken, token):
@@ -331,6 +340,13 @@ class TokenBonusUIPacker(BaseBonusUIPacker):
         model.setIconSmall(backport.image(R.images.gui.maps.icons.quests.bonuses.dyn(AWARDS_SIZES.SMALL).dyn(cls._RANKED_TOKEN_SOURCE)()))
         model.setIconBig(backport.image(R.images.gui.maps.icons.quests.bonuses.dyn(AWARDS_SIZES.BIG).dyn(cls._RANKED_TOKEN_SOURCE)()))
         model.setLabel(formatCountLabel(bonus.getCount()))
+        return model
+
+    @classmethod
+    def __packChallengeAccessToken(cls, model, bonus, _, token):
+        model.setUserName(getChallengeAccessTokenRewardText(token.id))
+        model.setIconSmall(backport.image(R.images.gui.maps.icons.quests.bonuses.dyn(AWARDS_SIZES.SMALL).dyn(bonus.getName())()))
+        model.setIconBig(backport.image(R.images.gui.maps.icons.quests.bonuses.dyn(AWARDS_SIZES.BIG).dyn(bonus.getName())()))
         return model
 
     @classmethod
@@ -371,6 +387,11 @@ class TokenBonusUIPacker(BaseBonusUIPacker):
             return createTooltipData(TokenBonusFormatter.getBonusFactorTooltip(name))
 
         return inner
+
+    @classmethod
+    def __getChallengeAccessTooltip(cls, _, token):
+        return TooltipData(tooltip=TOOLTIPS_CONSTANTS.CHALLENGE_ACCESS_TOKEN, isSpecial=False, specialAlias=None, specialArgs=[
+         token.id], isWulfTooltip=True)
 
     @classmethod
     def __getComplexToolTip(cls, complexToken, *_):

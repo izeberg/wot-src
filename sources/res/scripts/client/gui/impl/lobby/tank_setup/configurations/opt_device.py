@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import operator
 from account_helpers.AccountSettings import AccountSettings, SHOW_OPT_DEVICE_HINT_TROPHY, SHOW_OPT_DEVICE_HINT, SHOW_OPT_MODERNIZED_DEVICE_HINT
 from gui.impl.auxiliary.selected_filters import BaseSelectedFilters

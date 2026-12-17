@@ -135,3 +135,13 @@ class ShieldBuffSN(_BaseBuffSN):
 
     def _getTitle(self, value):
         return backport.text(self._stringResource.obeliskShield())
+
+
+class FatalBlockBuffSN(_BaseBuffSN):
+    _BUFF_KEY = 'fatalBlock'
+
+    def getViewTypeID(self):
+        return _LSTYPES.LS_SHIELD
+
+    def _getTitle(self, value):
+        return backport.text(self._stringResource.fatalBlock())

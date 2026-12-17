@@ -23,16 +23,28 @@ class CommonTankAppearanceActivateSystem(CGF.System):
 
     def update(self):
         for reactions in self.reaction(self.Deactivate):
-            self.__deactivateAppearance(reactions)
+            try:
+                self.__deactivateAppearance(reactions)
+            except Exception:
+                _logger.exception('Failed to deactivate vehicle appearance')
 
         for reactions in self.reaction(self.Remove):
-            self.__destroyAppearance(reactions)
+            try:
+                self.__destroyAppearance(reactions)
+            except Exception:
+                _logger.exception('Failed to destroy vehicle appearance')
 
         for appearanceCmp in self.reaction(self.Create):
-            appearanceCmp.appearance.onComponentsCreate()
+            try:
+                appearanceCmp.appearance.onComponentsCreate()
+            except Exception:
+                _logger.exception('Failed to create vehicle appearance components')
 
         for reactions in self.reaction(self.Activate):
-            self.__activateAppearance(reactions)
+            try:
+                self.__activateAppearance(reactions)
+            except Exception:
+                _logger.exception('Failed to activate vehicle appearance')
 
     def __deactivateAppearance(self, reactions):
         appearance = reactions[0].appearance

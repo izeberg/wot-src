@@ -7066,7 +7066,45 @@
 			<touchdownEffect>none</touchdownEffect>
 		</entry>
 		<entry>
+			<filename>vegetation/Broadleaves/Shrubs/Bush_Wild_Autumn_Arctic/Bush_Wild_Autumn_Arctic_10m_Bend_Mirium.srt</filename>
+			<health>40</health>
+			<density>
+				0.5
+				<!--BW_String-->
+			</density>
+			<physicParams>
+				800 10 0.26 20000 4000 20 0.15
+				<!--BW_String-->
+			</physicParams>
+			<lifetimeEffect>none</lifetimeEffect>
+			<lifetimeEffectChance>
+				0.0
+				<!--BW_String-->
+			</lifetimeEffectChance>
+			<fractureEffect>none</fractureEffect>
+			<touchdownEffect>none</touchdownEffect>
+		</entry>
+		<entry>
 			<filename>vegetation/Broadleaves/Shrubs/Bush_Wild_Autumn_Arctic/Bush_Wild_Autumn_Arctic_5m_Big.srt</filename>
+			<health>40</health>
+			<density>
+				0.5
+				<!--BW_String-->
+			</density>
+			<physicParams>
+				800 10 0.26 20000 4000 20 0.15
+				<!--BW_String-->
+			</physicParams>
+			<lifetimeEffect>none</lifetimeEffect>
+			<lifetimeEffectChance>
+				0.0
+				<!--BW_String-->
+			</lifetimeEffectChance>
+			<fractureEffect>none</fractureEffect>
+			<touchdownEffect>none</touchdownEffect>
+		</entry>
+		<entry>
+			<filename>vegetation/Broadleaves/Shrubs/Bush_Wild_Autumn_Arctic/Bush_Wild_Autumn_Arctic_5m_Big_Mirium.srt</filename>
 			<health>40</health>
 			<density>
 				0.5
@@ -7180,7 +7218,64 @@
 			<touchdownEffect>tree_Spruce_Frost_24m_touchdown</touchdownEffect>
 		</entry>
 		<entry>
+			<filename>vegetation/Conifers/Spruce_Snow_Arctic/Spruce_Snow_Arctic_24m_Mirium.srt</filename>
+			<health>40</health>
+			<density>
+				0.5
+				<!--BW_String-->
+			</density>
+			<physicParams>
+				800 10 0.26 20000 4000 20 0.15
+				<!--BW_String-->
+			</physicParams>
+			<lifetimeEffect>none</lifetimeEffect>
+			<lifetimeEffectChance>
+				0.0
+				<!--BW_String-->
+			</lifetimeEffectChance>
+			<fractureEffect>tree_Spruce_Frost_24m_fall</fractureEffect>
+			<touchdownEffect>tree_Spruce_Frost_24m_touchdown</touchdownEffect>
+		</entry>
+		<entry>
 			<filename>vegetation/Conifers/Spruce_Snow_Arctic/Spruce_Snow_Arctic_24m_Ragged.srt</filename>
+			<health>40</health>
+			<density>
+				0.5
+				<!--BW_String-->
+			</density>
+			<physicParams>
+				800 10 0.26 20000 4000 20 0.15
+				<!--BW_String-->
+			</physicParams>
+			<lifetimeEffect>none</lifetimeEffect>
+			<lifetimeEffectChance>
+				0.0
+				<!--BW_String-->
+			</lifetimeEffectChance>
+			<fractureEffect>tree_Spruce_Frost_24m_fall</fractureEffect>
+			<touchdownEffect>tree_Spruce_Frost_24m_touchdown</touchdownEffect>
+		</entry>
+		<entry>
+			<filename>vegetation/Conifers/Spruce_Snow_Arctic/Spruce_Snow_Arctic_24m_Ragged_Mirium.srt</filename>
+			<health>40</health>
+			<density>
+				0.5
+				<!--BW_String-->
+			</density>
+			<physicParams>
+				800 10 0.26 20000 4000 20 0.15
+				<!--BW_String-->
+			</physicParams>
+			<lifetimeEffect>none</lifetimeEffect>
+			<lifetimeEffectChance>
+				0.0
+				<!--BW_String-->
+			</lifetimeEffectChance>
+			<fractureEffect>tree_Spruce_Frost_24m_fall</fractureEffect>
+			<touchdownEffect>tree_Spruce_Frost_24m_touchdown</touchdownEffect>
+		</entry>
+		<entry>
+			<filename>vegetation/Conifers/Spruce_Snow_Arctic/Spruce_Snow_Arctic_24m_Dry.srt</filename>
 			<health>40</health>
 			<density>
 				0.5

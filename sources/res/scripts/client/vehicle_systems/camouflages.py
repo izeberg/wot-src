@@ -15,13 +15,12 @@ from skeletons.gui.shared import IItemsCache
 import items.vehicles
 from constants import IS_EDITOR
 from items.vehicles import makeIntCompactDescrByID, getItemByCompactDescr, VehicleDescr
-from items.customizations import parseOutfitDescr, CustomizationOutfit, createNationalEmblemComponents
+from items.customizations import parseOutfitDescr, CustomizationOutfit, createNationalEmblemComponents, AttachmentComponent
 from vehicle_outfit.outfit import Outfit, Area, SLOT_TYPE_TO_ANCHOR_TYPE_MAP, ANCHOR_TYPE_TO_SLOT_TYPE_MAP
 from vehicle_outfit.packers import ProjectionDecalPacker
 from vehicle_outfit.containers import SlotData
 from vehicle_systems.tankStructure import TankPartNames, TankPartIndexes, VehiclePartsTuple
 from gui.shared.gui_items import GUI_ITEM_TYPE
-from gui.shared.utils.graphics import isRendererPipelineDeferred
 from items.components.c11n_constants import ModificationType, C11N_MASK_REGION, DEFAULT_DECAL_SCALE_FACTORS, SeasonType, CustomizationType, EMPTY_ITEM_ID, DEFAULT_DECAL_CLIP_ANGLE, ApplyArea, MAX_PROJECTION_DECALS_PER_AREA, CamouflageTilingType, CustomizationTypeNames, SLOT_TYPE_NAMES, DEFAULT_DECAL_TINT_COLOR, Options, SLOT_DEFAULT_ALLOWED_MODEL, ItemTags, DEFAULT_GLOSS, DEFAULT_METALLIC, ProjectionDecalMatchingTags, ProjectionDecalDirectionTags, AttachmentSize, AttachmentLogic, HANGER_POSTFIX, AttachmentType
 from gui.shared.gui_items.customization.c11n_items import Customization
 from helpers import newFakeModel
@@ -72,9 +71,10 @@ LoadedModelAnimator = namedtuple('LoadedModelAnimator', ('animator', 'node', 'at
 AttachmentParams = namedtuple('AttachmentParams', ('scale', 'rotation', 'attachNode',
                                                    'modelName', 'sequenceId', 'attachmentLogic',
                                                    'hidden', 'enableVisTunnel', 'partNodeAlias',
-                                                   'slotName', 'slotId', 'isHanger'))
+                                                   'slotName', 'slotId', 'isHanger',
+                                                   'serialNumber'))
 AttachmentParams.__new__.__defaults__ = (
- Math.Vector3(), Math.Vector3(), '', '', None, '', None, None, None, '', None, '')
+ Math.Vector3(), Math.Vector3(), '', '', None, '', None, None, None, '', None, '', '')
 
 def prepareFashions(isDamaged):
     if isDamaged:
@@ -126,62 +126,65 @@ def _currentMapSeason():
 
 def getOutfitComponent(outfitCD, vehicleDescriptor=None, seasonType=None):
     if outfitCD:
-        outfitComponent = parseOutfitDescr(outfitCD)
-        if seasonType is None:
-            seasonType = _currentMapSeason()
-        if outfitComponent.styleId != 0 and outfitComponent.styleId != EMPTY_ITEM_ID and seasonType is not None:
-            intCD = makeIntCompactDescrByID('customizationItem', CustomizationType.STYLE, outfitComponent.styleId)
-            styleDescr = getItemByCompactDescr(intCD)
-            if IS_EDITOR:
-                if hasattr(outfitComponent, 'edSeasonsMask'):
-                    if styleDescr.outfits is not None and bool(styleDescr.outfits):
-                        anyOutfit = styleDescr.outfits[styleDescr.outfits.keys()[0]]
-                        seasonType = anyOutfit.edSeasonsMask
-                    else:
-                        return outfitComponent
-            baseOutfitComponent = deepcopy(styleDescr.outfits[seasonType])
-            if styleDescr.isProgression or IS_EDITOR:
-                if IS_EDITOR:
-                    baseOutfitComponent.styleId = styleDescr.id
-                outfit = Outfit(component=baseOutfitComponent, vehicleCD=vehicleDescriptor.makeCompactDescr())
-                if outfit and outfit.style and outfit.style.styleProgressions:
-                    outfit = getStyleProgressionOutfit(outfit, outfitComponent.styleProgressionLevel, seasonType)
-                    baseOutfitComponent = outfit.pack()
-                baseOutfitComponent.styleProgressionLevel = outfitComponent.styleProgressionLevel
-            if styleDescr.isWithSerialNumber:
-                baseOutfitComponent.serial_number = outfitComponent.serial_number
-            if vehicleDescriptor and ItemTags.ADD_NATIONAL_EMBLEM in styleDescr.tags:
-                emblems = createNationalEmblemComponents(vehicleDescriptor)
-                baseOutfitComponent.decals.extend(emblems)
-            outfitComponent = baseOutfitComponent.applyDiff(outfitComponent)
-            outfitComponent = styleDescr.addPartsToOutfit(seasonType, outfitComponent, vehicleDescriptor.makeCompactDescr() if vehicleDescriptor else '')
-            if IS_EDITOR:
-
-                def setupAlternateItem(itemType, outfit, sourceOutfit, collectionName):
-                    alternateItem = outfit.editorData.alternateItems[itemType]
-                    if alternateItem != 0:
-                        sourceComponents = getattr(sourceOutfit, collectionName)
-                        if sourceComponents is not None:
-                            if itemType != CustomizationType.MODIFICATION:
-                                for componentItem in sourceComponents:
-                                    componentItem.id = alternateItem
-
-                            else:
-                                for index, _ in enumerate(sourceComponents):
-                                    sourceComponents[index] = alternateItem
-
-                                setattr(sourceOutfit, collectionName, sourceComponents)
-                    return
-
-                anyOutfit = styleDescr.outfits[seasonType]
-                setupAlternateItem(CustomizationType.DECAL, anyOutfit, outfitComponent, 'decals')
-                setupAlternateItem(CustomizationType.PROJECTION_DECAL, anyOutfit, outfitComponent, 'projection_decals')
-                setupAlternateItem(CustomizationType.PAINT, anyOutfit, outfitComponent, 'paints')
-                setupAlternateItem(CustomizationType.CAMOUFLAGE, anyOutfit, outfitComponent, 'camouflages')
-                setupAlternateItem(CustomizationType.MODIFICATION, anyOutfit, outfitComponent, 'modifications')
-                setupAlternateItem(CustomizationType.PERSONAL_NUMBER, anyOutfit, outfitComponent, 'personal_numbers')
-        return outfitComponent
+        return applyStyleToOutfitComponent(parseOutfitDescr(outfitCD), vehicleDescriptor, seasonType)
     return CustomizationOutfit()
+
+
+def applyStyleToOutfitComponent(outfitComponent, vehicleDescriptor=None, seasonType=None):
+    if seasonType is None:
+        seasonType = _currentMapSeason()
+    if outfitComponent.styleId != 0 and outfitComponent.styleId != EMPTY_ITEM_ID and seasonType is not None:
+        intCD = makeIntCompactDescrByID('customizationItem', CustomizationType.STYLE, outfitComponent.styleId)
+        styleDescr = getItemByCompactDescr(intCD)
+        if IS_EDITOR:
+            if hasattr(outfitComponent, 'edSeasonsMask'):
+                if styleDescr.outfits is not None and bool(styleDescr.outfits):
+                    anyOutfit = styleDescr.outfits[styleDescr.outfits.keys()[0]]
+                    seasonType = anyOutfit.edSeasonsMask
+                else:
+                    return outfitComponent
+        baseOutfitComponent = deepcopy(styleDescr.outfits[seasonType])
+        if styleDescr.isProgression or IS_EDITOR:
+            if IS_EDITOR:
+                baseOutfitComponent.styleId = styleDescr.id
+            outfit = Outfit(component=baseOutfitComponent, vehicleCD=vehicleDescriptor.makeCompactDescr(), vehicleType=vehicleDescriptor)
+            if outfit and outfit.style and outfit.style.styleProgressions:
+                outfit = getStyleProgressionOutfit(outfit, outfitComponent.styleProgressionLevel, seasonType)
+                baseOutfitComponent = outfit.pack()
+            baseOutfitComponent.styleProgressionLevel = outfitComponent.styleProgressionLevel
+        if styleDescr.isWithSerialNumber:
+            baseOutfitComponent.serial_number = outfitComponent.serial_number
+        if vehicleDescriptor and ItemTags.ADD_NATIONAL_EMBLEM in styleDescr.tags:
+            emblems = createNationalEmblemComponents(vehicleDescriptor)
+            baseOutfitComponent.decals.extend(emblems)
+        outfitComponent = baseOutfitComponent.applyDiff(outfitComponent)
+        outfitComponent = styleDescr.addPartsToOutfit(seasonType, outfitComponent, vehicleDescriptor.makeCompactDescr() if vehicleDescriptor else '')
+        if IS_EDITOR:
+
+            def setupAlternateItem(itemType, outfit, sourceOutfit, collectionName):
+                alternateItem = outfit.editorData.alternateItems[itemType]
+                if alternateItem != 0:
+                    sourceComponents = getattr(sourceOutfit, collectionName)
+                    if sourceComponents is not None:
+                        if itemType != CustomizationType.MODIFICATION:
+                            for componentItem in sourceComponents:
+                                componentItem.id = alternateItem
+
+                        else:
+                            for index, _ in enumerate(sourceComponents):
+                                sourceComponents[index] = alternateItem
+
+                            setattr(sourceOutfit, collectionName, sourceComponents)
+                return
+
+            anyOutfit = styleDescr.outfits[seasonType]
+            setupAlternateItem(CustomizationType.DECAL, anyOutfit, outfitComponent, 'decals')
+            setupAlternateItem(CustomizationType.PROJECTION_DECAL, anyOutfit, outfitComponent, 'projection_decals')
+            setupAlternateItem(CustomizationType.PAINT, anyOutfit, outfitComponent, 'paints')
+            setupAlternateItem(CustomizationType.CAMOUFLAGE, anyOutfit, outfitComponent, 'camouflages')
+            setupAlternateItem(CustomizationType.MODIFICATION, anyOutfit, outfitComponent, 'modifications')
+            setupAlternateItem(CustomizationType.PERSONAL_NUMBER, anyOutfit, outfitComponent, 'personal_numbers')
+    return outfitComponent
 
 
 def prepareBattleOutfit(outfitCD, vehicleDescriptor, vehicleId, isPlayerVehicle):
@@ -581,7 +584,7 @@ def __prepareAnimator(loadedAnimators, animatorName, wrapperToBind, node, attach
         animator.bindTo(wrapperToBind)
         animator.setEnabled(False)
         if hasattr(animator, 'setBoolParam'):
-            animator.setBoolParam('isDeferred', isRendererPipelineDeferred())
+            animator.setBoolParam('isDeferred', True)
         return LoadedModelAnimator(animator, node, attachmentPartNode)
 
 
@@ -673,10 +676,11 @@ def getAttachments(outfit, vehicleDescr, isDestroyed=False, isHangar=False):
             item = getItemByCompactDescr(slotData.intCD)
             scale = getAttachmentSlotScale(slotParams.applyType, AttachmentSize.ALL[item.scaleFactorId], AttachmentSize.ALL[getattr(slotData.component, 'scaleFactorId', 0)])
             isRotated = getattr(slotData.component, 'isRotated', False)
+            serialNumber = slotData.component.serialNumber if isinstance(slotData.component, AttachmentComponent) else ''
             modelName = __getAttachmentPath(item, isDestroyed, isHangar, slotParams.applyType)
             if not modelName:
                 return
-            return AttachmentParams(rotation=Math.Vector3(math.pi if isRotated else 0, 0, 0), scale=scale, attachNode=slotParams.attachNode, modelName=modelName, sequenceId=item.sequenceId, attachmentLogic=item.attachmentLogic, hidden=item.isHiddenInUI(), enableVisTunnel=slotParams.enableVisTunnel, partNodeAlias='attachment' + str(idx) if item.attachmentLogic in AttachmentLogic.FLAGS else None, slotName=str(slotParams.slotId), slotId=slotParams.slotId, isHanger=False)
+            return AttachmentParams(rotation=Math.Vector3(math.pi if isRotated else 0, 0, 0), scale=scale, attachNode=slotParams.attachNode, modelName=modelName, sequenceId=item.sequenceId, attachmentLogic=item.attachmentLogic, hidden=item.isHiddenInUI(), enableVisTunnel=slotParams.enableVisTunnel, partNodeAlias='attachment' + str(idx) if item.attachmentLogic in AttachmentLogic.FLAGS else None, slotName=str(slotParams.slotId), slotId=slotParams.slotId, isHanger=False, serialNumber=serialNumber)
 
     def getHangerParams(slotParams, slotData, idx):
         if slotParams.hangerId == 0:

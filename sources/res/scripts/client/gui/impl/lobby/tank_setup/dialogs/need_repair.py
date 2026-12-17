@@ -1,3 +1,4 @@
+from __future__ import absolute_import, division
 import typing
 from frameworks.wulf import ViewSettings
 from gui.impl.gen import R
@@ -8,6 +9,7 @@ from gui.impl.lobby.tank_setup.dialogs.bottom_content.bottom_contents import Nee
 from gui.impl.lobby.dialogs.buy_and_exchange import BuyAndExchange
 from gui.impl.lobby.dialogs.auxiliary.buy_and_exchange_state_machine import BuyAndExchangeStateEnum
 from gui.shared.gui_items.gui_item_economics import Money
+from math_common import round_py2_style_int
 if typing.TYPE_CHECKING:
     from gui.shared.gui_items.Vehicle import Vehicle
 
@@ -83,7 +85,7 @@ class NeedRepair(BuyAndExchange):
     def __calculateRepairPercentage(self):
         repairCost = self.__vehicle.repairCost
         maxRepairCost = self.__vehicle.descriptor.getMaxRepairCost()
-        return round((maxRepairCost - repairCost) * 100 / maxRepairCost)
+        return round_py2_style_int((maxRepairCost - repairCost) * 100 / maxRepairCost)
 
     def __getPrice(self):
         return Money(credits=self.__vehicle.repairCost)

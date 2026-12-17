@@ -142,7 +142,7 @@ class Outfit(HasStrCD):
         if not self.vehicleCD:
             return
         else:
-            if IS_EDITOR and vehicleType is not None:
+            if vehicleType is not None:
                 vehicleDescriptor = vehicleType
             else:
                 vehicleDescriptor = VehicleDescr(compactDescr=self.vehicleCD)

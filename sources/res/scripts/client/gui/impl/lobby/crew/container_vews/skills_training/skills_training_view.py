@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from PlayerEvents import g_playerEvents
 from frameworks.wulf import ViewSettings, WindowFlags, WindowLayer
@@ -88,7 +89,7 @@ class SkillsTrainingView(ContainerBase, ViewImpl):
         slotIdx, _, __ = self._crewWidget.getWidgetData()
         self.setChildView(CrewWidget.LAYOUT_DYN_ACCESSOR(), self._crewWidget)
         self._crewWidget.updateSlotIdx(slotIdx)
-        self._paramsView = VehicleSkillPreviewParamsPresenter()
+        self._paramsView = VehicleSkillPreviewParamsPresenter(self.context.tankman.vehicleInvID)
         self.setChildView(R.views.lobby.hangar.subViews.VehicleParams(), self._paramsView)
         super(SkillsTrainingView, self)._onLoading(**kwargs)
 

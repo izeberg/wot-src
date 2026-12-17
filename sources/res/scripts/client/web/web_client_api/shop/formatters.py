@@ -351,12 +351,20 @@ def _formatTankmanRank(crewItem):
        'userName': crewItem.rankUserName}
 
 
+def _createVehicleInfo(vehType):
+    return {'id': vehType.compactDescr, 
+       'type': first(t for t in vehicles.VEHICLE_CLASS_TAGS if t in vehType.tags), 
+       'name': vehType.userString, 
+       'nation': nations.MAP[vehType.id[0]]}
+
+
 def _formatVehicleInfo(crewItem):
-    return {vType:{'id': descr.type.compactDescr, 'type': first(t for t in vehicles.VEHICLE_CLASS_TAGS if t in descr.type.tags), 'name': descr.type.userString, 'nation': nations.MAP[descr.type.id[0]]} for vType, descr in (
-     (
-      'current', crewItem.vehicleDescr),
-     (
-      'native', crewItem.vehicleNativeDescr)) if descr is not None if descr is not None}
+    result = {}
+    if crewItem.vehicleDescr is not None:
+        result['current'] = _createVehicleInfo(crewItem.vehicleDescr.type)
+    if crewItem.vehicleNativeVehType is not None:
+        result['native'] = _createVehicleInfo(crewItem.vehicleNativeVehType)
+    return result
 
 
 def _formatTankmanNames(crewItem):

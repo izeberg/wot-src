@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-0.706452 1.708135 0.296826</min>
+		<max>0.706451 2.240062 8.307772</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/german/G203_E_55/crash/lod0/Gun_01</nodefullVisual>
+	<parent>vehicles/german/G203_E_55/crash/lod1/Gun_01</parent>
+	<extent>32.000000</extent>
+</root>

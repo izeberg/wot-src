@@ -34,10 +34,6 @@
 	</water>
 	<gameplayTypes>
 		<ctf>
-			<artilleryPreparationChance>
-				0.6
-				<!--BW_String-->
-			</artilleryPreparationChance>
 			<teamBasePositions>
 				<team1>
 					<position1>-391.189667 -32.940750</position1>
@@ -92,6 +88,10 @@
 				</point>
 				<point>
 					<position>7.651236 479.061035</position>
+					<type>1</type>
+				</point>
+				<point>
+					<position>12.206548 -255.110046</position>
 					<type>1</type>
 				</point>
 			</pointsOfInterestUDO>

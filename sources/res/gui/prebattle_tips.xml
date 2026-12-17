@@ -227,6 +227,24 @@
 				<showTimes>5</showTimes>
 			</preceding>
 		</filter>
+		<filter>
+			<id>only_menacingGaze_first_5_times</id>
+			<mechanics>
+				<include>menacingGaze</include>
+			</mechanics>
+			<preceding>
+				<showTimes>5</showTimes>
+			</preceding>
+		</filter>
+		<filter>
+			<id>only_selfHPRecovery_first_5_times</id>
+			<mechanics>
+				<include>selfHPRecovery</include>
+			</mechanics>
+			<preceding>
+				<showTimes>5</showTimes>
+			</preceding>
+		</filter>
 	</filters>
 	<tips>
 		<tip>
@@ -1073,6 +1091,16 @@
 			<filter>only_shellCalibration_first_5_times</filter>
 		</tip>
 		<tip>
+			<id>tip214</id>
+			<status>tip214Status</status>
+			<filter>only_menacingGaze_first_5_times</filter>
+		</tip>
+		<tip>
+			<id>tip215</id>
+			<status>tip215Status</status>
+			<filter>only_selfHPRecovery_first_5_times</filter>
+		</tip>
+		<tip>
 			<id>epicTip1</id>
 			<status>epicModeIntroduction</status>
 			<filter>max_15_battles</filter>
@@ -1385,10 +1413,6 @@
 		<tip>
 			<id>comp7Core18</id>
 			<status>comp7Core18Status</status>
-		</tip>
-		<tip>
-			<id>comp7Core19</id>
-			<status>comp7Core19Status</status>
 		</tip>
 		<tip>
 			<id>comp7Ranked20</id>

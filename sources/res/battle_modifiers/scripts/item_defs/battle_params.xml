@@ -384,7 +384,7 @@
 	<enginePower>
 		<scope>cell client hangar</scope>
 		<dataType>float</dataType>
-		<domain>physics</domain>
+		<domain>physics engine</domain>
 		<client>
 			<domain>mobility</domain>
 			<physicalType>horsepower</physicalType>
@@ -420,7 +420,7 @@
 	<fwMaxSpeed>
 		<scope>cell client hangar</scope>
 		<dataType>float</dataType>
-		<domain>physics</domain>
+		<domain>physics vehType</domain>
 		<client>
 			<domain>mobility</domain>
 			<physicalType>metersPerSecond</physicalType>
@@ -434,9 +434,9 @@
 		</restrictions>
 	</fwMaxSpeed>
 	<bkMaxSpeed>
-		<scope>cell hangar</scope>
+		<scope>cell client hangar</scope>
 		<dataType>float</dataType>
-		<domain>physics</domain>
+		<domain>physics vehType</domain>
 		<client>
 			<domain>mobility</domain>
 			<physicalType>metersPerSecond</physicalType>
@@ -1016,6 +1016,16 @@
 			</min>
 		</restrictions>
 	</divingDestructionDelay>
+	<liftOverDelay>
+		<scope>cell</scope>
+		<dataType>float</dataType>
+		<restrictions>
+			<min>
+				0.0
+				<!--BW_String-->
+			</min>
+		</restrictions>
+	</liftOverDelay>
 	<stunFactorEnginePower>
 		<scope>cell</scope>
 		<dataType>float</dataType>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/czech/Cz48_STP_50/normal/lod3/Hull</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/czech/Cz48_STP_50/normal/lod4/Hull</parent>
+	<extent>192.000000</extent>
+	<visibilityBox>
+		<min>-1.558145 -0.503852 -3.286445</min>
+		<max>1.561858 0.573137 3.243873</max>
+	</visibilityBox>
+</root>

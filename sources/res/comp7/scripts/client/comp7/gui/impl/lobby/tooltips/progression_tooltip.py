@@ -42,6 +42,7 @@ class ProgressionTooltip(ViewImpl):
     def __updateData(self):
         with self.viewModel.transaction() as (vm):
             vm.setSeasonName(getSeasonNameEnum(self.__comp7Controller, SeasonName))
+            vm.setState(comp7_shared.getEntryBannerState())
             if self.__comp7Controller.isQualificationActive():
                 self.__updateQualificationdata(vm)
             else:

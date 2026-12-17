@@ -2212,11 +2212,11 @@
 		<shortDescriptionSpecial>#usa_vehicles:A186_XM94_Shadow_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#usa_vehicles:A186_XM94_Shadow_long_special</longDescriptionSpecial>
 		<price>
-			100
+			6750
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>mediumTank role_MT_universal HD improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user secret testTank regular_battles</tags>
+		<tags>mediumTank role_MT_universal HD improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user</tags>
 		<level>8</level>
 	</A186_XM94_Shadow>
 	<A187_Ares_75>
@@ -2311,13 +2311,28 @@
 		<shortDescriptionSpecial>#usa_vehicles:A198_Christie_M1921_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#usa_vehicles:A198_Christie_M1921_long_special</longDescriptionSpecial>
 		<price>
-			100
+			500
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>AT-SPG HD improvedVentilation_class3_user extraHealthReserve_class3_user secret testTank regular_battles</tags>
+		<tags>AT-SPG HD improvedVentilation_class3_user extraHealthReserve_class3_user</tags>
 		<level>2</level>
 	</A198_Christie_M1921>
+	<A149_AMBT_CFE_A>
+		<id>278</id>
+		<userString>#usa_vehicles:A149_AMBT_CFE_A</userString>
+		<description>#usa_vehicles:A149_AMBT_CFE_A_descr</description>
+		<shortUserString>#usa_vehicles:A149_AMBT_CFE_A_short</shortUserString>
+		<shortDescriptionSpecial>#usa_vehicles:A149_AMBT_CFE_A_short_special</shortDescriptionSpecial>
+		<longDescriptionSpecial>#usa_vehicles:A149_AMBT_CFE_A_long_special</longDescriptionSpecial>
+		<price>
+			8400
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>mediumTank HD role_MT_support improvedVentilation_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user lockOutfit restoreWithStyle</tags>
+		<level>8</level>
+	</A149_AMBT_CFE_A>
 	<A85_T110E3_7x7>
 		<id>279</id>
 		<userString>#usa_vehicles:A85_T110E3_7x7</userString>
@@ -2362,4 +2377,18 @@
 		<tags>AT-SPG role_ATSPG_assault HD heavyAT-SPG siegeMode improvedVentilation_class1_user tankRammer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals private secret cannot_be_sold clanWarsBattles special lockCrew lockCrewSkills lockOptionalDevices</tags>
 		<level>11</level>
 	</A195_Gorilla_7x7>
+	<A143_M_V_Y_7x7>
+		<id>286</id>
+		<userString>#usa_vehicles:A143_M_V_Y_7x7</userString>
+		<description>#usa_vehicles:A143_M_V_Y_7x7_descr</description>
+		<shortUserString>#usa_vehicles:A143_M_V_Y_7x7_short</shortUserString>
+		<price>
+			100
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<cannotBeBought>true</cannotBeBought>
+		<tags>heavyTank role_HT_universal HD improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals private secret cannot_be_sold comp7 special lockCrew lockCrewSkills lockOptionalDevices</tags>
+		<level>10</level>
+	</A143_M_V_Y_7x7>
 </root>

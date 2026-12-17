@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.impl.gen.view_models.views.lobby.easy_tank_equip.style_preset_model import StylePresetModel
 from gui.impl.lobby.easy_tank_equip.cards.base_card import BasePreset, BaseCard

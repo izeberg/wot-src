@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from frameworks.wulf import ViewSettings, WindowLayer
 from gui.hangar_cameras.hangar_camera_common import CameraRelatedEvents
@@ -24,7 +25,7 @@ class CurtainView(ViewImpl, IGlobalListener):
         settings = ViewSettings(_DYN_ACCESSOR())
         settings.model = CurtainViewModel()
         super(CurtainView, self).__init__(settings)
-        self._subViews = dict()
+        self._subViews = {}
         self._activeSubView = None
         return
 

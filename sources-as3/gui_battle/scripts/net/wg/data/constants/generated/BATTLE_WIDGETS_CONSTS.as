@@ -39,6 +39,8 @@ package net.wg.data.constants.generated
       
       public static const WHEELED_DASH:String = "WheeledDashWidget";
       
+      public static const MOBILITY_RAMMING:String = "mobilityRammingWidget";
+      
       public static const AUXILIARY_ROCKET_LAUNCHER:String = "auxiliaryRocketLauncherWidget";
       
       public static const SHELL_PARAMS_SWITCHER:String = "shellParamsSwitcherWidget";
@@ -53,15 +55,19 @@ package net.wg.data.constants.generated
       
       public static const SPEC_BOOST_MODE:String = "specBoostModeWidget";
       
+      public static const REPLACEABLE_STACKS:String = "ReplaceableStacksWidget";
+      
+      public static const HP_RECOVERY:String = "HpRecoveryWidget";
+      
       public static const DUMMY:String = "dummy";
       
-      public static const MECHANICS_WIDGETS_RIGHT:Array = [ROCKET_ACCELERATOR,RECHARGEABLE_NITRO,CONCENTRATION,POWER,CHARGE_SHOT,SUPPORT_WEAPON,PILLBOX_SIEGE,STANCE_DANCE_TURBO,TARGET_DESIGNATOR_WIDGET,STAGED_JET_BOOSTERS,SIGHT_POINTER_WIDGET,WHEELED_DASH,AUXILIARY_ROCKET_LAUNCHER,SHELL_PARAMS_SWITCHER,BUSTLE_FEED,SPEC_BOOST_MODE];
+      public static const MECHANICS_WIDGETS_RIGHT:Array = [ROCKET_ACCELERATOR,RECHARGEABLE_NITRO,CONCENTRATION,POWER,CHARGE_SHOT,SUPPORT_WEAPON,PILLBOX_SIEGE,STANCE_DANCE_TURBO,TARGET_DESIGNATOR_WIDGET,STAGED_JET_BOOSTERS,SIGHT_POINTER_WIDGET,WHEELED_DASH,MOBILITY_RAMMING,AUXILIARY_ROCKET_LAUNCHER,SHELL_PARAMS_SWITCHER,BUSTLE_FEED,SPEC_BOOST_MODE,HP_RECOVERY];
       
       public static const MECHANICS_WIDGETS_LEFT:Array = [STANCE_DANCE_FIGHT];
       
       public static const INFO_WIDGETS:Array = [STATIONARY_RELOAD,SHELL_CALIBRATION];
       
-      public static const CENTRAL_WIDGETS:Array = [CHARGEABLE_BURST,TEMPERATURE_GUN_OVERHEAT,TEMPERATURE_GUN_HEAT_ZONES,LOW_CHARGE_SHOT,PROPELLANT_GUN,AUTORELOADER_SURGE];
+      public static const CENTRAL_WIDGETS:Array = [REPLACEABLE_STACKS,CHARGEABLE_BURST,TEMPERATURE_GUN_OVERHEAT,TEMPERATURE_GUN_HEAT_ZONES,LOW_CHARGE_SHOT,PROPELLANT_GUN,AUTORELOADER_SURGE];
        
       
       public function BATTLE_WIDGETS_CONSTS()

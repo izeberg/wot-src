@@ -1,10 +1,12 @@
+from __future__ import absolute_import
 import heapq, math
 from gui.shared.utils.requesters import REQ_CRITERIA, RequestCriteria
+from math_common import round_py2_style_int
 
 class SortRequestCriteria(RequestCriteria):
     __slots__ = ()
     MAX_MASK = 4294967295
-    MAX_CONDITIONS_NUM = int(round(math.log(MAX_MASK, 2)))
+    MAX_CONDITIONS_NUM = round_py2_style_int(math.log(MAX_MASK, 2))
 
     def __init__(self, other):
         super(SortRequestCriteria, self).__init__(*other.conditions[:self.MAX_CONDITIONS_NUM])

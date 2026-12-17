@@ -172,9 +172,14 @@ class MessengerSettings(object):
 
     def fini(self):
         self.settingsCore.onSettingsChanged -= self.__accs_onSettingsChanged
+        self.clear()
+
+    def clear(self):
         self.__eManager.clear()
         self.__colorsSchemes.clear()
         self.__messageFormatters.clear()
+        self.server = None
+        return
 
     def update(self):
         repository = _getAccountRepository()

@@ -8,12 +8,14 @@ from AvatarInputHandler import AvatarInputHandler
 from PlayerEvents import g_playerEvents
 from account_helpers.settings_core.settings_constants import GAME
 from aih_constants import CTRL_MODE_NAME
-from arena_components.advanced_chat_component import _DEFAULT_ACTIVE_COMMAND_TIME, TARGET_CHAT_CMD_FLAG
-from chat_commands_consts import INVALID_MARKER_SUBTYPE, MarkerType, DefaultMarkerSubType, INVALID_MARKER_ID
+from arena_components.advanced_chat_component import _DEFAULT_ACTIVE_COMMAND_TIME, TARGET_CHAT_CMD_FLAG, PLAYER_IS_CHAT_CMD_TARGET_FLAG
+from chat_commands_consts import INVALID_MARKER_SUBTYPE, MarkerType, DefaultMarkerSubType, INVALID_MARKER_ID, BATTLE_CHAT_COMMAND_NAMES
 from gui.Scaleform.daapi.view.battle.shared.markers2d import markers
+from gui.Scaleform.daapi.view.battle.shared.markers2d.mechanics.player.player_mechanics_plugins import VehicleMechanicsMarkerPluginCollection
 from gui.Scaleform.daapi.view.battle.shared.markers2d.plugins import MarkerPlugin, ChatCommunicationComponent, MAX_DISTANCE_TEMP_STICKY
 from gui.Scaleform.daapi.view.battle.shared.markers2d import settings
 from gui.Scaleform.daapi.view.battle.shared.markers2d.timer import MarkerTimer
+from gui.Scaleform.daapi.view.battle.shared.markers2d.mechanics.timer import MechanicMarkerTimer
 from gui.Scaleform.genConsts.BATTLE_MARKER_STATES import BATTLE_MARKER_STATES
 from gui.battle_control import avatar_getter
 from gui.battle_control.arena_info.arena_vos import VehicleActions
@@ -25,34 +27,44 @@ from gui.battle_control.controllers.feedback_adaptor import EntityInFocusData
 from gui.impl import backport
 from gui.impl.gen import R
 from items.battle_royale import isSpawnedBot, isHunterBot
-from math_utils import almostEqual
+from items.vehicle_mechanics_types import VehicleMechanicKeys
+from math_utils import almostEqual, almostZero
 from messenger.m_constants import PROTO_TYPE
 from messenger.proto import proto_getter
 from messenger.proto.events import g_messengerEvents
+from messenger_common_chat2 import BATTLE_CHAT_COMMANDS_BY_NAMES
+from vehicles.mechanics.mechanic_helpers import getVehicleMechanicComponent
 if typing.TYPE_CHECKING:
     from typing import Optional
     from TargetDesignatorTargetController import TargetDesignatorTargetController
+    from vehicles.mechanics.generic_mechanics.self_hp_recovery import ISelfHPRecoveryMechanicState
 _STATUS_EFFECTS_PRIORITY = (
+ BATTLE_MARKER_STATES.MENACING_GAZE_MARKER,
  BATTLE_MARKER_STATES.REPAIRING_STATE,
  BATTLE_MARKER_STATES.ENGINEER_STATE,
  BATTLE_MARKER_STATES.HEALING_STATE,
  BATTLE_MARKER_STATES.INSPIRING_STATE,
  BATTLE_MARKER_STATES.DEBUFF_STATE,
+ BATTLE_MARKER_STATES.MOBILITY_RAMMING_MARK_STATE,
  BATTLE_MARKER_STATES.TARGET_DESIGNATOR_SPOTTED_MARKER,
  BATTLE_MARKER_STATES.STUN_STATE,
- BATTLE_MARKER_STATES.INSPIRED_STATE)
+ BATTLE_MARKER_STATES.INSPIRED_STATE,
+ BATTLE_MARKER_STATES.SELF_HP_RECOVERY_STATE)
 _VEHICLE_MARKER_MIN_SCALE = 0.0
 _VEHICLE_MARKER_CULL_DISTANCE = 1000000
 _VEHICLE_MARKER_BOUNDS = Math.Vector4(50, 50, 80, 65)
 _INNER_VEHICLE_MARKER_BOUNDS = Math.Vector4(17, 17, 55, 25)
 _VEHICLE_MARKER_BOUNDS_MIN_SCALE = Math.Vector2(1.0, 1.0)
 _HELP_ME_STATE = 'help_me'
+_SUPPORTER_ICON = BATTLE_CHAT_COMMANDS_BY_NAMES[BATTLE_CHAT_COMMAND_NAMES.SUPPORTING_ALLY].vehMarker
+_MARKER_TIMER_BY_MECHANIC = {VehicleMechanicKeys.MENACING_GAZE: BATTLE_MARKER_STATES.MENACING_GAZE_MARKER}
 MarkerState = namedtuple('MarkerState', ['statusID', 'isSourceVehicle'])
 
 class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehiclesController):
     __slots__ = ('_markers', '_markersStates', '_clazz', '_markerTimers', '_isSquadIndicatorEnabled',
                  '_playerVehicleID', '__showDamageIcon', '__markerHitStates', '__callbackIDs',
-                 '__targetedTankMarkerID', '__targetedMarkerFromCppID', '__followingIgnoredTank')
+                 '__targetedTankMarkerID', '__targetedMarkerFromCppID', '__followingIgnoredTank',
+                 '__supporterIDs')
 
     def __init__(self, parentObj, clazz=markers.VehicleMarker):
         super(VehicleMarkerPlugin, self).__init__(parentObj)
@@ -68,9 +80,23 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
         self.__targetedTankMarkerID = -1
         self.__targetedMarkerFromCppID = -1
         self.__followingIgnoredTankId = 0
+        self.__supporterIDs = set()
+        self.__playerMechanicsPlugin = None
+        return
 
     @proto_getter(PROTO_TYPE.BW_CHAT2)
     def bwProto(self):
+        return
+
+    def init(self, *args):
+        super(VehicleMarkerPlugin, self).init(*args)
+        self.__playerMechanicsPlugin = VehicleMechanicsMarkerPluginCollection(self)
+        self.__playerMechanicsPlugin.init()
+
+    def fini(self):
+        super(VehicleMarkerPlugin, self).fini()
+        self.__playerMechanicsPlugin.fini()
+        self.__playerMechanicsPlugin = None
         return
 
     def start(self):
@@ -101,10 +127,13 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
         g_messengerEvents.voip.onPlayerSpeaking += self.__onPlayerSpeaking
         g_playerEvents.onTeamChanged += self.__onTeamChanged
         self.settingsCore.onSettingsChanged += self.__onSettingsChanged
+        self.__playerMechanicsPlugin.start()
         return
 
     def stop(self):
+        self.__playerMechanicsPlugin.stop()
         self.__removeMarkerCallbacks()
+        self.__supporterIDs.clear()
         while self._markers:
             _, marker = self._markers.popitem()
             marker.destroy()
@@ -189,6 +218,8 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
                 continue
             marker = self._markers[vehicleID]
             self._setVehicleInfo(marker, vInfo, getProps(vehicleID, vInfo.team), getParts(vehicleID))
+            self.__checkMobilityRammingMarker(marker)
+            self.__checkSelfHpRestoreMarker(marker)
 
     def invalidatePlayerStatus(self, flags, vInfoVO, arenaDP):
         self.__setEntityName(vInfoVO, arenaDP)
@@ -210,14 +241,26 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
             return DefaultMarkerSubType.ALLY_MARKER_SUBTYPE
         return DefaultMarkerSubType.ENEMY_MARKER_SUBTYPE
 
+    def showMechanicMarkerTimer(self, vehicleID, handle, statusID, isShown, animated, isSourceVehicle=False, blinkAnim=True, showCountdown=True):
+        self._updateStatusMarkerState(vehicleID, isShown, handle, statusID, animated, isSourceVehicle, blinkAnim, showCountdown)
+
+    def updateMechanicMarkerTimer(self, handle, leftTime, animated, statusID):
+        self._updateStatusEffectTimer(handle, statusID, leftTime, animated)
+
+    def updateMechanicMarkerCountdown(self, handle, statusID, showCountdown):
+        self._updateStatusCountdownTimer(handle, statusID, showCountdown)
+
+    def hideMechanicMarkerTimer(self, vehicleID, handle, statusID, animated, isSourceVehicle=False):
+        self._updateStatusMarkerState(vehicleID, False, handle, statusID, animated, isSourceVehicle)
+
     def showMarkerTimer(self, vehicleID, handle, statusID, leftTime, animated, isSourceVehicle=False):
-        self._updateStatusMarkerState(vehicleID, leftTime > 0, handle, statusID, leftTime, animated, isSourceVehicle)
+        self._updateStatusMarkerState(vehicleID, leftTime > 0, handle, statusID, animated, isSourceVehicle)
 
     def updateMarkerTimer(self, handle, leftTime, animated, statusID):
         self._updateStatusEffectTimer(handle, statusID, leftTime, animated)
 
     def hideMarkerTimer(self, vehicleID, handle, statusID, currentlyActiveStatusID, animated, isSourceVehicle=False):
-        self._updateStatusMarkerState(vehicleID, False, handle, statusID, 0, animated, isSourceVehicle)
+        self._updateStatusMarkerState(vehicleID, False, handle, statusID, animated, isSourceVehicle)
 
     def getVehicleMarker(self, vehicleID):
         return self._markers.get(vehicleID)
@@ -228,11 +271,25 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
         else:
             return self._markers[vehicleID].getMarkerID()
 
+    def updateMechanicMarker(self, vehicleID, mechanic, value):
+        if vehicleID not in self._markers or mechanic not in _MARKER_TIMER_BY_MECHANIC:
+            return
+        marker = self._markers[vehicleID]
+        handle = marker.getMarkerID()
+        status = _MARKER_TIMER_BY_MECHANIC[mechanic]
+        duration = value.get('duration', 0)
+        if almostZero(duration):
+            self._removeMarkerTimer(handle, status)
+            return
+        self._updateMechanicMarker(vehicleID, handle, duration, status, value.get('animated', True), value.get('blinkAnim', True), value.get('showCountdown', True), True)
+
     def _setMarkerInitialState(self, marker, vInfo):
         self.__setupDynamic(marker, accountDBID=vInfo.player.accountDBID)
         if marker.isActive():
             self._setupHealth(marker, vInfo)
         self.__checkInspireMarker(marker)
+        self.__checkMobilityRammingMarker(marker)
+        self.__checkSelfHpRestoreMarker(marker)
 
     def _setupHealth(self, marker, _):
         self._setHealthMarker(marker.getVehicleID(), marker.getMarkerID(), marker.getHealth())
@@ -281,6 +338,7 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
             newState, stateText, iconAnimation, isFrequent = self._getHitStateVO(eventID, vehicleID)
             self._updateMarkerState(handle, newState, False, stateText, iconAnimation, isFrequent)
         elif eventID == _EVENT_ID.VEHICLE_DEAD:
+            self.__supporterIDs.discard(vehicleID)
             self.__hide(handle, vehicleID)
             self.__stopActionMarker(handle, vehicleID)
             self._updateMarkerState(handle, 'dead', value)
@@ -296,6 +354,8 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
             self._updateStunMarker(vehicleID, handle, value)
         elif eventID == _EVENT_ID.VEHICLE_DEBUFF:
             self.__updateDebuffMarker(vehicleID, handle, value)
+        elif eventID == _EVENT_ID.VEHICLE_MOBILITY_RAMMING_MARK:
+            self.__updateMobilityRammingMarker(vehicleID, handle, value)
         elif eventID == _EVENT_ID.VEHICLE_INSPIRE:
             self._updateInspireMarker(vehicleID, handle, **value)
         elif eventID == _EVENT_ID.VEHICLE_HEAL_POINT:
@@ -312,6 +372,9 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
             self.updateTargetDesignatorSpottedMarkerTimer(vehicleID, handle, value)
         elif eventID == _EVENT_ID.VEHICLE_SIGHT_POINTER_SPOTTED:
             self._onSightPointerSpotted(vehicleID, handle)
+        elif eventID == _EVENT_ID.SELF_HP_RECOVERY_STATE_CHANGE:
+            if self.sessionProvider.getCtx().isAlly(vehicleID):
+                self.__updateSelfHpRestoreMarker(vehicleID, handle, value)
 
     def _onSightPointerSpotted(self, vehicleID, handle):
         self._invokeMarker(handle, 'playSightPointerSpottedEffect')
@@ -321,6 +384,37 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
             vehMarker, chatCommandFlags = state
             if vehicleID in self._markers and chatCommandFlags & TARGET_CHAT_CMD_FLAG == 0:
                 self._invokeMarker(self._markers[vehicleID].getMarkerID(), 'changeObjectiveActionMarker', vehMarker)
+            self.__updateSupporter(vehicleID, chatCommandFlags & PLAYER_IS_CHAT_CMD_TARGET_FLAG != 0)
+
+    def _setMarkerSticky(self, markerID, isSticky):
+        super(VehicleMarkerPlugin, self)._setMarkerSticky(markerID, isSticky or self.__isSupporterMarker(markerID))
+
+    def __updateSupporter(self, vehicleID, isSupporter):
+        if isSupporter == (vehicleID in self.__supporterIDs):
+            return
+        else:
+            if isSupporter:
+                self.__supporterIDs.add(vehicleID)
+            else:
+                self.__supporterIDs.discard(vehicleID)
+            marker = self._markers.get(vehicleID)
+            if marker is None:
+                return
+            handle = marker.getMarkerID()
+            if not isSupporter and marker.getActionState() == _SUPPORTER_ICON and marker.getReplyCount() == 0:
+                marker.setActionState('')
+                if self.__callbackIDs.get(handle) is None:
+                    self.__stopActionMarker(handle, vehicleID)
+            self._setMarkerSticky(handle, marker.getIsSticky())
+            return
+
+    def __isSupporterMarker(self, markerID):
+        for vehicleID in self.__supporterIDs:
+            marker = self._markers.get(vehicleID)
+            if marker is not None and marker.getMarkerID() == markerID:
+                return True
+
+        return False
 
     def _getMarkerFromTargetID(self, targetID, markerType):
         if targetID not in self._markers or markerType != self.getMarkerType():
@@ -329,6 +423,10 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
 
     def _getHitState(self, eventID):
         return self.__markerHitStates.get(eventID, MARKER_EMPTY_HIT_STATE)
+
+    def _updateStatusCountdownTimer(self, handle, statusID, showCountDown):
+        if self.__canUpdateStatus(handle):
+            self._invokeMarker(handle, 'updateStatusCountdownTimer', statusID, showCountDown)
 
     def _updateStatusEffectTimer(self, handle, statusID, leftTime, animated):
         if self.__canUpdateStatus(handle):
@@ -345,7 +443,7 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
                 self._checkNextState(marker)
         return
 
-    def _updateStatusMarkerState(self, vehicleID, isShown, handle, statusID, duration, animated, isSourceVehicle, blinkAnim=True):
+    def _updateStatusMarkerState(self, vehicleID, isShown, handle, statusID, animated, isSourceVehicle, blinkAnim=True, showCountdown=True):
         activeStatuses = self._markersStates[vehicleID]
         marker = MarkerState(statusID, isSourceVehicle)
         isStatusActive = self.__isStatusActive(statusID, activeStatuses)
@@ -363,12 +461,14 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
             currentlyActiveStatusID = -1
             currentlyActiveIsSourceVehicle = False
         currentActiveMarker = MarkerState(currentlyActiveStatusID, currentlyActiveIsSourceVehicle)
-        if statusID in (BATTLE_MARKER_STATES.STUN_STATE, BATTLE_MARKER_STATES.HEALING_STATE):
+        if statusID in (
+         BATTLE_MARKER_STATES.STUN_STATE, BATTLE_MARKER_STATES.HEALING_STATE,
+         BATTLE_MARKER_STATES.MOBILITY_RAMMING_MARK_STATE):
             isSourceVehicle = True
         elif statusID == BATTLE_MARKER_STATES.DEBUFF_STATE:
             isSourceVehicle = False
         if isShown:
-            self._invokeMarker(handle, 'showStatusMarker', statusID, self._getMarkerStatusPriority(MarkerState(statusID, isSourceVehicle)), isSourceVehicle, duration, currentlyActiveStatusID, self._getMarkerStatusPriority(currentActiveMarker), animated, blinkAnim)
+            self._invokeMarker(handle, 'showStatusMarker', statusID, self._getMarkerStatusPriority(MarkerState(statusID, isSourceVehicle)), isSourceVehicle, currentlyActiveStatusID, self._getMarkerStatusPriority(currentActiveMarker), animated, blinkAnim, showCountdown)
         elif self.__canUpdateStatus(handle):
             self._invokeMarker(handle, 'hideStatusMarker', statusID, currentlyActiveStatusID, animated, currentlyActiveIsSourceVehicle)
 
@@ -381,12 +481,12 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
                 self._updateMarkerTimer(vehicleID, handle, duration, statusID)
             else:
                 hideStatusID = BATTLE_MARKER_STATES.INSPIRING_STATE
-            self._updateStatusMarkerState(vehicleID, False, handle, hideStatusID, duration, animated, isSourceVehicle)
-            self._updateStatusMarkerState(vehicleID, True, handle, statusID, duration, animated, isSourceVehicle)
+            self._updateStatusMarkerState(vehicleID, False, handle, hideStatusID, animated, isSourceVehicle)
+            self._updateStatusMarkerState(vehicleID, True, handle, statusID, animated, isSourceVehicle)
         else:
-            self._updateStatusMarkerState(vehicleID, False, handle, BATTLE_MARKER_STATES.INSPIRED_STATE, 0, animated, False)
+            self._updateStatusMarkerState(vehicleID, False, handle, BATTLE_MARKER_STATES.INSPIRED_STATE, animated, False)
             self._updateMarkerTimer(vehicleID, handle, 0, BATTLE_MARKER_STATES.INSPIRING_STATE)
-            self._updateStatusMarkerState(vehicleID, False, handle, BATTLE_MARKER_STATES.INSPIRING_STATE, 0, animated, False)
+            self._updateStatusMarkerState(vehicleID, False, handle, BATTLE_MARKER_STATES.INSPIRING_STATE, animated, False)
         return
 
     def _removeMarkerTimer(self, handle, statusID, newEndTime=None):
@@ -409,6 +509,22 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
             timer = MarkerTimer(self, vehicleID, handle, duration, statusID=statusID, showCountdown=showCountdown, isSourceVehicle=isSourceVehicle)
             self._markerTimers[handle][statusID] = timer
             timer.show(True)
+
+    def _addMechanicMarkerTimer(self, vehicleID, handle, duration, statusID, animated=True, blinkAnim=True, showCountdown=True, isSourceVehicle=False):
+        if not almostZero(duration) and not self._markerTimers.get(handle, {}).get(statusID, False):
+            timer = MechanicMarkerTimer(self, vehicleID, handle, duration, animated=animated, statusID=statusID, showCountdown=showCountdown, blinkAnim=blinkAnim, isSourceVehicle=isSourceVehicle)
+            self._markerTimers[handle][statusID] = timer
+            timer.show(True)
+
+    def _updateMechanicMarker(self, vehicleID, handle, duration, statusID, animated=True, blinkAnim=True, showCountdown=True, isSourceVehicle=False):
+        activeTimers = self._markerTimers.get(handle, {})
+        if statusID in activeTimers:
+            timer = activeTimers[statusID]
+            if not almostZero(duration) and self._markerTimers.get(handle, {}).get(statusID, False):
+                self._markerTimers[handle][statusID] = timer
+                timer.update(duration, showCountdown=showCountdown)
+        else:
+            self._addMechanicMarkerTimer(vehicleID, handle, duration, statusID, animated, blinkAnim, showCountdown, isSourceVehicle)
 
     def _updateMarkerTimer(self, vehicleID, handle, duration, statusID, showCountdown=True, isSourceVehicle=False, newEndTime=None):
         self._removeMarkerTimer(handle, statusID, newEndTime)
@@ -526,6 +642,33 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
             self._updateInspireMarker(marker.getVehicleID(), marker.getMarkerID(), isSourceVehicle=bool(data.inactivationSource), isInactivation=isInactivation, endTime=endTime, duration=duration, primary=bool(data.primary), equipmentID=data.equipmentID)
         return
 
+    def __checkMobilityRammingMarker(self, marker):
+        vehicle = marker.getVehicleEntity()
+        if vehicle is None or not vehicle.isStarted:
+            return
+        mark = getVehicleMechanicComponent(vehicle, VehicleMechanicKeys.MOBILITY_RAMMING_MARK)
+        if mark is None:
+            return
+        else:
+            duration = max(0.0, float(mark.endTime) - BigWorld.serverTime())
+            if duration <= 0.0:
+                return
+            self._updateMarkerTimer(marker.getVehicleID(), marker.getMarkerID(), duration, BATTLE_MARKER_STATES.MOBILITY_RAMMING_MARK_STATE, True)
+            return
+
+    def __checkSelfHpRestoreMarker(self, marker):
+        vehicle = marker.getVehicleEntity()
+        vehicleID = marker.getVehicleID()
+        markerID = marker.getMarkerID()
+        if vehicle is not None and vehicle.isPlayerTeam:
+            component = getVehicleMechanicComponent(vehicle, VehicleMechanicKeys.SELF_HP_RECOVERY)
+            if component is not None and component.isAppearanceReady():
+                self.__updateSelfHpRestoreMarker(vehicleID, markerID, component.getMechanicState())
+                return
+        if self.__isStatusActive(BATTLE_MARKER_STATES.SELF_HP_RECOVERY_STATE, self._markersStates[vehicleID]):
+            self._updateStatusMarkerState(vehicleID, False, markerID, BATTLE_MARKER_STATES.SELF_HP_RECOVERY_STATE, False, True)
+        return
+
     def __updateHealingMarker(self, vehicleID, handle, duration):
         vehicle = BigWorld.entities.get(vehicleID)
         if vehicle is None or not vehicle.isAlive():
@@ -617,10 +760,8 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
 
             self._markerTimers.pop(handle)
         if vehicleID in self._markersStates:
-            currentStates = self._markersStates[vehicleID]
-            for state in currentStates:
-                self._markersStates[vehicleID].remove(state)
-                self._invokeMarker(handle, 'hideStatusMarker', state, -1, False, False)
+            for state in self._markersStates.pop(vehicleID):
+                self._invokeMarker(handle, 'hideStatusMarker', state.statusID, -1, False, False)
 
     def __setupDynamic(self, marker, accountDBID=0):
         if accountDBID:
@@ -789,6 +930,9 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
             self._setMarkerReplied(marker, True)
             self.__showActionMarker(markerID, marker.getActionState(), targetID, marker.getReplyCount(), marker.getIsRepliedByPlayer(), True)
             self._checkNextState(marker, True)
+        elif targetID in self.__supporterIDs:
+            self.__showActionMarker(markerID, _SUPPORTER_ICON, targetID, 0, False, True)
+            self._checkNextState(marker, True)
         else:
             self.__stopActionMarker(markerID, targetID)
         if marker.getIsSticky():
@@ -828,13 +972,22 @@ class VehicleMarkerPlugin(MarkerPlugin, ChatCommunicationComponent, IArenaVehicl
             BigWorld.cancelCallback(callbackID)
 
     def _updateStunMarker(self, vehicleID, handle, value):
-        self._updateMarkerTimer(vehicleID, handle, value.duration, BATTLE_MARKER_STATES.STUN_STATE, True)
+        timeLeft = max(value.endTime - BigWorld.serverTime(), 0.0) if value.duration > 0 else 0.0
+        self._updateMarkerTimer(vehicleID, handle, timeLeft, BATTLE_MARKER_STATES.STUN_STATE, True)
 
     def __updateDebuffMarker(self, vehicleID, handle, value):
         self._updateMarkerTimer(vehicleID, handle, value.duration, BATTLE_MARKER_STATES.DEBUFF_STATE, False)
 
+    def __updateMobilityRammingMarker(self, vehicleID, handle, value):
+        self._updateMarkerTimer(vehicleID, handle, value.duration, BATTLE_MARKER_STATES.MOBILITY_RAMMING_MARK_STATE, True)
+
     def __updatePassiveEngineeringMarker(self, vehicleID, handle, isAttacker, enabled, animated=True):
-        self._updateStatusMarkerState(vehicleID, enabled, handle, BATTLE_MARKER_STATES.ENGINEER_STATE, enabled, animated, isAttacker)
+        self._updateStatusMarkerState(vehicleID, enabled, handle, BATTLE_MARKER_STATES.ENGINEER_STATE, animated, isAttacker)
+
+    def __updateSelfHpRestoreMarker(self, vehicleID, handle, state):
+        isShown = state.isActive
+        isAnimated = not isShown and state.interruptReason == constants.SELF_HP_RECOVERY_INTERRUPT_REASON.NATURAL
+        self._updateStatusMarkerState(vehicleID, isShown, handle, BATTLE_MARKER_STATES.SELF_HP_RECOVERY_STATE, isAnimated, True)
 
     def _getMarkerStatusPriority(self, markerState):
         try:

@@ -281,9 +281,9 @@ class CrosshairPanelContainerMeta(DAAPISimpleContainerMeta):
         if self._isDAAPIInited():
             return self.flashObject.as_setDispersionCircleThickness(isBold)
 
-    def as_setAlternateZoomPositionS(self, value):
+    def as_setAlternateZoomPositionS(self, value, positionId):
         if self._isDAAPIInited():
-            return self.flashObject.as_setAlternateZoomPosition(value)
+            return self.flashObject.as_setAlternateZoomPosition(value, positionId)
 
     def as_setShellCalibrationStateS(self, mask):
         if self._isDAAPIInited():

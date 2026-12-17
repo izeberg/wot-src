@@ -3,6 +3,7 @@ import logging, BigWorld, adisp, typing
 from comp7.gui.impl.gen.view_models.views.lobby.enums import MetaRootViews, Rank
 from comp7.gui.impl.gen.view_models.views.lobby.meta_view.pages.leaderboard_model import LeaderboardModel, State
 from comp7.gui.impl.gen.view_models.views.lobby.meta_view.pages.table_record_model import TableRecordModel
+from comp7.gui.impl.lobby.comp7_helpers.comp7_shared import getPlayerDivisionByDvsnID, getRankEnumValue
 from comp7.gui.impl.lobby.meta_view.pages import PageSubModelPresenter
 from comp7.gui.impl.lobby.tooltips.fifth_rank_tooltip import FifthRankTooltip
 from comp7.gui.impl.lobby.tooltips.last_update_tooltip import LastUpdateTooltip
@@ -22,6 +23,22 @@ def _getBackportContextMenuData(event):
     contextMenuArgs = {'dbID': event.getArgument('spaID'), 
        'userName': event.getArgument('userName')}
     return createContextMenuData(CONTEXT_MENU_HANDLER_TYPE.COMP_LEADERBOARD_USER, contextMenuArgs)
+
+
+def _getRankByDvsnID(dvsnID):
+    if dvsnID is None:
+        return 0
+    else:
+        try:
+            division = getPlayerDivisionByDvsnID(int(dvsnID))
+        except (TypeError, ValueError):
+            _logger.warning('Unexpected division id of personal leaderboard record: %r', dvsnID)
+            return 0
+
+        if division is None:
+            _logger.warning('Unknown division id of personal leaderboard record: %r', dvsnID)
+            return 0
+        return getRankEnumValue(division).value
 
 
 class LeaderboardPage(PageSubModelPresenter):
@@ -172,10 +189,15 @@ class LeaderboardPage(PageSubModelPresenter):
                 self.viewModel.setPersonalPosition(result.position - 1 if result.position is not None else -1)
                 self.viewModel.setPersonalScore(result.points or 0)
                 self.viewModel.setPersonalBattlesCount(result.battlesCount or 0)
+                self.__updatePersonalRank(result.dvsnID)
                 self.__loadingStateManager.finishRequest(loadingChainMark, True)
             else:
                 self.__loadingStateManager.finishRequest(loadingChainMark, False)
             return
+
+    def __updatePersonalRank(self, dvsnID):
+        isQualification = self.__comp7Controller.isQualificationActive()
+        self.viewModel.setPersonalRank(0 if isQualification else _getRankByDvsnID(dvsnID))
 
     def __isResultExpected(self, generation):
         return self.isLoaded and self.__loadingStateManager is not None and self.__loadingStateManager.isValidGeneration(generation)

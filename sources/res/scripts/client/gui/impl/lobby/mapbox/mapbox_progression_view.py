@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import logging
+from future.utils import viewitems
 from wg_async import wg_async, wg_await
 from constants import QUEUE_TYPE
 from frameworks.wulf import ViewSettings, ViewFlags, WindowStatus
@@ -123,7 +125,7 @@ class MapboxProgressionView(ViewImpl):
         def predicate(window):
             return WindowLayer.FULLSCREEN_WINDOW <= window.layer <= WindowLayer.OVERLAY and window != self.getParentWindow()
 
-        if newState == WindowStatus.LOADED or newState == WindowStatus.DESTROYED:
+        if newState in (WindowStatus.LOADED, WindowStatus.DESTROYED):
             overlappingWindows = self.__gui.windowsManager.findWindows(predicate)
             self.viewModel.setIsOverlapped(bool(overlappingWindows))
 
@@ -226,7 +228,7 @@ class MapboxProgressionView(ViewImpl):
             return
 
     def __packRewards(self, rewards, packer, rewardModelsList, tooltipsList=None):
-        for battles, progressionReward in rewards.iteritems():
+        for battles, progressionReward in viewitems(rewards):
             if not progressionReward:
                 continue
             progressionRewardModel = ProgressionRewardModel()

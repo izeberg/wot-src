@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewFlags, ViewSettings, WindowFlags, WindowLayer
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.crew.help_view_model import HelpViewModel
@@ -5,7 +6,7 @@ from gui.impl.gen.view_models.views.lobby.crew.help_slide_view_model import Help
 from gui.impl.gen.view_models.views.lobby.crew.help_slide_section_view_model import HelpSlideSectionViewModel, SlideSectionSize
 from gui.impl.auxiliary.crew_help_config_reader import getHelpViewConfig
 from gui.impl.pub import WindowImpl
-from base_crew_view import BaseCrewSubView
+from gui.impl.lobby.crew.base_crew_view import BaseCrewSubView
 SLIDE_SIZES = {SlideSectionSize.BIG.value: SlideSectionSize.BIG, 
    SlideSectionSize.SMALL.value: SlideSectionSize.SMALL}
 

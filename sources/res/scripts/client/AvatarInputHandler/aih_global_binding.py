@@ -89,6 +89,7 @@ _DEFAULT_VALUES = {BINDING_ID.CTRL_MODE_NAME: lambda : _Observable(CTRL_MODE_NAM
    BINDING_ID.STRATEGIC_CAMERA: lambda : _Observable(STRATEGIC_CAMERA.DEFAULT), 
    BINDING_ID.MULTI_GUN_COLLISIONS: lambda : _Observable(()), 
    BINDING_ID.SPG_SHOTS_INDICATOR_STATE: lambda : _Observable({})}
+_DEFAULT_RO_VALUES = {key:value() for key, value in viewitems(_DEFAULT_VALUES)}
 
 class _GlobalDataDescriptor(object):
     __slots__ = ('__bindingID', '__reader', '__writer')
@@ -114,6 +115,10 @@ class _GlobalDataDescriptor(object):
             return self.__storage[self.__bindingID]
         else:
             return self.__storage[self.__bindingID].value
+
+    @classmethod
+    def hasChanges(cls):
+        return any(observable.value != _DEFAULT_RO_VALUES[bindingID].value for bindingID, observable in viewitems(cls.__storage))
 
     @classmethod
     def clear(cls):
@@ -154,6 +159,10 @@ def subscribe(bindingID, observer):
 
 def unsubscribe(bindingID, observer):
     _GlobalDataDescriptor.unsubscribe(bindingID, observer)
+
+
+def hasChanges():
+    return _GlobalDataDescriptor.hasChanges()
 
 
 def clear():

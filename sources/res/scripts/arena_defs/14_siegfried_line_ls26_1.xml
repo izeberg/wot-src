@@ -8,7 +8,8 @@
 		<!--BW_String-->
 	</estimatedLoad>
 	<roundLength>1400</roundLength>
-	<runDelay>15</runDelay>
+	<runDelay>30</runDelay>
+	<runDelayDev>30</runDelayDev>
 	<explicitRequestOnly>true</explicitRequestOnly>
 	<boundingBox>
 		<bottomLeft>-600.000000 -600.000000</bottomLeft>
@@ -392,11 +393,9 @@
 			<module>BW::ServerModule</module>
 			<module>BW::VehicleStatusesModule</module>
 			<module>BW::VehicleTriggersModule</module>
-			<module>script::ClientBattleRoyaleCommonModule</module>
-			<module>script::ClientBattleRoyaleAbilitiesModule</module>
-			<module>script::ClientBattleRoyaleSteelHunterModule</module>
-			<module>script::DeathZonesModule</module>
 			<module>BW::CGF::CGFBWCompatibilityModule</module>
+			<module>script::LSBattleClientModule</module>
+			<module>script::LSBattleServerModule</module>
 		</common>
 	</modules>
 </root>

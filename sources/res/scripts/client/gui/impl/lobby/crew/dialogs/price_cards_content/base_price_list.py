@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, Event
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.impl.auxiliary.tankman_operations import packPriceList
@@ -67,7 +68,7 @@ class BasePriceList(ViewImpl):
         return operationData
 
     def getOperationUselessInfo(self, tankman, targetRole, vehicle, cost, retrainCost, isMassRetrain=False):
-        sameVehicle = vehicle.intCD == tankman.vehicleNativeDescr.type.compactDescr
+        sameVehicle = vehicle.intCD == tankman.vehicleNativeVehType.compactDescr
         sameRole = targetRole == tankman.role
         isRoleChangeDisable = cost['skillsEfficiencyWithRoleChange'] < 0
         isOperationDisable = isRoleChangeDisable and not sameRole

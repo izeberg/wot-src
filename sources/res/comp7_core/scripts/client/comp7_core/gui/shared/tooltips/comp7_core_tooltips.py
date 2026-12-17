@@ -6,7 +6,7 @@ from gui import g_htmlTemplates
 from gui.Scaleform.genConsts.BLOCKS_TOOLTIP_TYPES import BLOCKS_TOOLTIP_TYPES
 from gui.impl import backport
 from gui.impl.gen import R
-from gui.shared.formatters import text_styles, getRoleText
+from gui.shared.formatters import text_styles
 from gui.shared.items_parameters import formatters as params_formatters
 from gui.shared.tooltips import formatters
 from gui.shared.tooltips.common import BlocksTooltipData
@@ -45,7 +45,7 @@ class RoleSkillBattleTooltipData(BlocksTooltipData):
     @staticmethod
     def __packTooltipBlock(roleName, equipment, startLevel, modeController):
         blocks = []
-        blocks.append(formatters.packTitleDescBlock(title=text_styles.main(getRoleText(roleName)), desc=text_styles.middleTitle(equipment.userString)))
+        blocks.append(formatters.packTitleDescBlock(title=text_styles.middleTitle(equipment.userString)))
         active, passive = getRoleSkillDescription(equipment, roleName, startLevel, modeController)
         if active:
             blocks.append(formatters.packTextBlockData(text=text_styles.standard(stripColorTagDescrTags(active)), padding=formatters.packPadding(bottom=15)))

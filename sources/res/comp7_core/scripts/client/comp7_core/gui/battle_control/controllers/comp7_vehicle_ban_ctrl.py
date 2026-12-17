@@ -102,8 +102,8 @@ class Comp7VehicleBanController(IBattleController):
         self.__playersChoiceForBan = playersChoiceForBan
         self.onVehicleBanStateUpdated()
 
-    def getPlayerChoiceForBan(self, playerDatabaseID):
-        vehicleCD, state = self.__playersChoiceForBan.get(playerDatabaseID, (None, False))
+    def getPlayerChoiceForBan(self, vehicleID):
+        vehicleCD, state = self.__playersChoiceForBan.get(vehicleID, (None, False))
         return (vehicleCD, bool(state))
 
     def updateVehicleCopiesInfo(self, vehicleCopiesInfo):

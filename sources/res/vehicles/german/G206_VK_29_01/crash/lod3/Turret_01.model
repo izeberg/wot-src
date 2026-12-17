@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/german/G206_VK_29_01/crash/lod3/Turret_01</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/german/G206_VK_29_01/crash/lod4/Turret_01</parent>
+	<extent>192.000000</extent>
+	<visibilityBox>
+		<min>-1.341452 -0.002778 -2.251793</min>
+		<max>1.294546 1.273634 1.361922</max>
+	</visibilityBox>
+</root>

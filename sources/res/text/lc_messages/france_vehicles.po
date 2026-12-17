@@ -383,6 +383,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -994,6 +997,35 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr ""
+"«А, Нэчжа... Ты уже слыхал это имя, не так ли?\n"
+"\n"
+"Ребёнок, слишком строптивый для мира смертных, бросил вызов небесам и разгневал Царя драконов Восточного моря. Лишь для того, чтобы встретить печальный конец… Как казалось, по крайней мере.\n"
+"\n"
+"Видишь ли, вскоре он переродился в божество.\n"
+"\n"
+"Вокруг него развевался Шарф Хуньтянь — свирепая алая лента, связывающая его врагов. В руке — Копьё с огненным наконечником, пылающее ярче самого солнца. А на запястье — золотое Кольцо Цянькунь, артефакт безграничной силы.\n"
+"\n"
+"О, его история была рассказана на тысячу ладов. Но главное в ней вот что: не всякий бунт терпит неудачу»."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr ""
+"Колёсная машина с четырьмя осями, обладающая двумя режимами движения: "
+"манёвренным и скоростным. Скромный обзор и не лучшая огневая мощь "
+"компенсируются выдающейся скоростью и динамикой, а также хорошей "
+"незаметностью, которые позволяют отыгрывать роль активного разведчика и "
+"совершать эффективные фланговые обходы с прорывами в тыл."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "W-A-F Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Сказочный стиль, вдохновлённый огненным духом Нэчжа"
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr ""
@@ -3155,6 +3187,9 @@ msgstr ""
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -3383,6 +3418,9 @@ msgstr "SCR-528 F"
 msgid "SCR_528_Fr"
 msgstr "SCR-528 Fr"
 
+msgid "SCR_528_Fr_CFE_W"
+msgstr "SCR-528 Fr"
+
 msgid "SCR_528_oie"
 msgstr "SCR 528/2"
 
@@ -3597,6 +3635,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -5090,6 +5131,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -5174,10 +5218,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -5295,6 +5345,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

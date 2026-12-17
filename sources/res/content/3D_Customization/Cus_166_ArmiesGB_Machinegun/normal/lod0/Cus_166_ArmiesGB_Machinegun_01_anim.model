@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<visibilityBox>
+		<min>-0.103462 -0.100000 -0.446059</min>
+		<max>0.103459 0.616216 0.836388</max>
+	</visibilityBox>
+	<parent>content/3D_Customization/Cus_166_ArmiesGB_Machinegun/normal/lod1/Cus_166_ArmiesGB_Machinegun_01_anim</parent>
+	<extent>32.000000</extent>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_166_ArmiesGB_Machinegun/normal/lod0/Cus_166_ArmiesGB_Machinegun_01_anim</nodefullVisual>
+</root>

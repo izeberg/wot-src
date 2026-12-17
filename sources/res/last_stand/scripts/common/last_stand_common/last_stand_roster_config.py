@@ -8,3 +8,4 @@ class LastStandRoster(BaseUnitRoster):
     SLOT_TYPE = RosterSlot10
     DEFAULT_SLOT_PACK = RosterSlot10().pack()
     LIMITS_TYPE = BaseUnitRosterLimits
+    MAX_VEHICLES = 10000

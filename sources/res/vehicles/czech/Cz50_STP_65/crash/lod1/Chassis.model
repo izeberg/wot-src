@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/czech/Cz50_STP_65/crash/lod1/Chassis</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/czech/Cz50_STP_65/crash/lod2/Chassis</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-1.570516 -0.001734 -3.347151</min>
+		<max>1.571499 1.021140 3.387015</max>
+	</visibilityBox>
+</root>

@@ -61,6 +61,22 @@
 			</value>
 		</message>
 		<message>
+			<name>DEATH_FROM_LS_PASSIVE_REFLECT_SELF_ENEMY</name>
+			<type>list</type>
+			<value>
+				<item>_(#last_stand.last_stand_battle:player_messages/killedEnemyByReflectSelf)</item>
+				<item>self</item>
+			</value>
+		</message>
+		<message>
+			<name>DEATH_FROM_LS_PASSIVE_REFLECT_ALLY_ENEMY</name>
+			<type>list</type>
+			<value>
+				<item>_(#last_stand.last_stand_battle:player_messages/killedEnemyByReflectAlly)</item>
+				<item>green</item>
+			</value>
+		</message>
+		<message>
 			<name>COMBAT_EQUIPMENT_READY_LS_NITRO</name>
 			<type>list</type>
 			<value>
@@ -145,6 +161,30 @@
 			<type>list</type>
 			<value>
 				<item>_(#last_stand.last_stand_battle:LS_aoeStunInstantShotReady)</item>
+				<item>self</item>
+			</value>
+		</message>
+		<message>
+			<name>COMBAT_EQUIPMENT_READY_LS_AOEDAMAGENONTARGET</name>
+			<type>list</type>
+			<value>
+				<item>_(#last_stand.last_stand_battle:LS_aoeDamageNonTargetReady)</item>
+				<item>self</item>
+			</value>
+		</message>
+		<message>
+			<name>COMBAT_EQUIPMENT_READY_LS_AOEDRAINENEMYHPNONTARGET</name>
+			<type>list</type>
+			<value>
+				<item>_(#last_stand.last_stand_battle:LS_aoeDrainEnemyHpNonTargetReady)</item>
+				<item>self</item>
+			</value>
+		</message>
+		<message>
+			<name>COMBAT_EQUIPMENT_READY_LS_AOESTUNNONTARGET</name>
+			<type>list</type>
+			<value>
+				<item>_(#last_stand.last_stand_battle:LS_aoeStunNonTargetReady)</item>
 				<item>self</item>
 			</value>
 		</message>

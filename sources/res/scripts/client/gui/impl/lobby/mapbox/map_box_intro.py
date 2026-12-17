@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from constants import Configs
 from frameworks.wulf import ViewFlags, ViewSettings
 from gui.impl.gen import R

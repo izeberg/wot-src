@@ -146,7 +146,7 @@ package net.wg.infrastructure.base.meta
       
       function as_setDispersionCircleThickness(param1:Boolean) : void;
       
-      function as_setAlternateZoomPosition(param1:Boolean) : void;
+      function as_setAlternateZoomPosition(param1:Boolean, param2:int) : void;
       
       function as_setShellCalibrationState(param1:uint) : void;
       

@@ -28,6 +28,8 @@ if typing.TYPE_CHECKING:
     from fun_random.gui.feature.sub_systems.fun_performance_analyzers import PerformanceGroup
     from fun_random.helpers.server_settings import FunSubModeSeasonalityConfig
     from gui.shared.utils.requesters import RequestCriteria
+    from items.vehicles import VehicleDescrType
+    from vehicle_outfit.outfit import Outfit
 
 class IFunSubMode(ISeasonProvider, Notifiable):
     onSubModeEvent = None
@@ -66,6 +68,9 @@ class IFunSubMode(ISeasonProvider, Notifiable):
         raise NotImplementedError
 
     def getConfigurationModel(self):
+        raise NotImplementedError
+
+    def getHangarVehicleOutfit(self, vehicleDescr):
         raise NotImplementedError
 
     def getLocalsResRoot(self):
@@ -191,6 +196,9 @@ class FunBaseSubMode(IFunSubMode, SeasonProvider):
 
     def getConfigurationModel(self):
         return self._configurationProvider.getConfigurationModel()
+
+    def getHangarVehicleOutfit(self, vehicleDescr):
+        return
 
     def getEventEndTimestamp(self):
         actualSeason = self.getCurrentSeason()

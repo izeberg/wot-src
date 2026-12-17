@@ -10,7 +10,8 @@ LS_TOTAL_VO_META = base.DictMeta({'common': {}, 'phase': 0,
    'players': [], 'quests': None, 
    'rewards': {}, 'prevBestMissionsCount': 0, 
    'time': -1, 
-   'completedDifficultyMissions': [], 'geometryId': 0})
+   'completedDifficultyMissions': [], 'geometryId': 0, 
+   'arenaCreateTime': 0})
 LS_TEAM_ITEM_VO_META = base.PropertyMeta((
  ('playerDBID', 0, 'playerDBID'),
  ('playerName', '', 'playerName'),
@@ -45,11 +46,12 @@ LS_PERSONAL_REWARDS_BLOCK = base.StatsBlock(LS_PERSONAL_REWARDS_VO_META, 'reward
 LS_PERSONAL_REWARDS_BLOCK.addNextComponent(GainCreditsValueInBattleItem('credits', _RECORD.PERSONAL))
 LS_PERSONAL_REWARDS_BLOCK.addNextComponent(ex.LSEffectivenessPointsItem('effectivenessPoints', _RECORD.PERSONAL))
 LS_PERSONAL_REWARDS_BLOCK.addNextComponent(ex.LSObeliskPointsItem('obeliskPoints', _RECORD.PERSONAL))
-LS_BATTLE_COMMON_STATS_BLOCK = regular.REGULAR_COMMON_STATS_BLOCK.clone(7)
+LS_BATTLE_COMMON_STATS_BLOCK = regular.REGULAR_COMMON_STATS_BLOCK.clone(7, 10)
 regular.FINISH_RESULT_VO_META.bind(ex.LSBattleFinishResultBlock)
 LS_TOTAL_RESULTS_BLOCK.addNextComponent(LS_BATTLE_COMMON_STATS_BLOCK)
 LS_BATTLE_COMMON_STATS_BLOCK.addComponent(7, ex.LSBattleFinishResultBlock())
 LS_TOTAL_RESULTS_BLOCK.addNextComponent(ex.LSGeometryIdItem('geometryId', _RECORD.COMMON))
+LS_TOTAL_RESULTS_BLOCK.addNextComponent(base.StatsItem('arenaCreateTime', _RECORD.COMMON, 'arenaCreateTime'))
 LS_TOTAL_RESULTS_BLOCK.addNextComponent(ex.LSPrevBestMissionsCountItem('prevBestMissionsCount', _RECORD.PERSONAL))
 LS_TOTAL_RESULTS_BLOCK.addNextComponent(ex.LSTimeItem('time', _RECORD.COMMON, 'duration'))
 LS_TOTAL_RESULTS_BLOCK.addNextComponent(ex.LSCompletedDifficultyMissions('completedDifficultyMissions', _RECORD.PERSONAL))

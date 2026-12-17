@@ -408,6 +408,9 @@
 		<R90_IS_4M>
 			<row>9</row>
 			<column>10</column>
+			<lines>
+				<R245_Object_720/>
+			</lines>
 		</R90_IS_4M>
 		<R169_ST_II>
 			<row>10</row>
@@ -440,5 +443,9 @@
 			<row>11</row>
 			<column>11</column>
 		</R230_Object_432U>
+		<R245_Object_720>
+			<row>9</row>
+			<column>11</column>
+		</R245_Object_720>
 	</nodes>
 </root>

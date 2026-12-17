@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging
 from gui import GUI_NATIONS_ORDER_INDEX
 from gui.impl.wrappers.function_helpers import replaceNoneKwargsModel

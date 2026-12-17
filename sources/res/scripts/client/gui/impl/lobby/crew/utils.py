@@ -1,5 +1,8 @@
+from __future__ import absolute_import, division
 import itertools, typing
 from collections import namedtuple, defaultdict
+from future.utils import viewitems
+from past.builtins import basestring, unicode
 import Settings, SoundGroups
 from SoundGroups import CREW_GENDER_SWITCHES
 from gui import GUI_NATIONS_ORDER_INDEX
@@ -10,7 +13,7 @@ from gui.impl.gen.view_models.views.lobby.crew.common.info_tip_model import Info
 from gui.Scaleform.genConsts.STORE_CONSTANTS import STORE_CONSTANTS
 from gui.shared.gui_items.Vehicle import VEHICLE_TAGS
 from gui.shared.utils.requesters import REQ_CRITERIA
-from helpers import strcmp, i18n, dependency
+from helpers import i18n, dependency, strSortKey
 from items.components.crew_books_constants import CREW_BOOK_RARITY
 from shared_utils import CONST_CONTAINER
 from skeletons.gui.goodies import IGoodiesCache
@@ -100,13 +103,13 @@ def getRentCriteria():
 def getDocGroupValues(tankman, config, listGetter, valueGetter, sortNeeded=True):
     result = []
     isFemale = tankman.descriptor.isFemale
-    for gIdx, group in config.getGroups(isFemale).iteritems():
+    for gIdx, group in viewitems(config.getGroups(isFemale)):
         if not group.notInShop and group.isFemales == isFemale:
             for dIdx in listGetter(group):
                 result.append(DocumentRecord(dIdx, gIdx, valueGetter(dIdx)))
 
     if sortNeeded:
-        result = sorted(result, key=lambda sortField: sortField.value, cmp=lambda a, b: strcmp(unicode(a), unicode(b)))
+        result = sorted(result, key=lambda v: strSortKey(unicode(v.value)))
     return result
 
 
@@ -118,7 +121,7 @@ def jsonArgsConverter(fields=()):
 
         @wraps(func)
         def wrapper(self, jsonData, *args, **kwargs):
-            newArgs = tuple((loads(data) if isinstance(data, (str, unicode)) else data) for data in (jsonData.get(field) for field in fields if field)) + args
+            newArgs = tuple((loads(data) if isinstance(data, basestring) else data) for data in (jsonData.get(field) for field in fields if field)) + args
             return func(self, *newArgs, **kwargs)
 
         return wrapper
@@ -150,7 +153,7 @@ def packCompensationData(books, rewardsArray, tooltipData, itemsCache=None):
      CREW_BOOK_RARITY.CREW_RARE,
      CREW_BOOK_RARITY.CREW_COMMON]
     booksDataByType = defaultdict(lambda : {'amount': 0, 'books': []})
-    for key, value in books.iteritems():
+    for key, value in viewitems(books):
         book = itemsCache.items.getItemByCD(key)
         if book is None:
             continue
@@ -163,7 +166,7 @@ def packCompensationData(books, rewardsArray, tooltipData, itemsCache=None):
         if key not in booksDataByType:
             continue
         value = booksDataByType[key]
-        tooltipData[key] = sorted(value['books'], cmp=lambda item, other: cmp(GUI_NATIONS_ORDER_INDEX.get(item[0].getNation()), GUI_NATIONS_ORDER_INDEX.get(other[0].getNation())))
+        tooltipData[key] = sorted(value['books'], key=lambda item: GUI_NATIONS_ORDER_INDEX.get(item[0].getNation(), -1))
         reward = RewardItemModel()
         reward.setIcon(key + '_pack')
         reward.setValue(str(value['amount']))

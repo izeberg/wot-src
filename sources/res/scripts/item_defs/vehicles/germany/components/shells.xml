@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
+	<xmlns:xmlref>http://bwt/xmlref</xmlns:xmlref>
 	<icons>
 		<ap>ARMOR_PIERCING.png 0 0</ap>
 		<ap_premium>ARMOR_PIERCING_PREMIUM.png 0 0</ap_premium>
@@ -7259,6 +7260,72 @@
 		<normalizationAngle>2</normalizationAngle>
 		<ricochetAngle>70</ricochetAngle>
 	</_105mm_Pzgr_40_K>
+	<_10_5_cm_Pzgr_40_mit_Wolframkern>
+		<id>600</id>
+		<userString>#germany_vehicles:_10_5_cm_Pzgr_40_mit_Wolframkern</userString>
+		<icon>ap_cr</icon>
+		<price>1272</price>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>105</caliber>
+		<isTracer>true</isTracer>
+		<effects>mainAPCR</effects>
+		<damage>
+			<armor>100</armor>
+			<devices>150</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_10_5_cm_Pzgr_40_mit_Wolframkern>
+	<_10_5_cm_Gr_39_Hl_mit_Kupfereinlage>
+		<id>601</id>
+		<userString>#germany_vehicles:_10_5_cm_Gr_39_Hl_mit_Kupfereinlage</userString>
+		<icon>hc_premium</icon>
+		<price>5200</price>
+		<improved>true</improved>
+		<kind>HOLLOW_CHARGE</kind>
+		<caliber>105</caliber>
+		<isTracer>true</isTracer>
+		<effects>mainHollowCharge</effects>
+		<damage>
+			<armor>100</armor>
+			<devices>150</devices>
+		</damage>
+		<ricochetAngle>85</ricochetAngle>
+		<piercingPowerLossFactorByDistance>
+			0.05
+			<!--BW_String-->
+		</piercingPowerLossFactorByDistance>
+	</_10_5_cm_Gr_39_Hl_mit_Kupfereinlage>
+	<_10_5_cm_Sprgr_18_mit_Hexogenfullung>
+		<id>602</id>
+		<userString>#germany_vehicles:_10_5_cm_Sprgr_18_mit_Hexogenfullung</userString>
+		<icon>he_modern</icon>
+		<price>1230</price>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>105</caliber>
+		<explosionRadius>
+			1.91
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>mainHighExplosive</effects>
+		<damage>
+			<armor>100</armor>
+			<devices>150</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				1.91
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>50</armor>
+				<devices>75</devices>
+			</damage>
+		</armorSpalls>
+	</_10_5_cm_Sprgr_18_mit_Hexogenfullung>
 	<_105mm_Pzgr_40_K_7x7>
 		<id>558</id>
 		<userString>#germany_vehicles:_105mm_Pzgr_40_K_7x7</userString>
@@ -11505,6 +11572,72 @@
 			</damage>
 		</armorSpalls>
 	</_150mm_Sprgr_G_45_E_100>
+	<_150mm_Pzgr_42_B>
+		<id>615</id>
+		<userString>#germany_vehicles:_150mm_Pzgr_42_B</userString>
+		<icon>ap_cr</icon>
+		<price>1411</price>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>150</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeAPCR</effects>
+		<damage>
+			<armor>600</armor>
+			<devices>203</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_150mm_Pzgr_42_B>
+	<_150mm_Gr_39_Hl_C_B>
+		<id>616</id>
+		<userString>#germany_vehicles:_150mm_Gr_39_Hl_C_B</userString>
+		<icon>hc_premium</icon>
+		<price>6000</price>
+		<improved>true</improved>
+		<kind>HOLLOW_CHARGE</kind>
+		<caliber>150</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeHollowCharge</effects>
+		<damage>
+			<armor>600</armor>
+			<devices>203</devices>
+		</damage>
+		<ricochetAngle>85</ricochetAngle>
+		<piercingPowerLossFactorByDistance>
+			0.05
+			<!--BW_String-->
+		</piercingPowerLossFactorByDistance>
+	</_150mm_Gr_39_Hl_C_B>
+	<_150mm_Sprgr_45_B>
+		<id>617</id>
+		<userString>#germany_vehicles:_150mm_Sprgr_45_B</userString>
+		<icon>he_modern</icon>
+		<price>1254</price>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>150</caliber>
+		<explosionRadius>
+			3.57
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>largeHighExplosive</effects>
+		<damage>
+			<armor>800</armor>
+			<devices>203</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				3.57
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>400</armor>
+				<devices>100</devices>
+			</damage>
+		</armorSpalls>
+	</_150mm_Sprgr_45_B>
 	<_150mm_Sprgr_G_45_WT_IV>
 		<id>2041</id>
 		<userString>#germany_vehicles:_150mm_Sprgr_G_45_WT_IV</userString>
@@ -14447,4 +14580,70 @@
 		<ricochetAngle>70</ricochetAngle>
 		<notInShop>True</notInShop>
 	</_75mm_Pzgr39L_StoryModeStealth>
+	<_15_5_cm_Pzgr_70_Hartkern>
+		<id>609</id>
+		<userString>#germany_vehicles:_15_5_cm_Pzgr_70_Hartkern</userString>
+		<icon>ap_cr</icon>
+		<price>2333</price>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>155</caliber>
+		<isTracer>true</isTracer>
+		<effects>hugeAPCR</effects>
+		<damage>
+			<armor>770</armor>
+			<devices>210</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_15_5_cm_Pzgr_70_Hartkern>
+	<_15_5_cm_Hl_Gr_70>
+		<id>610</id>
+		<userString>#germany_vehicles:_15_5_cm_Hl_Gr_70</userString>
+		<icon>hc_premium</icon>
+		<price>6800</price>
+		<improved>true</improved>
+		<kind>HOLLOW_CHARGE</kind>
+		<caliber>155</caliber>
+		<isTracer>true</isTracer>
+		<effects>hugeHollowCharge</effects>
+		<damage>
+			<armor>770</armor>
+			<devices>210</devices>
+		</damage>
+		<ricochetAngle>85</ricochetAngle>
+		<piercingPowerLossFactorByDistance>
+			0.05
+			<!--BW_String-->
+		</piercingPowerLossFactorByDistance>
+	</_15_5_cm_Hl_Gr_70>
+	<_15_5_cm_Sprgr_70>
+		<id>611</id>
+		<userString>#germany_vehicles:_15_5_cm_Sprgr_70</userString>
+		<icon>he_modern</icon>
+		<price>1638</price>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>155</caliber>
+		<explosionRadius>
+			3.78
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>hugeHighExplosive</effects>
+		<damage>
+			<armor>1050</armor>
+			<devices>210</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				3.78
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>525</armor>
+				<devices>105</devices>
+			</damage>
+		</armorSpalls>
+	</_15_5_cm_Sprgr_70>
 </root>

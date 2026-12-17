@@ -46,10 +46,10 @@ msgstr "Пусть весь мир узнает о вашем преданном
 msgid "bonus/showoff/title"
 msgstr "Демонстрация"
 
-msgid "bonus/tankmenXP/description"
+msgid "bonus/tankXP/description"
 msgstr "Получите бонус к боевому опыту, чтобы увеличить его заработок в бою."
 
-msgid "bonus/tankmenXP/title"
+msgid "bonus/tankXP/title"
 msgstr "Боевой опыт"
 
 msgid "breedName/dog_1"
@@ -57,6 +57,9 @@ msgstr "Немецкая овчарка"
 
 msgid "breedName/dog_2"
 msgstr "Лабрадор"
+
+msgid "breedName/dog_3"
+msgstr "Хаски"
 
 msgid "eventView/button"
 msgstr "Так точно!"
@@ -106,6 +109,13 @@ msgstr ""
 "приключениям. Этот пёсик приветливо лает, когда слышит людей, и виляет "
 "хвостом, радуясь новым друзьям. Ходят слухи, что его видели одновременно в "
 "двух разных местах. Как — никто так и не понял."
+
+msgid "petDescription/dog_3"
+msgstr ""
+"Этот энергичный хаски — верный спутник, который всегда готов к "
+"приключениям... но только на своих условиях. Заслужите его доверие, и "
+"обретёте преданного друга. Но имейте в виду: заставить его выполнять команды"
+" — то ещё приключение."
 
 msgid "petEventTooltip/body"
 msgstr "Пока вас не было, ваш питомец %(petName)s что-то нашёл. Посмотрите!"

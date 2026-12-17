@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from collections import namedtuple
 import ResMgr
 from maps_training_common.maps_training_constants import VEHICLE_CLASSES_ORDER
@@ -23,19 +24,19 @@ class TacticalMapsConfigReader(object):
     @staticmethod
     def readXml(xmlPath):
         section = ResMgr.openSection(xmlPath)
-        mapsData = dict()
+        mapsData = {}
         mapsSection = section['maps']
         for mapSection in mapsSection.values():
             mapId = mapSection.readString('geometryName', '')
             scenarios = []
-            teamsData = dict()
+            teamsData = {}
             teamsSection = mapSection['teams']
             for teamSection in teamsSection.values():
                 teamId = teamSection.readInt('id', 0)
                 teamPosition = teamSection.readVector2('position') + _BASE_OFFSET
                 teamTooltipImage = teamSection.readString('tooltipImage', '')
                 teamIsLeft = teamSection.readBool('isLeft', False)
-                scenarioPoints = dict()
+                scenarioPoints = {}
                 configsSection = teamSection['configs']
                 for configSection in configsSection.values():
                     vehicleType = configSection.readString('type', '')
@@ -44,8 +45,7 @@ class TacticalMapsConfigReader(object):
                     if not pointsSection:
                         scenarioPoints[vehicleType] = tuple()
                         continue
-                    scenarioPoints[vehicleType] = tuple([ Point(pointSection.readString('id', ''), pointSection.readString('textKeys', '').split(), pointSection.readVector2('position') + _POINT_OFFSET, pointSection.readString('tooltipImage', ''), pointSection.readBool('isLeft', False)) for pointSection in pointsSection.values()
-                                                        ])
+                    scenarioPoints[vehicleType] = tuple(Point(pointSection.readString('id', ''), pointSection.readString('textKeys', '').split(), pointSection.readVector2('position') + _POINT_OFFSET, pointSection.readString('tooltipImage', ''), pointSection.readBool('isLeft', False)) for pointSection in pointsSection.values())
 
                 teamsData[teamId] = Team(teamPosition, teamTooltipImage, teamIsLeft, scenarioPoints)
 

@@ -18,6 +18,7 @@
 						<type>StringT</type>
 					</param>
 				</params>
+				<slots/>
 			</block>
 			<block>
 				<class>ComponentMethod</class>
@@ -68,10 +69,12 @@
 						<type>StringT</type>
 					</param>
 				</params>
+				<slots/>
 			</block>
 			<block>
 				<class>PlayGlobalSound</class>
 				<id>PlayGlobalSound_1</id>
+				<params/>
 				<slots>
 					<slot>
 						<name>soundToPlay</name>
@@ -92,7 +95,7 @@
 				<slots>
 					<slot>
 						<name>highlight</name>
-						<const>\false\</const>
+						<const>\true\</const>
 					</slot>
 				</slots>
 			</block>
@@ -132,24 +135,30 @@
 						<type>StringT</type>
 					</param>
 				</params>
+				<slots/>
 			</block>
 			<block>
 				<class>CreateCollider</class>
 				<id>CreateCollider_1</id>
+				<params/>
 				<slots>
 					<slot>
 						<name>resource</name>
-						<const>\content/Hangars/h_newyear/customization/Fir/Ball/normal/lod0/NY23_Ball_Collision_02.model\</const>
+						<const>\content/Hangars/hangar_NewYear/Hangar_Customization/Ball/NY23_Ball_Collision_02/normal/lod0/NY23_Ball_Collision_02.model\</const>
 					</slot>
 				</slots>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_2</id>
+				<params/>
+				<slots/>
 			</block>
 			<block>
 				<class>OnNavigation</class>
 				<id>OnNavigation_1</id>
+				<params/>
+				<slots/>
 			</block>
 			<block>
 				<class>RemoveComponent</class>
@@ -161,10 +170,12 @@
 						<type>StringT</type>
 					</param>
 				</params>
+				<slots/>
 			</block>
 			<block>
 				<class>CompareString</class>
 				<id>CompareString_1</id>
+				<params/>
 				<slots>
 					<slot>
 						<name>b</name>
@@ -179,20 +190,25 @@
 			<block>
 				<class>CreateCollider</class>
 				<id>CreateCollider_3</id>
+				<params/>
 				<slots>
 					<slot>
 						<name>resource</name>
-						<const>\content/Hangars/h_newyear/customization/Fir/Ball/normal/lod0/NY23_Ball_Collision_02.model\</const>
+						<const>\content/Hangars/hangar_NewYear/Hangar_Customization/Ball/NY23_Ball_Collision_02/normal/lod0/NY23_Ball_Collision_02.model\</const>
 					</slot>
 				</slots>
 			</block>
 			<block>
 				<class>StartScript</class>
 				<id>StartScript_1</id>
+				<params/>
+				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_1</id>
+				<params/>
+				<slots/>
 			</block>
 			<block>
 				<class>RemoveComponent</class>
@@ -204,10 +220,12 @@
 						<type>StringT</type>
 					</param>
 				</params>
+				<slots/>
 			</block>
 			<block>
 				<class>CompareString</class>
 				<id>CompareString_2</id>
+				<params/>
 				<slots>
 					<slot>
 						<name>b</name>
@@ -222,6 +240,8 @@
 			<block>
 				<class>GetCurrentObject</class>
 				<id>GetCurrentObject_1</id>
+				<params/>
+				<slots/>
 			</block>
 		</blocks>
 		<connections>

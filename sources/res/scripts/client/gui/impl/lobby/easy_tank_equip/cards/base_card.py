@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from frameworks.wulf.view.submodel_presenter import SubModelPresenter
 from gui.impl.gen.view_models.views.lobby.easy_tank_equip.common.preset_model import PresetModel

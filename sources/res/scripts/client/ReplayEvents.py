@@ -1,7 +1,7 @@
 from __future__ import absolute_import
-import Event
+from events_containers.common.containers import ClientEventsContainer
 
-class _ReplayEvents(object):
+class _ReplayEvents(ClientEventsContainer):
 
     @property
     def isPlaying(self):
@@ -20,13 +20,14 @@ class _ReplayEvents(object):
         return self.__isLastWarpRewind
 
     def __init__(self):
-        self.onTimeWarpStart = Event.Event()
-        self.onTimeWarpFinish = Event.Event()
-        self.onPause = Event.Event()
-        self.onMuteSound = Event.Event()
-        self.onPlaybackSpeedChanged = Event.Event()
-        self.onWatcherNotify = Event.Event()
-        self.onReplayTerminated = Event.Event()
+        super(_ReplayEvents, self).__init__()
+        self.onTimeWarpStart = self._createEvent()
+        self.onTimeWarpFinish = self._createEvent()
+        self.onPause = self._createEvent()
+        self.onMuteSound = self._createEvent()
+        self.onPlaybackSpeedChanged = self._createEvent()
+        self.onWatcherNotify = self._createEvent()
+        self.onReplayTerminated = self._createEvent()
         self.__isPlaying = False
         self.__isRecording = False
         self.__isTimeWarp = False

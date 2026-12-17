@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from frameworks.wulf import ViewSettings, ViewFlags
 from gui.Scaleform.daapi.view.lobby.vehicle_compare import cmp_helpers
@@ -14,6 +15,7 @@ from gui.shared.event_dispatcher import showSkillSelectWindow
 from gui.shared.gui_items.Tankman import crewMemberRealSkillLevel
 from helpers import dependency
 from items.components.skills_constants import SKILL_INDICES_ORDERED
+from math_common import decimal_round
 from skeletons.gui.app_loader import IAppLoader
 from skeletons.gui.impl import IGuiLoader
 if typing.TYPE_CHECKING:
@@ -24,7 +26,7 @@ def compareIconGetter(skillName, **__):
 
 
 def compareLevelGetter(vehicle, skillName, **__):
-    skillLevel = round(crewMemberRealSkillLevel(vehicle, skillName), 2)
+    skillLevel = decimal_round(crewMemberRealSkillLevel(vehicle, skillName), 2)
     return skillLevel
 
 

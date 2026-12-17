@@ -5,3 +5,7 @@ class BattleHintProgressConvoyMeta(BattleHintProgressDefenceMeta):
     def as_setConvoyVehiclesStatusS(self, states):
         if self._isDAAPIInited():
             return self.flashObject.as_setConvoyVehiclesStatus(states)
+
+    def as_setAtlasStateS(self, state):
+        if self._isDAAPIInited():
+            return self.flashObject.as_setAtlasState(state)

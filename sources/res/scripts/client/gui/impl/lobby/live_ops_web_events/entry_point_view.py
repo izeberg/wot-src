@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import Event
 from frameworks.wulf import ViewFlags, ViewSettings
 from gui.Scaleform.daapi.view.meta.LiveOpsWebEventsEntryPointInjectMeta import LiveOpsWebEventsEntryPointInjectMeta
@@ -54,7 +55,7 @@ class LiveOpsWebEventsEntryPointView(ViewImpl):
     def createToolTipContent(self, event, contentID):
         if contentID == R.views.lobby.live_ops_web_events.EntryPointTooltip():
             return EntryPointTooltipView(event.getArgument('state'))
-        super(LiveOpsWebEventsEntryPointView, self).createToolTipContent(event, contentID)
+        return super(LiveOpsWebEventsEntryPointView, self).createToolTipContent(event, contentID)
 
     def _getEvents(self):
         return (

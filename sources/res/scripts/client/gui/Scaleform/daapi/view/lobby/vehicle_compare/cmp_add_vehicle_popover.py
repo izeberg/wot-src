@@ -5,7 +5,7 @@ from gui.Scaleform.daapi.view.lobby.vehicle_selector_base import VehicleSelector
 from gui.Scaleform.locale.RES_ICONS import RES_ICONS
 from gui.Scaleform.locale.VEH_COMPARE import VEH_COMPARE
 from gui.game_control.veh_comparison_basket import MAX_VEHICLES_TO_COMPARE_COUNT, getVehicleCriteriaForComparing
-from gui.shared.formatters import text_styles
+from gui.shared.formatters import icons, text_styles
 from gui.shared.gui_items.Vehicle import getSmallIconPath, getTypeSmallIconPath
 from helpers import dependency
 from helpers.i18n import makeString as _ms
@@ -53,19 +53,17 @@ class VehicleCompareAddVehiclePopover(VehicleSelectPopoverBase, VehicleSelectorB
 
     def updateAddButtonLabel(self):
         selectedCount = len(self._vehDP.getSelected())
+        label = _ms(VEH_COMPARE.ADDVEHPOPOVER_BTNADD, count=selectedCount)
         if self.comparisonBasket.getVehiclesCount() + selectedCount > MAX_VEHICLES_TO_COMPARE_COUNT:
             tooltip = VEH_COMPARE.ADDVEHPOPOVER_TOOLTIPS_ADDTOCOMPAREDISABLED
-            icon = RES_ICONS.MAPS_ICONS_LIBRARY_ALERTICON
+            label = text_styles.concatStylesWithSpace(icons.alert(), label)
             isEnabled = False
         else:
             tooltip = VEH_COMPARE.ADDVEHPOPOVER_TOOLTIPS_ADDTOCOMPARE
-            icon = None
             isEnabled = selectedCount > 0
-        self.as_setAddButtonStateS({'btnLabel': _ms(VEH_COMPARE.ADDVEHPOPOVER_BTNADD, count=selectedCount), 
+        self.as_setAddButtonStateS({'btnLabel': label, 
            'btnTooltip': tooltip, 
-           'btnIcon': icon, 
            'btnEnabled': isEnabled})
-        return
 
     def addButtonClicked(self):
         vehicles = self._vehDP.getSelected()

@@ -2,9 +2,10 @@ from __future__ import absolute_import
 import typing
 from events_containers.common.containers import IClientEventsContainer, IClientEventsContainerListener
 if typing.TYPE_CHECKING:
+    import BigWorld
     from gui.battle_control.components_states.ammo import IComponentAmmoState
     from items.components.gun_installation_components import GunInstallationSlot
-    from vehicles.entities import ShotParams
+    from vehicles.entities import AimedTargetSource, ShotParams
 
 class IVehicleEventsLogic(object):
     onAppearanceReady = None
@@ -12,6 +13,8 @@ class IVehicleEventsLogic(object):
     onSiegeStateUpdated = None
     onVehicleDestroyed = None
     onObserverVehicleDataUpdated = None
+    onPlayerTargetFocus = None
+    onPlayerTargetBlur = None
     onCollectAmmoStates = None
     onCollectShotParams = None
     onCurrentShellChanged = None
@@ -22,6 +25,9 @@ class IVehicleEventsLogic(object):
     onVehicleHealthChanged = None
 
     def collectAmmoStates(self):
+        raise NotImplementedError
+
+    def updatePlayerAimedTarget(self, cameraTargetID, markerTargetID):
         raise NotImplementedError
 
 
@@ -44,6 +50,12 @@ class IVehicleEventsListenerLogic(object):
         pass
 
     def onObserverVehicleDataUpdated(self):
+        pass
+
+    def onPlayerTargetFocus(self, entity, source):
+        pass
+
+    def onPlayerTargetBlur(self, prevEntity, source):
         pass
 
     def onCollectAmmoStates(self, ammoStates):

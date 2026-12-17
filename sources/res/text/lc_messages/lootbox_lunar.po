@@ -9,22 +9,12 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-
-msgid "awardViews/footer/backButton"
-msgstr "К сокровищам"
 
 msgid "common/boxCategory/lowerCase/lunar"
 msgstr "Пылающее сокровище"
 
 msgid "common/boxCategory/upperCase/lunar"
 msgstr "ПЫЛАЮЩЕЕ СОКРОВИЩЕ"
-
-msgid "common/getButton/lowerCase"
-msgstr "Получить сокровища"
-
-msgid "common/getButton/upperCase"
-msgstr "ПОЛУЧИТЬ СОКРОВИЩА"
 
 msgid "common/loader"
 msgstr "Открытие Пылающего сокровища..."
@@ -35,9 +25,6 @@ msgstr "Открывайте Сокровища, чтобы увидеть ст�
 msgid "common/statistics/header"
 msgstr "Открыто Пылающих сокровищ: %(count)"
 
-msgid "confirmResetLootBoxStatistics/description"
-msgstr "Вся информация об открытых Пылающих сокровищах будет удалена."
-
 msgid "entryPoint/boxes"
 msgstr "К СОКРОВИЩАМ"
 
@@ -47,22 +34,11 @@ msgstr ""
 "премиум техника, 2D-стили и многое другое. Вы можете приобрести их во "
 "внутриигровом Магазине."
 
-msgid "entryPoint/tooltip/warningDescription"
-msgstr ""
-"Сейчас Пылающие сокровища невозможно открыть или купить по техническим "
-"причинам. Приносим извинения за временные неудобства."
-
-msgid "entryPoint/tooltip/warningTitle"
-msgstr "Пылающие сокровища временно недоступны"
-
 msgid "eventName/lowerCase"
 msgstr "Трофеи с Востока"
 
 msgid "eventName/upperCase"
 msgstr "ТРОФЕИ С ВОСТОКА"
-
-msgid "guaranteedTitle/nextBox"
-msgstr "Гарантированная награда в следующем Сокровище"
 
 msgid "guaranteedTitle/text"
 msgstr "Максимум Пылающих сокровищ до гарантированной награды: %(count)"
@@ -86,14 +62,6 @@ msgstr ""
 "VIII–IX уровня, которой у вас ещё нет. После выпадения техники счётчик "
 "сбрасывается."
 
-msgid "infoPage/header/description"
-msgstr ""
-"Открывайте Пылающие сокровища с шансом получить ценные внутриигровые "
-"предметы! Узнайте подробности ниже."
-
-msgid "multipleRewardView/header/subTitle"
-msgstr "Из %(name) (открыто %(boxesCount) Пылающих сокровищ)"
-
 msgid "noBoxesView/description"
 msgstr ""
 "У вас нет Пылающих сокровищ.\n"
@@ -102,25 +70,5 @@ msgstr ""
 msgid "preview/backLabel"
 msgstr "К СОКРОВИЩАМ"
 
-msgid "quantityTitle/boxesAvailable"
-msgstr "Сокровищ в наличии: %(boxesCount)"
-
 msgid "quantityTitle/noBoxes"
 msgstr "Сокровища закончились"
-
-msgid "singleRewardView/tooltip/description"
-msgstr ""
-"Если у вас уже есть вся техника из списка возможных наград, все последующие "
-"машины, которые вы получите из Пылающих сокровищ, будут компенсированы "
-"золотом."
-
-msgid "singleRewardView/tooltip/remainingCount"
-msgid_plural "plural/singleRewardView/tooltip/remainingCount"
-msgstr[0] "%(remainingCount) Пылающее сокровище"
-msgstr[1] "%(remainingCount) Пылающих сокровища"
-msgstr[2] "%(remainingCount) Пылающих сокровищ"
-
-msgid "singleRewardView/tooltip/subtitle"
-msgstr ""
-"Гарантированная награда — машина из списка возможных наград.\n"
-"Если вы откроете %(remainingCount) Пылающих сокровищ и не получите такую технику, она выпадет при открытии %(count)-го Пылающего сокровища. При выпадении такой машины счётчик сбрасывается."

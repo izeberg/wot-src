@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewSettings
 from gui.impl.gen.view_models.views.lobby.stronghold_event.stronghold_event_banner_tooltip_view_model import StrongholdEventBannerTooltipViewModel
 from gui.impl.pub import ViewImpl

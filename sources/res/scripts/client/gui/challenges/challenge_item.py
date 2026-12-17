@@ -1,6 +1,7 @@
 from __future__ import absolute_import
 import logging, typing
 from account_helpers.AccountSettings import ChallengesMissions
+from challenges_common import ChallengeTokenType
 from helpers import dependency, time_utils
 from gui.challenges.challenges_helpers import TIME_BEFORE_END_OF_EXPIRATION, getSettings
 from gui.impl import backport
@@ -9,8 +10,8 @@ from shared_utils import first
 from skeletons.gui.server_events import IEventsCache
 from skeletons.gui.shared import IItemsCache
 if typing.TYPE_CHECKING:
-    from typing import Iterator, List
-    from challenges_common import ChallengeConfig, ChallengeTypes, ChallengeDifficulties, ChallengeMainRewardTypes
+    from typing import Any, Dict, Iterator, List
+    from challenges_common import ChallengeConfig, ChallengeTypes, ChallengeDifficulties
     from gui.server_events.event_items import Quest
 _logger = logging.getLogger(__name__)
 
@@ -27,7 +28,15 @@ class ChallengeItem(object):
 
     @property
     def isAvailable(self):
-        return self.config.isAvailable(time_utils.getServerUTCTime())
+        return self.config.isAvailable(time_utils.getServerUTCTime()) and self.hasAccess
+
+    @property
+    def isLimitedAccess(self):
+        return self.config.isLimitedAccess
+
+    @property
+    def hasAccess(self):
+        return not self.isLimitedAccess or self.__itemsCache.items.tokens.isTokenAvailable(self.config.getTokenID(ChallengeTokenType.ACCESS))
 
     @property
     def difficulty(self):
@@ -96,8 +105,8 @@ class ChallengeItem(object):
         return challengeName
 
     @property
-    def mainRewardType(self):
-        return self.config.mainRewardType
+    def mainReward(self):
+        return self.config.mainReward
 
     def getTokenID(self, tokenType):
         return self.config.getTokenID(tokenType)

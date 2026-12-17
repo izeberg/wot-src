@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.impl.gen import R
 from gui.impl.lobby.container_views.base.components import ComponentBase
@@ -13,8 +14,10 @@ class FreeXpBookComponent(ComponentBase):
     def createToolTipContent(self, event, contentID):
         if contentID == R.views.lobby.crew.tooltips.QuickTrainingDiscountTooltip():
             return QuickTrainingDiscountTooltip(oldXpExchange=self.context.xpDefaultConversionRate, newXpExchange=self.context.xpDiscountConversionRate)
-        if contentID == R.views.lobby.crew.tooltips.ExperienceStepperTooltip():
-            return ExperienceStepperTooltip()
+        else:
+            if contentID == R.views.lobby.crew.tooltips.ExperienceStepperTooltip():
+                return ExperienceStepperTooltip()
+            return
 
     def _getViewModel(self, vm):
         return vm.freeXp

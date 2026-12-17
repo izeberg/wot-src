@@ -185,11 +185,17 @@ msgstr "Обновляется каждый {{weekDay}}"
 msgid "hub/challenge_missions/card/activeLabel"
 msgstr "Активная задача"
 
+msgid "hub/challenge_missions/card/and"
+msgstr "И"
+
 msgid "hub/challenge_missions/card/or"
 msgstr "ИЛИ"
 
 msgid "hub/challenge_missions/challenges_empty/title"
 msgstr "Новые задачи скоро появятся"
+
+msgid "hub/challenge_missions/complexity/custom"
+msgstr "В ЦЕНТРЕ ВНИМАНИЯ"
 
 msgid "hub/challenge_missions/complexity/easy"
 msgstr "БОЕЦ"
@@ -204,6 +210,11 @@ msgid "hub/challenge_missions/complexity/tooltip/body"
 msgstr ""
 "Задачи бывают трёх категорий: боец, элита и ас. В каждой категории "
 "уникальные испытания и ценные награды."
+
+msgid "hub/challenge_missions/complexity/tooltip/custom"
+msgstr ""
+"В этой категории представлены специальные задачи «Вызова» с ценными "
+"наградами."
 
 msgid "hub/challenge_missions/header"
 msgstr "ВЫЗОВ"
@@ -308,6 +319,14 @@ msgstr ""
 msgid "hub/challenge_missions/notification/start/newChallengesTitle"
 msgstr "ДОСТУПНЫ НОВЫЕ ЗАДАЧИ «ВЫЗОВА»!"
 
+msgid "hub/challenge_missions/notification/start/specialText"
+msgstr ""
+"Примите «Вызов»: это цепочка сложных задач, в конце которой вас ждут ценные "
+"награды."
+
+msgid "hub/challenge_missions/notification/start/specialTitle"
+msgstr "«ВЫЗОВ: {{ challengeName }}» НАЧАЛСЯ!"
+
 msgid "hub/challenge_missions/notification/start/text"
 msgstr ""
 "Примите Вызов и проложите собственный путь к славе: проверьте свои навыки в "
@@ -330,6 +349,9 @@ msgstr "×{{count}}"
 
 msgid "hub/challenge_missions/reward/style2DTitle"
 msgstr "2D-стиль"
+
+msgid "hub/challenge_missions/reward/style3DTitle"
+msgstr "3D-стиль"
 
 msgid "hub/challenge_missions/reward/tankmanTitle"
 msgstr "Член экипажа"

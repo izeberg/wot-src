@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<Properties>
+		<vetoes>
+			<Type>
+				ARRAY
+				<of>STRING</of>
+			</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</vetoes>
+		<vetoCount>
+			<Type>UINT8</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</vetoCount>
+	</Properties>
+	<DefaultKeyName>VetoGateComponent</DefaultKeyName>
+</root>

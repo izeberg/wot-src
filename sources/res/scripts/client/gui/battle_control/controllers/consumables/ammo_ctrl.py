@@ -160,7 +160,7 @@ class _GunSettings(object):
         return self.shellChangeFactor > 0.0
 
     def hasExtraShot(self):
-        return self.extraReloadTime > 0.0
+        return isMechanicInMechanicsParams(self.mechanicsParams, VehicleMechanicKeys.EXTRA_SHOT_CLIP)
 
     def getClipInterval(self):
         if self.hasAutoShoot():
@@ -346,7 +346,7 @@ class ReloadingTimeSnapshot(IGunReloadingSnapshot):
 
     def __getTimePassedFrom(self, specifiedTime):
         if not self.isReloadingFinished() or self._isReloadingBlocked:
-            return max(0.0, BigWorld.timeExact() - specifiedTime)
+            return max(0.0, BigWorld.time() - specifiedTime)
         return 0.0
 
 
@@ -369,10 +369,10 @@ class ReloadingTimeState(ReloadingTimeSnapshot, IGunReloadingState):
         if actualTime > 0:
             correction = baseTime - actualTime
             if correction > _TIME_CORRECTION_THRESHOLD:
-                self._startTime = BigWorld.timeExact() - correction
+                self._startTime = BigWorld.time() - correction
             else:
-                self._startTime = BigWorld.timeExact()
-            self._updateTime = BigWorld.timeExact()
+                self._startTime = BigWorld.time()
+            self._updateTime = BigWorld.time()
         else:
             self._startTime = 0.0
             self._updateTime = 0.0

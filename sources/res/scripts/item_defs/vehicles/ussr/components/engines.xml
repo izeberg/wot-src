@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
+	<xmlns:xmlref>http://bwt/xmlref</xmlns:xmlref>
 	<ids>
 		<V-2>0</V-2>
 		<V-2-34>1</V-2-34>
@@ -206,6 +207,8 @@
 		<V_12_5C>289</V_12_5C>
 		<V_12_5C_CFE_A>292</V_12_5C_CFE_A>
 		<T_26A>291</T_26A>
+		<V_64K>296</V_64K>
+		<V_88B>294</V_88B>
 		<GAZ_203_122A>2000</GAZ_203_122A>
 		<M_80_122A>2001</M_80_122A>
 		<M_17T_SU_8>2002</M_17T_SU_8>
@@ -5028,6 +5031,26 @@
 			<rpm_min>306</rpm_min>
 			<rpm_max>2280</rpm_max>
 		</V_64S>
+		<V_64K>
+			<userString>#ussr_vehicles:V_64K</userString>
+			<tags>diesel</tags>
+			<level>9</level>
+			<price>90000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>800</power>
+			<weight>1024</weight>
+			<maxHealth>310</maxHealth>
+			<maxRegenHealth>155</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>306</rpm_min>
+			<rpm_max>2280</rpm_max>
+		</V_64K>
 		<M_850>
 			<userString>#ussr_vehicles:M_850</userString>
 			<tags>diesel</tags>
@@ -5388,6 +5411,26 @@
 			<rpm_min>306</rpm_min>
 			<rpm_max>2280</rpm_max>
 		</_5TD_2_7x7>
+		<V_88B>
+			<userString>#ussr_vehicles:V_88B</userString>
+			<tags>diesel</tags>
+			<level>11</level>
+			<price>150000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>10</power>
+			<weight>100</weight>
+			<maxHealth>380</maxHealth>
+			<maxRegenHealth>190</maxRegenHealth>
+			<repairCost>11</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>256</rpm_min>
+			<rpm_max>2432</rpm_max>
+		</V_88B>
 		<V-5_IGR>
 			<userString>#igr_vehicles:V-5_IGR</userString>
 			<tags>diesel</tags>

@@ -5,6 +5,7 @@ from constants import ARENA_BONUS_TYPE, PREBATTLE_ACCOUNT_STATE, REQUEST_COOLDOW
 from debug_utils import LOG_ERROR, LOG_DEBUG
 from gui import SystemMessages
 from gui.Scaleform.daapi.view.dialogs import rally_dialog_meta
+from gui.Scaleform.daapi.settings.views import VIEW_ALIAS
 from gui.prb_control import prb_getters
 from gui.prb_control.ctrl_events import g_prbCtrlEvents
 from gui.prb_control.entities.base.legacy.actions_validator import LegacyActionsValidator
@@ -12,18 +13,20 @@ from gui.prb_control.events_dispatcher import g_eventDispatcher
 from gui.prb_control.formatters import messages
 from gui.prb_control.entities.base.cooldown import PrbCooldownManager
 from gui.prb_control.entities.base.entity import BasePrbEntryPoint, BasePrbEntity
-from gui.prb_control.entities.base.legacy.ctx import JoinLegacyModeCtx
+from gui.prb_control.entities.base.legacy.ctx import JoinLegacyModeCtx, SetPlayerStateCtx
 from gui.prb_control.entities.base.legacy.limits import LegacyLimits
 from gui.prb_control.entities.base.legacy.listener import ILegacyListener, ILegacyIntroListener
 from gui.prb_control.entities.base.legacy.permissions import ILegacyPermissions, LegacyIntroPermissions, LegacyPermissions
 from gui.prb_control.settings import PREBATTLE_RESTRICTION
 from gui.prb_control.items import prb_items
 from gui.prb_control.settings import FUNCTIONAL_FLAG, CTRL_ENTITY_TYPE, PREBATTLE_ROSTER, REQUEST_TYPE, PREBATTLE_INIT_STEP, makePrebattleSettings
+from gui.shared import g_eventBus, EVENT_BUS_SCOPE
+from gui.shared.events import ViewEventType, LoadGuiImplViewEvent, LoadViewEvent
 from gui.shared.utils.listeners_collection import ListenersCollection
 from prebattle_shared import decodeRoster
 if typing.TYPE_CHECKING:
     from typing import Callable, Dict, Type, List, Optional
-    from gui.prb_control.entities.base.legacy.ctx import SetPlayerStateCtx, AssignLegacyCtx, SetTeamStateCtx, KickPlayerCtx, SwapTeamsCtx
+    from gui.prb_control.entities.base.legacy.ctx import AssignLegacyCtx, SetTeamStateCtx, KickPlayerCtx, SwapTeamsCtx
     from gui.prb_control.items import ValidationResult
     from prebattle_shared import PrebattleSettings
     from ClientPrebattle import ClientPrebattle
@@ -684,22 +687,23 @@ class LegacyEntity(_LegacyEntity):
             g_eventDispatcher.showParentControlNotification()
             if callback:
                 callback(False)
-            return
+            return False
         if ctx.doVehicleValidation():
             result = self._limits.isVehicleValid()
             if not self._processValidationResult(ctx, result):
                 if callback:
                     callback(False)
-                return
+                return False
         rosterKey = self.getRosterKey()
         team, assigned = decodeRoster(rosterKey)
         if assigned and self.getTeamState(team=team).isInQueue():
             LOG_ERROR('Account assigned and team is ready or locked')
             if callback:
                 callback(False)
-            return
+            return False
         ctx.startProcessing(callback)
         BigWorld.player().prb_ready(ctx.getVehicleInventoryID(), ctx.onResponseReceived)
+        return True
 
     def _processValidationResult(self, ctx, result):
         if result is None or result.isValid:
@@ -711,23 +715,40 @@ class LegacyEntity(_LegacyEntity):
                 SystemMessages.pushMessage(messages.getInvalidVehicleMessage(result.restriction, self), type=SystemMessages.SM_TYPE.Error)
             return False
 
-    def _getPlayersStateStats(self, rosterKey):
-        clientPrb = prb_getters.getClientPrebattle()
-        notReadyCount = 0
-        playersCount = 0
-        limitMaxCount = 0
-        haveInBattle = False
-        if clientPrb:
-            players = clientPrb.rosters.get(rosterKey, {})
-            playersCount = len(players)
-            team, assigned = decodeRoster(rosterKey)
-            teamLimits = self._settings.getTeamLimits(team)
-            limitMaxCount = teamLimits['maxCount'][(not assigned)]
-            for _, accInfo in players.iteritems():
-                state = accInfo.get('state', PREBATTLE_ACCOUNT_STATE.UNKNOWN)
-                if not state & PREBATTLE_ACCOUNT_STATE.READY:
-                    notReadyCount += 1
-                    if not haveInBattle and state & PREBATTLE_ACCOUNT_STATE.IN_BATTLE:
-                        haveInBattle = True
 
-        return prb_items.PlayersStateStats(notReadyCount, haveInBattle, playersCount, limitMaxCount)
+class LegacyTrainingEntity(LegacyEntity):
+    __LOAD_EVENTS = (
+     VIEW_ALIAS.LOBBY_HANGAR,
+     VIEW_ALIAS.LEGACY_LOBBY_HANGAR,
+     VIEW_ALIAS.LOBBY_STORE,
+     VIEW_ALIAS.LOBBY_STORAGE,
+     VIEW_ALIAS.LOBBY_TECHTREE,
+     VIEW_ALIAS.LOBBY_PROFILE,
+     VIEW_ALIAS.VEHICLE_COMPARE,
+     VIEW_ALIAS.POST_BATTLE_RESULTS)
+
+    def init(self, clientPrb=None, ctx=None):
+        result = super(LegacyTrainingEntity, self).init(clientPrb, ctx)
+        g_eventBus.addListener(ViewEventType.LOAD_VIEW, self.__handleViewLoad, scope=EVENT_BUS_SCOPE.LOBBY)
+        g_eventBus.addListener(ViewEventType.LOAD_GUI_IMPL_VIEW, self.__handleViewLoad, scope=EVENT_BUS_SCOPE.LOBBY)
+        return result
+
+    def fini(self, clientPrb=None, ctx=None, woEvents=False):
+        g_eventBus.removeListener(ViewEventType.LOAD_VIEW, self.__handleViewLoad, scope=EVENT_BUS_SCOPE.LOBBY)
+        g_eventBus.removeListener(ViewEventType.LOAD_GUI_IMPL_VIEW, self.__handleViewLoad, scope=EVENT_BUS_SCOPE.LOBBY)
+        return super(LegacyTrainingEntity, self).fini(clientPrb, ctx=ctx, woEvents=woEvents)
+
+    def _setPlayerReady(self, ctx, callback=None):
+        if self._cooldown.isInProcess(REQUEST_TYPE.SET_VEHICLE):
+            if callback:
+                callback(True)
+            return False
+        isSent = super(LegacyTrainingEntity, self)._setPlayerReady(ctx, callback)
+        if isSent:
+            self._cooldown.process(REQUEST_TYPE.SET_VEHICLE, coolDown=REQUEST_COOLDOWN.PREBATTLE_JOIN)
+        return isSent
+
+    def __handleViewLoad(self, event):
+        isReady = self.getPlayerInfo().isReady()
+        if isReady and isinstance(event, LoadViewEvent) and event.alias in self.__LOAD_EVENTS:
+            self.setPlayerState(SetPlayerStateCtx(False, waitingID='prebattle/player_not_ready'))

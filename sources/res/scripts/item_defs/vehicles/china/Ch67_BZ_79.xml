@@ -3088,8 +3088,11 @@
 				<slot>
 					<slotType>attachment</slotType>
 					<slotId>38000</slotId>
-					<position>-0.497236 1.162086 0.209493</position>
-					<rotation>-0 0 0</rotation>
+					<position>
+						0.820414 1.16207 0.818722
+						<!--BW_String-->
+					</position>
+					<rotation>0 0 -0</rotation>
 					<scale>1 1 1</scale>
 					<applyType>turret</applyType>
 					<size>medium</size>

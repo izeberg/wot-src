@@ -10,6 +10,9 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgid "awardView/attachmentInfo"
+msgstr "Номер стиля"
+
 msgid "awardView/completedProgressionView/received"
 msgstr "Машина получена"
 
@@ -21,6 +24,9 @@ msgstr "Номер стиля"
 
 msgid "awardView/toHangar"
 msgstr "Посмотреть в Ангаре"
+
+msgid "awardView/vehicleAttachmentNumberTitle"
+msgstr "%(vehicleInfo) с номерным стилем"
 
 msgid "awardView/vehicleNumberTitle"
 msgstr "%(vehicleInfo) с номерным стилем"
@@ -105,10 +111,21 @@ msgstr "Выбрать машину"
 msgid "eventInfo/description/inParallelEventMode"
 msgstr "Вы можете приобрести обе машины в течение события."
 
+msgid "eventInfo/description/oneSerialAttachmentEventMode"
+msgstr ""
+"В течение события вы сможете приобрести набор с машиной и номерным "
+"3D-стилем."
+
 msgid "eventInfo/description/oneSerialEventMode"
 msgstr ""
 "В течение события вы сможете приобрести набор с машиной и номерным "
 "3D-стилем."
+
+msgid "eventInfo/description/sequentialAttachmentEventMode"
+msgstr ""
+"Первые %(styleTanksCount) игроков получат технику с номерными 3D-стилями в "
+"комплекте. {{@ class $br}}{{/}}Затем будет отгружено "
+"%(withoutStyleTanksCount) машин без номера."
 
 msgid "eventInfo/description/sequentialEventMode"
 msgstr ""
@@ -267,10 +284,20 @@ msgstr "СБОР РЕСУРСОВ"
 msgid "tankPreview/button"
 msgstr "Выбрать ресурсы"
 
+msgid "tankPreview/description/oneSerialAttachmentProduct"
+msgstr ""
+"В течение события вы сможете приобрести набор с машиной и номерным "
+"3D-стилем."
+
 msgid "tankPreview/description/oneSerialProduct"
 msgstr ""
 "В течение события вы сможете приобрести набор с машиной и номерным "
 "3D-стилем."
+
+msgid "tankPreview/description/sequentialAttachmentProduct"
+msgstr ""
+"Первые %(topPlayers) игроков получат технику с номерными 3D-стилями в комплекте,\n"
+"а затем будет отгружено %(basePlayers) машин без номера"
 
 msgid "tankPreview/description/sequentialProduct"
 msgstr ""
@@ -309,6 +336,11 @@ msgstr ""
 " машин ограничено."
 
 msgid "tooltips/eventBanner/description/singleVehicle"
+msgstr ""
+"Вкладывайте ресурсы и получите %(vehicleName) с номерным 3D-стилем. "
+"Количество машин ограничено."
+
+msgid "tooltips/eventBanner/description/singleVehicleAttachment"
 msgstr ""
 "Вкладывайте ресурсы и получите %(vehicleName) с номерным 3D-стилем. "
 "Количество машин ограничено."
@@ -390,6 +422,16 @@ msgstr ""
 
 msgid "tooltips/resourcesLoadingView/resourcesLoaded/header"
 msgstr "Ресурсы собраны"
+
+msgid "tooltips/uniq_attachment/description/secondPart"
+msgstr ""
+"Номер располагается с обеих сторон ствола и на задней части корпуса. Номера "
+"на одинаковых машинах никогда не повторяются, а их количество ограничено."
+
+msgid "tooltips/uniq_attachment/moreInfo"
+msgstr ""
+"Отличительные особенности машины можно скрыть. Для этого снимите с неё "
+"номерной 3D-стиль на экране внешнего вида."
 
 msgid "tooltips/uniq_style/description/firstPart"
 msgstr ""

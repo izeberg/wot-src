@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/german/G199_Kanonenjagdpanzer_70/crash/lod2/Chassis</nodefullVisual>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-1.737995 -0.000694 -3.473503</min>
+		<max>1.728533 1.228038 3.399280</max>
+	</visibilityBox>
+	<parent>vehicles/german/G199_Kanonenjagdpanzer_70/crash/lod3/Chassis</parent>
+	<extent>96.000000</extent>
+</root>

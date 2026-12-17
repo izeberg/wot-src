@@ -11,6 +11,7 @@ from battleground.kill_cam_visuals import EffectsController
 from battleground.simulation_movement_tracker import SimulationMovementTracker, SimulationMovementData
 from cgf_components.sequence_components import SequencePauseComponent, SequenceSnapshotComponent
 from cgf_components_common.vehicle_components import VehicleSequenceParamsAttachedComponent
+from cgf_components_common.vehicle_mechanics.menacing_gaze import MENACING_GAZE_RADAR_LAYER_KEY
 from constants import SHELL_TYPES, DEFAULT_GUN_INSTALLATION_INDEX
 from gui.shared.gui_items.Vehicle import VEHICLE_CLASS_NAME
 from helpers import dependency
@@ -57,6 +58,7 @@ class SimulatedScene(object):
         self.__simulatedVictimID = None
         self.__effectsController = EffectsController()
         self.__deathSceneObject = None
+        self.__isCreated = False
         self.onAllVehiclesLoaded = Event.Event()
         self.onSimulatedSceneHasEnded = Event.Event()
         self.onAnimationsCompleted = Event.Event()
@@ -73,21 +75,26 @@ class SimulatedScene(object):
         return self.__simulatedVictimID
 
     def create(self):
+        self.__isCreated = True
         self.__movementTracker.create()
         queue = CGF.CommandQueue(BigWorld.player().spaceID)
         self.__deathSceneObject = queue.createGameObject()
         queue.activateGameObject(self.__deathSceneObject)
 
+    def clear(self):
+        self.__movementTracker.clear()
+
     def destroy(self):
         self.__movementTracker.destroy()
         self.__movementTracker = None
+        self.__effectsController.clearCallbacks()
         if self.__deathSceneObject is None:
-            _logger.error('SimulatedScene.destroy: No CGF scene object!')
+            if self.__isCreated:
+                _logger.error('SimulatedScene.destroy: No CGF scene object!')
             return
-        else:
-            CGF.removeGameObject(self.__deathSceneObject)
-            self.__deathSceneObject = None
-            return
+        CGF.removeGameObject(self.__deathSceneObject)
+        self.__deathSceneObject = None
+        return
 
     def enableScene(self, rawSimulationData, trajectoryPoints, killerIsSpotted):
         self.__enabled = True
@@ -202,6 +209,9 @@ class SimulatedScene(object):
                 if lowChargeShotVisualState is not None:
                     gunSlotName = GunInstallationSlot.getPartSlotNameByIndex(DEFAULT_GUN_INSTALLATION_INDEX)
                     postLowChargeShotInitialEvent(lowChargeShotVisualState, simVehicle.spaceID, simVehID, gunSlotName)
+                menacingGazeRadarLayer = mechanicsInfo.get(MENACING_GAZE_RADAR_LAYER_KEY)
+                if menacingGazeRadarLayer is not None:
+                    _updateSequenceLayer(simVehicle, menacingGazeRadarLayer)
 
         return
 
@@ -671,6 +681,22 @@ def _calculateWorldHitPoint(vehicle, segments):
             pitchMatrix.setRotateX(Math.Matrix(vehicle.appearance.gunMatrix).pitch)
             decodedPointPosition = pitchMatrix.applyPoint(decodedPointPosition)
         return compoundMatrix.applyPoint(decodedPointPosition)
+
+
+def _updateSequenceLayer(simulatedVehicle, layerName):
+    for accessor in CGF.findInHierarchyWithComponent(simulatedVehicle.entityGameObject, Sequence):
+        gameObject = accessor.object
+        sequence = gameObject.findWrite(Sequence) if gameObject.valid else None
+        if sequence is None:
+            continue
+        layerTime = sequence.getDurationByLayerName(layerName)
+        if not layerTime:
+            continue
+        sequence.requestLayerChangeByName(layerName, 0.0)
+        sequence.requestTime(layerTime)
+        return
+
+    return
 
 
 def _updateDynAttachments(simulatedVehicle, dynAttachmentInfo):

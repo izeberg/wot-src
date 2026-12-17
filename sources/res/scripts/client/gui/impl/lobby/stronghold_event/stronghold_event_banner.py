@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from typing import Tuple
 from account_helpers.AccountSettings import StrongholdEvent
 from constants import ClansConfig

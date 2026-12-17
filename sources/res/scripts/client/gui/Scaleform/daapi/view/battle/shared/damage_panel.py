@@ -6,6 +6,7 @@ from account_helpers.settings_core import settings_constants
 from constants import VEHICLE_SIEGE_STATE as _SIEGE_STATE
 from gui.battle_control.arena_info.interfaces import IArenaVehiclesController
 from gui.battle_control.controllers.prebattle_setups_ctrl import IPrebattleSetupsListener
+from gui.Scaleform.daapi.view.battle.shared.damage_panel_plugins import createPlugins
 from gui.Scaleform.daapi.view.battle.shared.formatters import formatHealthProgress, normalizeHealthPercent
 from gui.Scaleform.daapi.view.battle.shared.timers_common import PythonTimer
 from gui.Scaleform.daapi.view.meta.DamagePanelMeta import DamagePanelMeta
@@ -23,6 +24,7 @@ from shared_utils import CONST_CONTAINER
 from skeletons.account_helpers.settings_core import ISettingsCore
 from skeletons.gui.battle_session import IBattleSessionProvider
 from gui.battle_control import avatar_getter
+from gui.shared.utils.plugins import PluginsCollection
 from Vehicle import StunInfo
 if typing.TYPE_CHECKING:
     from gui.battle_control.arena_info.arena_dp import ArenaDataProvider
@@ -180,6 +182,8 @@ class DamagePanel(DamagePanelMeta, IPrebattleSetupsListener, IArenaVehiclesContr
         super(DamagePanel, self).__init__()
         self._statusAnimPlayers = {}
         self._crewBuffManager = None
+        self.__plugins = PluginsCollection(self)
+        self.__plugins.addPlugins(self._getPlugins())
         self.__tankIndicator = None
         self.__isShow = True
         self.__maxHealth = 0
@@ -195,6 +199,10 @@ class DamagePanel(DamagePanelMeta, IPrebattleSetupsListener, IArenaVehiclesContr
 
     def __del__(self):
         _logger.debug('DamagePanel is deleted')
+
+    @property
+    def maxHealth(self):
+        return self.__maxHealth
 
     def showAll(self, isShow):
         if self.__isShow != isShow:
@@ -247,6 +255,8 @@ class DamagePanel(DamagePanelMeta, IPrebattleSetupsListener, IArenaVehiclesContr
         super(DamagePanel, self)._populate()
         self.__stunSourcesData = {}
         self.__debuffDuration = 0
+        self.__plugins.init()
+        self.__plugins.start()
         self.settingsCore.onSettingsChanged += self.__onSettingsChanged
         if self.app is not None:
             self.__tankIndicator = _TankIndicatorCtrl(self.app)
@@ -286,11 +296,16 @@ class DamagePanel(DamagePanelMeta, IPrebattleSetupsListener, IArenaVehiclesContr
         g_playerEvents.onAvatarObserverVehicleChanged -= self.__onObserverVehicleChanged
         self.settingsCore.onSettingsChanged -= self.__onSettingsChanged
         self._crewBuffManager.destroy()
+        self.__plugins.stop()
+        self.__plugins.fini()
         super(DamagePanel, self)._dispose()
         return
 
     def _getConcurrentStatusManager(self):
         return ConcurrentStatusManager
+
+    def _getPlugins(self):
+        return createPlugins()
 
     def _updateRepairTimesState(self):
         timesVisible = self.settingsCore.getSetting(settings_constants.GAME.ENABLE_REPAIR_TIMER)
@@ -444,7 +459,7 @@ class DamagePanel(DamagePanelMeta, IPrebattleSetupsListener, IArenaVehiclesContr
 
     def __updateStunSources(self, stunID, stunInfo):
         if stunInfo.duration > 0:
-            self.__stunSourcesData[stunID] = BigWorld.serverTime() + stunInfo.duration
+            self.__stunSourcesData[stunID] = stunInfo.endTime
         elif stunID in self.__stunSourcesData:
             self.__stunSourcesData.pop(stunID)
 

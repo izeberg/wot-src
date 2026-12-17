@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from dog_tags_common.config.common import DEFAULT_GRADE
 from dog_tags_common.dog_tags_storage import EMPTY_PROGRESS_RECORD, ProgressRecord

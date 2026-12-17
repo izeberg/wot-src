@@ -1,5 +1,6 @@
+from __future__ import absolute_import
 import typing
-from base_crew_dialog_template_view import BaseCrewDialogTemplateView
+from gui.impl.lobby.crew.dialogs.base_crew_dialog_template_view import BaseCrewDialogTemplateView
 from gui import SystemMessages
 from gui.impl.dialogs.dialog_template_button import CancelButton, ConfirmButton
 from gui.impl.gen.resources import R

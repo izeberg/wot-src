@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewSettings
 from gui.collection.collections_helpers import getItemResKey, getCollectionRes, getItemName, getImagePath
 from gui.impl import backport

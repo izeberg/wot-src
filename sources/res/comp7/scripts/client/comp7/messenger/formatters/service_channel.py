@@ -10,6 +10,7 @@ from dossiers2.custom.records import RECORD_DB_IDS
 from dossiers2.ui.achievements import ACHIEVEMENT_BLOCK
 from gui.impl import backport
 from gui.impl.gen import R
+from gui.shared.formatters import text_styles
 from helpers import dependency, time_utils
 from messenger import g_settings
 from messenger.formatters import TimeFormatter
@@ -128,12 +129,16 @@ class Comp7BattleResultsFormatter(BattleResultsFormatter):
         return (templateName, ctx)
 
     def __makeComp7SeasonMsgCtx(self, battleResults, ctx):
-        ctx['ratingPointsStr'] = g_settings.htmlTemplates.format('battleResultRatingPoints', {'ratingPoints': ('{:+}').format(battleResults['comp7RatingDelta'])})
+        ctx['ratingPointsStr'] = self.__formatRatingPoints(('{:+}').format(battleResults['comp7RatingDelta']))
         return ctx
 
     def __makeTournamentComp7SeasonMsgCtx(self, battleResults, ctx):
-        ctx['ratingPointsStr'] = g_settings.htmlTemplates.format('battleResultRatingPoints', {'ratingPoints': str(battleResults['comp7RatingDelta'])})
+        ctx['ratingPointsStr'] = self.__formatRatingPoints(str(battleResults['comp7RatingDelta']))
         return ctx
+
+    @staticmethod
+    def __formatRatingPoints(ratingPoints):
+        return g_settings.htmlTemplates.format('battleResultRatingPoints', {'ratingPoints': text_styles.expText(ratingPoints)})
 
 
 class Comp7QualificationRewardsFormatter(QuestAchievesFormatter):

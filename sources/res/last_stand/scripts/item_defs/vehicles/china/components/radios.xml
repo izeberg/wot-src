@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<ids>
+		<A-220B_Ch37_WZ111G_FT_LS_PLAYER>6000</A-220B_Ch37_WZ111G_FT_LS_PLAYER>
+	</ids>
+	<shared>
+		<A-220B_Ch37_WZ111G_FT_LS_PLAYER>
+			<userString>#china_vehicles:A-220B</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>40</weight>
+			<distance>750</distance>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>108</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</A-220B_Ch37_WZ111G_FT_LS_PLAYER>
+	</shared>
+</root>

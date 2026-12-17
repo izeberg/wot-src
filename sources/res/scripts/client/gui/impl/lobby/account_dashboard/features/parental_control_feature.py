@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.lobby.account_dashboard.features.base import FeatureItem
 from gui.impl.lobby.premacc.dashboard.parent_control_info_popover import ParentControlInfoPopoverContent
 from gui.impl.wrappers.function_helpers import replaceNoneKwargsModel

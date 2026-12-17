@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<nodefullVisual>vehicles/italy/It45_Triarius/crash/lod0/Hull</nodefullVisual>
+	<parent>vehicles/italy/It45_Triarius/crash/lod1/Hull</parent>
+	<extent>32.000000</extent>
+	<visibilityBox>
+		<min>-1.803146 -0.968675 -3.443965</min>
+		<max>1.826935 0.597322 3.536168</max>
+	</visibilityBox>
+</root>

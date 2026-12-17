@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from collections import namedtuple
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.Scaleform.locale.TOOLTIPS import TOOLTIPS

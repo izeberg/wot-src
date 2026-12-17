@@ -24,6 +24,8 @@ class MechanicWidgetsPanel(WidgetsPanelMeta, VehiclePassengerInfoWatcher):
                                              BATTLE_WIDGETS_CONSTS.TEMPERATURE_GUN_HEAT_ZONES,), 
        VehicleMechanicKeys.LOW_CHARGE_SHOT: (
                                            BATTLE_WIDGETS_CONSTS.LOW_CHARGE_SHOT,), 
+       VehicleMechanicKeys.MOBILITY_RAMMING: (
+                                            BATTLE_WIDGETS_CONSTS.MOBILITY_RAMMING,), 
        VehicleMechanicKeys.OVERHEAT_GUN: (
                                         BATTLE_WIDGETS_CONSTS.TEMPERATURE_GUN_OVERHEAT,), 
        VehicleMechanicKeys.PILLBOX_SIEGE_MODE: (
@@ -34,8 +36,12 @@ class MechanicWidgetsPanel(WidgetsPanelMeta, VehiclePassengerInfoWatcher):
                                           BATTLE_WIDGETS_CONSTS.PROPELLANT_GUN,), 
        VehicleMechanicKeys.RECHARGEABLE_NITRO: (
                                               BATTLE_WIDGETS_CONSTS.RECHARGEABLE_NITRO,), 
+       VehicleMechanicKeys.REPLACEABLE_STACKS: (
+                                              BATTLE_WIDGETS_CONSTS.REPLACEABLE_STACKS,), 
        VehicleMechanicKeys.ROCKET_ACCELERATION: (
                                                BATTLE_WIDGETS_CONSTS.ROCKET_ACCELERATOR,), 
+       VehicleMechanicKeys.SELF_HP_RECOVERY: (
+                                            BATTLE_WIDGETS_CONSTS.HP_RECOVERY,), 
        VehicleMechanicKeys.SIGHT_POINTER: (
                                          BATTLE_WIDGETS_CONSTS.SIGHT_POINTER_WIDGET,), 
        VehicleMechanicKeys.SHELL_PARAMS_SWITCHER: (

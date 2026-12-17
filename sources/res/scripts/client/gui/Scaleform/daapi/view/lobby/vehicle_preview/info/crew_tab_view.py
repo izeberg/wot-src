@@ -135,9 +135,8 @@ class CrewTabView(ViewImpl):
             tankmenVL.addViewModel(tmanModel)
 
         currentVehicle = g_currentPreviewVehicle.item
-        if DOG in currentVehicle.tags:
-            vm.setHasDog(True)
-            vm.setNation(currentVehicle.nationName)
+        vm.setHasDog(DOG in currentVehicle.tags)
+        vm.setNation(currentVehicle.nationName)
         tankmenVL.invalidate()
 
     def _update(self):

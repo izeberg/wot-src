@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
+	<xmlns:xmlref>http://bwt/xmlref</xmlns:xmlref>
 	<ids>
 		<Maybach_HL_108TR>0</Maybach_HL_108TR>
 		<Maybach_HL_120_TR>1</Maybach_HL_120_TR>
@@ -215,7 +216,10 @@
 		<Porsche_Typ_101_45_01>323</Porsche_Typ_101_45_01>
 		<Maybach_NL_38TR_P>330</Maybach_NL_38TR_P>
 		<V_2>700</V_2>
+		<Maybach_HL_mit_Methanol_Wasser_Notleistung>701</Maybach_HL_mit_Methanol_Wasser_Notleistung>
 		<Deutz_BF6M1015CF>702</Deutz_BF6M1015CF>
+		<MTU_MB_871>703</MTU_MB_871>
+		<Maybach_HL_230_TRM_P30_B>705</Maybach_HL_230_TRM_P30_B>
 		<Praga_EPA_AC_Grille>2000</Praga_EPA_AC_Grille>
 		<Maybach_HL_120_TRM_112_Hummel>2001</Maybach_HL_120_TRM_112_Hummel>
 		<Maybach_HL_120_TRM_Hummel>2002</Maybach_HL_120_TRM_Hummel>
@@ -1526,6 +1530,26 @@
 			<rpm_min>350</rpm_min>
 			<rpm_max>2480</rpm_max>
 		</MB_517_Spezialausfuehrung>
+		<Maybach_HL_mit_Methanol_Wasser_Notleistung>
+			<userString>#germany_vehicles:Maybach_HL_mit_Methanol_Wasser_Notleistung</userString>
+			<tags>gasoline</tags>
+			<level>11</level>
+			<price>150000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_ContinentalR_pc</wwsoundPC>
+			<wwsoundNPC>eng_ContinentalR_npc</wwsoundNPC>
+			<power>10</power>
+			<weight>100</weight>
+			<maxHealth>380</maxHealth>
+			<maxRegenHealth>190</maxRegenHealth>
+			<repairCost>11</repairCost>
+			<fireStartingChance>
+				0.12
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>367</rpm_min>
+			<rpm_max>2422</rpm_max>
+		</Maybach_HL_mit_Methanol_Wasser_Notleistung>
 		<DB_603_A1>
 			<userString>#germany_vehicles:DB_603_A1</userString>
 			<tags>gasoline</tags>
@@ -3358,6 +3382,27 @@
 			<rpm_min>564</rpm_min>
 			<rpm_max>2508</rpm_max>
 		</Maybach_HL_230_TRM_P30>
+		<Maybach_HL_230_TRM_P30_B>
+			<userString>#germany_vehicles:Maybach_HL_230_TRM_P30_B</userString>
+			<shortUserString>#germany_vehicles:Maybach_HL_230_TRM_P30_short</shortUserString>
+			<tags>gasoline</tags>
+			<level>9</level>
+			<price>90000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_Ford_GAA_pc</wwsoundPC>
+			<wwsoundNPC>eng_Ford_GAA_npc</wwsoundNPC>
+			<power>765</power>
+			<weight>1200</weight>
+			<maxHealth>310</maxHealth>
+			<maxRegenHealth>155</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<fireStartingChance>
+				0.2
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>477</rpm_min>
+			<rpm_max>2709</rpm_max>
+		</Maybach_HL_230_TRM_P30_B>
 		<Maybach_HL_230_TRM_P30_3002D>
 			<userString>#germany_vehicles:Maybach_HL_230_TRM_P30_3002D</userString>
 			<shortUserString>#germany_vehicles:Maybach_HL_230_TRM_P30_3002D_short</shortUserString>
@@ -5147,6 +5192,26 @@
 			<rpm_min>234</rpm_min>
 			<rpm_max>2496</rpm_max>
 		</Henschel_MAN_V12_67>
+		<MTU_MB_871>
+			<userString>#germany_vehicles:MTU_MB_871</userString>
+			<tags>diesel</tags>
+			<level>10</level>
+			<price>120000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_mtu_mb_838_PC</wwsoundPC>
+			<wwsoundNPC>eng_mtu_mb_838_NPC</wwsoundNPC>
+			<power>1020</power>
+			<weight>1700</weight>
+			<maxHealth>345</maxHealth>
+			<maxRegenHealth>173</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>200</rpm_min>
+			<rpm_max>2600</rpm_max>
+		</MTU_MB_871>
 		<MAN_V12_D_54>
 			<userString>#germany_vehicles:MAN_V12_D_54</userString>
 			<tags>gasoline</tags>

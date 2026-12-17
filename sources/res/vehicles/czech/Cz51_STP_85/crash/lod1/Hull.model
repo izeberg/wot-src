@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/czech/Cz51_STP_85/crash/lod1/Hull</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/czech/Cz51_STP_85/crash/lod2/Hull</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-1.601060 -0.933331 -4.147103</min>
+		<max>1.598420 0.566909 3.003068</max>
+	</visibilityBox>
+</root>

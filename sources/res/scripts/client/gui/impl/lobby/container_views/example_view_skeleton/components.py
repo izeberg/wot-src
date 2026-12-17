@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.impl.lobby.container_views.base.components import ComponentBase
 if typing.TYPE_CHECKING:

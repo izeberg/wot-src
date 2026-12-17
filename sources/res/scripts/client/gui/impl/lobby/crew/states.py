@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from frameworks_common.state_machine.transitions import TransitionType
 from gui.Scaleform.framework import ScopeTemplates

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import json
 from typing import TYPE_CHECKING, Optional
 import SoundGroups
@@ -208,7 +209,7 @@ class MentorAssigmentView(BaseCrewView, BaseTankmanListView):
 
     def _fillTankmanCard(self, cardsList, tankman):
         tm = MentorAssigmentTankmanModel()
-        setTankmanModel(tm, tankman, tmanNativeVeh=self.itemsCache.items.getItemByCD(tankman.vehicleNativeDescr.type.compactDescr), tmanVeh=self.itemsCache.items.getVehicle(tankman.vehicleInvID))
+        setTankmanModel(tm, tankman, tmanNativeVeh=self.itemsCache.items.getItemByCD(tankman.vehicleNativeVehType.compactDescr), tmanVeh=self.itemsCache.items.getVehicle(tankman.vehicleInvID))
         needXpForMaxSkills = self._tankman.descriptor.needXpForMaxSkills
         totalXP = tankman.descriptor.totalXP()
         tm.setTotalXP(totalXP)

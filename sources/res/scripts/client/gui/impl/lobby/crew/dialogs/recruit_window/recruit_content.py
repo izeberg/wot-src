@@ -1,4 +1,7 @@
-import logging, Event, constants
+from __future__ import absolute_import
+import logging
+from future.utils import lrange
+import Event, constants
 from gui import GUI_NATIONS
 from gui.impl.lobby.crew.dialogs.recruit_window.recruit_dialog_utils import getSortedItems
 from gui.impl import backport
@@ -286,7 +289,7 @@ class RecruitContent(object):
     def __getClassesCriteria(self, nationID):
         maxResearchedLevel = self._itemsCache.items.stats.getMaxResearchedLevel(nationID)
         criteria = self.__getNationsCriteria() | REQ_CRITERIA.NATIONS([nationID])
-        criteria |= ~(REQ_CRITERIA.COLLECTIBLE | ~REQ_CRITERIA.VEHICLE.LEVELS(range(1, maxResearchedLevel + 1)) | ~REQ_CRITERIA.INVENTORY)
+        criteria |= ~(REQ_CRITERIA.COLLECTIBLE | ~REQ_CRITERIA.VEHICLE.LEVELS(frozenset(lrange(1, maxResearchedLevel + 1))) | ~REQ_CRITERIA.INVENTORY)
         criteria |= ~(REQ_CRITERIA.SECRET | ~REQ_CRITERIA.INVENTORY_OR_UNLOCKED)
         return criteria
 

@@ -15,34 +15,6 @@ package net.wg.data.constants.generated
       
       public static const DAMAGE_BAR_YELLOW:String = "damageBar_yellow";
       
-      public static const BLUE_EXPLOSION:String = "blue_explosion";
-      
-      public static const BLUE_FIRE:String = "blue_fire";
-      
-      public static const GOLD_EXPLOSION:String = "gold_explosion";
-      
-      public static const GOLD_FIRE:String = "gold_fire";
-      
-      public static const GREEN_EXPLOSION:String = "green_explosion";
-      
-      public static const GREEN_FIRE:String = "green_fire";
-      
-      public static const ORANGE_EXPLOSION:String = "orange_explosion";
-      
-      public static const ORANGE_FIRE:String = "orange_fire";
-      
-      public static const PURPLE_EXPLOSION:String = "purple_explosion";
-      
-      public static const PURPLE_FIRE:String = "purple_fire";
-      
-      public static const RED_EXPLOSION:String = "red_explosion";
-      
-      public static const RED_FIRE:String = "red_fire";
-      
-      public static const YELLOW_EXPLOSION:String = "yellow_explosion";
-      
-      public static const YELLOW_FIRE:String = "yellow_fire";
-      
       public static const SHADOW_1:String = "shadow_1";
       
       public static const SHADOW_2:String = "shadow_2";
@@ -134,6 +106,14 @@ package net.wg.data.constants.generated
       public static const SM_AGGRESSIVE_DETECTION_RED:String = "sm_aggressiveDetection_red";
       
       public static const SM_AGGRESSIVE_DETECTION_WHITE:String = "sm_aggressiveDetection_white";
+      
+      public static const SM_AIM_TARGET_GREEN:String = "sm_aimTarget_green";
+      
+      public static const SM_AIM_TARGET_PURPLE:String = "sm_aimTarget_purple";
+      
+      public static const SM_AIM_TARGET_RED:String = "sm_aimTarget_red";
+      
+      public static const SM_AIM_TARGET_WHITE:String = "sm_aimTarget_white";
       
       public static const SM_ALLY_SUPPORT_GREEN:String = "sm_allySupport_green";
       
@@ -767,9 +747,21 @@ package net.wg.data.constants.generated
       
       public static const CZECH_CZ41_PETRA:String = "czech-Cz41_Petra";
       
+      public static const CZECH_CZ42_DRAK:String = "czech-Cz42_Drak";
+      
       public static const CZECH_CZ43_OGAR:String = "czech-Cz43_Ogar";
       
       public static const CZECH_CZ46_VZ_63_P:String = "czech-Cz46_Vz_63P";
+      
+      public static const CZECH_CZ47_VZ_75:String = "czech-Cz47_Vz_75";
+      
+      public static const CZECH_CZ48_STP_50:String = "czech-Cz48_STP_50";
+      
+      public static const CZECH_CZ49_PTK_100_RADAR:String = "czech-Cz49_PTK_100_Radar";
+      
+      public static const CZECH_CZ50_STP_65:String = "czech-Cz50_STP_65";
+      
+      public static const CZECH_CZ51_STP_85:String = "czech-Cz51_STP_85";
       
       public static const FRANCE_F01_RENAULT_FT:String = "france-F01_RenaultFT";
       
@@ -794,6 +786,8 @@ package net.wg.data.constants.generated
       public static const FRANCE_F100_PANHARD_EBR_90:String = "france-F100_Panhard_EBR_90";
       
       public static const FRANCE_F106_PANHARD_EBR_75_MLE1954:String = "france-F106_Panhard_EBR_75_Mle1954";
+      
+      public static const FRANCE_F106_PANHARD_EBR_75_MLE1954_CFE_W:String = "france-F106_Panhard_EBR_75_Mle1954_CFE_W";
       
       public static const FRANCE_F107_HOTCHKISS_EBR:String = "france-F107_Hotchkiss_EBR";
       
@@ -1287,6 +1281,8 @@ package net.wg.data.constants.generated
       
       public static const GERMANY_G198_KAMPFPANZER_67:String = "germany-G198_Kampfpanzer_67";
       
+      public static const GERMANY_G199_KANONENJAGDPANZER_70:String = "germany-G199_Kanonenjagdpanzer_70";
+      
       public static const GERMANY_G19_WESPE:String = "germany-G19_Wespe";
       
       public static const GERMANY_G200_CHI_GO:String = "germany-G200_Chi_Go";
@@ -1295,9 +1291,13 @@ package net.wg.data.constants.generated
       
       public static const GERMANY_G202_PZ_KPFW_T_34_747_R:String = "germany-G202_PzKpfw_T_34_747_r";
       
+      public static const GERMANY_G203_E_55:String = "germany-G203_E_55";
+      
       public static const GERMANY_G204_PZ_VI_TIGER_P_CFE_A:String = "germany-G204_PzVI_Tiger_P_CFE_A";
       
       public static const GERMANY_G205_JAGDPANZER_7_PFANNE:String = "germany-G205_Jagdpanzer_7_Pfanne";
+      
+      public static const GERMANY_G206_VK_29_01:String = "germany-G206_VK_29_01";
       
       public static const GERMANY_G20_MARDER_II:String = "germany-G20_Marder_II";
       
@@ -1578,6 +1578,8 @@ package net.wg.data.constants.generated
       public static const ITALY_IT41_CERBERO:String = "italy-It41_Cerbero";
       
       public static const ITALY_IT43_CAV_MOD_71:String = "italy-It43_CAV_mod_71";
+      
+      public static const ITALY_IT45_TRIARIUS:String = "italy-It45_Triarius";
       
       public static const JAPAN_J01_NC27:String = "japan-J01_NC27";
       
@@ -1876,6 +1878,8 @@ package net.wg.data.constants.generated
       public static const SWEDEN_S38_HUGGORM:String = "sweden-S38_Huggorm";
       
       public static const SWEDEN_S39_STRV_M31:String = "sweden-S39_Strv_m31";
+      
+      public static const SWEDEN_S40_TORNRIGG:String = "sweden-S40_Tornrigg";
       
       public static const SWEDEN_S41_BV_111:String = "sweden-S41_BV_111";
       
@@ -2327,6 +2331,8 @@ package net.wg.data.constants.generated
       
       public static const USA_A143_M_V_Y:String = "usa-A143_M_V_Y";
       
+      public static const USA_A143_M_V_Y_7X7:String = "usa-A143_M_V_Y_7x7";
+      
       public static const USA_A144_M_VI_Y:String = "usa-A144_M_VI_Y";
       
       public static const USA_A144_M_VI_Y_CFE_R:String = "usa-A144_M_VI_Y_CFE_R";
@@ -2342,6 +2348,8 @@ package net.wg.data.constants.generated
       public static const USA_A148_CONVERTIBLE_MEDIUM_TANK_T3:String = "usa-A148_Convertible_Medium_Tank_T3";
       
       public static const USA_A149_AMBT:String = "usa-A149_AMBT";
+      
+      public static const USA_A149_AMBT_CFE_A:String = "usa-A149_AMBT_CFE_A";
       
       public static const USA_A14_T30:String = "usa-A14_T30";
       
@@ -2889,6 +2897,10 @@ package net.wg.data.constants.generated
       
       public static const USSR_R241_T_26_76:String = "ussr-R241_T_26_76";
       
+      public static const USSR_R243_KB_60:String = "ussr-R243_KB_60";
+      
+      public static const USSR_R245_OBJECT_720:String = "ussr-R245_Object_720";
+      
       public static const USSR_R24_SU_76:String = "ussr-R24_SU-76";
       
       public static const USSR_R25_GAZ_74B:String = "ussr-R25_GAZ-74b";
@@ -3120,6 +3132,34 @@ package net.wg.data.constants.generated
       public static const USSR_R1230_OBJECT_432_U_ENEMY_SM_SCC:String = "ussr-R1230_Object_432U_enemy_SM_SCC";
       
       public static const USSR_R1230_OBJECT_432_U_SM_SCC:String = "ussr-R1230_Object_432U_SM_SCC";
+      
+      public static const BLUE_EXPLOSION:String = "blue_explosion";
+      
+      public static const BLUE_FIRE:String = "blue_fire";
+      
+      public static const GOLD_EXPLOSION:String = "gold_explosion";
+      
+      public static const GOLD_FIRE:String = "gold_fire";
+      
+      public static const GREEN_EXPLOSION:String = "green_explosion";
+      
+      public static const GREEN_FIRE:String = "green_fire";
+      
+      public static const ORANGE_EXPLOSION:String = "orange_explosion";
+      
+      public static const ORANGE_FIRE:String = "orange_fire";
+      
+      public static const PURPLE_EXPLOSION:String = "purple_explosion";
+      
+      public static const PURPLE_FIRE:String = "purple_fire";
+      
+      public static const RED_EXPLOSION:String = "red_explosion";
+      
+      public static const RED_FIRE:String = "red_fire";
+      
+      public static const YELLOW_EXPLOSION:String = "yellow_explosion";
+      
+      public static const YELLOW_FIRE:String = "yellow_fire";
       
       public static const CRITICAL_HITS_PURPLE:String = "critical_hits_purple";
       
@@ -3421,13 +3461,27 @@ package net.wg.data.constants.generated
       
       public static const RED_LS_TURRET:String = "red_ls_turret";
       
+      public static const CHINA_CH37_WZ111_G_FT_LS_PLAYER:String = "china-Ch37_WZ111G_FT_LS_PLAYER";
+      
+      public static const CZECH_CZ23_SKODA_T_17_LS_BOT:String = "czech-Cz23_Skoda_T_17_LS_BOT";
+      
+      public static const CZECH_CZ24_VZ_64_BLESK_LS_BOT:String = "czech-Cz24_Vz_64_Blesk_LS_BOT";
+      
       public static const CZECH_CZ34_VZ_71_TESAK_LS_BOT:String = "czech-Cz34_Vz_71_Tesak_LS_BOT";
       
+      public static const FRANCE_F100_PANHARD_EBR_90_LS_BOT:String = "france-F100_Panhard_EBR_90_LS_BOT";
+      
       public static const FRANCE_F110_LYNX_6X6_LS_BOT:String = "france-F110_Lynx_6x6_LS_BOT";
+      
+      public static const FRANCE_F122_VCS_6X6_TS90_LS_BOT:String = "france-F122_VCS_6x6_TS90_LS_BOT";
+      
+      public static const FRANCE_F141_DURENDAL_LS_BOT:String = "france-F141_Durendal_LS_BOT";
       
       public static const FRANCE_F17_AMX_13_90_LS_BOT:String = "france-F17_AMX_13_90_LS_BOT";
       
       public static const FRANCE_F71_AMX_30_PROTOTYPE_LS_BOT:String = "france-F71_AMX_30_prototype_LS_BOT";
+      
+      public static const FRANCE_F72_AMX_30_LS_BOT:String = "france-F72_AMX_30_LS_BOT";
       
       public static const FRANCE_F73_M4_A1_REVALORISE_LS_BOT:String = "france-F73_M4A1_Revalorise_LS_BOT";
       
@@ -3436,6 +3490,8 @@ package net.wg.data.constants.generated
       public static const FRANCE_F82_AMX_M4_MLE1949_TER_LS_BOT:String = "france-F82_AMX_M4_Mle1949_Ter_LS_BOT";
       
       public static const FRANCE_F83_AMX_M4_MLE1949_BIS_LS_BOT:String = "france-F83_AMX_M4_Mle1949_Bis_LS_BOT";
+      
+      public static const FRANCE_F88_AMX_13_105_LS_BOT:String = "france-F88_AMX_13_105_LS_BOT";
       
       public static const GERMANY_G00_ALPHA_BOMBER_LS_BOT:String = "germany-G00_Alpha_Bomber_LS_BOT";
       
@@ -3451,7 +3507,11 @@ package net.wg.data.constants.generated
       
       public static const GERMANY_G114_RHEINMETALL_SKORPIAN_LS_BOT:String = "germany-G114_Rheinmetall_Skorpian_LS_BOT";
       
+      public static const GERMANY_G134_PZ_KPFW_VII_LS_BOT:String = "germany-G134_PzKpfw_VII_LS_BOT";
+      
       public static const GERMANY_G142_M48_R_PZ_LS_BOT:String = "germany-G142_M48RPz_LS_BOT";
+      
+      public static const GERMANY_G143_E75_TS_LS_BOT:String = "germany-G143_E75_TS_LS_BOT";
       
       public static const GERMANY_G187_TASCHENRATTE_LS_BOT:String = "germany-G187_Taschenratte_LS_BOT";
       
@@ -3460,6 +3520,8 @@ package net.wg.data.constants.generated
       public static const GERMANY_G25_PZ_II_LUCHS_LS_BOT:String = "germany-G25_PzII_Luchs_LS_BOT";
       
       public static const GERMANY_G54_E_50_LS_BOT:String = "germany-G54_E-50_LS_BOT";
+      
+      public static const GERMANY_G55_E_75_LS_PLAYER:String = "germany-G55_E-75_LS_PLAYER";
       
       public static const GERMANY_G57_PZ_VI_TIGER_P_LS_BOT:String = "germany-G57_PzVI_Tiger_P_LS_BOT";
       
@@ -3473,15 +3535,27 @@ package net.wg.data.constants.generated
       
       public static const GERMANY_G88_INDIEN_PANZER_LS_BOT:String = "germany-G88_Indien_Panzer_LS_BOT";
       
+      public static const GERMANY_G91_PRO_AG_A_LS_BOT:String = "germany-G91_Pro_Ag_A_LS_BOT";
+      
       public static const GERMANY_G97_WAFFENTRAGER_IV_LS_BOT:String = "germany-G97_Waffentrager_IV_LS_BOT";
       
       public static const GERMANY_G99_RH_B_WAFFENTRAGER_LS_BOT:String = "germany-G99_RhB_Waffentrager_LS_BOT";
       
       public static const ITALY_IT09_P43_TER_LS_BOT:String = "italy-It09_P43_ter_LS_BOT";
       
+      public static const ITALY_IT12_PROTOTIPO_STANDARD_B_LS_BOT:String = "italy-It12_Prototipo_Standard_B_LS_BOT";
+      
       public static const ITALY_IT14_P44_PANTERA_LS_BOT:String = "italy-It14_P44_Pantera_LS_BOT";
       
+      public static const ITALY_IT15_RINOCERONTE_LS_BOT:String = "italy-It15_Rinoceronte_LS_BOT";
+      
       public static const ITALY_IT19_PROGETTO_C50_MOD_66_LS_BOT:String = "italy-It19_Progetto_C50_mod_66_LS_BOT";
+      
+      public static const JAPAN_J14_TYPE_61_LS_BOT:String = "japan-J14_Type_61_LS_BOT";
+      
+      public static const JAPAN_J20_TYPE_2605_LS_BOT:String = "japan-J20_Type_2605_LS_BOT";
+      
+      public static const JAPAN_J25_TYPE_4_LS_BOT:String = "japan-J25_Type_4_LS_BOT";
       
       public static const POLAND_PL05_50_TP_TYSZKIEWICZA_LS_BOT:String = "poland-Pl05_50TP_Tyszkiewicza_LS_BOT";
       
@@ -3489,27 +3563,51 @@ package net.wg.data.constants.generated
       
       public static const POLAND_PL13_53_TP_MARKOWSKIEGO_LS_BOT:String = "poland-Pl13_53TP_Markowskiego_LS_BOT";
       
+      public static const POLAND_PL15_60_TP_LEWANDOWSKIEGO_LS_BOT:String = "poland-Pl15_60TP_Lewandowskiego_LS_BOT";
+      
       public static const POLAND_PL18_BUGI_LS_BOT:String = "poland-Pl18_BUGI_LS_BOT";
       
       public static const POLAND_PL20_CS_44_LS_BOT:String = "poland-Pl20_CS_44_LS_BOT";
+      
+      public static const POLAND_PL22_CS_59_LS_BOT:String = "poland-Pl22_CS_59_LS_BOT";
       
       public static const POLAND_PL23_CS_53_ALPHA_LS_BOT:String = "poland-Pl23_CS_53_Alpha_LS_BOT";
       
       public static const POLAND_PL23_CS_53_LS_BOT:String = "poland-Pl23_CS_53_LS_BOT";
       
+      public static const POLAND_PL36_WZ_64_GC_BZYG_LS_BOT:String = "poland-Pl36_Wz_64GC_Bzyg_LS_BOT";
+      
       public static const SWEDEN_S27_UDES_16_LS_BOT:String = "sweden-S27_UDES_16_LS_BOT";
+      
+      public static const SWEDEN_S28_UDES_15_16_LS_BOT:String = "sweden-S28_UDES_15_16_LS_BOT";
       
       public static const SWEDEN_S29_UDES_14_5_LS_BOT:String = "sweden-S29_UDES_14_5_LS_BOT";
       
+      public static const UK_GB100_MANTICORE_LS_BOT:String = "uk-GB100_Manticore_LS_BOT";
+      
+      public static const UK_GB106_COBRA_LS_BOT:String = "uk-GB106_Cobra_LS_BOT";
+      
+      public static const UK_GB115_GONSALO_LS_BOT:String = "uk-GB115_Gonsalo_LS_BOT";
+      
+      public static const UK_GB120_CONCEPT_NO_5_LS_BOT:String = "uk-GB120_Concept_No_5_LS_BOT";
+      
       public static const UK_GB125_SALADIN_LS_BOT:String = "uk-GB125_Saladin_LS_BOT";
       
+      public static const UK_GB12_CONQUEROR_LS_PLAYER:String = "uk-GB12_Conqueror_LS_PLAYER";
+      
       public static const UK_GB24_CENTURION_MK3_LS_BOT:String = "uk-GB24_Centurion_Mk3_LS_BOT";
+      
+      public static const UK_GB48_FV215B_183_LS_BOT:String = "uk-GB48_FV215b_183_LS_BOT";
       
       public static const UK_GB80_CHARIOTEER_LS_PLAYER:String = "uk-GB80_Charioteer_LS_PLAYER";
       
       public static const UK_GB81_FV4004_LS_BOT:String = "uk-GB81_FV4004_LS_BOT";
       
       public static const UK_GB83_FV4005_LS_BOT:String = "uk-GB83_FV4005_LS_BOT";
+      
+      public static const UK_GB86_CENTURION_ACTION_X_LS_BOT:String = "uk-GB86_Centurion_Action_X_LS_BOT";
+      
+      public static const UK_GB97_CHIMERA_LS_BOT:String = "uk-GB97_Chimera_LS_BOT";
       
       public static const UK_GB99_TURTLE_MK1_EASY_LS_BOT:String = "uk-GB99_Turtle_Mk1_EASY_LS_BOT";
       
@@ -3519,25 +3617,41 @@ package net.wg.data.constants.generated
       
       public static const USA_A100_T49_LS_BOT:String = "usa-A100_T49_LS_BOT";
       
+      public static const USA_A116_XM551_LS_BOT:String = "usa-A116_XM551_LS_BOT";
+      
+      public static const USA_A120_M48_A5_LS_BOT:String = "usa-A120_M48A5_LS_BOT";
+      
       public static const USA_A12_T32_LS_BOT:String = "usa-A12_T32_LS_BOT";
       
       public static const USA_A12_T32_LS_PLAYER:String = "usa-A12_T32_LS_PLAYER";
       
       public static const USA_A130_SUPER_HELLCAT_LS_BOT:String = "usa-A130_Super_Hellcat_LS_BOT";
       
+      public static const USA_A152_M47_PATTON_IMPROVED_LS_BOT:String = "usa-A152_M47_Patton_Improved_LS_BOT";
+      
+      public static const USA_A182_T803_LS_BOT:String = "usa-A182_T803_LS_BOT";
+      
       public static const USA_A35_PERSHING_LS_BOT:String = "usa-A35_Pershing_LS_BOT";
       
       public static const USA_A63_M46_PATTON_LS_BOT:String = "usa-A63_M46_Patton_LS_BOT";
+      
+      public static const USA_A63_M46_PATTON_LS_PLAYER:String = "usa-A63_M46_Patton_LS_PLAYER";
       
       public static const USA_A66_M103_LS_BOT:String = "usa-A66_M103_LS_BOT";
       
       public static const USA_A69_T110_E5_LS_BOT:String = "usa-A69_T110E5_LS_BOT";
       
+      public static const USSR_R148_OBJECT_430_U_LS_BOT:String = "ussr-R148_Object_430_U_LS_BOT";
+      
       public static const USSR_R171_IS_3_II_LS_BOT:String = "ussr-R171_IS_3_II_LS_BOT";
       
       public static const USSR_R20_T_44_LS_PLAYER:String = "ussr-R20_T-44_LS_PLAYER";
       
+      public static const USSR_R228_KR_1_LS_BOT:String = "ussr-R228_KR_1_LS_BOT";
+      
       public static const USSR_R40_T_54_LS_BOT:String = "ussr-R40_T-54_LS_BOT";
+      
+      public static const USSR_R73_KV4_LS_BOT:String = "ussr-R73_KV4_LS_BOT";
       
       public static const USSR_R77_KV2_MOSQUITO_LS_BOT:String = "ussr-R77_KV2_Mosquito_LS_BOT";
       
@@ -3547,9 +3661,9 @@ package net.wg.data.constants.generated
       
       public static const DAMAGE_BAR_ENUM:Array = [DAMAGE_BAR_GOLD,DAMAGE_BAR_GREEN,DAMAGE_BAR_ORANGE,DAMAGE_BAR_PURPLE,DAMAGE_BAR_RED,DAMAGE_BAR_YELLOW];
       
-      public static const PURPLE_ENUM:Array = [PURPLE_EXPLOSION,PURPLE_FIRE,PURPLE_AT_SPG,PURPLE_AT_SPG_ELITE,PURPLE_AT_SPG_HUNTED,PURPLE_BOSS,PURPLE_HEAVY_AT_SPG,PURPLE_HEAVY_AT_SPG_HUNTED,PURPLE_HEAVY_SPG,PURPLE_HEAVY_SPG_HUNTED,PURPLE_HEAVY_TANK,PURPLE_HEAVY_TANK_ELITE,PURPLE_HEAVY_TANK_HUNTED,PURPLE_LIGHT_TANK,PURPLE_LIGHT_TANK_ELITE,PURPLE_LIGHT_TANK_HUNTED,PURPLE_MEDIUM_AT_SPG,PURPLE_MEDIUM_AT_SPG_HUNTED,PURPLE_MEDIUM_SPG,PURPLE_MEDIUM_SPG_HUNTED,PURPLE_MEDIUM_TANK,PURPLE_MEDIUM_TANK_ELITE,PURPLE_MEDIUM_TANK_HUNTED,PURPLE_SPG,PURPLE_SPG_ELITE,PURPLE_SPG_HUNTED,PURPLE_ALPHA,PURPLE_BOMBER,PURPLE_BOMBER_ALPHA,PURPLE_CATCHER,PURPLE_CHARGER,PURPLE_DETONATOR,PURPLE_HIVE,PURPLE_HUNTER,PURPLE_HWBOSS,PURPLE_RIPPER,PURPLE_RUNNER,PURPLE_SENTRY,PURPLE_TURRET,PURPLE_LS_ALPHA,PURPLE_LS_ARCHER,PURPLE_LS_BASTION,PURPLE_LS_BOMBER,PURPLE_LS_BOMBER_ALPHA,PURPLE_LS_BOSS,PURPLE_LS_CATCHER,PURPLE_LS_CHARGER,PURPLE_LS_DETONATOR,PURPLE_LS_HUNTER,PURPLE_LS_OBELISK,PURPLE_LS_RIPPER,PURPLE_LS_RUNNER,PURPLE_LS_SENTRY,PURPLE_LS_TURRET];
+      public static const PURPLE_ENUM:Array = [PURPLE_AT_SPG,PURPLE_AT_SPG_ELITE,PURPLE_AT_SPG_HUNTED,PURPLE_BOSS,PURPLE_HEAVY_AT_SPG,PURPLE_HEAVY_AT_SPG_HUNTED,PURPLE_HEAVY_SPG,PURPLE_HEAVY_SPG_HUNTED,PURPLE_HEAVY_TANK,PURPLE_HEAVY_TANK_ELITE,PURPLE_HEAVY_TANK_HUNTED,PURPLE_LIGHT_TANK,PURPLE_LIGHT_TANK_ELITE,PURPLE_LIGHT_TANK_HUNTED,PURPLE_MEDIUM_AT_SPG,PURPLE_MEDIUM_AT_SPG_HUNTED,PURPLE_MEDIUM_SPG,PURPLE_MEDIUM_SPG_HUNTED,PURPLE_MEDIUM_TANK,PURPLE_MEDIUM_TANK_ELITE,PURPLE_MEDIUM_TANK_HUNTED,PURPLE_SPG,PURPLE_SPG_ELITE,PURPLE_SPG_HUNTED,PURPLE_EXPLOSION,PURPLE_FIRE,PURPLE_ALPHA,PURPLE_BOMBER,PURPLE_BOMBER_ALPHA,PURPLE_CATCHER,PURPLE_CHARGER,PURPLE_DETONATOR,PURPLE_HIVE,PURPLE_HUNTER,PURPLE_HWBOSS,PURPLE_RIPPER,PURPLE_RUNNER,PURPLE_SENTRY,PURPLE_TURRET,PURPLE_LS_ALPHA,PURPLE_LS_ARCHER,PURPLE_LS_BASTION,PURPLE_LS_BOMBER,PURPLE_LS_BOMBER_ALPHA,PURPLE_LS_BOSS,PURPLE_LS_CATCHER,PURPLE_LS_CHARGER,PURPLE_LS_DETONATOR,PURPLE_LS_HUNTER,PURPLE_LS_OBELISK,PURPLE_LS_RIPPER,PURPLE_LS_RUNNER,PURPLE_LS_SENTRY,PURPLE_LS_TURRET];
       
-      public static const RED_ENUM:Array = [RED_EXPLOSION,RED_FIRE,RED_AT_SPG,RED_AT_SPG_ELITE,RED_AT_SPG_HUNTED,RED_BOSS,RED_HEAVY_AT_SPG,RED_HEAVY_AT_SPG_HUNTED,RED_HEAVY_SPG,RED_HEAVY_SPG_HUNTED,RED_HEAVY_TANK,RED_HEAVY_TANK_ELITE,RED_HEAVY_TANK_HUNTED,RED_LIGHT_TANK,RED_LIGHT_TANK_ELITE,RED_LIGHT_TANK_HUNTED,RED_MEDIUM_AT_SPG,RED_MEDIUM_AT_SPG_HUNTED,RED_MEDIUM_SPG,RED_MEDIUM_SPG_HUNTED,RED_MEDIUM_TANK,RED_MEDIUM_TANK_ELITE,RED_MEDIUM_TANK_HUNTED,RED_SPG,RED_SPG_ELITE,RED_SPG_HUNTED,RED_ALPHA,RED_BOMBER,RED_BOMBER_ALPHA,RED_CATCHER,RED_CHARGER,RED_DETONATOR,RED_HIVE,RED_HUNTER,RED_HWBOSS,RED_RIPPER,RED_RUNNER,RED_SENTRY,RED_TURRET,RED_LS_ALPHA,RED_LS_ARCHER,RED_LS_BASTION,RED_LS_BOMBER,RED_LS_BOMBER_ALPHA,RED_LS_BOSS,RED_LS_CATCHER,RED_LS_CHARGER,RED_LS_DETONATOR,RED_LS_HUNTER,RED_LS_OBELISK,RED_LS_RIPPER,RED_LS_RUNNER,RED_LS_SENTRY,RED_LS_TURRET];
+      public static const RED_ENUM:Array = [RED_AT_SPG,RED_AT_SPG_ELITE,RED_AT_SPG_HUNTED,RED_BOSS,RED_HEAVY_AT_SPG,RED_HEAVY_AT_SPG_HUNTED,RED_HEAVY_SPG,RED_HEAVY_SPG_HUNTED,RED_HEAVY_TANK,RED_HEAVY_TANK_ELITE,RED_HEAVY_TANK_HUNTED,RED_LIGHT_TANK,RED_LIGHT_TANK_ELITE,RED_LIGHT_TANK_HUNTED,RED_MEDIUM_AT_SPG,RED_MEDIUM_AT_SPG_HUNTED,RED_MEDIUM_SPG,RED_MEDIUM_SPG_HUNTED,RED_MEDIUM_TANK,RED_MEDIUM_TANK_ELITE,RED_MEDIUM_TANK_HUNTED,RED_SPG,RED_SPG_ELITE,RED_SPG_HUNTED,RED_EXPLOSION,RED_FIRE,RED_ALPHA,RED_BOMBER,RED_BOMBER_ALPHA,RED_CATCHER,RED_CHARGER,RED_DETONATOR,RED_HIVE,RED_HUNTER,RED_HWBOSS,RED_RIPPER,RED_RUNNER,RED_SENTRY,RED_TURRET,RED_LS_ALPHA,RED_LS_ARCHER,RED_LS_BASTION,RED_LS_BOMBER,RED_LS_BOMBER_ALPHA,RED_LS_BOSS,RED_LS_CATCHER,RED_LS_CHARGER,RED_LS_DETONATOR,RED_LS_HUNTER,RED_LS_OBELISK,RED_LS_RIPPER,RED_LS_RUNNER,RED_LS_SENTRY,RED_LS_TURRET];
       
       public static const SQUAD_ICON_ALL_ENUM:Array = [SQUAD_ICON_GOLD1,SQUAD_ICON_GOLD2,SQUAD_ICON_GOLD3,SQUAD_ICON_GOLD4,SQUAD_ICON_GREEN1,SQUAD_ICON_GREEN2,SQUAD_ICON_GREEN3,SQUAD_ICON_GREEN4,SQUAD_ICON_PURPLE1,SQUAD_ICON_PURPLE2,SQUAD_ICON_PURPLE3,SQUAD_ICON_PURPLE4,SQUAD_ICON_RED1,SQUAD_ICON_RED2,SQUAD_ICON_RED3,SQUAD_ICON_RED4,SQUAD_ICON_YELLOW1,SQUAD_ICON_YELLOW2,SQUAD_ICON_YELLOW3,SQUAD_ICON_YELLOW4];
        

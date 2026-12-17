@@ -29,7 +29,7 @@ def createTooltipContentDecorator():
         def wrapper(self, event, contentID):
             tooltipData = self.getTooltipData(event)
             if contentID == R.views.mono.user_missions.tooltips.challenges_shields_tooltip():
-                return ChallengesShieldsTooltip()
+                return ChallengesShieldsTooltip(int(event.getArgument('challengeID', 0)))
             else:
                 if contentID == R.views.mono.battle_pass.tooltips.reward_compensation():
                     return RewardCompensationTooltip(*tooltipData.specialArgs)

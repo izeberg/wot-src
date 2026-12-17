@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import iteritems
 import BigWorld, nations
 from account_helpers import AccountSettings
 from account_helpers.AccountSettings import VEHICLES_WITH_BLUEPRINT_CONFIRM, STORAGE_BLUEPRINTS_CAROUSEL_FILTER
@@ -245,7 +247,7 @@ class BlueprintScreen(ViewImpl):
         options = bpRequester.getNationalRequiredOptions(self.__vehicle.intCD, self.__vehicle.level)
         allyBallance = bpRequester.getNationalAllianceFragments(self.__vehicle.intCD, self.__vehicle.level)
         lastPriceIdx = len(options) - 1
-        for index, (nId, cost) in enumerate(options.iteritems()):
+        for index, (nId, cost) in enumerate(iteritems(options)):
             nationName = nations.MAP[nId]
             price = BlueprintValuePrice()
             price.setValue(self.gui.systemLocale.getNumberFormat(cost))
@@ -274,7 +276,7 @@ class BlueprintScreen(ViewImpl):
     def __getConvertedIndexes(self, layout=None):
         if layout is None:
             layout = self.__getLayout()
-        return set([ idx for idx, layoutID in enumerate(layout) if layoutID == 1 ])
+        return {idx for idx, layoutID in enumerate(layout) if layoutID == 1 if layoutID == 1}
 
     def __updateLayout(self, model, layout):
         schemeItems = model.getSchemeItems()

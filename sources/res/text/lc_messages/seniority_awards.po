@@ -17,7 +17,7 @@ msgstr ""
 "(n%100<10 || n%100>=20) ? 1 : 2);"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "Забрать награды"
@@ -29,9 +29,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Выбрать"
 
 msgid "notifications/selectVehicles/title"
-msgstr ""
-"Доступна машина за выслугу\n"
-"лет"
+msgstr "Доступна машина за выслугу лет"
 
 msgid "notifications/tokens/button"
 msgstr "В Магазин"
@@ -46,7 +44,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Так точно!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Обменивайте жетоны на награды в Магазине."
+msgstr "Обменивайте жетоны на награды в Магазине"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Посмотреть в ангаре"
@@ -54,20 +52,21 @@ msgstr "Посмотреть в ангаре"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "В Магазин"
 
-msgid "rewardsView/info"
-msgstr "Подробнее о званиях"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "Больше наград!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "Больше наград! ({count})"
+msgstr "Больше наград! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "Доступна {{count}} машина за выслугу лет"
 
-msgid "rewardsView/selection/received"
-msgstr "НАГРАДА ПОЛУЧЕНА"
+msgid "rewardsView/subTitle/info"
+msgstr ""
+"Вы уже провели немало времени на полях сражений, и мы рады, что вы с нами. "
+"Чтобы отметить ваш боевой путь, мы приготовили несколько наград. Надеемся, "
+"они вам понравятся. Впереди ещё больше эпичных сражений, мощной техники и "
+"захватывающих моментов. Удачи в боях!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "Также получено:"
@@ -91,7 +90,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "ЛЕГЕНДА"
 
 msgid "rewardsView/subTitle/text"
-msgstr "ПОЛУЧЕНО ЗВАНИЕ {rank}"
+msgstr "ПОЛУЧЕНО ЗВАНИЕ {{rank}}"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "ДОБРО ПОЖАЛОВАТЬ В WORLD OF TANKS!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "ГОД В СТРОЮ"
+msgstr[1] "ГОДА В СТРОЮ"
+msgstr[2] "ЛЕТ В СТРОЮ"
 
 msgid "rewardsView/textButton/select"
 msgstr "Выбрать"
@@ -100,7 +108,10 @@ msgid "rewardsView/title"
 msgstr "ПОЗДРАВЛЯЕМ!"
 
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "К наградам!"
 
 msgid "specialItem/body"
 msgstr ""
@@ -177,7 +188,20 @@ msgid "tooltip/segment/ctg5"
 msgstr "10–14 лет"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 лет"
+msgstr "15+ лет"
+
+msgid "tooltip/umg/description/main"
+msgstr ""
+"Получите ежегодные награды за выслугу лет, в том числе жетоны, ценные "
+"предметы и новую немецкую ПТ-САУ VII уровня Jagdpanzer 7 Pfanne."
+
+msgid "tooltip/umg/inactive/text"
+msgstr ""
+"Получение недоступно при игре во взводе, в очереди перед боем, в разделе "
+"«Внешний вид» и в тренировочной комнате."
+
+msgid "tooltip/umg/title"
+msgstr "Заслуженная награда"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr ""
@@ -190,6 +214,18 @@ msgstr ""
 "Обладает крупнокалиберным орудием и неплохим бронированием, что сказывается "
 "на динамике и манёвренности. Машина тяжёлая и очень эффективна при таране "
 "легкобронированных целей."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr ""
+"Средний танк с умеренной мобильностью и мощным орудием с хорошими углами "
+"склонения, которое способно пробивать лобовую броню даже самой прочной "
+"техники."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr ""
+"Этот манёвренный лёгкий танк оснащён особым магазином заряжания на 4 снаряда"
+" с быстрой перезарядкой. Высокие показатели мобильности и урона делают его "
+"идеальным выбором для тактики «бей-беги»."
 
 msgid "vehicle/R160_T_50_2"
 msgstr ""

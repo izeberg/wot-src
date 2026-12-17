@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<Implements>
+		<Interface>ReplicableComponent</Interface>
+	</Implements>
+	<Properties>
+		<stateInfo>
+			<Type>
+				FIXED_DICT
+				<Properties>
+					<level>
+						<Type>UINT8</Type>
+					</level>
+					<enterTime>
+						<Type>FLOAT64</Type>
+					</enterTime>
+					<endTime>
+						<Type>FLOAT64</Type>
+					</endTime>
+				</Properties>
+			</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</stateInfo>
+		<lifestealInfo>
+			<Type>
+				FIXED_DICT
+				<Properties>
+					<percentage>
+						<Type>UINT16</Type>
+					</percentage>
+					<isBoosted>
+						<Type>BOOL</Type>
+					</isBoosted>
+				</Properties>
+			</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</lifestealInfo>
+	</Properties>
+	<DefaultKeyName>hotNColdBattleState</DefaultKeyName>
+</root>

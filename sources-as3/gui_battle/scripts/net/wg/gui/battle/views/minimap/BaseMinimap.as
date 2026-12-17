@@ -14,6 +14,8 @@ package net.wg.gui.battle.views.minimap
       
       private var _messageCoordinateOffset:int = 0;
       
+      private var _isVisibleByUser:Boolean = true;
+      
       public function BaseMinimap()
       {
          super();
@@ -58,8 +60,19 @@ package net.wg.gui.battle.views.minimap
       
       public function as_setVisible(param1:Boolean) : void
       {
-         visible = param1;
+         this._isVisibleByUser = param1;
+         this.updateVisibility();
          dispatchEvent(new MinimapEvent(MinimapEvent.VISIBILITY_CHANGED));
+      }
+      
+      override public function isCompVisible() : Boolean
+      {
+         return !!this._isVisibleByUser ? Boolean(visible) : Boolean(_isCompVisible);
+      }
+      
+      override protected function updateVisibility() : void
+      {
+         visible = _isCompVisible && this._isVisibleByUser;
       }
       
       public function as_showVehiclesName(param1:Boolean) : void

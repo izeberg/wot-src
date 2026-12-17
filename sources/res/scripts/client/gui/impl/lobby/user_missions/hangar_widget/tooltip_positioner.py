@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 VIEW_OVERLAPPED = 'viewOverlapped'
 
 class TooltipPositionerMixin(object):

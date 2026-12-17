@@ -217,6 +217,8 @@ package net.wg.data.constants.generated
       
       public static const WHEELED_DASH_WIDGET:String = "wheeledDashWidget";
       
+      public static const MOBILITY_RAMMING_WIDGET:String = "mobilityRammingWidget";
+      
       public static const AUXILIARY_ROCKET_LAUNCHER_WIDGET:String = "auxiliaryRocketLauncherWidget";
       
       public static const SHELL_PARAMS_SWITCHER_WIDGET:String = "shellParamsSwitcherWidget";
@@ -230,6 +232,10 @@ package net.wg.data.constants.generated
       public static const SIGHT_POINTER_WIDGET:String = "sightPointerWidget";
       
       public static const SPEC_BOOST_MODE_WIDGET:String = "specBoostModeWidget";
+      
+      public static const REPLACEABLE_STACKS_WIDGET:String = "replaceableStacksWidget";
+      
+      public static const HP_RECOVERY_WIDGET:String = "hpRecoveryWidget";
       
       public static const DECORATIVE_CROSSHAIR_PANEL:String = "decorativeCrosshairPanel";
       

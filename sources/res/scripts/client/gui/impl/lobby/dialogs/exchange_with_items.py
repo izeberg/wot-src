@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import logging
+from future.utils import listvalues
 from frameworks.wulf import ViewSettings
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.common.buy_and_exchange_bottom_content_type import BuyAndExchangeBottomContentType
@@ -64,8 +66,7 @@ class ExchangeToBuyItems(ExchangeWithItems):
 
     def __init__(self, itemsCountMap):
         settings = ViewSettings(layoutID=R.views.lobby.tanksetup.dialogs.ExchangeToBuyItems(), model=ExchangeWithItemsModel())
-        itemsCountMap = itemsCountMap
-        items = self._itemsCache.items.getItems(criteria=REQ_CRITERIA.CUSTOM(lambda i: i.intCD in itemsCountMap)).values()
+        items = listvalues(self._itemsCache.items.getItems(criteria=REQ_CRITERIA.CUSTOM(lambda i: i.intCD in itemsCountMap)))
         super(ExchangeToBuyItems, self).__init__(settings=settings, items=items, price=sum([ item.getBuyPrice().price * itemsCountMap[item.intCD] for item in items ], ZERO_MONEY))
 
 

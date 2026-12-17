@@ -122,7 +122,7 @@ class BattleMattersProgressPresenter(ViewComponent[BattleMattersProgressModel], 
         questModel.setState(questState)
         bonusConditions = quest.bonusCond.getConditions().items
         if bonusConditions:
-            curProg, totalProg, diff, _ = bonusConditions[0].getProgressPerGroup(pCur, pPrev, True).values()[0]
+            curProg, totalProg, diff, _ = next(iter(bonusConditions[0].getProgressPerGroup(pCur, pPrev, True).values()))
             questModel.setLastSeenProgress(curProg - diff)
             questModel.setCurrentProgress(curProg)
             questModel.setMaxProgress(totalProg)

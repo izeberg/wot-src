@@ -1,0 +1,5 @@
+from __future__ import absolute_import
+from last_stand.ls_role_passive_live_component import LSRolePassiveLiveComponent
+
+class LSPassiveSupportRepairComponent(LSRolePassiveLiveComponent):
+    pass

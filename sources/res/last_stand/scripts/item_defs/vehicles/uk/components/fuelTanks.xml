@@ -4,6 +4,7 @@
 		<Large_LS_BOT>6000</Large_LS_BOT>
 		<Average_LS_PLAYER>6001</Average_LS_PLAYER>
 		<Heavy_LS_BOT>5996</Heavy_LS_BOT>
+		<Large_GB12_Conqueror_LS_PLAYER>6002</Large_GB12_Conqueror_LS_PLAYER>
 	</ids>
 	<shared>
 		<Large_LS_BOT>
@@ -42,5 +43,17 @@
 				<!--BW_String-->
 			</repairCost>
 		</Heavy_LS_BOT>
+		<Large_GB12_Conqueror_LS_PLAYER>
+			<tags/>
+			<price>100</price>
+			<notInShop>true</notInShop>
+			<weight>300</weight>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>70</maxRegenHealth>
+			<repairCost>
+				1.0
+				<!--BW_String-->
+			</repairCost>
+		</Large_GB12_Conqueror_LS_PLAYER>
 	</shared>
 </root>

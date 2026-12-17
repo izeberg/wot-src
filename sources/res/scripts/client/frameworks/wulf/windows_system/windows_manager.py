@@ -72,7 +72,7 @@ class WindowsManager(PyObjectEntity):
         return self.proxy.getPyWindowsArea(areaID)
 
     def loadView(self, layoutID, viewClass, *args, **kwargs):
-        pyView = self.getView(layoutID)
+        pyView = self.getViewByLayoutID(layoutID)
         if pyView is None:
             pyView = viewClass(layoutID, *args, **kwargs)
             pyView.load()

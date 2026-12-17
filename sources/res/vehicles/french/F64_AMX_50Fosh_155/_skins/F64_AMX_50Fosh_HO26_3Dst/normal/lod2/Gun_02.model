@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/normal/lod3/Gun_02</parent>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-0.390023 -0.379665 0.207612</min>
+		<max>0.398032 0.395565 5.658859</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/normal/lod2/Gun_02</nodefullVisual>
+</root>

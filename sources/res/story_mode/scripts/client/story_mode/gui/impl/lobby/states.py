@@ -10,9 +10,11 @@ from gui.impl.gen import R
 from gui.lobby_state_machine.states import GuiImplViewLobbyState, SubScopeSubLayerState, LobbyStateFlags, LobbyStateDescription, TopScopeTopLayerState, ViewLobbyState
 from gui.lobby_state_machine.transitions import HijackTransition
 from helpers import dependency
+from skeletons.gui.app_loader import IAppLoader
 from story_mode.gui.impl.lobby.mission_selection_view import MissionSelectionView
 from story_mode.gui.story_mode_gui_constants import VIEW_ALIAS
 from story_mode.skeletons.story_mode_controller import IStoryModeController
+_OPAQUE_BACKGROUND_ALPHA = 1.0
 
 def registerStates(machine):
     machine.addState(StoryModeState())
@@ -30,12 +32,17 @@ def registerTransitions(machine):
 class StoryModeState(GuiImplViewLobbyState):
     STATE_ID = 'storyMode'
     VIEW_KEY = ViewKey(MissionSelectionView.LAYOUT_ID)
+    __appLoader = dependency.descriptor(IAppLoader)
 
     def __init__(self, flags=StateFlags.UNDEFINED):
         super(StoryModeState, self).__init__(MissionSelectionView, flags=flags | LobbyStateFlags.HANGAR, scope=ScopeTemplates.LOBBY_SUB_SCOPE)
 
     def getNavigationDescription(self):
         return LobbyStateDescription(title=backport.text(R.strings.sm_lobby.headerButtons.battle.types.story_mode()))
+
+    def _onEntered(self, event):
+        self.__appLoader.getApp().setBackgroundAlpha(_OPAQUE_BACKGROUND_ALPHA)
+        super(StoryModeState, self)._onEntered(event)
 
 
 @TopScopeTopLayerState.parentOf

@@ -1,30 +1,11 @@
-from enum import Enum
-from frameworks.wulf import Array, ViewModel
+from frameworks.wulf import Array
+from comp7.gui.impl.gen.view_models.views.lobby.base_event_state_model import BaseEventStateModel
 
-class State(Enum):
-    NONE = 'none'
-    BAN = 'ban'
-    PREANNOUNCE = 'preannounce'
-    NOVEHICLES = 'noVehicles'
-    NOTENOUGHVEHICLES = 'notEnoughVehicles'
-    QUALIFICATION = 'qualification'
-    CEASEFIREAVAILABLE = 'ceasefireAvailable'
-    CEASEFIREUNAVAILABLE = 'ceasefireUnavailable'
-    MODEOFFLINE = 'modeOffline'
-    SEASONEND = 'seasonEnd'
-
-
-class AlertMessageModel(ViewModel):
+class AlertMessageModel(BaseEventStateModel):
     __slots__ = ('onClick', )
 
     def __init__(self, properties=5, commands=1):
         super(AlertMessageModel, self).__init__(properties=properties, commands=commands)
-
-    def getState(self):
-        return State(self._getString(0))
-
-    def setState(self, value):
-        self._setString(0, value.value)
 
     def getBanTimeleftInSeconds(self):
         return self._getNumber(1)
@@ -56,7 +37,6 @@ class AlertMessageModel(ViewModel):
 
     def _initialize(self):
         super(AlertMessageModel, self)._initialize()
-        self._addStringProperty('state')
         self._addNumberProperty('banTimeleftInSeconds', 0)
         self._addStringProperty('startEventDateTime', '')
         self._addArrayProperty('levels', Array())

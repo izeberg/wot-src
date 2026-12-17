@@ -32,6 +32,9 @@ class ILSController(IGameController):
     def isMetaInfoEnabled(self):
         raise NotImplementedError
 
+    def isWelcomeScreenEnabled(self):
+        raise NotImplementedError
+
     def isLootBoxEntryPointEnabled(self):
         raise NotImplementedError
 

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewSettings
 from gui.impl.gen.resources import R
 from gui.impl.pub.dialog_window import DialogContent

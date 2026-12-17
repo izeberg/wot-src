@@ -33,7 +33,10 @@ class CGFGameObjectContext(VScriptContext):
     @vse_get_property(SLOT_TYPE.ARENA, display_name='Arena', description='Returns current arena', aspects=[
      ASPECT.SERVER])
     def getArena(self):
-        return weakref.proxy(self.__arena)
+        if self.__arena is None:
+            return
+        else:
+            return weakref.proxy(self.__arena)
 
     @vse_event_out((), display_name='OnClick', description='Reacts on click on game object                      (only if go have CollisionComponent, IsSelectableComponent, VSEComponent)', aspects=[
      ASPECT.CLIENT, ASPECT.HANGAR])

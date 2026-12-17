@@ -39,7 +39,7 @@ class MemoryCriticalController(object):
         self.__loweredSettings = [ t for t in BigWorld.graphicsSettings() if t[0] == 'TEXTURE_QUALITY'
                                  ]
         texQuality = BigWorld.getGraphicsSetting('TEXTURE_QUALITY')
-        isLowPreset = BigWorld.isForwardPipeline() or BigWorld.isSimplifiedPipeline()
+        isLowPreset = BigWorld.isSimplifiedPipeline()
         textureSettings = [ t for t in self.__loweredSettings if t[0] == 'TEXTURE_QUALITY' ][0][2]
         textureMinQuality = len(textureSettings) - 1
         if textureSettings[textureMinQuality][0] == 'OFF':

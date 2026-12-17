@@ -1,6 +1,7 @@
-import logging
+from __future__ import absolute_import
+import logging, typing
 from copy import deepcopy
-import typing
+from future.utils import viewitems
 from adisp import adisp_async, adisp_process
 from gui.battle_pass.battle_pass_award import awardsFactory
 from gui.impl.lobby.awards.packers import getMultipleProductAwardsBonusPacker
@@ -18,7 +19,7 @@ if typing.TYPE_CHECKING:
 _logger = logging.getLogger(__name__)
 
 def _addCompensation(compensation, toUpdate):
-    for ckey, cValue in compensation.iteritems():
+    for ckey, cValue in viewitems(compensation):
         if ckey not in toUpdate:
             toUpdate[ckey] = cValue
         else:
@@ -27,7 +28,7 @@ def _addCompensation(compensation, toUpdate):
                 if isinstance(toUpdDataStruct, dict):
                     toUpdDataStruct.update(cValue)
                 elif isinstance(toUpdDataStruct, list):
-                    for kCV, vCV in cValue.iteritems():
+                    for kCV, vCV in viewitems(cValue):
                         toUpdDataStruct.append({kCV: vCV})
 
             elif isinstance(cValue, list):
@@ -48,11 +49,11 @@ class _OrderHelper(object):
         order = [ item[0] for item in order ]
         sortedList = []
         for oItem in order:
-            for orderK, orderV in oItem.iteritems():
+            for orderK, orderV in viewitems(oItem):
                 if orderK in validData:
                     validSection = validData[orderK]
                     if isinstance(orderV, dict):
-                        for orderKV in orderV.iterkeys():
+                        for orderKV in orderV:
                             validItem = cls._getItemByDictKey(orderKV, validSection)
                             if validItem is not None:
                                 sortedList.append({orderK: {orderKV: validItem}})

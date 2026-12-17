@@ -8,6 +8,7 @@ from helpers import dependency
 from skeletons.gui.battle_session import IBattleSessionProvider
 EdgeHighlightComponentArgs = namedtuple('EdgeHighlightComponentArgs', [
  'colorIndex', 'drawMode', 'filled', 'isPlayer'])
+HIGHLIGHT_CUSTOM_ID = 4
 
 @registerComponent
 class Highlighter(object):
@@ -19,6 +20,7 @@ class Highlighter(object):
     HIGHLIGHT_ON = 2
     HIGHLIGHT_DISABLED = 4
     HIGHLIGHT_SUSPENDED = 8
+    HIGHLIGHT_CUSTOM = 16
     status = property(lambda self: self.__highlightStatus)
     sessionProvider = dependency.descriptor(IBattleSessionProvider)
 
@@ -27,19 +29,24 @@ class Highlighter(object):
         return self.__highlightStatus & self.HIGHLIGHT_ON and not self.isDisabled
 
     @property
+    def isCustomOn(self):
+        return self.__highlightStatus & self.HIGHLIGHT_CUSTOM and not self.isDisabled
+
+    @property
     def isDisabled(self):
         return self.__highlightStatus & self.HIGHLIGHT_DISABLED
 
     @property
     def isSimpleEdge(self):
-        return self.isOn and self.__highlightStatus & self.HIGHLIGHT_SIMPLE
+        return (self.isOn or self.isCustomOn) and self.__highlightStatus & self.HIGHLIGHT_SIMPLE
 
     def __init__(self, enabled):
         self.__vehicleRef = None
         self.__highlightStatus = self.HIGHLIGHT_OFF if enabled else self.HIGHLIGHT_DISABLED
         self.__isPlayersVehicle = False
-        self.__suspendedHighlightArgs = None
+        self.__suspendedHighlightArgs = {}
         self.__forceSimpleEdge = False
+        self.__customPriority = False
         return
 
     def setVehicle(self, vehicle):
@@ -82,20 +89,20 @@ class Highlighter(object):
     def suspendHighlight(self):
         self.__highlightStatus |= self.HIGHLIGHT_SUSPENDED
         vehicle = self.__getVehicle()
-        if self.isOn and vehicle is not None and not self.isDisabled:
+        if (self.isOn or self.isCustomOn) and vehicle is not None and not self.isDisabled:
             BigWorld.wgDelEdgeDetectEntity(vehicle)
         return
 
     def resumeHighlight(self):
         if self.__highlightStatus & self.HIGHLIGHT_SUSPENDED:
             self.__highlightStatus &= ~self.HIGHLIGHT_SUSPENDED
-            if self.__suspendedHighlightArgs is not None:
-                enable, forceSimpleEdge = self.__suspendedHighlightArgs
-                self.highlight(enable, forceSimpleEdge)
-                self.__suspendedHighlightArgs = None
+            if self.__suspendedHighlightArgs:
+                suspendedArgs, self.__suspendedHighlightArgs = self.__suspendedHighlightArgs, {}
+                for enable, forceSimpleEdge, colorIdx, customPriority in suspendedArgs.values():
+                    self.highlight(enable, forceSimpleEdge, colorIdx=colorIdx, customPriority=customPriority)
+
             else:
                 self.highlight(self.isOn, self.__forceSimpleEdge, afterSuspend=True)
-        return
 
     def destroy(self):
         self.deactivate()
@@ -108,44 +115,55 @@ class Highlighter(object):
         if vehicle is not None:
             if self.isOn and not self.isDisabled:
                 self.__highlightStatus &= ~self.HIGHLIGHT_ON
+            if self.isCustomOn and not self.isDisabled:
+                self.__highlightStatus &= ~self.HIGHLIGHT_CUSTOM
             if not vehicle.isDestroyed:
                 self.__removeHighlightComponent(vehicle)
                 if vehicle.model is not None:
                     BigWorld.wgDelEdgeDetectEntity(vehicle)
         return
 
-    def highlight(self, enable, forceSimpleEdge=False, afterSuspend=False):
+    def highlight(self, enable, forceSimpleEdge=False, afterSuspend=False, colorIdx=-1, customPriority=None):
+        isCustomRequest = colorIdx == HIGHLIGHT_CUSTOM_ID
         if self.__highlightStatus & self.HIGHLIGHT_SUSPENDED:
-            self.__suspendedHighlightArgs = (enable, forceSimpleEdge)
+            self.__suspendedHighlightArgs[isCustomRequest] = (
+             enable, forceSimpleEdge, colorIdx, customPriority)
             return
         else:
-            if bool(enable) == bool(self.isOn) and not afterSuspend:
+            keepsPriority = customPriority is None or bool(customPriority) == self.__customPriority
+            channelOn = self.isCustomOn if isCustomRequest else self.isOn
+            if bool(enable) == bool(channelOn) and keepsPriority and not afterSuspend:
                 return
             vehicle = self.__getVehicle()
             if self.isDisabled or vehicle is None:
                 return
-            if self.isOn:
+            if self.isOn or self.isCustomOn:
                 BigWorld.wgDelEdgeDetectEntity(vehicle)
             args = EdgeHighlightComponentArgs(0, 1, False, True)
             self.__forceSimpleEdge = forceSimpleEdge
+            if customPriority is not None:
+                self.__customPriority = bool(customPriority)
+            channelBit = self.HIGHLIGHT_CUSTOM if isCustomRequest else self.HIGHLIGHT_ON
             if enable:
-                self.__highlightStatus |= self.HIGHLIGHT_ON
+                self.__highlightStatus |= channelBit
+            else:
+                if self.__isPlayersVehicle and forceSimpleEdge:
+                    self.__highlightStatus &= ~self.HIGHLIGHT_SIMPLE
+                self.__highlightStatus &= ~channelBit
+            if self.isOn or self.isCustomOn:
                 if self.__isPlayersVehicle:
                     if forceSimpleEdge:
                         self.__highlightStatus |= self.HIGHLIGHT_SIMPLE
                         args = EdgeHighlightComponentArgs(0, 0, False, False)
                     else:
                         args = EdgeHighlightComponentArgs(0, 1, False, True)
+                elif self.isCustomOn and (self.__customPriority or not self.isOn):
+                    args = EdgeHighlightComponentArgs(HIGHLIGHT_CUSTOM_ID, 0, False, False)
                 else:
                     arenaDP = self.sessionProvider.getArenaDP()
                     isAllyTeam = arenaDP.isAllyTeam(vehicle.publicInfo['team'])
                     teamNum = 2 if isAllyTeam else 1
                     args = EdgeHighlightComponentArgs(teamNum, 0, False, False)
-            else:
-                if self.__isPlayersVehicle and forceSimpleEdge:
-                    self.__highlightStatus &= ~self.HIGHLIGHT_SIMPLE
-                    args = (0, 1, False, True)
-                self.__highlightStatus &= ~self.HIGHLIGHT_ON
             self.__doHighlightOperation(vehicle, self.__highlightStatus, args)
             return
 
@@ -156,14 +174,14 @@ class Highlighter(object):
             return
 
     def __doHighlightOperation(self, vehicle, status, args):
-        if not status & self.HIGHLIGHT_ON:
+        if not status & (self.HIGHLIGHT_ON | self.HIGHLIGHT_CUSTOM):
             BigWorld.wgDelEdgeDetectEntity(vehicle)
         self.__updateHighlightComponent(vehicle, status, args)
 
     def __updateHighlightComponent(self, vehicle, status, args):
         appearance = vehicle.appearance
         if appearance is not None:
-            isOn = status & self.HIGHLIGHT_ON
+            isOn = status & (self.HIGHLIGHT_ON | self.HIGHLIGHT_CUSTOM)
             root = appearance.gameObject
             if root is None or not root.valid:
                 return
@@ -174,7 +192,7 @@ class Highlighter(object):
         return
 
     def __removeHighlightComponent(self, vehicle):
-        appearance = vehicle.appearance
+        appearance = getattr(vehicle, 'appearance', None)
         if appearance is not None:
             appearance.gameObject.removeComponent(EdgeHighlightComponent)
         return
@@ -186,5 +204,5 @@ class HighlighterSystem(CGF.System):
 
     def update(self):
         for go, highlighter, edgeHighlight in self.reaction(self.Activate):
-            if not highlighter.isOn:
+            if not highlighter.isOn and not highlighter.isCustomOn:
                 go.removeComponent(edgeHighlight)

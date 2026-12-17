@@ -17,10 +17,10 @@ class PageState(IntEnum):
 
 class ProgressionModel(ProgressionBaseModel):
     __slots__ = ('onSelectDay', 'onOpenCustomization', 'onCustomizationProgressShown',
-                 'onOpenVehicleStats', 'onRefresh')
+                 'onOpenVehicleStats', 'onRefresh', 'onOpenSeasonStats')
     DEFAULT_SELECTED_DAY = -1
 
-    def __init__(self, properties=19, commands=5):
+    def __init__(self, properties=19, commands=6):
         super(ProgressionModel, self).__init__(properties=properties, commands=commands)
 
     @property
@@ -169,3 +169,4 @@ class ProgressionModel(ProgressionBaseModel):
         self.onCustomizationProgressShown = self._addCommand('onCustomizationProgressShown')
         self.onOpenVehicleStats = self._addCommand('onOpenVehicleStats')
         self.onRefresh = self._addCommand('onRefresh')
+        self.onOpenSeasonStats = self._addCommand('onOpenSeasonStats')

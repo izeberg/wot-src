@@ -95,4 +95,24 @@
 			</action>
 		</actions>
 	</profile>
+	<profile>
+		<profileName>HOLD_ABILITY_INPUT_PROFILE</profileName>
+		<layer>AVATAR_INPUT_LAYER</layer>
+		<priority>10</priority>
+		<activate>false</activate>
+		<actions>
+			<action>
+				<type>KeyInputAction</type>
+				<name>HOLD_ABILITY_INPUT_ACTION</name>
+				<command>CMD_CM_SPECIAL_ABILITY</command>
+				<triggers>
+					<trigger>
+						<type>InputTriggerHold</type>
+						<holdTime>2</holdTime>
+					</trigger>
+				</triggers>
+				<isConsuming>false</isConsuming>
+			</action>
+		</actions>
+	</profile>
 </root>

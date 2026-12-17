@@ -8,6 +8,14 @@
 		<British_Wireless_set_N19_EASY_LS_BOT>5997</British_Wireless_set_N19_EASY_LS_BOT>
 		<British_Wireless_set_N19_MEDIUM_LS_BOT>5998</British_Wireless_set_N19_MEDIUM_LS_BOT>
 		<British_Wireless_set_N19_HARD_LS_BOT>5999</British_Wireless_set_N19_HARD_LS_BOT>
+		<C45_GB48_FV215b_183_LS_BOT>6001</C45_GB48_FV215b_183_LS_BOT>
+		<C45_GB86_Centurion_Action_X_LS_BOT>6004</C45_GB86_Centurion_Action_X_LS_BOT>
+		<C45A_GB97_Chimera_LS_BOT>6005</C45A_GB97_Chimera_LS_BOT>
+		<C42_VHF_GB100_Manticore_LS_BOT>6006</C42_VHF_GB100_Manticore_LS_BOT>
+		<A41_GB106_Cobra_LS_BOT>6007</A41_GB106_Cobra_LS_BOT>
+		<C45A_Gonsalo_GB115_Gonsalo_LS_BOT>6008</C45A_Gonsalo_GB115_Gonsalo_LS_BOT>
+		<C13B42_GB120_Concept_No_5_LS_BOT>6009</C13B42_GB120_Concept_No_5_LS_BOT>
+		<C42_GB12_Conqueror_LS_PLAYER>6010</C42_GB12_Conqueror_LS_PLAYER>
 	</ids>
 	<shared>
 		<C42_LS_BOT>
@@ -103,5 +111,122 @@
 			<maxRegenHealth>96</maxRegenHealth>
 			<repairCost>3</repairCost>
 		</British_Wireless_set_N19_HARD_LS_BOT>
+		<C45_GB48_FV215b_183_LS_BOT>
+			<userString>#gb_vehicles:C45</userString>
+			<tags/>
+			<level>10</level>
+			<price>45600</price>
+			<notInShop>true</notInShop>
+			<weight>40</weight>
+			<distance>700</distance>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>108</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</C45_GB48_FV215b_183_LS_BOT>
+		<C45_GB86_Centurion_Action_X_LS_BOT>
+			<userString>#gb_vehicles:C45</userString>
+			<tags/>
+			<level>10</level>
+			<price>45600</price>
+			<notInShop>true</notInShop>
+			<weight>40</weight>
+			<distance>700</distance>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>108</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</C45_GB86_Centurion_Action_X_LS_BOT>
+		<C45A_GB97_Chimera_LS_BOT>
+			<userString>#gb_vehicles:C45A</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>40</weight>
+			<distance>700</distance>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>108</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</C45A_GB97_Chimera_LS_BOT>
+		<C42_VHF_GB100_Manticore_LS_BOT>
+			<userString>#gb_vehicles:C42_VHF</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>40</weight>
+			<distance>700</distance>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>108</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</C42_VHF_GB100_Manticore_LS_BOT>
+		<A41_GB106_Cobra_LS_BOT>
+			<userString>#gb_vehicles:A41</userString>
+			<tags/>
+			<notInShop>true</notInShop>
+			<level>9</level>
+			<price>29400</price>
+			<weight>40</weight>
+			<distance>700</distance>
+			<maxHealth>160</maxHealth>
+			<maxRegenHealth>96</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</A41_GB106_Cobra_LS_BOT>
+		<C45A_Gonsalo_GB115_Gonsalo_LS_BOT>
+			<userString>#gb_vehicles:C45A_Gonsalo</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>40</weight>
+			<distance>700</distance>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>108</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</C45A_Gonsalo_GB115_Gonsalo_LS_BOT>
+		<C13B42_GB120_Concept_No_5_LS_BOT>
+			<userString>#gb_vehicles:C13B42</userString>
+			<tags/>
+			<level>10</level>
+			<price>55000</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>700</distance>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>108</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</C13B42_GB120_Concept_No_5_LS_BOT>
+		<C42_GB12_Conqueror_LS_PLAYER>
+			<userString>#gb_vehicles:C42</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>40</weight>
+			<distance>750</distance>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>108</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</C42_GB12_Conqueror_LS_PLAYER>
 	</shared>
 </root>

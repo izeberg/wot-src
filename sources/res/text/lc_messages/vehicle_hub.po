@@ -81,6 +81,12 @@ msgstr ""
 "перемещения по полю боя. При активации реактивные ускорители уменьшают "
 "манёвренность и не могут быть отключены вручную."
 
+msgid "abilities/common/description/selfHPRecovery"
+msgstr ""
+"Машина может остановиться для проведения полевого ремонта, восстановления "
+"прочности и починки повреждённых модулей. Во время ремонта машина не может "
+"двигаться, но способна вести огонь, отражая атаки противника."
+
 msgid "abilities/common/description/shellParamsSwitcher"
 msgstr ""
 "Орудие этой машины оснащено специальными устройствами, которые позволяют "
@@ -147,11 +153,17 @@ msgstr "Скоростной режим"
 msgid "abilities/common/name/magazineGun"
 msgstr "Магазин заряжания"
 
+msgid "abilities/common/name/menacingGaze"
+msgstr "Система сопровождения цели"
+
 msgid "abilities/common/name/overheatGun"
 msgstr "Автоматическая пушка с системой контроля температуры"
 
 msgid "abilities/common/name/rocketAcceleration"
 msgstr "Реактивные ускорители"
+
+msgid "abilities/common/name/selfHPRecovery"
+msgstr "Система аварийного восстановления"
 
 msgid "abilities/common/name/shellParamsSwitcher"
 msgstr "Система калибровки снаряда"
@@ -173,6 +185,10 @@ msgstr "Залповый режим"
 
 msgid "abilities/common/shortDescription/combatThrottle"
 msgstr "Улучшает манёвренность, не ухудшая характеристики орудия."
+
+msgid "abilities/common/shortDescription/menacingGaze"
+msgstr ""
+"Отметьте машину противника, чтобы повысить точность и урон ваших выстрелов."
 
 msgid "abilities/common/shortDescription/overheatGun"
 msgstr ""
@@ -259,6 +275,21 @@ msgstr ""
 "полным зарядом после перезарядки обладают оптимальными баллистическими "
 "характеристиками."
 
+msgid "abilities/special/description/menacingGaze"
+msgstr ""
+"Отметьте машину противника, чтобы повысить уровень сопровождения. Чем дольше"
+" вы держите её на прицеле или стреляете по ней, тем выше точность и урон "
+"ваших выстрелов. При отведении прицела в сторону эффекты будут постепенно "
+"ослабевать, пока вы снова не сфокусируетесь на отмеченной цели."
+
+msgid "abilities/special/description/mobilityRamming"
+msgstr ""
+"При полном заряде систему можно активировать, чтобы повысить мобильность и "
+"защиту от тарана за счёт снижения скорости поворота ходовой. Система "
+"заряжается пассивно, а также при попаданиях по противнику. Если во время "
+"действия системы противник получает достаточно урона тараном, его "
+"мобильность и скорость перезарядки снижаются."
+
 msgid "abilities/special/description/overheatGun"
 msgstr ""
 "Это орудие не требует перезарядки. Каждый выстрел нагревает его: чем выше "
@@ -300,6 +331,15 @@ msgstr ""
 "скорости, когда он больше всего нужен. Ускорители нагреваются и им нужно "
 "время, чтобы остыть перед повторным использованием. В противном случае они "
 "перегреются и временно отключатся."
+
+msgid "abilities/special/description/replaceableStacks"
+msgstr "?empty?"
+
+msgid "abilities/special/description/selfHPRecovery"
+msgstr ""
+"Машина может остановиться для проведения полевого ремонта, восстановления "
+"прочности и починки повреждённых модулей. Во время ремонта машина не может "
+"двигаться, но способна вести огонь, отражая атаки противника."
 
 msgid "abilities/special/description/shellCalibration"
 msgstr ""
@@ -404,6 +444,12 @@ msgstr "Таранная компоновка"
 msgid "abilities/special/name/lowChargeShot"
 msgstr "Многозарядная система заряжания"
 
+msgid "abilities/special/name/menacingGaze"
+msgstr "Система сопровождения цели"
+
+msgid "abilities/special/name/mobilityRamming"
+msgstr "Система импульсного ускорения"
+
 msgid "abilities/special/name/overheatGun"
 msgstr "Автоматическая пушка с системой контроля температуры"
 
@@ -421,6 +467,12 @@ msgstr "Индукционный дожигатель заряда"
 
 msgid "abilities/special/name/rechargeableNitro"
 msgstr "Жидкотопливный ускоритель"
+
+msgid "abilities/special/name/replaceableStacks"
+msgstr "?empty?"
+
+msgid "abilities/special/name/selfHPRecovery"
+msgstr "Система аварийного восстановления"
 
 msgid "abilities/special/name/shellCalibration"
 msgstr "Регулируемый взрыватель"
@@ -503,6 +555,15 @@ msgstr ""
 "Специальная механика орудия, которая позволяет выстрелить раньше за счёт "
 "снижения эффективности снаряда."
 
+msgid "abilities/special/shortDescription/menacingGaze"
+msgstr ""
+"Отметьте машину противника, чтобы повысить точность и урон ваших выстрелов."
+
+msgid "abilities/special/shortDescription/mobilityRamming"
+msgstr ""
+"Повышает мобильность, уменьшает получаемый при таране урон, а также снижает "
+"мобильность и скорость перезарядки противника."
+
 msgid "abilities/special/shortDescription/overheatGun"
 msgstr ""
 "Система обеспечивает непрерывную стрельбу без перезарядки и контролирует "
@@ -532,6 +593,14 @@ msgid "abilities/special/shortDescription/rechargeableNitro"
 msgstr ""
 "Ускорители, которые можно активировать в любой момент для резкого прироста "
 "скорости."
+
+msgid "abilities/special/shortDescription/replaceableStacks"
+msgstr "?empty?"
+
+msgid "abilities/special/shortDescription/selfHPRecovery"
+msgstr ""
+"Машина может остановиться для проведения полевого ремонта, который "
+"восстанавливает прочность и чинит повреждённые модули."
 
 msgid "abilities/special/shortDescription/shellCalibration"
 msgstr ""
@@ -587,6 +656,13 @@ msgstr ""
 "манёвренность, сохраняя при этом комфорт управления орудием. Это позволяет "
 "вести динамичные сражения без ущерба для боевой эффективности."
 
+msgid "characteristics/abilities/common/description/menacingGaze"
+msgstr ""
+"Отметьте машину противника, чтобы повысить уровень сопровождения. Чем дольше"
+" вы держите её на прицеле или стреляете по ней, тем выше точность и урон "
+"ваших выстрелов. При отведении прицела в сторону эффекты будут постепенно "
+"ослабевать, пока вы снова не сфокусируетесь на отмеченной цели."
+
 msgid "characteristics/abilities/common/description/overheatGun"
 msgstr ""
 "Это орудие не требует перезарядки. Каждый выстрел нагревает его: чем выше "
@@ -599,6 +675,17 @@ msgstr ""
 "Орудие оснащено устройствами, которые позволяют изменять некоторые параметры"
 " снаряда перед выстрелом. В окне снаряжения указано, какие характеристики "
 "боеприпаса изменятся при переключении режима огня."
+
+msgid ""
+"characteristics/abilities/section_header/mobilityRamming/rammingEffect/description"
+msgstr ""
+"Нанесите не менее {{icon}} {{@ class highlighted}}100 ед.{{/}} урона, "
+"протаранив противника передней частью вашей машины, чтобы наложить таранный "
+"эффект, снижающий его мобильность и скорость перезарядки."
+
+msgid ""
+"characteristics/abilities/section_header/mobilityRamming/rammingEffect/title"
+msgstr "Таранный эффект"
 
 msgid "characteristics/abilities/special/description/accuracyStacks"
 msgstr ""
@@ -683,6 +770,21 @@ msgstr ""
 "полным зарядом после перезарядки обладают оптимальными баллистическими "
 "характеристиками."
 
+msgid "characteristics/abilities/special/description/menacingGaze"
+msgstr ""
+"Отметьте машину противника, чтобы повысить уровень сопровождения. Чем дольше"
+" вы держите её на прицеле или стреляете по ней, тем выше точность и урон "
+"ваших выстрелов. При отведении прицела в сторону эффекты будут постепенно "
+"ослабевать, пока вы снова не сфокусируетесь на отмеченной цели."
+
+msgid "characteristics/abilities/special/description/mobilityRamming"
+msgstr ""
+"При полном заряде систему можно активировать, чтобы повысить мобильность и "
+"защиту от урона при таране за счёт снижения скорости поворота ходовой. "
+"Система заряжается пассивно, а также при попаданиях по противнику — как с "
+"пробитием, так и без. Лобовой таран противника при активированной системе "
+"временно снижает его мобильность и скорость перезарядки."
+
 msgid "characteristics/abilities/special/description/overheatGun"
 msgstr ""
 "Это орудие не требует перезарядки. Каждый выстрел нагревает его: чем выше "
@@ -732,6 +834,12 @@ msgstr ""
 "недоступны до остывания. Это значит, что их нельзя использовать непрерывно. "
 "При критическом уровне нагрева ускорители временно отключаются — планируйте "
 "свои действия, чтобы не оказаться застигнутым врасплох."
+
+msgid "characteristics/abilities/special/description/selfHPRecovery"
+msgstr ""
+"Машина может остановиться для проведения полевого ремонта, восстановления "
+"прочности и починки повреждённых модулей. Во время ремонта машина не может "
+"двигаться, но способна вести огонь, отражая атаки противника."
 
 msgid "characteristics/abilities/special/description/shellCalibration"
 msgstr ""
@@ -913,6 +1021,9 @@ msgstr "пересадка экипажа без штрафов"
 msgid "overview/benefits/premium/description/experience"
 msgstr "боевого опыта и опыта экипажа"
 
+msgid "overview/benefits/premium/description/freeXpReserve"
+msgstr "можно заработать для хранилища ресурсов"
+
 msgid "overview/benefits/premium/name/bonds"
 msgstr "Боны"
 
@@ -925,6 +1036,9 @@ msgstr "Бесплатная"
 msgid "overview/benefits/premium/name/experience"
 msgstr "Больше"
 
+msgid "overview/benefits/premium/name/freeXpReserve"
+msgstr "Свободный опыт"
+
 msgid "overview/benefits/special/name/bonds"
 msgstr "Заработать боны"
 
@@ -936,6 +1050,9 @@ msgstr "Бесплатная пересадка"
 
 msgid "overview/benefits/special/name/experience"
 msgstr "Больше опыта"
+
+msgid "overview/benefits/special/name/freeXpReserve"
+msgstr "Свободный опыт"
 
 msgid "overview/benefits/special/name/repairKit"
 msgstr "Бесплатный ремкомплект"

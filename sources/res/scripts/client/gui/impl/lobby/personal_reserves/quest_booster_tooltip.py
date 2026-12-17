@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewSettings
 from gui.goodies.goodie_items import Booster, getFullNameForBoosterIcon
 from gui.impl.common.personal_reserves.personal_reserves_shared_model_utils import fillBoosterModelWithData
@@ -29,8 +30,8 @@ class QuestBoosterTooltip(ViewImpl):
         boosters = getBoostersInGroup(booster, self.goodiesCache)
         with self.viewModel.transaction() as (model):
             fillBoosterModelWithData(model, booster)
-            model.setWillExpireAfter(int((booster.expireAfter or 0) / ONE_DAY))
+            model.setWillExpireAfter((booster.expireAfter or 0) // ONE_DAY)
             if boosters:
                 model.setInDepot(sum(inDepotBooster.count for inDepotBooster in boosters))
                 model.setInDepotExpirableAmount(sum(inDepotBooster.getExpiringAmount() for inDepotBooster in boosters))
-            model.setIconId(getFullNameForBoosterIcon(booster.boosterType, isPremium=booster.getIsPremium(), isExpirable=bool(booster.expireAfter or 0)))
+            model.setIconId(getFullNameForBoosterIcon(booster.boosterType, isPremium=booster.getIsPremium(), isExpirable=bool(booster.expireAfter)))

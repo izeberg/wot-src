@@ -1,7 +1,6 @@
-import BigWorld
-from typing import Any, Optional
-import SoundGroups
-from base_crew_dialog_template_view import BaseCrewDialogTemplateView
+from __future__ import absolute_import
+import BigWorld, typing, SoundGroups
+from gui.impl.lobby.crew.dialogs.base_crew_dialog_template_view import BaseCrewDialogTemplateView
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.customization.shared import getPurchaseGoldForCredits, getPurchaseMoneyState, MoneyForPurchase
 from gui.impl.auxiliary.tankman_operations import packSkills, packBaseTankman
@@ -22,13 +21,15 @@ from gui.impl.pub.dialog_window import DialogButtons
 from gui.shared import event_dispatcher
 from gui.shared.gui_items.Tankman import Tankman, NO_SLOT
 from gui.shared.gui_items.Vehicle import Vehicle, VEHICLE_TAGS
-from gui.shared.gui_items.gui_item_economics import ItemPrice
 from gui.shared.gui_items.items_actions import factory
 from gui.shop import showBuyGoldForCrew
 from helpers import dependency
 from items.tankmen import TankmanDescr
 from skeletons.gui.app_loader import IAppLoader
 from skeletons.gui.shared import IItemsCache
+if typing.TYPE_CHECKING:
+    from typing import Any, Optional
+    from gui.shared.gui_items.gui_item_economics import ItemPrice
 _LOC = R.strings.dialogs.retrain
 
 class RetrainSingleDialog(BaseCrewDialogTemplateView):
@@ -53,7 +54,7 @@ class RetrainSingleDialog(BaseCrewDialogTemplateView):
         ro = Tankman.TANKMEN_ROLES_ORDER
         vehicleRoles = list(dict.fromkeys([ role[0] for role in self._vehicle.descriptor.type.crewRoles if role[0] in self._nativeTankmanRoles
                                           ]))
-        self._roles = sorted(vehicleRoles, cmp=lambda a, b: ro[a] - ro[b])
+        self._roles = sorted(vehicleRoles, key=lambda role: ro[role])
         if self._tankman.role in self._roles:
             self._roles.remove(self._tankman.role)
             self._lastChangeRoleChecked = self._isRoleChangeForced = False

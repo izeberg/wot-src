@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import logging
+from future.utils import viewitems
 from typing import TYPE_CHECKING
 from frameworks.wulf import Array, ViewSettings
 from gui.customization.shared import getSingleVehicleForCustomization
@@ -308,7 +310,7 @@ def _setVehicleInfoModel(model, vehicle):
 
 @dependency.replace_none_kwargs(itemsCache=IItemsCache)
 def _iterVehicles(rewards, itemsCache=None):
-    return ((itemsCache.items.getItemByCD(vehicleCD), compensationData.get('compensatedNumber', 0)) for vehiclesData in rewards.get(Type.VEHICLES.value, {}) for vehicleCD, compensationData in vehiclesData.iteritems())
+    return ((itemsCache.items.getItemByCD(vehicleCD), compensationData.get('compensatedNumber', 0)) for vehiclesData in rewards.get(Type.VEHICLES.value, {}) for vehicleCD, compensationData in viewitems(vehiclesData))
 
 
 @dependency.replace_none_kwargs(customization=ICustomizationService)
@@ -322,7 +324,7 @@ def _iter2DStyles(rewards, customization=None):
 
 
 def _iterRecruits(rewards):
-    for tokenID, tokenData in rewards.get('tokens').iteritems():
+    for tokenID, tokenData in viewitems(rewards.get('tokens')):
         recruit = getRecruitInfo(tokenID)
         if recruit is not None:
             yield (
@@ -350,12 +352,12 @@ def _iterAttachments(rewards, customization=None):
 
 @dependency.replace_none_kwargs(itemsCache=IItemsCache)
 def _iterItems(rewards, itemsCache=None):
-    return ((itemsCache.items.getItemByCD(itemCD), count) for itemCD, count in rewards.get('items', {}).iteritems())
+    return ((itemsCache.items.getItemByCD(itemCD), count) for itemCD, count in viewitems(rewards.get('items', {})))
 
 
 @dependency.replace_none_kwargs(goodiesCache=IGoodiesCache)
 def _iterGoodies(rewards, goodiesCache=None):
-    return ((goodiesCache.getGoodie(goodieID), data['count']) for goodieID, data in rewards.get('goodies', {}).iteritems())
+    return ((goodiesCache.getGoodie(goodieID), data['count']) for goodieID, data in viewitems(rewards.get('goodies', {})))
 
 
 def _getItemIcons(item):

@@ -1,7 +1,7 @@
+from __future__ import absolute_import
 import logging, typing
 from account_helpers.settings_core.settings_constants import GAME
 from constants import Configs
-from frameworks.wulf import ViewEvent, View
 from gui.impl.pub.view_impl import ViewImpl
 from frameworks.wulf import ViewSettings
 from helpers import dependency
@@ -14,6 +14,8 @@ from gui.impl.lobby.platoon.platoon_helpers import convertTierFilterToList
 from gui.impl.lobby.platoon.tooltip.platoon_alert_tooltip import AlertTooltip
 from skeletons.gui.lobby_context import ILobbyContext
 from gui.impl import backport
+if typing.TYPE_CHECKING:
+    from frameworks.wulf import ViewEvent, View
 _logger = logging.getLogger(__name__)
 _strButtons = R.strings.platoon.buttons
 

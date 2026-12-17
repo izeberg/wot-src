@@ -51,7 +51,7 @@ class StatsConfiguration(object):
                  'vehiclesCount', 'node', 'xp', 'dailyXP', 'minRentPrice', 'restorePrice',
                  'rentals', 'slotIdx', 'futureRentals', 'isAwardWindow', 'showBonus',
                  'showRankedBonusBattle', 'showCompatibles', 'withSlots', 'isStaticInfoOnly',
-                 'showEarnCrystals')
+                 'showEarnCrystals', 'showFreeXpReserve')
 
     def __init__(self):
         self.vehicle = None
@@ -75,6 +75,7 @@ class StatsConfiguration(object):
         self.withSlots = False
         self.isStaticInfoOnly = False
         self.showEarnCrystals = True
+        self.showFreeXpReserve = True
         return
 
 
@@ -484,6 +485,7 @@ class HangarCarouselContext(CarouselContext):
         dynamicEconomics = self.__hangarGuiCtrl.dynamicEconomics
         value.showEarnCrystals = dynamicEconomics.checkCurrentCrystalRewards(default=value.showEarnCrystals)
         value.dailyXP = dynamicEconomics.checkCurrentBonusCaps(_CAPS.DAILY_MULTIPLIED_XP, default=value.dailyXP)
+        value.showFreeXpReserve = dynamicEconomics.checkCurrentBonusCaps(_CAPS.PIGGY_BANK_FREE_XP, default=value.showFreeXpReserve)
         return self.__applyRankedStatsConfiguration(item, value)
 
     def __applyRankedStatsConfiguration(self, item, value):
@@ -575,6 +577,21 @@ class HangarParamContext(BaseHangarParamContext):
         return g_currentPreviewVehicle.defaultItem or g_currentVehicle.item
 
 
+class InventoryVehicleParamContext(HangarParamContext):
+    __itemsCache = dependency.descriptor(IItemsCache)
+
+    def __init__(self, vehicleInvID):
+        super(InventoryVehicleParamContext, self).__init__()
+        self.__vehicleInvID = vehicleInvID
+
+    def getComparator(self):
+        return params_helper.similarCrewComparator(self.buildItem())
+
+    def buildItem(self, *args, **kwargs):
+        vehicle = self.__itemsCache.items.getVehicle(self.__vehicleInvID)
+        return vehicle or super(InventoryVehicleParamContext, self).buildItem()
+
+
 class PreviewParamContext(HangarParamContext):
 
     def __init__(self):
@@ -609,15 +626,15 @@ class TankSetupParamContext(HangarParamContext):
         self.formatters = NO_BONUS_SIMPLIFIED_SCHEME
 
     def getComparator(self):
-        return params_helper.similarCrewComparator(self.__getItem())
+        return params_helper.similarCrewComparator(self._getItem())
 
     def buildItem(self, *args, **kwargs):
-        return self.__getItem()
+        return self._getItem()
 
     def getBonusExtractor(self, vehicle, bonuses, paramName):
         return bonus_helper.TankSetupBonusExtractor(vehicle, bonuses, paramName)
 
-    def __getItem(self):
+    def _getItem(self):
         if self.__loadoutController.interactor is not None:
             return self.__loadoutController.interactor.getVehicleAfterInstall()
         else:

@@ -1,6 +1,7 @@
 from enum import Enum
 from logging import getLogger
 import typing
+from Event import Event
 from constants import ARENA_BONUS_TYPE
 from helpers import dependency
 from PlayerEvents import g_playerEvents
@@ -49,6 +50,7 @@ class BattleHintsOverlapController(IBattleHintsOverlapController):
     def __init__(self):
         super(BattleHintsOverlapController, self).__init__()
         self._hiddenViews = set()
+        self.onOverlapChanged = Event()
         g_playerEvents.onShowBattleHint += self._onHintShown
         g_playerEvents.onEmptyBattleHintsQueue += self._onEmptyHintsQueue
         g_playerEvents.onAvatarBecomeNonPlayer += self._clear
@@ -60,8 +62,13 @@ class BattleHintsOverlapController(IBattleHintsOverlapController):
         g_playerEvents.onEmptyBattleHintsQueue -= self._onEmptyHintsQueue
         g_playerEvents.onAvatarBecomeNonPlayer -= self._clear
         g_playerEvents.onAvatarBecomePlayer -= self._clear
+        self.onOverlapChanged.clear()
         self._hiddenViews = set()
         _logger.debug('Destroyed.')
+
+    @property
+    def isOverlapped(self):
+        return bool(self._hiddenViews)
 
     def hintShown(self, battleHint):
         self._onHintShown(battleHint)
@@ -71,20 +78,22 @@ class BattleHintsOverlapController(IBattleHintsOverlapController):
 
     def _onHintShown(self, battleHint):
         scope = battleHint.model.props.scope
-        page = self._getBattlePageView()
         scopeSettings = OVERLAP_SETTINGS.get(self._sessionProvider.arenaVisitor.getArenaBonusType(), {}).get(scope)
         if scopeSettings is None:
             return
         else:
+            page = self._getBattlePageView()
             if battleHint.model.props.skipOverlay:
                 viewsToShow = scopeSettings.intersection(self._hiddenViews)
-                page.setComponentsVisibilityWithFade(visible=viewsToShow)
-                self._hiddenViews = self._hiddenViews.difference(viewsToShow)
+                if page:
+                    page.setComponentsVisibilityWithFade(visible=viewsToShow)
+                self._setHiddenViews(self._hiddenViews.difference(viewsToShow))
                 return
             viewsToHide = scopeSettings.difference(self._hiddenViews)
-            if page and viewsToHide:
-                self._hiddenViews.update(viewsToHide)
-                page.setComponentsVisibilityWithFade(hidden=viewsToHide)
+            if viewsToHide:
+                self._setHiddenViews(self._hiddenViews.union(viewsToHide))
+                if page:
+                    page.setComponentsVisibilityWithFade(hidden=viewsToHide)
                 _logger.debug('onHintShown scope <%s>: hide panels <%s>', scope, viewsToHide)
             return
 
@@ -92,10 +101,16 @@ class BattleHintsOverlapController(IBattleHintsOverlapController):
         page = self._getBattlePageView()
         if page and self._hiddenViews:
             page.setComponentsVisibilityWithFade(visible=self._hiddenViews)
-            self._clear()
+        self._clear()
 
     def _clear(self):
-        self._hiddenViews = set()
+        self._setHiddenViews(set())
+
+    def _setHiddenViews(self, views):
+        wasOverlapped = self.isOverlapped
+        self._hiddenViews = views
+        if self.isOverlapped != wasOverlapped:
+            self.onOverlapChanged(self.isOverlapped)
 
     def _getBattlePageView(self):
         app = self._appLoader.getDefBattleApp()

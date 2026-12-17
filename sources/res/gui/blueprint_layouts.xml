@@ -404,7 +404,10 @@
 			china:Ch48_BZ_75
 			germany:G193_Pz_Kpfw_55
 			germany:G196_Versuchspanzer_57
-			germany:G198_Kampfpanzer_67</vehicles>
+			germany:G198_Kampfpanzer_67
+			czech:Cz48_STP_50
+			czech:Cz50_STP_65
+			czech:Cz51_STP_85</vehicles>
 		<front>
 			200 120 0.4 1.0
 			<!--BW_String-->
@@ -519,7 +522,8 @@
 		<vehicles>usa:A147_M_II_Y
 			usa:A143_M_V_Y
 			usa:A144_M_VI_Y
-			usa:A187_Ares_75</vehicles>
+			usa:A187_Ares_75
+			uk:GB120_Concept_No_5</vehicles>
 		<front>
 			200 120 0.45 1.0
 			<!--BW_String-->

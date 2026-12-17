@@ -1,7 +1,8 @@
-import weakref
-from functools import partial
-import typing
+from __future__ import absolute_import
+import typing, weakref
 from collections import namedtuple
+from functools import partial
+from future.utils import viewvalues
 from frameworks.wulf import ViewSettings
 from gui.impl.gen import R
 from gui.Scaleform.daapi.settings.views import VIEW_ALIAS
@@ -12,7 +13,7 @@ from frameworks.wulf.view.submodel_presenter import SubModelPresenter
 from gui.impl.pub import ViewImpl
 from helpers import uniprof
 if typing.TYPE_CHECKING:
-    from typing import Dict
+    from typing import Dict, Union
 _SubModelInfo = typing.NamedTuple('_SubModelInfo', [
  (
   'ID', AchievementsViews),
@@ -100,7 +101,7 @@ class AchievementMainView(BaseAchievementView):
         if self.__regionName:
             uniprof.exitFromRegion(self.__regionName)
             self.__regionName = None
-        for subModelInfo in self.__contentPresentersMap.itervalues():
+        for subModelInfo in viewvalues(self.__contentPresentersMap):
             subModelInfo.presenter.clear()
 
         super(AchievementMainView, self)._finalize()
@@ -144,8 +145,8 @@ class _PresentersMap(object):
         self.__loadersMap = {VIEW_ALIAS.PROFILE_TOTAL_PAGE: partial(self.__makeSubModel, AchievementsViews.SUMMARY, self.__loadSummary), 
            VIEW_ALIAS.PROFILE_ACHIEVEMENTS_PAGE: partial(self.__makeSubModel, AchievementsViews.ACHIEVEMENTS, self.__loadAchievements)}
 
-    def itervalues(self):
-        return self.__presentersCache.itervalues()
+    def values(self):
+        return viewvalues(self.__presentersCache)
 
     def clear(self):
         self.__loadersMap = {}

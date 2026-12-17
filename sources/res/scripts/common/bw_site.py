@@ -9,6 +9,8 @@ except ImportError:
 DEFAULT_ENCODING = 'utf-8'
 PLATFORM_SUFFIX = BWUtil.getPlatformSuffix()
 NOARCH_SUFFIX = BWUtil.getNoarchSuffix()
+if PLATFORM_SUFFIX:
+    PLATFORM_SUFFIX += BWUtil.PYTHON_SUFFIX
 
 class _Helper(object):
 
@@ -174,14 +176,15 @@ def patch_future_builtins_open():
 @BWUtil.if_only_not_component('process_defs')
 def set_threading_bootstrap():
     import threading
-    orig_bootstrap = threading.Thread._Thread__bootstrap
+    bootstrap_attr = '_Thread__bootstrap' if hasattr(threading.Thread, '_Thread__bootstrap') else '_bootstrap'
+    orig_bootstrap = getattr(threading.Thread, bootstrap_attr)
 
     def hooked_bootstrap(self):
         BigWorld.__onThreadStart(self.name)
         orig_bootstrap(self)
         BigWorld.__onThreadEnd()
 
-    threading.Thread._Thread__bootstrap = hooked_bootstrap
+    setattr(threading.Thread, bootstrap_attr, hooked_bootstrap)
 
 
 def main():

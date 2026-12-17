@@ -67,6 +67,9 @@ class ResourceWellController(IResourceWellController):
     def getRewardVehicle(self, rewardID):
         return
 
+    def getRewardSerialItemCD(self, rewardID):
+        return
+
     def getRewardStyleID(self, rewardID):
         return
 

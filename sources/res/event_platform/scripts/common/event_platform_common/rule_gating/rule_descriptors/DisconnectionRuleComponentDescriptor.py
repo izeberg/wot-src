@@ -1,0 +1,5 @@
+from __future__ import absolute_import
+from event_platform_common.rule_gating.rule_descriptors.BaseRuleComponentDescriptor import BaseRuleComponentDescriptor
+
+class DisconnectionRuleComponentDescriptor(BaseRuleComponentDescriptor):
+    editorTitle = 'DisconnectionRuleComponent'

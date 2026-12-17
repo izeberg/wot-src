@@ -1,5 +1,7 @@
 from __future__ import absolute_import
 import logging, BigWorld
+from account_helpers import AccountSettings
+from account_helpers.AccountSettings import SeniorityAwards
 from account_helpers.settings_core.settings_constants import SeniorityAwardsStorageKeys
 from frameworks.wulf import ViewFlags
 from gui import SystemMessages
@@ -46,9 +48,34 @@ def setSeniorityAwardsServerSetting(settingsSection, settings=None):
 
 @dependency.replace_none_kwargs(seniorityAwardsController=ISeniorityAwardsController)
 def getRewardCategoryForUI(seniorityAwardsController=None):
-    if seniorityAwardsController.rewardCategory and seniorityAwardsController.testGroup:
-        return ('{}_{}').format(seniorityAwardsController.rewardCategory, seniorityAwardsController.testGroup)
-    return seniorityAwardsController.rewardCategory or seniorityAwardsController.testGroup
+    rewardCategory = seniorityAwardsController.rewardCategory
+    testGroup = seniorityAwardsController.testGroup
+    return formatRewardCategoryForUI(rewardCategory, testGroup)
+
+
+def formatRewardCategoryForUI(category, testGroup):
+    if category and testGroup:
+        return ('{}_{}').format(category, testGroup)
+    return category or testGroup
+
+
+@dependency.replace_none_kwargs(seniorityAwardsController=ISeniorityAwardsController)
+def isWelcomeScreenNeeded(seniorityAwardsController=None):
+    eventPrefix = seniorityAwardsController.config.eventPrefix
+    if not eventPrefix:
+        return False
+    settings = AccountSettings.getSettings(SeniorityAwards.SETTINGS)
+    return eventPrefix not in settings.get(SeniorityAwards.IS_WELCOME_SCREEN_SHOWN, set())
+
+
+@dependency.replace_none_kwargs(seniorityAwardsController=ISeniorityAwardsController)
+def markWelcomeScreenShown(seniorityAwardsController=None):
+    eventPrefix = seniorityAwardsController.config.eventPrefix
+    if not eventPrefix:
+        return
+    settings = AccountSettings.getSettings(SeniorityAwards.SETTINGS)
+    settings.setdefault(SeniorityAwards.IS_WELCOME_SCREEN_SHOWN, set()).add(eventPrefix)
+    AccountSettings.setSettings(SeniorityAwards.SETTINGS, settings)
 
 
 def showRestrictedSysMessage():
@@ -60,11 +87,11 @@ def showRestrictedSysMessage():
 
 
 def showVehicleSelectionTimeoutError():
-    SystemMessages.pushI18nMessage('#system_messages:seniority_awards/selection_timeout', type=SystemMessages.SM_TYPE.Warning, priority='medium')
+    SystemMessages.pushMessage(text=backport.text(R.strings.system_messages.seniority_awards.selection_timeout()), type=SystemMessages.SM_TYPE.Warning, priority=NotificationPriorityLevel.MEDIUM)
 
 
 def showVehicleSelectionMultipleTokensError():
-    SystemMessages.pushI18nMessage('#system_messages:seniority_awards/selection_multiple_tokens', type=SystemMessages.SM_TYPE.Error, priority='medium')
+    SystemMessages.pushMessage(text=backport.text(R.strings.system_messages.seniority_awards.selection_multiple_tokens()), type=SystemMessages.SM_TYPE.Error, priority=NotificationPriorityLevel.MEDIUM)
 
 
 def fireCloseToHangar():

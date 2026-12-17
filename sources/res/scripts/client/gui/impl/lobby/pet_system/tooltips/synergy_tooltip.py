@@ -1,3 +1,4 @@
+from __future__ import absolute_import, division
 from frameworks.wulf import ViewSettings
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.pet_system.tooltips.synergy_tooltip_model import SynergyTooltipModel
@@ -23,7 +24,7 @@ class SynergyTooltip(ViewImpl):
         super(SynergyTooltip, self)._onLoading(*args, **kwargs)
         progress = SynergyItem.getSynergyProgression(self.__petID)
         with self.viewModel.transaction() as (model):
-            model.setProgress(int(float(progress.cPoints) / progress.maxPoints * 100))
+            model.setProgress(int(progress.cPoints / progress.maxPoints * 100))
 
     def _finalize(self):
         super(SynergyTooltip, self)._finalize()

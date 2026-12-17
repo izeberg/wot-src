@@ -43,6 +43,7 @@ package net.wg.infrastructure.base.meta.impl
    import net.wg.data.constants.generated.BATTLE_NOTIFICATIONS_TIMER_TYPES;
    import net.wg.data.constants.generated.BATTLE_ROYAL_CONSTS;
    import net.wg.data.constants.generated.BATTLE_SOUND;
+   import net.wg.data.constants.generated.BATTLE_STATUS_MARKER;
    import net.wg.data.constants.generated.BATTLE_TOP_HINT_CONSTS;
    import net.wg.data.constants.generated.BATTLE_TYPES;
    import net.wg.data.constants.generated.BATTLE_VIEW_ALIASES;
@@ -54,6 +55,7 @@ package net.wg.infrastructure.base.meta.impl
    import net.wg.data.constants.generated.DECORATIVE_CROSSHAIR_CONSTS;
    import net.wg.data.constants.generated.EPIC_CONSTS;
    import net.wg.data.constants.generated.GAME_MESSAGES_CONSTS;
+   import net.wg.data.constants.generated.HP_RECOVERY_WIDGET_CONSTS;
    import net.wg.data.constants.generated.INTERFACE_STATES;
    import net.wg.data.constants.generated.KEYBOARD_KEYS;
    import net.wg.data.constants.generated.MECHANICS_WIDGET_CONST;
@@ -662,11 +664,9 @@ package net.wg.infrastructure.base.meta.impl
    import net.wg.gui.battle.views.minimap.components.entries.battleRoyale.RadarAnimation;
    import net.wg.gui.battle.views.minimap.components.entries.constants.AbsorptionFlagEntryConst;
    import net.wg.gui.battle.views.minimap.components.entries.constants.EpicMinimapEntryConst;
-   import net.wg.gui.battle.views.minimap.components.entries.constants.FlagMinimapEntryConst;
    import net.wg.gui.battle.views.minimap.components.entries.constants.FortConsumablesMinimapEntryConst;
    import net.wg.gui.battle.views.minimap.components.entries.constants.PersonalMinimapEntryConst;
    import net.wg.gui.battle.views.minimap.components.entries.constants.PointsOfInterestMinimapEntryConst;
-   import net.wg.gui.battle.views.minimap.components.entries.constants.RepairMinimapEntryConst;
    import net.wg.gui.battle.views.minimap.components.entries.constants.ScenarioMinimapEntryConst;
    import net.wg.gui.battle.views.minimap.components.entries.constants.TeamBaseMinimapEntryConst;
    import net.wg.gui.battle.views.minimap.components.entries.constants.VehicleMinimapEntryConst;
@@ -915,11 +915,14 @@ package net.wg.infrastructure.base.meta.impl
    import net.wg.gui.battle.views.vehicleMarkers.statusMarkers.VehicleBerserkerMarker;
    import net.wg.gui.battle.views.vehicleMarkers.statusMarkers.VehicleEngineerEffectMarker;
    import net.wg.gui.battle.views.vehicleMarkers.statusMarkers.VehicleFLBasicMarker;
+   import net.wg.gui.battle.views.vehicleMarkers.statusMarkers.VehicleHpRestoreMarker;
    import net.wg.gui.battle.views.vehicleMarkers.statusMarkers.VehicleInspireMarker;
    import net.wg.gui.battle.views.vehicleMarkers.statusMarkers.VehicleInspireTargetMarker;
    import net.wg.gui.battle.views.vehicleMarkers.statusMarkers.VehicleStatusIconMarker;
    import net.wg.gui.battle.views.vehicleMarkers.statusMarkers.VehicleStatusMarker;
    import net.wg.gui.battle.views.vehicleMarkers.statusMarkers.VehicleStunMarker;
+   import net.wg.gui.battle.views.vehicleMarkers.statusMarkers.mechanic.MechanicMarkerTimer;
+   import net.wg.gui.battle.views.vehicleMarkers.statusMarkers.mechanic.VehicleMechanicStatusMarker;
    import net.wg.gui.battle.views.vehicleMessages.VehicleMessage;
    import net.wg.gui.battle.views.vehicleMessages.VehicleMessages;
    import net.wg.gui.battle.views.vehicleMessages.VehicleMessagesPool;
@@ -932,11 +935,14 @@ package net.wg.infrastructure.base.meta.impl
    import net.wg.gui.battle.views.widgetsPanel.ChargeShotWidget;
    import net.wg.gui.battle.views.widgetsPanel.ChargeableBurstWidget;
    import net.wg.gui.battle.views.widgetsPanel.ConcentrationWidget;
+   import net.wg.gui.battle.views.widgetsPanel.HpRecoveryWidget;
    import net.wg.gui.battle.views.widgetsPanel.LowChargeShotWidget;
+   import net.wg.gui.battle.views.widgetsPanel.MobilityRammingWidget;
    import net.wg.gui.battle.views.widgetsPanel.PillboxSiegeWidget;
    import net.wg.gui.battle.views.widgetsPanel.PowerWidget;
    import net.wg.gui.battle.views.widgetsPanel.PropellantGunWidget;
    import net.wg.gui.battle.views.widgetsPanel.RechargeableNitroWidget;
+   import net.wg.gui.battle.views.widgetsPanel.ReplaceableStacksWidget;
    import net.wg.gui.battle.views.widgetsPanel.RocketAcceleratorWidget;
    import net.wg.gui.battle.views.widgetsPanel.ShellCalibrationWidget;
    import net.wg.gui.battle.views.widgetsPanel.ShellParamsSwitcherWidget;
@@ -978,10 +984,14 @@ package net.wg.infrastructure.base.meta.impl
    import net.wg.gui.battle.views.widgetsPanel.common.HotkeySettings;
    import net.wg.gui.battle.views.widgetsPanel.common.SmoothFrameProgress;
    import net.wg.gui.battle.views.widgetsPanel.common.Timer;
+   import net.wg.gui.battle.views.widgetsPanel.hpRecovery.HpRecoveryIconAnimation;
+   import net.wg.gui.battle.views.widgetsPanel.hpRecovery.HpRecoveryUseCountIndicator;
    import net.wg.gui.battle.views.widgetsPanel.lowChargeShot.FirstStageTimeField;
    import net.wg.gui.battle.views.widgetsPanel.lowChargeShot.QuickReloadTimeField;
    import net.wg.gui.battle.views.widgetsPanel.lowChargeShot.SecondStageTimeField;
    import net.wg.gui.battle.views.widgetsPanel.lowChargeShot.TimeField;
+   import net.wg.gui.battle.views.widgetsPanel.mobilityRamming.MobilityRammingButtonsContainer;
+   import net.wg.gui.battle.views.widgetsPanel.mobilityRamming.MobilityRammingProgress;
    import net.wg.gui.battle.views.widgetsPanel.pillbox.AnimSnapshot;
    import net.wg.gui.battle.views.widgetsPanel.pillbox.PillboxAnim;
    import net.wg.gui.battle.views.widgetsPanel.pillbox.PillboxAnimMgr;
@@ -989,6 +999,12 @@ package net.wg.infrastructure.base.meta.impl
    import net.wg.gui.battle.views.widgetsPanel.propellantGun.PropellantGunDamageIndicator;
    import net.wg.gui.battle.views.widgetsPanel.propellantGun.PropellantGunScaleCursor;
    import net.wg.gui.battle.views.widgetsPanel.propellantGun.PropellantGunScaleSector;
+   import net.wg.gui.battle.views.widgetsPanel.replaceableStacks.Accumulation;
+   import net.wg.gui.battle.views.widgetsPanel.replaceableStacks.AccumulationMark;
+   import net.wg.gui.battle.views.widgetsPanel.replaceableStacks.FullMark;
+   import net.wg.gui.battle.views.widgetsPanel.replaceableStacks.FullMarkAsset;
+   import net.wg.gui.battle.views.widgetsPanel.replaceableStacks.StacksContent;
+   import net.wg.gui.battle.views.widgetsPanel.replaceableStacks.ValueIndicator;
    import net.wg.gui.battle.views.widgetsPanel.settings.WidgetProperties;
    import net.wg.gui.battle.views.widgetsPanel.settings.WidgetSettings;
    import net.wg.gui.battle.views.widgetsPanel.stanceDance.FightWidgetAnimation;
@@ -1084,6 +1100,7 @@ package net.wg.infrastructure.base.meta.impl
    import net.wg.infrastructure.base.meta.IFragPanelMeta;
    import net.wg.infrastructure.base.meta.IFuryDecorativeCrosshairMeta;
    import net.wg.infrastructure.base.meta.IGameMessagesPanelMeta;
+   import net.wg.infrastructure.base.meta.IHpRecoveryWidgetMeta;
    import net.wg.infrastructure.base.meta.IIngameDetailsHelpWindowMeta;
    import net.wg.infrastructure.base.meta.IIngameHelpWindowMeta;
    import net.wg.infrastructure.base.meta.IIngameMenuMeta;
@@ -1094,6 +1111,7 @@ package net.wg.infrastructure.base.meta.impl
    import net.wg.infrastructure.base.meta.IMapsTrainingIngameHelpWindowMeta;
    import net.wg.infrastructure.base.meta.IMapsTrainingPrebattleTimerMeta;
    import net.wg.infrastructure.base.meta.IMinimapMeta;
+   import net.wg.infrastructure.base.meta.IMobilityRammingWidgetMeta;
    import net.wg.infrastructure.base.meta.IOverheatDecorativeCrosshairMeta;
    import net.wg.infrastructure.base.meta.IPersonalReservesTabMeta;
    import net.wg.infrastructure.base.meta.IPiercingDebugPanelMeta;
@@ -1118,6 +1136,7 @@ package net.wg.infrastructure.base.meta.impl
    import net.wg.infrastructure.base.meta.IQuestProgressTopViewMeta;
    import net.wg.infrastructure.base.meta.IRadarButtonMeta;
    import net.wg.infrastructure.base.meta.IRadialMenuMeta;
+   import net.wg.infrastructure.base.meta.IReplaceableStacksWidgetMeta;
    import net.wg.infrastructure.base.meta.IRibbonsPanelMeta;
    import net.wg.infrastructure.base.meta.IRocketAcceleratorIndicatorMeta;
    import net.wg.infrastructure.base.meta.IRoleDescriptionMeta;
@@ -1202,6 +1221,8 @@ package net.wg.infrastructure.base.meta.impl
       
       public static const NET_WG_DATA_CONSTANTS_GENERATED_BATTLE_SOUND:Class = BATTLE_SOUND;
       
+      public static const NET_WG_DATA_CONSTANTS_GENERATED_BATTLE_STATUS_MARKER:Class = BATTLE_STATUS_MARKER;
+      
       public static const NET_WG_DATA_CONSTANTS_GENERATED_BATTLE_TOP_HINT_CONSTS:Class = BATTLE_TOP_HINT_CONSTS;
       
       public static const NET_WG_DATA_CONSTANTS_GENERATED_BATTLE_TYPES:Class = BATTLE_TYPES;
@@ -1223,6 +1244,8 @@ package net.wg.infrastructure.base.meta.impl
       public static const NET_WG_DATA_CONSTANTS_GENERATED_EPIC_CONSTS:Class = EPIC_CONSTS;
       
       public static const NET_WG_DATA_CONSTANTS_GENERATED_GAME_MESSAGES_CONSTS:Class = GAME_MESSAGES_CONSTS;
+      
+      public static const NET_WG_DATA_CONSTANTS_GENERATED_HP_RECOVERY_WIDGET_CONSTS:Class = HP_RECOVERY_WIDGET_CONSTS;
       
       public static const NET_WG_DATA_CONSTANTS_GENERATED_INTERFACE_STATES:Class = INTERFACE_STATES;
       
@@ -2480,15 +2503,11 @@ package net.wg.infrastructure.base.meta.impl
       
       public static const NET_WG_GUI_BATTLE_VIEWS_MINIMAP_COMPONENTS_ENTRIES_CONSTANTS_EPICMINIMAPENTRYCONST:Class = EpicMinimapEntryConst;
       
-      public static const NET_WG_GUI_BATTLE_VIEWS_MINIMAP_COMPONENTS_ENTRIES_CONSTANTS_FLAGMINIMAPENTRYCONST:Class = FlagMinimapEntryConst;
-      
       public static const NET_WG_GUI_BATTLE_VIEWS_MINIMAP_COMPONENTS_ENTRIES_CONSTANTS_FORTCONSUMABLESMINIMAPENTRYCONST:Class = FortConsumablesMinimapEntryConst;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_MINIMAP_COMPONENTS_ENTRIES_CONSTANTS_PERSONALMINIMAPENTRYCONST:Class = PersonalMinimapEntryConst;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_MINIMAP_COMPONENTS_ENTRIES_CONSTANTS_POINTSOFINTERESTMINIMAPENTRYCONST:Class = PointsOfInterestMinimapEntryConst;
-      
-      public static const NET_WG_GUI_BATTLE_VIEWS_MINIMAP_COMPONENTS_ENTRIES_CONSTANTS_REPAIRMINIMAPENTRYCONST:Class = RepairMinimapEntryConst;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_MINIMAP_COMPONENTS_ENTRIES_CONSTANTS_SCENARIOMINIMAPENTRYCONST:Class = ScenarioMinimapEntryConst;
       
@@ -2974,6 +2993,8 @@ package net.wg.infrastructure.base.meta.impl
       
       public static const NET_WG_GUI_BATTLE_VIEWS_VEHICLEMARKERS_STATUSMARKERS_VEHICLEFLBASICMARKER:Class = VehicleFLBasicMarker;
       
+      public static const NET_WG_GUI_BATTLE_VIEWS_VEHICLEMARKERS_STATUSMARKERS_VEHICLEHPRESTOREMARKER:Class = VehicleHpRestoreMarker;
+      
       public static const NET_WG_GUI_BATTLE_VIEWS_VEHICLEMARKERS_STATUSMARKERS_VEHICLEINSPIREMARKER:Class = VehicleInspireMarker;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_VEHICLEMARKERS_STATUSMARKERS_VEHICLEINSPIRETARGETMARKER:Class = VehicleInspireTargetMarker;
@@ -2983,6 +3004,10 @@ package net.wg.infrastructure.base.meta.impl
       public static const NET_WG_GUI_BATTLE_VIEWS_VEHICLEMARKERS_STATUSMARKERS_VEHICLESTATUSMARKER:Class = VehicleStatusMarker;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_VEHICLEMARKERS_STATUSMARKERS_VEHICLESTUNMARKER:Class = VehicleStunMarker;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_VEHICLEMARKERS_STATUSMARKERS_MECHANIC_MECHANICMARKERTIMER:Class = MechanicMarkerTimer;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_VEHICLEMARKERS_STATUSMARKERS_MECHANIC_VEHICLEMECHANICSTATUSMARKER:Class = VehicleMechanicStatusMarker;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_VEHICLEMARKERS_VO_CROSSOFFSET:Class = CrossOffset;
       
@@ -3020,7 +3045,11 @@ package net.wg.infrastructure.base.meta.impl
       
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_CONCENTRATIONWIDGET:Class = ConcentrationWidget;
       
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_HPRECOVERYWIDGET:Class = HpRecoveryWidget;
+      
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_LOWCHARGESHOTWIDGET:Class = LowChargeShotWidget;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_MOBILITYRAMMINGWIDGET:Class = MobilityRammingWidget;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_PILLBOXSIEGEWIDGET:Class = PillboxSiegeWidget;
       
@@ -3029,6 +3058,8 @@ package net.wg.infrastructure.base.meta.impl
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_PROPELLANTGUNWIDGET:Class = PropellantGunWidget;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_RECHARGEABLENITROWIDGET:Class = RechargeableNitroWidget;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_REPLACEABLESTACKSWIDGET:Class = ReplaceableStacksWidget;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_ROCKETACCELERATORWIDGET:Class = RocketAcceleratorWidget;
       
@@ -3112,6 +3143,10 @@ package net.wg.infrastructure.base.meta.impl
       
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_COMMON_TIMER:Class = Timer;
       
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_HPRECOVERY_HPRECOVERYICONANIMATION:Class = HpRecoveryIconAnimation;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_HPRECOVERY_HPRECOVERYUSECOUNTINDICATOR:Class = HpRecoveryUseCountIndicator;
+      
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_LOWCHARGESHOT_FIRSTSTAGETIMEFIELD:Class = FirstStageTimeField;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_LOWCHARGESHOT_QUICKRELOADTIMEFIELD:Class = QuickReloadTimeField;
@@ -3119,6 +3154,10 @@ package net.wg.infrastructure.base.meta.impl
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_LOWCHARGESHOT_SECONDSTAGETIMEFIELD:Class = SecondStageTimeField;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_LOWCHARGESHOT_TIMEFIELD:Class = TimeField;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_MOBILITYRAMMING_MOBILITYRAMMINGBUTTONSCONTAINER:Class = MobilityRammingButtonsContainer;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_MOBILITYRAMMING_MOBILITYRAMMINGPROGRESS:Class = MobilityRammingProgress;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_PILLBOX_ANIMSNAPSHOT:Class = AnimSnapshot;
       
@@ -3133,6 +3172,18 @@ package net.wg.infrastructure.base.meta.impl
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_PROPELLANTGUN_PROPELLANTGUNSCALECURSOR:Class = PropellantGunScaleCursor;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_PROPELLANTGUN_PROPELLANTGUNSCALESECTOR:Class = PropellantGunScaleSector;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_REPLACEABLESTACKS_ACCUMULATION:Class = Accumulation;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_REPLACEABLESTACKS_ACCUMULATIONMARK:Class = AccumulationMark;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_REPLACEABLESTACKS_FULLMARK:Class = FullMark;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_REPLACEABLESTACKS_FULLMARKASSET:Class = FullMarkAsset;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_REPLACEABLESTACKS_STACKSCONTENT:Class = StacksContent;
+      
+      public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_REPLACEABLESTACKS_VALUEINDICATOR:Class = ValueIndicator;
       
       public static const NET_WG_GUI_BATTLE_VIEWS_WIDGETSPANEL_SETTINGS_WIDGETPROPERTIES:Class = WidgetProperties;
       
@@ -3324,6 +3375,8 @@ package net.wg.infrastructure.base.meta.impl
       
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IGAMEMESSAGESPANELMETA:Class = IGameMessagesPanelMeta;
       
+      public static const NET_WG_INFRASTRUCTURE_BASE_META_IHPRECOVERYWIDGETMETA:Class = IHpRecoveryWidgetMeta;
+      
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IINGAMEDETAILSHELPWINDOWMETA:Class = IIngameDetailsHelpWindowMeta;
       
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IINGAMEHELPWINDOWMETA:Class = IIngameHelpWindowMeta;
@@ -3343,6 +3396,8 @@ package net.wg.infrastructure.base.meta.impl
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IMAPSTRAININGPREBATTLETIMERMETA:Class = IMapsTrainingPrebattleTimerMeta;
       
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IMINIMAPMETA:Class = IMinimapMeta;
+      
+      public static const NET_WG_INFRASTRUCTURE_BASE_META_IMOBILITYRAMMINGWIDGETMETA:Class = IMobilityRammingWidgetMeta;
       
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IOVERHEATDECORATIVECROSSHAIRMETA:Class = IOverheatDecorativeCrosshairMeta;
       
@@ -3391,6 +3446,8 @@ package net.wg.infrastructure.base.meta.impl
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IRADARBUTTONMETA:Class = IRadarButtonMeta;
       
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IRADIALMENUMETA:Class = IRadialMenuMeta;
+      
+      public static const NET_WG_INFRASTRUCTURE_BASE_META_IREPLACEABLESTACKSWIDGETMETA:Class = IReplaceableStacksWidgetMeta;
       
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IRIBBONSPANELMETA:Class = IRibbonsPanelMeta;
       
@@ -3590,6 +3647,8 @@ package net.wg.infrastructure.base.meta.impl
       
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IMPL_GAMEMESSAGESPANELMETA:Class = GameMessagesPanelMeta;
       
+      public static const NET_WG_INFRASTRUCTURE_BASE_META_IMPL_HPRECOVERYWIDGETMETA:Class = HpRecoveryWidgetMeta;
+      
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IMPL_INGAMEDETAILSHELPWINDOWMETA:Class = IngameDetailsHelpWindowMeta;
       
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IMPL_INGAMEHELPWINDOWMETA:Class = IngameHelpWindowMeta;
@@ -3609,6 +3668,8 @@ package net.wg.infrastructure.base.meta.impl
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IMPL_MAPSTRAININGPREBATTLETIMERMETA:Class = MapsTrainingPrebattleTimerMeta;
       
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IMPL_MINIMAPMETA:Class = MinimapMeta;
+      
+      public static const NET_WG_INFRASTRUCTURE_BASE_META_IMPL_MOBILITYRAMMINGWIDGETMETA:Class = MobilityRammingWidgetMeta;
       
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IMPL_OVERHEATDECORATIVECROSSHAIRMETA:Class = OverheatDecorativeCrosshairMeta;
       
@@ -3657,6 +3718,8 @@ package net.wg.infrastructure.base.meta.impl
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IMPL_RADARBUTTONMETA:Class = RadarButtonMeta;
       
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IMPL_RADIALMENUMETA:Class = RadialMenuMeta;
+      
+      public static const NET_WG_INFRASTRUCTURE_BASE_META_IMPL_REPLACEABLESTACKSWIDGETMETA:Class = ReplaceableStacksWidgetMeta;
       
       public static const NET_WG_INFRASTRUCTURE_BASE_META_IMPL_RIBBONSPANELMETA:Class = RibbonsPanelMeta;
       

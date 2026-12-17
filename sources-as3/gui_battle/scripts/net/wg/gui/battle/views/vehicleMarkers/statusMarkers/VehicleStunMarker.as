@@ -21,10 +21,10 @@ package net.wg.gui.battle.views.vehicleMarkers.statusMarkers
          super();
       }
       
-      override public function showEffectTimer(param1:Number, param2:Boolean, param3:Boolean, param4:Boolean = true, param5:Boolean = true) : void
+      override public function showEffectTimer(param1:Boolean, param2:Boolean, param3:Boolean = true, param4:Boolean = true) : void
       {
-         this.counterMc.visible = param2;
-         super.showEffectTimer(param1,param2,param3,param4,param5);
+         this.counterMc.visible = param1;
+         super.showEffectTimer(param1,param2,param3,param4);
       }
       
       override public function updateEffectTimer(param1:int, param2:Boolean, param3:Boolean = false) : void

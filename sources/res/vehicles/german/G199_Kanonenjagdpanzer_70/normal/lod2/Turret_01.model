@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/german/G199_Kanonenjagdpanzer_70/normal/lod2/Turret_01</nodefullVisual>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-1.663253 -0.033475 -2.175011</min>
+		<max>1.700415 2.741771 1.791967</max>
+	</visibilityBox>
+	<parent>vehicles/german/G199_Kanonenjagdpanzer_70/normal/lod3/Turret_01</parent>
+	<extent>96.000000</extent>
+</root>

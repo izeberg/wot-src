@@ -3,7 +3,7 @@ import WWISE
 from gui.impl.gen import R
 from gui.impl.pub.lobby_window import LobbyNotificationWindow
 from last_stand.gui.impl.gen.view_models.views.lobby.narration_view_model import NarrationViewModel
-from frameworks.wulf import WindowFlags, WindowLayer
+from frameworks.wulf import WindowFlags, WindowLayer, WindowStatus
 from last_stand.gui.impl.lobby.base_view import SwitcherPresenter
 from last_stand.gui.impl.lobby.widgets.parallax_view import ParallaxView
 from last_stand.gui.sounds import playSound, getSound2D
@@ -15,9 +15,11 @@ from last_stand.gui.ls_account_settings import AccountSettingsKeys
 from last_stand.skeletons.ls_story_point_controller import ILSStoryPointController
 from last_stand.uilogging.last_stand.constants import NARRATION_PREFIX, START_MARKER_KEY, END_MARKER_KEY
 from last_stand.uilogging.last_stand.loggers import NarrationEventLogger
+from skeletons.gui.impl import IGuiLoader
 
 class NarrationView(ViewComponent[NarrationViewModel]):
     lsStoryPointCtrl = dependency.descriptor(ILSStoryPointController)
+    _guiLoader = dependency.descriptor(IGuiLoader)
     LAYOUT_ID = R.views.last_stand.mono.lobby.narration_view()
 
     def __init__(self, layoutID=R.views.last_stand.mono.lobby.narration_view()):
@@ -25,6 +27,7 @@ class NarrationView(ViewComponent[NarrationViewModel]):
         self.__currentSlideIndex = self.lsStoryPointCtrl.FIRST_STORY_POINT_INDEX
         self._uiLogger = NarrationEventLogger()
         self._sound = None
+        self.__postponedWindowID = None
         return
 
     @property
@@ -60,16 +63,43 @@ class NarrationView(ViewComponent[NarrationViewModel]):
          (
           self.viewModel.onSlide, self.__onSlide),
          (
-          self.lsStoryPointCtrl.onStoryPointStatusUpdated, self.__onStoryPointStatusUpdated)]
+          self.lsStoryPointCtrl.onStoryPointStatusUpdated, self.__onStoryPointStatusUpdated),
+         (
+          self._guiLoader.windowsManager.onWindowStatusChanged, self.__onWindowStatusChanged)]
 
     def _onClose(self):
         self.destroyWindow()
 
     def _playCurrentSlideSound(self):
+        window = self.__getWelcomeScreenWindow()
+        if window is not None:
+            self.__postponedWindowID = window.uniqueID
+            return
+        else:
+            self.__playSlideSound()
+            return
+
+    def __playSlideSound(self):
+        self.__postponedWindowID = None
         self._sound = getSound2D(META_STORY_POINT_OPEN_SOUND.format(self.__currentSlideIndex))
         if self._sound is not None:
             self._sound.play()
         return
+
+    def __getWelcomeScreenWindow(self):
+        windowsManager = self._guiLoader.windowsManager
+        if windowsManager is None:
+            return
+        else:
+            view = windowsManager.getViewByLayoutID(R.views.last_stand.mono.lobby.welcome_screen())
+            if view is not None:
+                return view.getWindow()
+            return
+
+    def __onWindowStatusChanged(self, uniqueID, newStatus):
+        if uniqueID != self.__postponedWindowID or newStatus != WindowStatus.DESTROYING:
+            return
+        self.__playSlideSound()
 
     def _soundMarkerHandler(self, marker):
         if marker.startswith(NARRATION_PREFIX):

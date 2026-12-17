@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, BigWorld
 from adisp import adisp_process
 from advanced_achievements_client.items import VirtualStepAchievement, RegularAchievement, SteppedAchievement
@@ -100,7 +101,7 @@ def getRating(itemsCache=None, userId=None):
         return itemsCache.items.getWTR(userId)
     else:
         if userId is not None:
-            result = dict()
+            result = {}
             _receiveRating(itemsCache, userId, result)
             return result.get('globalRating', 0)
         return itemsCache.items.stats.globalRating

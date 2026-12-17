@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf.view.submodel_presenter import SubModelPresenter
 from gui.impl.gen.view_models.views.lobby.achievements.views.achievements.advanced_achievements_view_model import AdvancedAchievementsViewModel
 from gui.impl.gen.view_models.views.lobby.achievements.views.achievements.upcoming_model import UpcomingModel

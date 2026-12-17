@@ -84,6 +84,17 @@ msgstr ""
 msgid "comp7_fast_recharge/name"
 msgstr "Ловкие руки"
 
+msgid "comp7_gaze_sniper/descr/active"
+msgstr ""
+"На следующие {colorTagOpen}%(duration_1)s/%(duration_2)s/%(duration_3)s с{colorTagClose} параметр орудия «Разброс на 100 м» становится равен {colorTagOpen}%(dispersionFactor)s м{colorTagClose}.\n"
+"\n"
+"Если ваша машина не была обнаружена в момент выстрела, нанесённый снарядом урон увеличится на {colorTagOpen}%(damageFactors_1)s/%(damageFactors_2)s/%(damageFactors_3)s%%{colorTagClose}.\n"
+"\n"
+"Нанесение урона выстрелом с дистанции более {colorTagOpen}%(damageDistance)s м{colorTagClose} обновляет время действия навыка."
+
+msgid "comp7_gaze_sniper/name"
+msgstr "Точно в цель"
+
 msgid "comp7_hunter/descr/active"
 msgstr ""
 "Обнуляет количество повреждённых выстрелами машин противника.\n"

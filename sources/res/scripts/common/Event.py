@@ -1,5 +1,6 @@
 from __future__ import absolute_import
 from future.utils import viewvalues
+from itertools import chain
 from WeakMethod import WeakMethodProxy
 from debug_utils import LOG_CURRENT_EXCEPTION
 
@@ -95,6 +96,10 @@ class EventManager(object):
 
     def __init__(self):
         self.__events = []
+
+    @property
+    def listeners(self):
+        return chain.from_iterable(self.__events)
 
     @property
     def hasAnyListener(self):

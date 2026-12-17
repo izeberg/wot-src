@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import viewitems
 from BWUtil import AsyncReturn
 import adisp
 from CurrentVehicle import g_currentVehicle
@@ -134,7 +136,7 @@ class BaseHangarAmmunitionSetupView(BaseAmmunitionSetupView):
     def _recreateVehicleSetups(self):
         vehicle = self._vehItem.getItem()
         currentVehicle = g_currentVehicle.item
-        for groupID, newIdx in currentVehicle.setupLayouts.groups.iteritems():
+        for groupID, newIdx in viewitems(currentVehicle.setupLayouts.groups):
             if newIdx != vehicle.setupLayouts.getLayoutIndex(groupID):
                 for vehEquip, curVehEquip in self._getEquipmentsPairs(groupID):
                     vehEquip.setInstalled(*curVehEquip.installed)
@@ -294,7 +296,7 @@ class BaseHangarAmmunitionSetupView(BaseAmmunitionSetupView):
                     changedGroupID = None
                     oldLayouts = self._vehItem.getItem().setupLayouts
                     newLayouts = g_currentVehicle.item.setupLayouts
-                    for groupID in TANK_SETUP_GROUPS.iterkeys():
+                    for groupID in TANK_SETUP_GROUPS:
                         if oldLayouts.getLayoutIndex(groupID) != newLayouts.getLayoutIndex(groupID):
                             changedGroupID = groupID
                             break

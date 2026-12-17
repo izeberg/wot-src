@@ -1,5 +1,4 @@
 from __future__ import absolute_import
-from future.utils import viewitems
 from typing import Optional, Tuple
 from frameworks.wulf import ViewFlags, ViewSettings, WindowFlags
 from gui.Scaleform.lobby_entry import getLobbyStateMachine
@@ -10,8 +9,9 @@ from gui.impl.pub.view_component import ViewImpl
 from gui.shared import g_eventBus, events
 from gui.shared.event_dispatcher import selectVehicleInHangar
 from helpers import dependency
-from resource_well.gui.feature.resource_well_helpers import getSerialNumber, hasRequiredStyle
+from resource_well.gui.feature.resource_well_helpers import getRewardProductType, getSerialNumber, hasRequiredSerialItem
 from resource_well.gui.impl.gen.view_models.views.lobby.completed_progression_view_model import CompletedProgressionViewModel
+from resource_well.gui.impl.gen.view_models.views.lobby.enums import ProductType
 from resource_well.gui.impl.lobby.feature.sounds import RESOURCE_WELL_SOUND_SPACE
 from resource_well.gui.impl.lobby.feature.tooltips.serial_number_tooltip import SerialNumberTooltip
 from shared_utils import first
@@ -37,7 +37,7 @@ class CompletedProgressionView(ViewImpl):
 
     def createToolTipContent(self, event, contentID):
         if contentID == R.views.resource_well.mono.lobby.tooltips.serial_number_tooltip():
-            return SerialNumberTooltip(parentLayout=self.layoutID)
+            return SerialNumberTooltip(ProductType(event.getArgument('productType')), parentLayout=self.layoutID)
         return super(CompletedProgressionView, self).createToolTipContent(event, contentID)
 
     def _onLoading(self, *args, **kwargs):
@@ -61,6 +61,7 @@ class CompletedProgressionView(ViewImpl):
             serialNumber = getSerialNumber(self.__rewardID, resourceWell=self.__resourceWell)
             model.setHasStyle(bool(serialNumber))
             model.setPersonalNumber(serialNumber)
+            model.setProductType(getRewardProductType(self.__rewardID, resourceWell=self.__resourceWell))
             fillVehicleInfo(model.vehicleInfo, self.__vehicle)
 
     def __showVehicle(self):
@@ -78,10 +79,10 @@ class CompletedProgressionView(ViewImpl):
         lsm.getStateFromView(self).goBack()
 
     def __searchRewardIDAndVehicle(self):
-        for rewardID, rewardConfig in viewitems(self.__resourceWell.config.rewards):
+        for rewardID in self.__resourceWell.config.rewards:
             rewardVehicle = self.__resourceWell.getRewardVehicle(rewardID)
-            hasStyle = hasRequiredStyle(rewardID, rewardConfig=rewardConfig, resourceWell=self.__resourceWell)
-            if rewardVehicle and rewardVehicle.isInInventory and hasStyle:
+            hasSerialItem = hasRequiredSerialItem(rewardID, resourceWell=self.__resourceWell)
+            if rewardVehicle and rewardVehicle.isInInventory and hasSerialItem:
                 return (rewardID, rewardVehicle)
 
         return (None, None)

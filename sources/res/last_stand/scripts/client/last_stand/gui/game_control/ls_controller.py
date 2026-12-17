@@ -30,21 +30,23 @@ from shared_utils import makeTupleByDict
 from skeletons.gui.game_control import IReferralProgramController
 from skeletons.gui.lobby_context import ILobbyContext
 from skeletons.gui.game_control import IHangarLoadingController
+from skeletons.gui.game_control import IHeroTankController
 from skeletons.gui.game_control import ILimitedUIController
 from skeletons.gui.shared.utils import IHangarSpace
 from skeletons.gui.game_control import ILootBoxSystemController
 
 class _LSConfig(namedtuple('_LSConfig', ('isEnabled', 'isBattlesEnabled', 'startDate', 'endDate', 'artefactsSettings',
                          'vehicles', 'shop', 'isPromoScreenEnabled', 'isIntroVideoEnabled',
-                         'isInfoPageEnabled', 'isMetaInfoEnabled', 'isLootBoxEntryPointEnabled',
-                         'isHangar3dPointVisible', 'isHangar3dPointRewardVisible',
-                         'prominentBonus', 'modeSelectorShowRewards', 'lsBoostersConfig',
-                         'metaConfigs', 'storyPointsList', 'isParallaxEnabled', 'isObeliskRadialMenuEnabled',
-                         'createVivoxTeamChannels'))):
+                         'isInfoPageEnabled', 'isMetaInfoEnabled', 'isWelcomeScreenEnabled',
+                         'isLootBoxEntryPointEnabled', 'isHangar3dPointVisible',
+                         'isHangar3dPointRewardVisible', 'prominentBonus', 'modeSelectorShowRewards',
+                         'lsBoostersConfig', 'metaConfigs', 'storyPointsList', 'isParallaxEnabled',
+                         'isObeliskRadialMenuEnabled', 'createVivoxTeamChannels',
+                         'isPrebattleVehicleSwitchEnabled'))):
     __slots__ = ()
 
     def __new__(cls, **kwargs):
-        defaults = dict(isEnabled=False, isBattlesEnabled={}, startDate=0, endDate=0, artefactsSettings={}, vehicles={}, shop={}, isPromoScreenEnabled=False, isIntroVideoEnabled=False, isInfoPageEnabled=False, isMetaInfoEnabled=False, isLootBoxEntryPointEnabled=False, isHangar3dPointVisible=False, isHangar3dPointRewardVisible=False, prominentBonus={}, modeSelectorShowRewards={}, lsBoostersConfig=[], metaConfigs={}, storyPointsList=[], isParallaxEnabled=False, isObeliskRadialMenuEnabled=False, createVivoxTeamChannels=False)
+        defaults = dict(isEnabled=False, isBattlesEnabled={}, startDate=0, endDate=0, artefactsSettings={}, vehicles={}, shop={}, isPromoScreenEnabled=False, isIntroVideoEnabled=False, isInfoPageEnabled=False, isMetaInfoEnabled=False, isWelcomeScreenEnabled=False, isLootBoxEntryPointEnabled=False, isHangar3dPointVisible=False, isHangar3dPointRewardVisible=False, prominentBonus={}, modeSelectorShowRewards={}, lsBoostersConfig=[], metaConfigs={}, storyPointsList=[], isParallaxEnabled=False, isObeliskRadialMenuEnabled=False, createVivoxTeamChannels=False, isPrebattleVehicleSwitchEnabled=False)
         defaults.update(kwargs)
         return super(_LSConfig, cls).__new__(cls, **defaults)
 
@@ -68,6 +70,7 @@ class LSController(ILSController, Notifiable, SeasonProvider, IGlobalListener, P
     __lobbyContext = dependency.descriptor(ILobbyContext)
     __itemsCache = dependency.descriptor(IItemsCache)
     __hangarLoadingController = dependency.descriptor(IHangarLoadingController)
+    __heroTankCtrl = dependency.descriptor(IHeroTankController)
     __referralCtrl = dependency.descriptor(IReferralProgramController)
     __limitedUIController = dependency.descriptor(ILimitedUIController)
     __hangarSpace = dependency.descriptor(IHangarSpace)
@@ -148,6 +151,9 @@ class LSController(ILSController, Notifiable, SeasonProvider, IGlobalListener, P
 
     def isMetaInfoEnabled(self):
         return self.getModeSettings().isMetaInfoEnabled and self.isEnabled()
+
+    def isWelcomeScreenEnabled(self):
+        return self.getModeSettings().isWelcomeScreenEnabled and self.isEnabled()
 
     def isLootBoxEntryPointEnabled(self):
         return self.getModeSettings().isLootBoxEntryPointEnabled and self.isEnabled()
@@ -310,9 +316,14 @@ class LSController(ILSController, Notifiable, SeasonProvider, IGlobalListener, P
         if dispatcher is None:
             return
         else:
+            self.__heroTankCtrl.setInteractive(False)
             isLastStand = name == PREBATTLE_ACTION_NAME.LAST_STAND
-            yield dispatcher.doSelectAction(PrbAction(name), fadeCtx={'layer': WindowLayer.OVERLAY, 
-               'waitForLayoutReady': R.views.last_stand.mono.lobby.hangar() if isLastStand else None})
+            try:
+                yield dispatcher.doSelectAction(PrbAction(name), fadeCtx={'layer': WindowLayer.OVERLAY, 
+                   'waitForLayoutReady': R.views.last_stand.mono.lobby.hangar() if isLastStand else None})
+            finally:
+                self.__heroTankCtrl.setInteractive(True)
+
             return
 
     @staticmethod

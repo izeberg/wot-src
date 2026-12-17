@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_294_Takeout_Neon/normal/lod2/Cus_294_Takeout_Neon_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.246396 -0.070000 -0.060900</min>
+		<max>0.246396 0.614155 0.029513</max>
+	</visibilityBox>
+	<nodefullVisual>content/3D_Customization/Cus_294_Takeout_Neon/normal/lod1/Cus_294_Takeout_Neon_01</nodefullVisual>
+	<tank>true</tank>
+</root>

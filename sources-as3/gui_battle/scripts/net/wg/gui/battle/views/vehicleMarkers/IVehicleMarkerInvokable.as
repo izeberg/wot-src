@@ -24,13 +24,15 @@ package net.wg.gui.battle.views.vehicleMarkers
       
       function showExInfo() : void;
       
-      function showStatusMarker(param1:int, param2:int, param3:Boolean, param4:Number, param5:int, param6:int, param7:Boolean = true, param8:Boolean = true) : void;
+      function showStatusMarker(param1:int, param2:int, param3:Boolean, param4:int, param5:int, param6:Boolean = true, param7:Boolean = true, param8:Boolean = true) : void;
       
       function update() : void;
       
       function updateHealth(param1:int, param2:uint, param3:String, param4:int = -1) : void;
       
       function updateState(param1:String, param2:Boolean, param3:String = "", param4:String = "", param5:Boolean = false) : void;
+      
+      function updateStatusCountdownTimer(param1:int, param2:Boolean) : void;
       
       function updateStatusEffectTimer(param1:int, param2:Number, param3:Boolean = false) : void;
       

@@ -4,6 +4,8 @@
 		<Large_LS_BOT>6500</Large_LS_BOT>
 		<Heavy_LS_BOT>6501</Heavy_LS_BOT>
 		<Large_LS_PLAYER>6502</Large_LS_PLAYER>
+		<fuelTank_tier_11_A182_T803_LS_BOT>6503</fuelTank_tier_11_A182_T803_LS_BOT>
+		<Large_A63_M46_Patton_LS_PLAYER>6000</Large_A63_M46_Patton_LS_PLAYER>
 	</ids>
 	<shared>
 		<Large_LS_BOT>
@@ -42,5 +44,28 @@
 				<!--BW_String-->
 			</repairCost>
 		</Large_LS_PLAYER>
+		<fuelTank_tier_11_A182_T803_LS_BOT>
+			<tags/>
+			<price>100</price>
+			<weight>300</weight>
+			<maxHealth>225</maxHealth>
+			<maxRegenHealth>90</maxRegenHealth>
+			<repairCost>
+				1.0
+				<!--BW_String-->
+			</repairCost>
+		</fuelTank_tier_11_A182_T803_LS_BOT>
+		<Large_A63_M46_Patton_LS_PLAYER>
+			<tags/>
+			<price>100</price>
+			<notInShop>true</notInShop>
+			<weight>300</weight>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>70</maxRegenHealth>
+			<repairCost>
+				1.0
+				<!--BW_String-->
+			</repairCost>
+		</Large_A63_M46_Patton_LS_PLAYER>
 	</shared>
 </root>

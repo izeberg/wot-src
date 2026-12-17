@@ -9,7 +9,7 @@ from enum import Enum
 from items.tankmen import getNationGroups
 from nations import INDICES
 from shared_utils import findFirst, first
-from account_helpers.AccountSettings import AccountSettings, IS_BATTLE_PASS_COLLECTION_SEEN, IS_BATTLE_PASS_EXTRA_START_NOTIFICATION_SEEN, EXTRA_CHAPTERS_VIDEO_SHOWN, BUY_ANIMATIONS_WAS_SHOWN, IS_BATTLE_PASS_START_ANIMATION_SEEN, IS_BATTLE_PASS_START_NOTIFICATION_SEEN, LAST_BATTLE_PASS_CYCLES_SEEN, LAST_BATTLE_PASS_POINTS_SEEN
+from account_helpers.AccountSettings import AccountSettings, IS_BATTLE_PASS_COLLECTION_SEEN, IS_BATTLE_PASS_EXTRA_START_NOTIFICATION_SEEN, EXTRA_CHAPTERS_VIDEO_SHOWN, BUY_ANIMATIONS_WAS_SHOWN, BATTLE_PASS_START_ANIMATION_SEEN_CHAPTERS, IS_BATTLE_PASS_START_NOTIFICATION_SEEN, LAST_BATTLE_PASS_CYCLES_SEEN, LAST_BATTLE_PASS_POINTS_SEEN
 from account_helpers.settings_core.settings_constants import BattlePassStorageKeys
 from gui import GUI_SETTINGS
 from gui.Scaleform.genConsts.VEHPREVIEW_CONSTANTS import VEHPREVIEW_CONSTANTS
@@ -439,7 +439,7 @@ def _updateClientSettings():
     AccountSettings.setSettings(LAST_BATTLE_PASS_CYCLES_SEEN, 0)
     AccountSettings.setSettings(EXTRA_CHAPTERS_VIDEO_SHOWN, set())
     AccountSettings.setSettings(BUY_ANIMATIONS_WAS_SHOWN, set())
-    AccountSettings.setSettings(IS_BATTLE_PASS_START_ANIMATION_SEEN, False)
+    AccountSettings.setSettings(BATTLE_PASS_START_ANIMATION_SEEN_CHAPTERS, set())
 
 
 def _updateServerSettings(data):

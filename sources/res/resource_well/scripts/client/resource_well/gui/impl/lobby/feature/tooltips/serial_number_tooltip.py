@@ -13,3 +13,11 @@ class SerialNumberTooltip(ViewImpl):
         settings.args = args
         settings.kwargs = kwargs
         super(SerialNumberTooltip, self).__init__(settings)
+
+    @property
+    def viewModel(self):
+        return super(SerialNumberTooltip, self).getViewModel()
+
+    def _onLoading(self, productType, *args, **kwargs):
+        super(SerialNumberTooltip, self)._onLoading(*args, **kwargs)
+        self.viewModel.setProductType(productType)

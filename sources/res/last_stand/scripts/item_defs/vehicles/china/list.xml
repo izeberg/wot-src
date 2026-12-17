@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<Ch37_WZ111G_FT_LS_PLAYER>
+		<id>6000</id>
+		<userString>#last_stand.china_vehicles.extend:Ch37_WZ111G_FT_LS_PLAYER</userString>
+		<shortUserString>#last_stand.china_vehicles.extend:Ch37_WZ111G_FT_LS_PLAYER_short</shortUserString>
+		<longDescriptionSpecial>#last_stand.china_vehicles.extend:Ch37_WZ111G_FT_LS_PLAYER_long_special</longDescriptionSpecial>
+		<price>3350000</price>
+		<notInShop>true</notInShop>
+		<cannotBeBought>true</cannotBeBought>
+		<tags>AT-SPG role_ATSPG_universal HD heavyAT-SPG improvedVentilation_class1_user tankRammer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user event_battles lockCrew secret private mode_hidden lockCrewSkills lockOutfit cannot_be_sold</tags>
+		<level>9</level>
+	</Ch37_WZ111G_FT_LS_PLAYER>
+</root>

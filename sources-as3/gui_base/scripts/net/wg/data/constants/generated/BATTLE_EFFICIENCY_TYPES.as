@@ -53,6 +53,8 @@ package net.wg.data.constants.generated
       
       public static const VEHICLE_HEALTH_ADDED:String = "healthAdded";
       
+      public static const VEHICLE_HEALTH_SELF_RECOVERED:String = "healthSelfRecovered";
+      
       public static const WEATHER_ZONE:String = "weatherZone";
       
       public static const FIRE_DAMAGE_ZONE:String = "fireDamageZone";

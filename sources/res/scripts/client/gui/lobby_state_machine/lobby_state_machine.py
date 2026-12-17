@@ -237,7 +237,6 @@ class LobbyStateMachine(StateMachine, EventsHandler):
         self.connect(self.__stateClosingObserver)
         self.__viewKillingObserver = _ViewKillingObserver(self, self.__recordedStates)
         self.connect(self.__viewKillingObserver)
-        self._subscribe()
         if doValidate:
             for state in self.visitInOrder(lambda node: isinstance(node, LobbyState)):
                 parentClsRef = getattr(type(state), '_PARENT_CLS', None)
@@ -251,6 +250,7 @@ class LobbyStateMachine(StateMachine, EventsHandler):
                         raise TransitionError('%s from %s to %s is a cross subtree transition with record flag set!Record flags on cross subtree transitions are not allowed.' % (
                          type(transition), state.getStateID(), targetState.getStateID()))
 
+        self._subscribe()
         super(LobbyStateMachine, self).start(doValidate)
         return
 

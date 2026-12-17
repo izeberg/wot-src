@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from helpers import dependency
 from frameworks.wulf import ViewSettings
 from gui.impl.pub import ViewImpl

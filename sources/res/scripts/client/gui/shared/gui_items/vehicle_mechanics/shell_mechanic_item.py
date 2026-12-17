@@ -6,7 +6,9 @@ from items.vehicle_mechanics_types import VehicleMechanicKey, VehicleMechanicKey
 _SHELL_MECHANIC_PRIORITY = {VehicleMechanicKeys.SHELL_PARAMS_SWITCHER: 1, 
    VehicleMechanicKeys.SHELL_CALIBRATION: 1, 
    VehicleMechanicKeys.LOW_CHARGE_SHOT: 1, 
-   VehicleMechanicKeys.BUSTLE_FEED: 1}
+   VehicleMechanicKeys.BUSTLE_FEED: 1, 
+   VehicleMechanicKeys.MENACING_GAZE: 1, 
+   VehicleMechanicKeys.REPLACEABLE_STACKS: 1}
 
 @ReprInjector.withParent('rank', 'mechanicSubtype')
 class ShellMechanicItem(ModuleMechanicItem):
@@ -15,7 +17,9 @@ class ShellMechanicItem(ModuleMechanicItem):
      VehicleMechanicKeys.SHELL_PARAMS_SWITCHER,
      VehicleMechanicKeys.LOW_CHARGE_SHOT,
      VehicleMechanicKeys.SHELL_CALIBRATION,
-     VehicleMechanicKeys.BUSTLE_FEED}
+     VehicleMechanicKeys.BUSTLE_FEED,
+     VehicleMechanicKeys.MENACING_GAZE,
+     VehicleMechanicKeys.REPLACEABLE_STACKS}
 
     def __init__(self, mechanic, *args, **kwargs):
         super(ShellMechanicItem, self).__init__(mechanic)

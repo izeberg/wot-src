@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing
 from BWUtil import AsyncReturn
 from frameworks.wulf.view.array import fillViewModelsArray
@@ -13,6 +14,7 @@ from gui.shared.items_parameters.formatters import formatParameter, MEASURE_UNIT
 from gui.shared.items_parameters.shell_mechanics_helper import ShellMechanicState
 from helpers import i18n
 from items.components.supply_slot_categories import SlotCategories
+from items.vehicle_mechanics_types import VehicleMechanicKeys
 from wg_async import wg_async, wg_await, await_callback
 if typing.TYPE_CHECKING:
     from gui.shared.gui_items.vehicle_mechanics.shell_mechanic_item import ShellMechanicItem
@@ -24,6 +26,10 @@ _MECHANIC_STATES = {ShellMechanicState.ON: MechanicState.ON,
    ShellMechanicState.OFF: MechanicState.OFF}
 _MECHANIC_SUBTYPE_TO_STATE = {'basic': MechanicState.OFF, 
    'modified': MechanicState.ON}
+_MECHANICS_WITH_RANGE_VALUES = (
+ VehicleMechanicKeys.MENACING_GAZE,)
+_MECHANICS_WITH_RANK_BASED_ICONS = (
+ VehicleMechanicKeys.MENACING_GAZE,)
 
 def createShellSpecificationModel(paramName, parameters, mechanic):
     specificationModel = ShellSpecificationModel()
@@ -72,6 +78,9 @@ def createShellMechanicsSubtypesModel(shellMechanicItems, minPriority=0):
                 stateModel.setSubtype(subtypeName)
                 stateModel.setWithTextLabel(subtypeDict.get(subtype + 'WithTextLabel', False))
                 stateModel.setWithRichTooltip(subtypeDict.get(subtype + 'WithRichTooltip', True))
+                stateModel.setWithRankBasedIcons(mechanic.mechanic in _MECHANICS_WITH_RANK_BASED_ICONS)
+                stateModel.setRank(mechanic.rank.value)
+                stateModel.setWithRangeValue(mechanic.mechanic in _MECHANICS_WITH_RANGE_VALUES)
                 columnConfigsArray.addViewModel(stateModel)
 
         mechanicsArray.append(model)

@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import logging, typing
+from future.utils import viewvalues
 from frameworks.wulf import ViewStatus, WindowFlags
 from gui.Scaleform.Waiting import Waiting
 from gui.Scaleform.daapi.view.lobby.profile.sound_constants import ACHIEVEMENTS_SOUND_SPACE
@@ -137,7 +139,7 @@ class CollectionView(ViewComponent):
     def __fillItems(self, model=None):
         itemModels = model.getItems()
         itemModels.clear()
-        for item in self.__collection.items.itervalues():
+        for item in viewvalues(self.__collection.items):
             itemModel = ItemModel()
             self.__fillItemModel(item, itemModel)
             itemModels.addViewModel(itemModel)
@@ -196,7 +198,7 @@ class CollectionView(ViewComponent):
         for pbgID in range(1, self.__pagesCount + 1):
             contentIDs.append(makeImageID(Group.BG, self.__collection.name, ('bgPage{}').format(pbgID)))
 
-        for item in self.__collection.items.itervalues():
+        for item in viewvalues(self.__collection.items):
             resKey = getItemResKey(self.__collection.collectionId, item)
             contentIDs.append(makeImageID(Group.ITEM, Sub.RECEIVED, resKey))
             contentIDs.append(makeImageID(Group.ITEM, Sub.UNRECEIVED, resKey))
@@ -339,4 +341,5 @@ class CollectionView(ViewComponent):
 class CollectionWindow(WindowImpl):
 
     def __init__(self, layer, ctx, **kwargs):
+        self.__background_alpha__ = 1.0
         super(CollectionWindow, self).__init__(content=CollectionView(ctx=ctx), wndFlags=WindowFlags.WINDOW, layer=layer)

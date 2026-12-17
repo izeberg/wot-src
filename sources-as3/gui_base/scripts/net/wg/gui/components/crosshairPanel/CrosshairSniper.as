@@ -1,6 +1,8 @@
 package net.wg.gui.components.crosshairPanel
 {
+   import flash.geom.Point;
    import flash.text.TextField;
+   import net.wg.data.constants.generated.CROSSHAIR_CONSTANTS;
    import net.wg.utils.StageSizeBoundaries;
    
    public class CrosshairSniper extends CrosshairWithCassette
@@ -30,9 +32,11 @@ package net.wg.gui.components.crosshairPanel
       
       private static const SIEGE_NET_SCALE_NORMAL:Number = 1;
       
-      private static const ZOOM_INDICATOR_ALT_X:int = 240;
+      private static const ZOOM_INDICATOR_ALT_POSITION:Point = new Point(240,20);
       
-      private static const ZOOM_INDICATOR_ALT_Y:int = 20;
+      private static const ZOOM_INDICATOR_ALT_POSITIONS_BY_NET_TYPE:Array = [ZOOM_INDICATOR_ALT_POSITION,ZOOM_INDICATOR_ALT_POSITION,ZOOM_INDICATOR_ALT_POSITION,ZOOM_INDICATOR_ALT_POSITION,ZOOM_INDICATOR_ALT_POSITION,ZOOM_INDICATOR_ALT_POSITION,ZOOM_INDICATOR_ALT_POSITION,new Point(390,-12)];
+      
+      private static const ZOOM_INDICATOR_REPLACEABLE_STACKS_X:int = 400;
        
       
       public var zoomTF:TextField = null;
@@ -85,16 +89,6 @@ package net.wg.gui.components.crosshairPanel
          this.zoomTF.text = this._zoomStr;
       }
       
-      override public function set isUseAlternateZoomPosition(param1:Boolean) : void
-      {
-         if(param1 == this._isUseAltZoomPosition)
-         {
-            return;
-         }
-         this._isUseAltZoomPosition = param1;
-         this.updateZoomPosition();
-      }
-      
       override protected function onDispose() : void
       {
          this.zoomTF = null;
@@ -122,8 +116,36 @@ package net.wg.gui.components.crosshairPanel
       
       private function updateZoomPosition() : void
       {
-         this.zoomTF.x = !!this._isUseAltZoomPosition ? Number(ZOOM_INDICATOR_ALT_X) : Number(this._zoomIndicatorDefaultX);
-         this.zoomTF.y = !!this._isUseAltZoomPosition ? Number(ZOOM_INDICATOR_ALT_Y) : Number(this._zoomIndicatorDefaultY);
+         var _loc1_:Point = null;
+         if(this._isUseAltZoomPosition)
+         {
+            if(_altZoomPositionId == CROSSHAIR_CONSTANTS.ALT_ZOOM_POSITION_REPLACEABLE_STACKS)
+            {
+               this.zoomTF.x = ZOOM_INDICATOR_REPLACEABLE_STACKS_X;
+               this.zoomTF.y = this._zoomIndicatorDefaultY;
+            }
+            else
+            {
+               _loc1_ = ZOOM_INDICATOR_ALT_POSITIONS_BY_NET_TYPE[netType];
+               if(ZOOM_INDICATOR_ALT_POSITIONS_BY_NET_TYPE.indexOf(netType) != -1)
+               {
+                  _loc1_ = ZOOM_INDICATOR_ALT_POSITION;
+               }
+               this.zoomTF.x = _loc1_.x;
+               this.zoomTF.y = _loc1_.y;
+            }
+         }
+         else
+         {
+            this.zoomTF.x = this._zoomIndicatorDefaultX;
+            this.zoomTF.y = this._zoomIndicatorDefaultY;
+         }
+      }
+      
+      override public function set isUseAlternateZoomPosition(param1:Boolean) : void
+      {
+         this._isUseAltZoomPosition = param1;
+         this.updateZoomPosition();
       }
    }
 }

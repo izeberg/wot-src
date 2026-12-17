@@ -1,7 +1,7 @@
 from __future__ import absolute_import
 import logging, weakref
 from builtins import map, range
-from collections import namedtuple
+from collections import defaultdict, namedtuple
 from future.utils import iteritems, viewitems, viewvalues
 import typing, BigWorld
 from constants import WIN_XP_FACTOR_MODE, ARENA_BONUS_TYPE
@@ -16,7 +16,7 @@ from post_progression_common import CUSTOM_ROLE_SLOT_CHANGE_PRICE
 from post_progression_prices_common import getPostProgressionPrice
 from skeletons.gui.shared.utils.requesters import IShopCommonStats, IShopRequester
 if typing.TYPE_CHECKING:
-    from typing import Tuple, Dict, Any
+    from typing import Tuple, Dict, Any, Optional
 _logger = logging.getLogger(__name__)
 _DEFAULT_EXCHANGE_RATE = 400
 _DEFAULT_CRYSTAL_EXCHANGE_RATE = 200
@@ -261,27 +261,6 @@ class ShopCommonStats(IShopCommonStats):
     def getGoodiesData(self):
         return self.getValue('goodies', {})
 
-    def getVehCamouflagePriceFactor(self, typeCompDescr):
-        return self.getItemsData().get('vehicleCamouflagePriceFactors', {}).get(typeCompDescr)
-
-    def getEmblemsGroupPriceFactors(self):
-        return self.getItemsData().get('playerEmblemGroupPriceFactors', {})
-
-    def getEmblemsGroupHiddens(self):
-        return self.getItemsData().get('notInShopPlayerEmblemGroups', set())
-
-    def getInscriptionsGroupPriceFactors(self, nationID):
-        return self.getItemsData().get('inscriptionGroupPriceFactors', [])[nationID]
-
-    def getInscriptionsGroupHiddens(self, nationID):
-        return self.getItemsData().get('notInShopInscriptionGroups', [])[nationID]
-
-    def getCamouflagesPriceFactors(self, nationID):
-        return self.getItemsData().get('camouflagePriceFactors', [])[nationID]
-
-    def getCamouflagesHiddens(self, nationID):
-        return self.getItemsData().get('notInShopCamouflages', [])[nationID]
-
     def getNotInShopProgressionLvlItems(self):
         return self.getItemsData().get('notInShopProgressionLvlItems', {})
 
@@ -322,27 +301,6 @@ class ShopCommonStats(IShopCommonStats):
     def getPremiumPacketCost(self, days):
         return self.premiumCost.get(days)
 
-    @property
-    def camouflageCost(self):
-        return self.getValue('camouflageCost', {})
-
-    def getCamouflageCost(self, days=0):
-        return self.camouflageCost.get(days)
-
-    @property
-    def playerInscriptionCost(self):
-        return self.getValue('playerInscriptionCost', {})
-
-    def getInscriptionCost(self, days=0):
-        return self.playerInscriptionCost.get(days)
-
-    @property
-    def playerEmblemCost(self):
-        return self.getValue('playerEmblemCost', {})
-
-    def getEmblemCost(self, days=0):
-        return self.playerEmblemCost.get(days)
-
     def _getModernizedKey(self, level):
         return ('').join(('paidModernized', str(level), 'RemovalCost'))
 
@@ -356,10 +314,16 @@ class ShopRequester(AbstractSyncDataRequester, ShopCommonStats, IShopRequester):
         super(ShopRequester, self).__init__()
         self.defaults = DefaultShopRequester({}, self)
         self._goodies = weakref.proxy(goodies)
+        self.__vehDiscountsByCD = {}
+        self.__vehDiscountsSources = None
+        return
 
     def clear(self):
+        self.__vehDiscountsByCD = {}
+        self.__vehDiscountsSources = None
         self.defaults.clear()
         super(ShopRequester, self).clear()
+        return
 
     def getValue(self, key, defaultValue=None):
         return self.getCacheValue(key, defaultValue)
@@ -494,13 +458,25 @@ class ShopRequester(AbstractSyncDataRequester, ShopCommonStats, IShopRequester):
         defaultPrice = self.defaults.getItemPrice(typeCompDescr)
         currency = defaultPrice.getCurrency()
         personalVehicleDiscountPrice = None
-        for discount in viewvalues(self.personalVehicleDiscounts):
-            if discount.getTargetValue() == typeCompDescr:
-                discountPrice = self.__getPriceWithDiscount(defaultPrice, discount.resource)
-                if discountPrice.isDefined() and (personalVehicleDiscountPrice is None or discountPrice.get(currency) < personalVehicleDiscountPrice.get(currency)):
-                    personalVehicleDiscountPrice = discountPrice
+        for discount in self.__getVehicleDiscountsByCD().get(typeCompDescr, ()):
+            discountPrice = self.__getPriceWithDiscount(defaultPrice, discount.resource)
+            if discountPrice.isDefined() and (personalVehicleDiscountPrice is None or discountPrice.get(currency) < personalVehicleDiscountPrice.get(currency)):
+                personalVehicleDiscountPrice = discountPrice
 
         return personalVehicleDiscountPrice
+
+    def __getVehicleDiscountsByCD(self):
+        sources = (
+         self.getGoodiesData(), self._goodies.goodies)
+        cached = self.__vehDiscountsSources
+        if cached is None or cached[0] is not sources[0] or cached[1] is not sources[1]:
+            byCD = defaultdict(list)
+            for discount in viewvalues(self.personalVehicleDiscounts):
+                byCD[discount.getTargetValue()].append(discount)
+
+            self.__vehDiscountsByCD = byCD
+            self.__vehDiscountsSources = sources
+        return self.__vehDiscountsByCD
 
     def bestGoody(self, goodies):
         if goodies:
@@ -747,43 +723,6 @@ class DefaultShopRequester(ShopCommonStats):
     def getGoodiesData(self):
         return self.getValue('goodies', self.__proxy.getGoodiesData())
 
-    def getVehCamouflagePriceFactor(self, typeCompDescr):
-        value = self.getItemsData().get('vehicleCamouflagePriceFactors', {}).get(typeCompDescr)
-        if value is None:
-            return self.__proxy.getVehCamouflagePriceFactor(typeCompDescr)
-        else:
-            return value
-
-    def getEmblemsGroupPriceFactors(self):
-        return self.getItemsData().get('playerEmblemGroupPriceFactors', self.__proxy.getEmblemsGroupPriceFactors())
-
-    def getEmblemsGroupHiddens(self):
-        return self.getItemsData().get('notInShopPlayerEmblemGroups', self.__proxy.getEmblemsGroupHiddens())
-
-    def getInscriptionsGroupPriceFactors(self, nationID):
-        value = self.getItemsData().get('inscriptionGroupPriceFactors', [])
-        if len(value) <= nationID:
-            return self.__proxy.getInscriptionsGroupPriceFactors(nationID)
-        return value[nationID]
-
-    def getInscriptionsGroupHiddens(self, nationID):
-        value = self.getItemsData().get('notInShopInscriptionGroups', [])
-        if len(value) <= nationID:
-            return self.__proxy.getInscriptionsGroupHiddens(nationID)
-        return value[nationID]
-
-    def getCamouflagesPriceFactors(self, nationID):
-        value = self.getItemsData().get('camouflagePriceFactors', [])
-        if len(value) <= nationID:
-            return self.__proxy.getCamouflagesPriceFactors(nationID)
-        return value[nationID]
-
-    def getCamouflagesHiddens(self, nationID):
-        value = self.getItemsData().get('notInShopCamouflages', [])
-        if len(value) <= nationID:
-            return self.__proxy.getCamouflagesHiddens(nationID)
-        return value[nationID]
-
     @property
     def premiumCost(self):
         value = self.__proxy.premiumCost.copy()
@@ -793,21 +732,3 @@ class DefaultShopRequester(ShopCommonStats):
     @property
     def goodies(self):
         return self.getGoodiesData().get('goodies', self.__proxy.goodies)
-
-    @property
-    def camouflageCost(self):
-        value = self.__proxy.camouflageCost.copy()
-        value.update(self.getValue('camouflageCost', {}))
-        return value
-
-    @property
-    def playerInscriptionCost(self):
-        value = self.__proxy.playerInscriptionCost.copy()
-        value.update(self.getValue('playerInscriptionCost', {}))
-        return value
-
-    @property
-    def playerEmblemCost(self):
-        value = self.__proxy.playerEmblemCost.copy()
-        value.update(self.getValue('playerEmblemCost', {}))
-        return value

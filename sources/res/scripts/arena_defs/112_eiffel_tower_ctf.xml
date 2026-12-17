@@ -18,7 +18,7 @@
 		</upperRight>
 	</boundingBox>
 	<roundLength>900</roundLength>
-	<minimap>spaces/112_eiffel_tower_ctf/mmap.dds</minimap>
+	<minimap>spaces/112_eiffel_tower_ctf/mmap_comp7.dds</minimap>
 	<minimapLayers>
 		<layer>
 			<layerId>layer1</layerId>
@@ -72,6 +72,52 @@
 				</team2>
 			</teamBasePositions>
 		</ctf>
+		<comp7>
+			<visualScript>
+				<server>
+					<plan>PointsOfInterest/pointsOfInterest</plan>
+				</server>
+			</visualScript>
+			<recon>
+				<flyDirections>
+					<flyDirection>
+						<team>1</team>
+						<direction>0 0 1</direction>
+					</flyDirection>
+					<flyDirection>
+						<team>2</team>
+						<direction>0 0 1</direction>
+					</flyDirection>
+				</flyDirections>
+			</recon>
+			<pointsOfInterestUDO>
+				<point>
+					<position>-10.816538 -345.309082</position>
+					<type>2</type>
+				</point>
+				<point>
+					<position>-10.839822 -213.283569</position>
+					<type>1</type>
+				</point>
+				<point>
+					<position>-7.055286 103.928940</position>
+					<type>1</type>
+				</point>
+				<point>
+					<position>-1.953255 325.669586</position>
+					<type>2</type>
+				</point>
+			</pointsOfInterestUDO>
+			<teamSpawnPoints>
+				<team1>
+					<position>-374.174225 26.194952</position>
+				</team1>
+				<team2>
+					<position>367.545288 56.430138</position>
+				</team2>
+			</teamSpawnPoints>
+			<controlPoint>-9.863319 -75.685112</controlPoint>
+		</comp7>
 	</gameplayTypes>
 	<roadMap/>
 	<mapActivities>
@@ -166,5 +212,8 @@
 			<module>BW::VehicleTriggersModule</module>
 			<module>BW::CGF::CGFBWCompatibilityModule</module>
 		</common>
+		<comp7>
+			<module>script::PointsOfInterestModule</module>
+		</comp7>
 	</modules>
 </root>

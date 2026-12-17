@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from typing import Optional
 from frameworks.wulf import ViewStatus
 from gui.shared.event_dispatcher import showHangar

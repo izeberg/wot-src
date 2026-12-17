@@ -238,6 +238,8 @@ class _VehCompareParametersData(object):
             self.__vehicleStrCD = vehicleStrCD
             self.__vehicle = Vehicle(self.__vehicleStrCD)
             self.__isCurrVehParamsInvalid = True
+            self.__crewLvl = None
+            self.__skillsByTankman = None
             isDifferent = True
             equipInvalid = True
             camouflageInvalid = True
@@ -445,8 +447,8 @@ class VehCompareBasketParamsCache(object):
             paramsVehData = self.__cache[index]
             paramsVehData.setIsInInventory(basketVehData.isInInventory())
             paramsVehData.setConfigurationType(basketVehData.getConfigurationType())
-            crewChanged = paramsVehData.setCrewData(*basketVehData.getCrewData())
             vehicleChanged = paramsVehData.setVehicleData(basketVehData)
+            crewChanged = paramsVehData.setCrewData(*basketVehData.getCrewData())
             isBestScoreInvalid = isBestScoreInvalid or vehicleChanged or crewChanged
 
         if self.__cache:

@@ -1,4 +1,7 @@
-import typing, BigWorld
+from __future__ import absolute_import
+import typing
+from future.utils import viewitems
+import BigWorld
 from frameworks.wulf import WindowFlags, WindowStatus
 from gui.impl import backport
 from gui.impl.gen import R
@@ -84,7 +87,7 @@ class PetEvent(ViewComponent):
     @staticmethod
     def __getRewards(rewardsData):
         rewards = []
-        for key, value in rewardsData.iteritems():
+        for key, value in viewitems(rewardsData):
             reward = getNonQuestBonuses(key, value)
             if reward:
                 rewards.extend(reward)

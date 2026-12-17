@@ -17,6 +17,7 @@ class ActiveAmmoMode(IntEnum):
 class ShellMode(Enum):
     NOT_DEFINED = ''
     LOW_CHARGE_SHOT = VehicleMechanicKeys.LOW_CHARGE_SHOT.uniqueName
+    REPLACEABLE_STACKS = VehicleMechanicKeys.REPLACEABLE_STACKS.uniqueName
     BUSTLE_FEED = VehicleMechanicKeys.BUSTLE_FEED.uniqueName
     SHELL_PARAMS_SWITCHER = VehicleMechanicKeys.SHELL_PARAMS_SWITCHER.uniqueName
     AUXILIARY_ROCKET_LAUNCHER = VehicleMechanicKeys.AUXILIARY_ROCKET_LAUNCHER.uniqueName

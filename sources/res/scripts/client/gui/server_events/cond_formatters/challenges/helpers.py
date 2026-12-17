@@ -4,16 +4,34 @@ from gui.impl import backport
 from gui.server_events.cond_formatters import FORMATTER_IDS, FormattableField
 from gui.server_events.cond_formatters.challenges.constants import DEFAULT_CONDITION_TITLE_TEXT_RES, DEFAULT_CONDITION_TEXT_RES
 _logger = logging.getLogger(__name__)
+_FRACTIONAL_PLURAL_NUMBER = 2
 
-def _createText(textRes, defaultRes, **kwargs):
+def _createText(textRes, defaultRes, pluralNumber=None, **kwargs):
     if not textRes.exists():
         return backport.text(defaultRes())
-    return backport.text(textRes(), **kwargs)
+    return getText(textRes(), pluralNumber, **kwargs)
 
 
-def packDescriptionField(textRes, **kwargs):
+def getText(resId, pluralNumber=None, **kwargs):
+    if pluralNumber is None:
+        return backport.text(resId, **kwargs)
+    else:
+        return backport.ntext(resId, pluralNumber, **kwargs)
+
+
+def getPluralNumber(condition):
+    value = condition.relationValue
+    if value is None:
+        return
+    else:
+        if value != int(value):
+            return _FRACTIONAL_PLURAL_NUMBER
+        return int(value)
+
+
+def packDescriptionField(textRes, pluralNumber=None, **kwargs):
     return FormattableField(FORMATTER_IDS.DESCRIPTION, (
-     _createText(textRes, DEFAULT_CONDITION_TEXT_RES, **kwargs),))
+     _createText(textRes, DEFAULT_CONDITION_TEXT_RES, pluralNumber, **kwargs),))
 
 
 def packTitleField(textRes, **kwargs):

@@ -345,8 +345,7 @@ package net.wg.gui.lobby.training
          _loc4_.igrType = param1.creatorIgrType;
          _loc4_.badgeVisualVO = param1.badgeVisualVO;
          this.minimap.setMapS(param1.arenaTypeID);
-         this.description.position = 0;
-         this.description.htmlText = param1.description;
+         this.doUpdateDescription(param1.description);
          this.battleIcon.type = param1.battleTypeIco;
          this.arenaVoipSettings.setUseArenaVoip(param1.arenaVoipChannels);
          this.arenaVoipSettings.setCanChangeArenaVOIP(param1.canChangeArenaVOIP);
@@ -442,8 +441,7 @@ package net.wg.gui.lobby.training
          this.map.htmlText = param3;
          this.titleField.htmlText = param4;
          this.typeField.htmlText = param5;
-         this.description.position = Values.ZERO;
-         this.description.htmlText = param6;
+         this.doUpdateDescription(param6);
          this.battleIcon.type = param7;
          this.observerButton.visible = param9;
       }
@@ -561,6 +559,16 @@ package net.wg.gui.lobby.training
       protected function getDragElementLinkage() : String
       {
          return Linkages.TRAINING_DRAG_ELEMENT_UI;
+      }
+      
+      private function doUpdateDescription(param1:String) : void
+      {
+         if(this.description.htmlText == param1)
+         {
+            return;
+         }
+         this.description.position = Values.ZERO;
+         this.description.htmlText = param1;
       }
       
       private function doUpdateComment(param1:String) : void

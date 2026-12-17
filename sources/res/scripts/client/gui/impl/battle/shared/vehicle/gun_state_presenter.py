@@ -56,9 +56,6 @@ class GunStatePresenter(ViewComponent):
         if ammo is None:
             return ()
         else:
-            vehicleCtrl = self.__sessionProvider.shared.vehicleState
-            if vehicleCtrl is None:
-                return ()
             return (
              (
               ammo.onGunSettingsSet, self.__onGunSettingsSet),
@@ -69,9 +66,7 @@ class GunStatePresenter(ViewComponent):
              (
               ammo.onShellsCleared, self.__onShellsCleared),
              (
-              ammo.onCurrentShellChanged, self.__onCurrentShellChanged),
-             (
-              vehicleCtrl.onPostMortemSwitched, self.__onSwitchToPostmortem))
+              ammo.onCurrentShellChanged, self.__onCurrentShellChanged))
 
     def _finalize(self):
         self.__reloadingType = None
@@ -206,11 +201,6 @@ class GunStatePresenter(ViewComponent):
             model.reloadTimer.setDuration(secondsToMS(duration))
             model.reloadTimer.setElapsed(secondsToMS(elapsed))
             model.reloadTimer.setStartTimestamp(int(secondsToMS(BigWorld.time() - elapsed)))
-        return
-
-    def __onSwitchToPostmortem(self, _, __):
-        if self.__reloadingType is not None:
-            self.__disablePresenter(self.__reloadingType)
         return
 
     @staticmethod

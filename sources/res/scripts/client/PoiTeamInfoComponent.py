@@ -18,6 +18,7 @@ class PoiTeamInfoComponent(ScriptComponent):
 
     def onEnterWorld(self, _):
         _logger.debug('PoiTeamInfoComponent.onEnterWorld. TeamID=%s', self.entity.teamID)
+        self.__notifyCapturedPointsChanged()
 
     def onLeaveWorld(self):
         _logger.debug('PoiTeamInfoComponent.onLeaveWorld. TeamID=%s', self.entity.teamID)
@@ -33,6 +34,9 @@ class PoiTeamInfoComponent(ScriptComponent):
                 poiCtrl.onPoiEquipmentUsed(equipment, vehicleID)
             return
 
+    def set_capturedPoints(self, _):
+        self.__notifyCapturedPointsChanged()
+
     def onPoiCaptured(self, poiID, vehicleID):
         poiCtrl = self.__sessionProvider.dynamic.pointsOfInterest
         if poiCtrl is not None:
@@ -43,4 +47,10 @@ class PoiTeamInfoComponent(ScriptComponent):
         poiCtrl = self.__sessionProvider.dynamic.pointsOfInterest
         if poiCtrl is not None:
             poiCtrl.onPoiInvaderDestroyed(vehicleID)
+        return
+
+    def __notifyCapturedPointsChanged(self):
+        poiCtrl = self.__sessionProvider.dynamic.pointsOfInterest
+        if poiCtrl is not None:
+            poiCtrl.onCapturedPointsChanged()
         return

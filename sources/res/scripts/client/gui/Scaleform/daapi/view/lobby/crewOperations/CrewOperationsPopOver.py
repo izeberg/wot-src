@@ -71,16 +71,18 @@ class CrewOperationsPopOver(CrewOperationsPopOverMeta):
 
     @decorators.adisp_process('updating')
     def __autoReturnToggleSwitch(self):
-        result = yield VehicleAutoReturnProcessor(g_currentVehicle.item, not g_currentVehicle.item.isAutoReturn).request()
-        if result.success and g_currentVehicle.item.isAutoReturn:
-            result = yield TankmanAutoReturn(g_currentVehicle.item).request()
+        vehicle = self.__getVehicle()
+        result = yield VehicleAutoReturnProcessor(vehicle, not vehicle.isAutoReturn).request()
+        vehicle = self.__getVehicle()
+        if result.success and vehicle.isAutoReturn:
+            result = yield TankmanAutoReturn(vehicle).request()
         if not result.success:
             if result.userMsg:
                 SystemMessages.pushI18nMessage(result.userMsg, type=result.sysMsgType, priority=NotificationPriorityLevel.MEDIUM)
 
     @decorators.adisp_process('crewReturning')
     def __processReturnCrew(self):
-        result = yield TankmanReturn(g_currentVehicle.item).request()
+        result = yield TankmanReturn(self.__getVehicle()).request()
         if result.userMsg:
             SystemMessages.pushI18nMessage(result.userMsg, type=result.sysMsgType, priority=result.msgPriority)
 
@@ -88,8 +90,16 @@ class CrewOperationsPopOver(CrewOperationsPopOverMeta):
         if GUI_ITEM_TYPE.TANKMAN in invDiff:
             self.__update()
 
+    def __getVehicle(self):
+        vehicleCD = self._ctxData.get('vehicleCD') if self._ctxData else None
+        if vehicleCD is not None:
+            vehicle = self.itemsCache.items.getItemByCD(vehicleCD)
+            if vehicle is not None and vehicle.isInInventory:
+                return vehicle
+        return g_currentVehicle.item
+
     def __update(self):
-        vehicle = g_currentVehicle.item
+        vehicle = self.__getVehicle()
         dataForUpdate = {'operationsArray': [
                              self.__getRetrainOperationData(vehicle),
                              self.__getReturnOperationData(vehicle),
@@ -208,15 +218,14 @@ class CrewOperationsPopOver(CrewOperationsPopOverMeta):
            'toggleBlockDescription': i18n.makeString(cOpId + '/toggle/description'), 
            'toggleBlockError': toggleBlockErrorText, 
            'toggleBlockToggleLabel': toggleBlockToggleText, 
-           'isToggleSelected': g_currentVehicle.item.isAutoReturn}
+           'isToggleSelected': self.__getVehicle().isAutoReturn}
 
     def __unitMgrOnUnitLeft(self, _, __):
         self._destroy()
 
-    @staticmethod
-    def __unloadCrew():
+    def __unloadCrew(self):
         doActions = []
-        veh = g_currentVehicle.item
+        veh = self.__getVehicle()
         for slotIdx, tmanInvID in veh.crew:
             if tmanInvID is None:
                 continue

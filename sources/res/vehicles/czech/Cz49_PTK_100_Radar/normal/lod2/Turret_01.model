@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/czech/Cz49_PTK_100_Radar/normal/lod3/Turret_01</parent>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-1.031002 -0.012198 -2.073503</min>
+		<max>1.031079 1.044994 1.486535</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/czech/Cz49_PTK_100_Radar/normal/lod2/Turret_01</nodefullVisual>
+</root>

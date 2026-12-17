@@ -74,7 +74,7 @@ package net.wg.gui.battle.views.widgetsPanel.common
          return this._isDisposed;
       }
       
-      public function activateKey(param1:String, param2:Number) : void
+      public function activateKey(param1:String, param2:Number, param3:Boolean) : void
       {
          if(!this._isAvailable && this.getHotKey(param1).isLongKey)
          {
@@ -82,7 +82,14 @@ package net.wg.gui.battle.views.widgetsPanel.common
          }
          this.onKeyPress(param1,Values.ZERO);
          this.hideOtherKeys(param1);
-         this.hideKey(param1,param2);
+         if(param3)
+         {
+            this.hideAndShowKey(param1,param2);
+         }
+         else
+         {
+            this.hideKey(param1,param2);
+         }
       }
       
       public function hideKey(param1:String, param2:Number) : void
@@ -95,6 +102,19 @@ package net.wg.gui.battle.views.widgetsPanel.common
          if(_loc3_)
          {
             _loc3_.hide(param2);
+         }
+      }
+      
+      public function hideAndShowKey(param1:String, param2:Number) : void
+      {
+         if(!this._isAvailable)
+         {
+            return;
+         }
+         var _loc3_:Hotkey = this.getHotKey(param1);
+         if(_loc3_)
+         {
+            _loc3_.hideAndShow(param2);
          }
       }
       

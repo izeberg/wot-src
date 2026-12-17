@@ -1,4 +1,7 @@
-import logging, typing, ArenaType
+from __future__ import absolute_import
+import logging, typing
+from future.utils import viewitems
+import ArenaType
 from PlayerEvents import g_playerEvents
 from constants import PREMIUM_TYPE, PremiumConfigs
 from frameworks.wulf import View, ViewSettings, ViewFlags
@@ -211,7 +214,7 @@ class MapsBlacklistView(ViewImpl):
         mapsFilters = viewModel.mapsFilters.getItems()
         selectedFilterIDs = [ mapFilter.getFilterID() for mapFilter in mapsFilters if mapFilter.getSelected() ]
         countSelectedMaps = 0
-        allFiltered = all([ mapFilter.getSelected() for mapFilter in mapsFilters ]) or not selectedFilterIDs
+        allFiltered = all(mapFilter.getSelected() for mapFilter in mapsFilters) or not selectedFilterIDs
         with viewModel.maps.transaction() as (viewModelMaps):
             maps = viewModelMaps.getItems()
             for itemModel in maps:
@@ -242,7 +245,7 @@ class MapsBlacklistView(ViewImpl):
     def __initFilterData(self):
         with self.viewModel.transaction() as (viewModel):
             mapsFilters = viewModel.mapsFilters.getItems()
-            for seasonName, seasonID in CAMOUFLAGE_KINDS.iteritems():
+            for seasonName, seasonID in viewitems(CAMOUFLAGE_KINDS):
                 filterModel = MapsBlacklistMapFilterModel()
                 filterModel.setFilterName(seasonName)
                 filterModel.setFilterID(seasonID)

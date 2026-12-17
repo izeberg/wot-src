@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing
 from PlayerEvents import g_playerEvents
 from frameworks.wulf import WindowLayer

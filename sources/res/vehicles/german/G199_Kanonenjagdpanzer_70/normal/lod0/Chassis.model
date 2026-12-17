@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/german/G199_Kanonenjagdpanzer_70/normal/lod0/Chassis</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/german/G199_Kanonenjagdpanzer_70/normal/lod1/Chassis</parent>
+	<extent>32.000000</extent>
+	<visibilityBox>
+		<min>-1.717938 -0.000073 -3.232698</min>
+		<max>1.717938 1.228369 3.404384</max>
+	</visibilityBox>
+</root>

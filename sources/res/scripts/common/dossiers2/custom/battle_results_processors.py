@@ -220,7 +220,7 @@ def updatePotapovQuestAchievements(accDossierDescr, progress):
         if state >= potapov_quests.PQ_STATE.NEED_GET_MAIN_REWARD:
             seasonID = tileInfo['seasonID']
             completedCounters[seasonID] = completedCounters.get(seasonID, 0) + 1
-        if state >= potapov_quests.PQ_STATE.NEED_GET_ADD_REWARD:
+        if state >= potapov_quests.PQ_STATE.NEED_GET_ADD_REWARD or pqType.isBranchWithoutAwardListQuests and state >= potapov_quests.PQ_STATE.NEED_GET_MAIN_REWARD:
             pqAchievements = tileInfo['achievements'] or {}
             chainAchievement = pqAchievements.get(pqType.chainID, None)
             if chainAchievement:

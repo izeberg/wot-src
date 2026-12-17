@@ -65,7 +65,7 @@ class ShopState(SFViewLobbyState):
         self.addNavigationTransition(lsm.getStateByCls(ShowcaseStyleBuyingPreviewState), record=True)
         self.addNavigationTransition(lsm.getStateByCls(BattlePassState), record=True)
         self.addNavigationTransition(lsm.getStateByCls(TankmenBattlePassState), record=True)
-        self.addNavigationTransition(lsm.getStateByCls(LootBoxMainState), record=True)
+        self.addNavigationTransition(lsm.getStateByCls(LootBoxMainState))
         self.addNavigationTransition(lsm.getStateByCls(LootBoxInfoState), record=True)
         self.addNavigationTransition(lsm.getStateByCls(OverviewState), record=True)
         myDescendants = set(self.getRecursiveChildrenStates())

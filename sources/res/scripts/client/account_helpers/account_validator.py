@@ -109,6 +109,7 @@ class InventoryOutfitValidator(AccountValidator):
                 vehicleData = self.itemsCache.items.inventory.getItemData(vehIntCD)
                 if vehicleData is not None:
                     vehicleCD = vehicleData.compDescr
+                    vehicleDesc = vehicleData.descriptor
                 else:
                     _, nationID, vehicleTypeID = vehicles.parseIntCompactDescr(vehIntCD)
                     vehicleDesc = vehicles.VehicleDescr(typeID=(nationID, vehicleTypeID))
@@ -117,7 +118,7 @@ class InventoryOutfitValidator(AccountValidator):
                     if BigWorld.player() is None:
                         return
                     try:
-                        yield self.itemsFactory.createOutfit(strCompactDescr=outfitCD, vehicleCD=vehicleCD)
+                        yield self.itemsFactory.createOutfit(strCompactDescr=outfitCD, vehicleCD=vehicleCD, vehicleDescr=vehicleDesc)
                     except Exception as e:
                         raise ValidateException(str(e), ValidationCodes.OUTFIT_MISMATCH, _packItemData(GUI_ITEM_TYPE.CUSTOMIZATION, (vehIntCD, outfitCD)))
 

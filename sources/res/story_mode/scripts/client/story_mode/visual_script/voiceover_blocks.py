@@ -1,4 +1,5 @@
 from __future__ import absolute_import
+from debug_utils import LOG_WARNING
 from visual_script.block import Block
 from visual_script.slot_types import SLOT_TYPE
 from visual_script_client.sound_blocks import SoundMeta
@@ -26,7 +27,13 @@ class PlayVoiceover(Block, SoundMeta):
             manager = dependency.instance(IVoiceoverManager)
             ctx = {'onEnd': self._finished.call}
             if self._vehicle.hasValue():
-                ctx['vehicleId'] = self._vehicle.getValue().id
+                vehicle = self._vehicle.getValue()
+                if vehicle is not None:
+                    try:
+                        ctx['vehicleId'] = vehicle.id
+                    except ReferenceError:
+                        LOG_WARNING('PlayVoiceover: vehicle is no longer valid')
+
             if not self._delay.hasValue() or self._delay.getValue() <= 0.0:
                 delay = None
             else:

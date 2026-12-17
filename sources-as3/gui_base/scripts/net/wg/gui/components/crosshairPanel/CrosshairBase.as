@@ -54,6 +54,8 @@ package net.wg.gui.components.crosshairPanel
       private static const RELOAD_SWITCH_ICON_PROGRESS:String = "red";
        
       
+      protected var _altZoomPositionId:int = 0;
+      
       public var timerProgressTextField:TextField = null;
       
       public var timerCompleteTextField:TextField = null;
@@ -865,6 +867,11 @@ package net.wg.gui.components.crosshairPanel
       
       public function set isUseAlternateZoomPosition(param1:Boolean) : void
       {
+      }
+      
+      public function set altZoomPositionId(param1:int) : void
+      {
+         this._altZoomPositionId = param1;
       }
       
       public function set scaleWidgetEnabled(param1:Boolean) : void

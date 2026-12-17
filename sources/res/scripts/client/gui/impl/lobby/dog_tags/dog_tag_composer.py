@@ -1,7 +1,8 @@
-import logging
+from __future__ import absolute_import
+import logging, typing
 from collections import defaultdict
-import typing
 from enum import Enum
+from future.utils import viewitems
 from gui.impl.lobby.dog_tags.dog_tag_processors import getCoupledDogTagProgress
 from gui.server_events import settings as userSettings
 from dog_tags_common.components_config import componentConfigAdapter as componentConfig, SourceData, DictIterator
@@ -165,7 +166,7 @@ class DogTagComposerLobby(DogTagComposerClient):
     @staticmethod
     def _getVisibleComponents(unlockedComponents):
         nonDeprecated = {}
-        for compId, comp in componentConfig.getAllComponents(SourceData.NON_DEPRECATED_ONLY).iteritems():
+        for compId, comp in viewitems(componentConfig.getAllComponents(SourceData.NON_DEPRECATED_ONLY)):
             if not comp.isSecret or compId in unlockedComponents:
                 nonDeprecated[compId] = comp
 
@@ -188,9 +189,11 @@ class DogTagComposerLobby(DogTagComposerClient):
                 if comp.componentId == componentModel.getId():
                     return componentModel
 
+        return
+
     def _fillSectionArray(self, section, components, unlockedComponents, sectionType):
         sectionComponents = defaultdict(dict)
-        for compId, comp in components.iteritems():
+        for compId, comp in viewitems(components):
             if comp.viewType not in SECTION_TYPE_BY_COMPONENT_VIEW_TYPE:
                 _logger.error('Not supported component viewType "%s"', comp.viewType)
                 continue
@@ -219,7 +222,7 @@ class DogTagComposerLobby(DogTagComposerClient):
         gridSection.setTitle(sectionName)
         itemsArray = gridSection.getItems()
         defaults, unlocked, locked = {}, {}, {}
-        for compId, component in components.iteritems():
+        for compId, component in viewitems(components):
             if component.isDefault:
                 defaults[compId] = component
             elif compId in unlockedIds:

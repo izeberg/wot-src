@@ -361,6 +361,23 @@
 				</shift>
 			</medium>
 		</statTracker>
+		<serialNumber>
+			<medium>
+				<size>
+					0.6 0.6 2
+					<!--BW_String-->
+				</size>
+				<premount_size>0 0 0</premount_size>
+				<mount_size>
+					0.1 0.1 0.1
+					<!--BW_String-->
+				</mount_size>
+				<shift>
+					0 0.35
+					<!--BW_String-->
+				</shift>
+			</medium>
+		</serialNumber>
 	</attachment_slot_sizes>
 	<attachment_hanging_effects>
 		<universal>

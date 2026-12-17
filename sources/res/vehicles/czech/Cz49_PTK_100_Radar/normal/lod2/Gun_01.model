@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/czech/Cz49_PTK_100_Radar/normal/lod3/Gun_01</parent>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-0.259106 -0.298245 -0.114379</min>
+		<max>0.441328 0.330015 7.046337</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/czech/Cz49_PTK_100_Radar/normal/lod2/Gun_01</nodefullVisual>
+</root>

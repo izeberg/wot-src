@@ -407,6 +407,10 @@
 						normalMap
 						<Texture>last_stand/vehicles/british/GB125_Saladin_LS_BOT/Saladin_LS_BOT_proxy_ANM.dds</Texture>
 					</property>
+					<property>
+						colorIdMap
+						<Texture>vehicles/russian/common/common_ID.dds</Texture>
+					</property>
 				</material>
 				<groupOrigin>0.831281 0.599264 -0.001805</groupOrigin>
 			</primitiveGroup>
@@ -440,6 +444,10 @@
 					<property>
 						normalMap
 						<Texture>last_stand/vehicles/british/GB125_Saladin_LS_BOT/Saladin_LS_BOT_proxy_ANM.dds</Texture>
+					</property>
+					<property>
+						colorIdMap
+						<Texture>vehicles/russian/common/common_ID.dds</Texture>
 					</property>
 				</material>
 				<groupOrigin>-0.832708 0.591002 -0.013282</groupOrigin>

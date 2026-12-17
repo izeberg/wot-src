@@ -5,6 +5,9 @@
 		<V-12-6M_LS_BOT>6001</V-12-6M_LS_BOT>
 		<Engine_R77_KV2_Mosquito_LS_BOT>6004</Engine_R77_KV2_Mosquito_LS_BOT>
 		<V-54-6_LS_PLAYER>6005</V-54-6_LS_PLAYER>
+		<_2x_V_2K_F_R73_KV4_LS_BOT>6002</_2x_V_2K_F_R73_KV4_LS_BOT>
+		<_4TPD_R148_Object_430_U_LS_BOT>6003</_4TPD_R148_Object_430_U_LS_BOT>
+		<GTD_3T_R228_KR_1_LS_BOT>6006</GTD_3T_R228_KR_1_LS_BOT>
 	</ids>
 	<shared>
 		<V-55_LS_BOT>
@@ -88,5 +91,65 @@
 			<rpm_min>317</rpm_min>
 			<rpm_max>2248</rpm_max>
 		</V-54-6_LS_PLAYER>
+		<_2x_V_2K_F_R73_KV4_LS_BOT>
+			<userString>#last_stand.ussr_vehicles.extend:_2x_V_2K_F_R73_KV4_LS_BOT</userString>
+			<tags>diesel</tags>
+			<level>8</level>
+			<price>87500</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>1330</power>
+			<weight>1500</weight>
+			<maxHealth>260</maxHealth>
+			<maxRegenHealth>95</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>200</rpm_min>
+			<rpm_max>2600</rpm_max>
+		</_2x_V_2K_F_R73_KV4_LS_BOT>
+		<_4TPD_R148_Object_430_U_LS_BOT>
+			<userString>#last_stand.ussr_vehicles.extend:_4TPD_R148_Object_430_U_LS_BOT</userString>
+			<tags>diesel</tags>
+			<level>10</level>
+			<price>115000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>740</power>
+			<weight>955</weight>
+			<maxHealth>360</maxHealth>
+			<maxRegenHealth>180</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<fireStartingChance>
+				0.1
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>322</rpm_min>
+			<rpm_max>2232</rpm_max>
+		</_4TPD_R148_Object_430_U_LS_BOT>
+		<GTD_3T_R228_KR_1_LS_BOT>
+			<userString>#last_stand.ussr_vehicles.extend:GTD_3T_R228_KR_1_LS_BOT</userString>
+			<tags>diesel</tags>
+			<level>11</level>
+			<price>150000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>1750</power>
+			<weight>1500</weight>
+			<maxHealth>380</maxHealth>
+			<maxRegenHealth>190</maxRegenHealth>
+			<repairCost>11</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>200</rpm_min>
+			<rpm_max>2600</rpm_max>
+		</GTD_3T_R228_KR_1_LS_BOT>
 	</shared>
 </root>

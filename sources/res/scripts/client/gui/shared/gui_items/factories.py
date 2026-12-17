@@ -144,12 +144,12 @@ class GuiItemFactory(IGuiItemsFactory):
         descriptor = vehicles.getItemByCompactDescr(intCompactDescr)
         return self.getCustomizationCls(descriptor)(intCompactDescr, proxy)
 
-    def createOutfit(self, strCompactDescr=None, component=None, vehicleCD=''):
+    def createOutfit(self, strCompactDescr=None, component=None, vehicleCD='', vehicleDescr=None):
         if strCompactDescr is not None and component is not None:
             _logger.error("'strCompactDescr' and 'component' arguments are mutually exclusive!")
             return
         else:
-            return Outfit(strCompactDescr=strCompactDescr, component=component, vehicleCD=vehicleCD)
+            return Outfit(strCompactDescr=strCompactDescr, component=component, vehicleCD=vehicleCD, vehicleType=vehicleDescr)
 
     def createCrewSkin(self, intCompactDescr, proxy=None):
         return CrewSkin(intCompactDescr, proxy)

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>16.133333</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+		<track>
+			<name>animation</name>
+			<type>animation</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>16.133333</duration>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_animals/NY27_Cat/animations/NY27_Cat_01_w_toy.fbx</resourceID>
+				<clipName/>
+				<speed>1.000000</speed>
+				<layer>0</layer>
+				<blendIn>constant</blendIn>
+				<blendOut>constant</blendOut>
+				<blendInTime>0.000000</blendInTime>
+				<blendOutTime>0.000000</blendOutTime>
+				<clipStartTime>0.000000</clipStartTime>
+				<clipEndTime>16.133333</clipEndTime>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.903296 0.920000 2.752759</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000 153.059998 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>toy</name>
+		<type>model</type>
+		<resource>content/Hangars/hangar_NewYear/Guests_Customization/Cat/Gifts/NY27_CatToys/normal/lod0/NY27_CatToys_01_anim.model</resource>
+		<track>
+			<name>animation</name>
+			<type>animation</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>16.033333</duration>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_animals/NY27_Cat/animations/toy1.fbx</resourceID>
+				<clipName/>
+				<speed>1.000000</speed>
+				<layer>0</layer>
+				<blendIn>constant</blendIn>
+				<blendOut>constant</blendOut>
+				<blendInTime>0.000000</blendInTime>
+				<blendOutTime>0.000000</blendOutTime>
+				<clipStartTime>0.000000</clipStartTime>
+				<clipEndTime>16.033333</clipEndTime>
+			</frame>
+		</track>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>4.733334</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>-0.000000 -0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 0.004545 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.833333</startTime>
+				<value>0.000000 0.005000 0.000000</value>
+				<inTangent>-0.000000 0.004545 -0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.800000</startTime>
+				<value>0.000000 0.005000 0.000000</value>
+				<inTangent>-0.000000 -0.000000 -0.000000</inTangent>
+				<outTangent>0.000000 -0.015000 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+			<frame>
+				<startTime>7.133334</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>-0.000000 -0.015000 -0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>257</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>rotationEuler</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>8.333334</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>20.000019 0.000000 0.000000</inTangent>
+				<outTangent>20.000019 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.533334</startTime>
+				<value>4.000000 0.000000 0.000000</value>
+				<inTangent>10.000010 0.000000 0.000000</inTangent>
+				<outTangent>10.000010 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.666667</startTime>
+				<value>4.000000 0.000000 0.000000</value>
+				<inTangent>-11.999977 0.000000 0.000000</inTangent>
+				<outTangent>-11.999977 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.833334</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>-11.999977 0.000000 0.000000</inTangent>
+				<outTangent>-11.999977 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>8.933333</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>75.000069 0.000000 0.000000</inTangent>
+				<outTangent>75.000069 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.000000</startTime>
+				<value>10.000000 0.000000 0.000000</value>
+				<inTangent>75.000069 0.000000 0.000000</inTangent>
+				<outTangent>75.000069 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.500001</startTime>
+				<value>10.000000 0.000000 0.000000</value>
+				<inTangent>-30.000114 0.000000 0.000000</inTangent>
+				<outTangent>-30.000114 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>9.666667</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>-60.000229 -0.000000 -0.000000</inTangent>
+				<outTangent>-60.000229 -0.000000 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>sfx_cat_w_toy</name>
+		<type>sound</type>
+		<track>
+			<name>attach</name>
+			<type>attach</type>
+			<frame>
+				<startTime>0.033333</startTime>
+				<duration>16.066668</duration>
+				<value>Root|Root_M</value>
+			</frame>
+		</track>
+		<track>
+			<name>cat_w_toy</name>
+			<type>sound</type>
+			<frame>
+				<startTime>0.033333</startTime>
+				<duration>15.633334</duration>
+				<sequenceSound>hangar_newyear_cat_w_toy</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

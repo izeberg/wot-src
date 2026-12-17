@@ -22,7 +22,7 @@ if IS_EDITOR:
 if TYPE_CHECKING:
     from typing import List, Dict, Type, Tuple, Optional, FrozenSet, Iterable, Callable, Iterator
     from account_helpers import Tokens
-    from serializable_types.customizations import CustomizationOutfit
+    from serializable_types.customizations import CustomizationOutfit, AttachmentComponent
 
 class BaseCustomizationItem(with_metaclass(ReflectionMetaclass, object)):
     __slots__ = ('id', 'tags', 'filter', 'parentGroup', 'season', 'customizationDisplayType',
@@ -187,7 +187,6 @@ class EmissionParams:
     def __init__(self):
         self.emissionTexture = ''
         self.emissionDeferredPower = 1.0
-        self.emissionForwardPower = 1.0
 
 
 class DecalItem(with_metaclass(ReflectionMetaclass, BaseCustomizationItem)):
@@ -346,6 +345,10 @@ class AttachmentItem(with_metaclass(ReflectionMetaclass, BaseCustomizationItem))
     @property
     def scalable(self):
         return AttachmentTags.SCALABLE in self.tags
+
+    @property
+    def isWithSerialNumber(self):
+        return AttachmentTags.SERIAL_NUMBER in self.tags
 
 
 class StatTrackerItem(with_metaclass(ReflectionMetaclass, AttachmentItem)):
@@ -949,7 +952,7 @@ class CustomizationCache(with_metaclass(ReflectionMetaclass, object)):
 
         return [ s for s in self.__victimStyles.get(hunting, []) if s.matchVehicleType(vehType) ]
 
-    def validateOutfit(self, vehDescr, outfit, progressionStorage, serialNumbersStorage, tokens=None, season=SeasonType.ALL):
+    def validateOutfit(self, vehDescr, outfit, progressionStorage, serialNumbersGetter, tokens=None, season=SeasonType.ALL):
         usedStyle = None
         try:
             vehType = vehDescr.type
@@ -963,7 +966,7 @@ class CustomizationCache(with_metaclass(ReflectionMetaclass, object)):
                 if usedStyle.isProgressive():
                     _validateStyleProgression(outfit, usedStyle, progressionStorage, vehType)
                 if usedStyle.isWithSerialNumber:
-                    _validateSerialNumber(outfit, usedStyle, serialNumbersStorage)
+                    _validateStyleSerialNumber(outfit, usedStyle, serialNumbersGetter)
             projectionDecalsCount = len(outfit.projection_decals)
             if usedStyle is not None:
                 baseOutfit = usedStyle.outfits.get(season)
@@ -1005,6 +1008,7 @@ class CustomizationCache(with_metaclass(ReflectionMetaclass, object)):
                             _validateProjectionDecal(component, item, vehDescr, usedStyle)
                         elif itemType == CustomizationType.ATTACHMENT:
                             _validateAttachment(component, item, vehDescr)
+                            _validateAttachmentSerialNumber(component, item, serialNumbersGetter)
                     if usedStyle is not None:
                         _validateStyle(componentId, typeName, itemType, component, item, usedStyle, outfit, vehDescr, baseComponents, season)
 
@@ -1052,13 +1056,6 @@ class CustomizationCache(with_metaclass(ReflectionMetaclass, object)):
 
         return
 
-    def adjustSerialNumber(self, outfit, serialNumberStorage, style):
-        try:
-            if outfit.styleId != 0:
-                _adjustSerialNumber(outfit, style, serialNumberStorage)
-        except SoftException:
-            LOG_CURRENT_EXCEPTION()
-
 
 class EditingStyleReason(object):
 
@@ -1101,16 +1098,6 @@ def _adjustProgression(component, vehTypeCD, item, progressionStorage, attr, for
             raise SoftException(('missing progression for item: {} at vehicle: {}').format(item.id, vehTypeCD))
         level = progress[vehTypeCD][C11N_PROGRESS_LEVEL_IDX]
         setattr(component, attr, level)
-        return
-
-
-def _adjustSerialNumber(component, style, serialNumbersStorage, force=False):
-    if style is None:
-        raise SoftException(('Missing customization item for component: {}').format(component))
-    if not style.isWithSerialNumber:
-        return
-    else:
-        component.serial_number = serialNumbersStorage.get(style.itemType, {}).get(style.id, {}).get('serial_number')
         return
 
 
@@ -1158,11 +1145,21 @@ def _validateStyleProgression(outfit, usedStyle, progressionStorage, vehType):
             raise SoftException(('Progression style {} can not be applied. Outfit level={} < Progress level={}').format(styleID, outfitStyleLevel, styleProgressLevel))
 
 
-def _validateSerialNumber(outfit, item, serialNumberStorage):
+def _validateStyleSerialNumber(outfit, item, serialNumbersGetter):
     installedSerialNumber = outfit.serial_number
-    storedSerialNumber = serialNumberStorage.get(item.itemType, {}).get(item.id, {}).get('serial_number', '')
+    storedSerialNumber = serialNumbersGetter(CustomizationType.STYLE, item.id)
     if installedSerialNumber and installedSerialNumber != storedSerialNumber:
-        raise SoftException(('wrong serial number for item: {}').format(item.id))
+        raise SoftException(('wrong serial number for style: {}').format(item.id))
+
+
+def _validateAttachmentSerialNumber(component, item, serialNumbersGetter):
+    installedSerialNumber = component.serialNumber
+    if not installedSerialNumber:
+        return
+    if not item.isWithSerialNumber:
+        raise SoftException(('attachment {} does not support serial numbers').format(item.id))
+    if installedSerialNumber != serialNumbersGetter(CustomizationType.ATTACHMENT, item.id):
+        raise SoftException(('wrong serial number for attachment: {}').format(item.id))
 
 
 def _validateApplyTo(component, item):
@@ -1245,6 +1242,19 @@ def _validateAttachment(component, item, vehDescr):
         if component.scaleFactorId != expectedScaleFactorId:
             raise SoftException(('Wrong unscalable attachment scaleFactorId: expected = {}, got = {}').format(expectedScaleFactorId, component.scaleFactorId))
     return
+
+
+def validateVehicleAttachment(vehDescr, item, component):
+    try:
+        if not item.matchVehicleType(vehDescr.type):
+            raise SoftException(('Attachment {} is incompatible with vehicle {}').format(item.id, vehDescr.type.name))
+        _validateAttachment(component, item, vehDescr)
+    except SoftException as ex:
+        return (
+         False, str(ex))
+
+    return (
+     True, '')
 
 
 def _validatePersonalNumber(component, item):

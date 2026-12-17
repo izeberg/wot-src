@@ -22,6 +22,63 @@ class pybind11_object(object):
 	def __subclasshook__(*args, **kwargs): pass
 
 
+class ISystem(pybind11_object):
+	def __delattr__(*args, **kwargs): pass
+	__doc__ = None
+	def __format__(*args, **kwargs): pass
+	def __getattribute__(*args, **kwargs): pass
+	def __hash__(*args, **kwargs): pass
+	def __init__(*args, **kwargs): pass
+	__module__ = 'CGF'
+	def __new__(*args, **kwargs): pass
+	__qualname__ = 'ISystem'
+	def __reduce__(*args, **kwargs): pass
+	def __reduce_ex__(*args, **kwargs): pass
+	def __repr__(*args, **kwargs): pass
+	def __setattr__(*args, **kwargs): pass
+	def __sizeof__(*args, **kwargs): pass
+	def __str__(*args, **kwargs): pass
+	def __subclasshook__(*args, **kwargs): pass
+
+
+class EvaluatedTransitionSystem(ISystem):
+	def __delattr__(*args, **kwargs): pass
+	__doc__ = None
+	def __format__(*args, **kwargs): pass
+	def __getattribute__(*args, **kwargs): pass
+	def __hash__(*args, **kwargs): pass
+	def __init__(*args, **kwargs): pass
+	__module__ = 'CgfStateMachine'
+	def __new__(*args, **kwargs): pass
+	__qualname__ = 'EvaluatedTransitionSystem'
+	def __reduce__(*args, **kwargs): pass
+	def __reduce_ex__(*args, **kwargs): pass
+	def __repr__(*args, **kwargs): pass
+	def __setattr__(*args, **kwargs): pass
+	def __sizeof__(*args, **kwargs): pass
+	def __str__(*args, **kwargs): pass
+	def __subclasshook__(*args, **kwargs): pass
+
+
+class PropertyCompareTransitionSystem(ISystem):
+	def __delattr__(*args, **kwargs): pass
+	__doc__ = None
+	def __format__(*args, **kwargs): pass
+	def __getattribute__(*args, **kwargs): pass
+	def __hash__(*args, **kwargs): pass
+	def __init__(*args, **kwargs): pass
+	__module__ = 'CgfStateMachine'
+	def __new__(*args, **kwargs): pass
+	__qualname__ = 'PropertyCompareTransitionSystem'
+	def __reduce__(*args, **kwargs): pass
+	def __reduce_ex__(*args, **kwargs): pass
+	def __repr__(*args, **kwargs): pass
+	def __setattr__(*args, **kwargs): pass
+	def __sizeof__(*args, **kwargs): pass
+	def __str__(*args, **kwargs): pass
+	def __subclasshook__(*args, **kwargs): pass
+
+
 class StateEvent(pybind11_object):
 	def __delattr__(*args, **kwargs): pass
 	__doc__ = None
@@ -113,6 +170,9 @@ class StateMachineComponent(IComponent):
 	def __subclasshook__(*args, **kwargs): pass
 	activeStateIndex = property(lambda self: None)
 	replicatedActiveStateIndex = property(lambda self: None)
+	replicatedTransitionsDebugText = property(lambda self: None)
+	def setIsPaused(self, *args, **kwargs): pass
+	def setStateName(self, *args, **kwargs): pass
 
 
 class StateMachineEvent(pybind11_object):
@@ -121,7 +181,7 @@ class StateMachineEvent(pybind11_object):
 	def __format__(*args, **kwargs): pass
 	def __getattribute__(*args, **kwargs): pass
 	def __hash__(*args, **kwargs): pass
-	def __init__(*args, **kwargs): pass
+	def __init__(self, *args, **kwargs): pass
 	__module__ = 'CgfStateMachine'
 	def __new__(*args, **kwargs): pass
 	__qualname__ = 'StateMachineEvent'
@@ -173,25 +233,6 @@ class StateMachineEvents(ISingleton):
 	def __str__(*args, **kwargs): pass
 	def __subclasshook__(*args, **kwargs): pass
 	def uniqueStateEvents(self, *args, **kwargs): pass
-
-
-class ISystem(pybind11_object):
-	def __delattr__(*args, **kwargs): pass
-	__doc__ = None
-	def __format__(*args, **kwargs): pass
-	def __getattribute__(*args, **kwargs): pass
-	def __hash__(*args, **kwargs): pass
-	def __init__(*args, **kwargs): pass
-	__module__ = 'CGF'
-	def __new__(*args, **kwargs): pass
-	__qualname__ = 'ISystem'
-	def __reduce__(*args, **kwargs): pass
-	def __reduce_ex__(*args, **kwargs): pass
-	def __repr__(*args, **kwargs): pass
-	def __setattr__(*args, **kwargs): pass
-	def __sizeof__(*args, **kwargs): pass
-	def __str__(*args, **kwargs): pass
-	def __subclasshook__(*args, **kwargs): pass
 
 
 class StateMachineSystem(ISystem):

@@ -9,7 +9,7 @@ class EventBannerModel(ViewModel):
     BG_SIZE_MEDIUM = 'medium'
     BG_SIZE_SMALL = 'small'
 
-    def __init__(self, properties=17, commands=0):
+    def __init__(self, properties=18, commands=0):
         super(EventBannerModel, self).__init__(properties=properties, commands=commands)
 
     def getName(self):
@@ -48,71 +48,77 @@ class EventBannerModel(ViewModel):
     def setTimerText(self, value):
         self._setString(5, value)
 
-    def getIsMode(self):
-        return self._getBool(6)
-
-    def setIsMode(self, value):
-        self._setBool(6, value)
-
     def getPluginPath(self):
-        return self._getString(7)
+        return self._getString(6)
 
     def setPluginPath(self, value):
-        self._setString(7, value)
-
-    def getHasRewards(self):
-        return self._getBool(8)
-
-    def setHasRewards(self, value):
-        self._setBool(8, value)
+        self._setString(6, value)
 
     def getBannerState(self):
-        return self._getString(9)
+        return self._getString(7)
 
     def setBannerState(self, value):
-        self._setString(9, value)
+        self._setString(7, value)
 
     def getIconsPath(self):
-        return self._getString(10)
+        return self._getString(8)
 
     def setIconsPath(self, value):
-        self._setString(10, value)
+        self._setString(8, value)
 
     def getVideosPath(self):
-        return self._getString(11)
+        return self._getString(9)
 
     def setVideosPath(self, value):
-        self._setString(11, value)
+        self._setString(9, value)
 
     def getTimerValue(self):
-        return self._getNumber(12)
+        return self._getNumber(10)
 
     def setTimerValue(self, value):
-        self._setNumber(12, value)
+        self._setNumber(10, value)
 
     def getEventStartDate(self):
-        return self._getNumber(13)
+        return self._getNumber(11)
 
     def setEventStartDate(self, value):
-        self._setNumber(13, value)
+        self._setNumber(11, value)
 
     def getEventEndDate(self):
-        return self._getNumber(14)
+        return self._getNumber(12)
 
     def setEventEndDate(self, value):
-        self._setNumber(14, value)
+        self._setNumber(12, value)
 
     def getAppearAnimationState(self):
-        return self._getString(15)
+        return self._getString(13)
 
     def setAppearAnimationState(self, value):
-        self._setString(15, value)
+        self._setString(13, value)
 
     def getShowTimerBeforeEventEnd(self):
-        return self._getNumber(16)
+        return self._getNumber(14)
 
     def setShowTimerBeforeEventEnd(self, value):
-        self._setNumber(16, value)
+        self._setNumber(14, value)
+
+    def getIsMode(self):
+        return self._getBool(15)
+
+    def setIsMode(self, value):
+        self._setBool(15, value)
+
+    def getHasRewards(self):
+        return self._getBool(16)
+
+    def setHasRewards(self, value):
+        self._setBool(16, value)
+
+    def getIsVideoWithBlending(self):
+        return self._getBool(17)
+
+    def setIsVideoWithBlending(self, value):
+        self._setBool(17, value)
 
     def _initialize(self):
         super(EventBannerModel, self)._initialize()
@@ -122,9 +128,7 @@ class EventBannerModel(ViewModel):
         self._addStringProperty('introDescription', '')
         self._addStringProperty('inProgressDescription', '')
         self._addStringProperty('timerText', '')
-        self._addBoolProperty('isMode', False)
         self._addStringProperty('pluginPath', '')
-        self._addBoolProperty('hasRewards', False)
         self._addStringProperty('bannerState', '')
         self._addStringProperty('iconsPath', '')
         self._addStringProperty('videosPath', '')
@@ -133,3 +137,6 @@ class EventBannerModel(ViewModel):
         self._addNumberProperty('eventEndDate', 0)
         self._addStringProperty('appearAnimationState', '')
         self._addNumberProperty('showTimerBeforeEventEnd', 0)
+        self._addBoolProperty('isMode', False)
+        self._addBoolProperty('hasRewards', False)
+        self._addBoolProperty('isVideoWithBlending', False)

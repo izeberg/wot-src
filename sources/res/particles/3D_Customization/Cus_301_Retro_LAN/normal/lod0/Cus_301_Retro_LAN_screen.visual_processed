@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd1</identifier>
+					<fx>shaders/custom/emissive_playground.fx</fx>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						angleFalloffParams
+						<Vector4>1.600000 1.710000 2.000000 0.000000</Vector4>
+					</property>
+					<property>
+						animationMode
+						<Int>1</Int>
+					</property>
+					<property>
+						emissionMap
+						<Texture>particles/3D_Customization/Cus_301_Retro_LAN/Cus_301_Retro_LAN_screens.dds</Texture>
+					</property>
+					<property>
+						g_contrast
+						<Float>2.000000</Float>
+					</property>
+					<property>
+						g_deferredMult
+						<Float>15.000000</Float>
+					</property>
+					<property>
+						g_offsetBlack
+						<Float>0.510000</Float>
+					</property>
+					<property>
+						g_visibilityTunnelCompensation
+						<Float>11.000000</Float>
+					</property>
+					<property>
+						g_zeroPhaseLum
+						<Float>0.000000</Float>
+					</property>
+					<property>
+						pattern
+						<Texture>particles/content_deferred/GFX_models/GFX_textures/Masks/Heal_Dynamics_mask_02.dds</Texture>
+					</property>
+					<property>
+						patternFilteringMode
+						<Int>1</Int>
+					</property>
+					<property>
+						phaseMap
+						<Texture>particles/content_deferred/GFX_models/GFX_textures/Masks/jet_thrust_03.dds</Texture>
+					</property>
+					<property>
+						speed
+						<Float>5.000000</Float>
+					</property>
+					<property>
+						srcBlend
+						<Int>2</Int>
+					</property>
+					<property>
+						usePhaseMap
+						<Bool>true</Bool>
+					</property>
+					<property>
+						useVersicolorMode
+						<Bool>true</Bool>
+					</property>
+					<property>
+						waveLen
+						<Float>5.000000</Float>
+					</property>
+				</material>
+				<groupOrigin>-0.227733 0.365652 0.088985</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-0.429543 0.336466 -0.399829</min>
+		<max>-0.025923 0.394837 0.577798</max>
+	</boundingBox>
+	<geometrySize>3240</geometrySize>
+</root>

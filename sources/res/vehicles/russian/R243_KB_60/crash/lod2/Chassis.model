@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/russian/R243_KB_60/crash/lod2/Chassis</nodefullVisual>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-1.698542 -0.000000 -3.029552</min>
+		<max>1.698541 1.098449 3.284084</max>
+	</visibilityBox>
+	<parent>vehicles/russian/R243_KB_60/crash/lod3/Chassis</parent>
+	<extent>96.000000</extent>
+</root>

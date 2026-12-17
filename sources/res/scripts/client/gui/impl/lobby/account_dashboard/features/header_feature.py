@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing, BigWorld
 from WeakMethod import WeakMethodProxy
 from gui.ClientUpdateManager import g_clientUpdateManager
@@ -70,6 +71,8 @@ class HeaderFeature(FeatureItem):
     def createToolTipContent(self, event, contentID):
         if contentID in self._tooltipModelFactories:
             return self._tooltipModelFactories[contentID]()
+        else:
+            return
 
     def _fillModel(self, model):
         submodel = model.header

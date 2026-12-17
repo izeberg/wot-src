@@ -1637,6 +1637,8 @@ package
       
       public static const SENIORITY_AWARDS_CLAIM_REWARD_FAILED:String = "#system_messages:seniority_awards/claim_reward_failed";
       
+      public static const SENIORITY_AWARDS_ENTRY_POINT_UNAVAILABLE:String = "#system_messages:seniority_awards/entry_point_unavailable";
+      
       public static const SENIORITY_AWARDS_SELECTION_MULTIPLE_TOKENS:String = "#system_messages:seniority_awards/selection_multiple_tokens";
       
       public static const SENIORITY_AWARDS_SELECTION_TIMEOUT:String = "#system_messages:seniority_awards/selection_timeout";
@@ -2431,6 +2433,12 @@ package
       
       public static const PIGGYBANK_PIGGYBANKFULL:String = "#system_messages:piggyBank/piggyBankFull";
       
+      public static const FREEXPRESERVE_SWITCH_OFF_TITLE:String = "#system_messages:freeXpReserve/switch_off/title";
+      
+      public static const FREEXPRESERVE_SWITCH_OFF_BODY:String = "#system_messages:freeXpReserve/switch_off/body";
+      
+      public static const FREEXPRESERVE_SWITCH_ON_TITLE:String = "#system_messages:freeXpReserve/switch_on/title";
+      
       public static const MAPS_TRAINING_SWITCH_TITLE:String = "#system_messages:maps_training/switch/title";
       
       public static const MAPS_TRAINING_SWITCH_OFF_BODY:String = "#system_messages:maps_training/switch_off/body";
@@ -2938,6 +2946,10 @@ package
       public static const CHALLENGES_CHALLENGEMISSIONCOMPLETE_HEADER:String = "#system_messages:challenges/challengeMissionComplete/header";
       
       public static const CHALLENGES_CHALLENGEMISSIONCOMPLETE_TEXT:String = "#system_messages:challenges/challengeMissionComplete/text";
+      
+      public static const CHALLENGES_ACCESSTOKEN_HEADER:String = "#system_messages:challenges/accessToken/header";
+      
+      public static const CHALLENGES_ACCESSTOKEN_RECEIVED:String = "#system_messages:challenges/accessToken/received";
        
       
       public function SYSTEM_MESSAGES()

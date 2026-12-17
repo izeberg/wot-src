@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from collections import deque
 from typing import TYPE_CHECKING
 from account_helpers.AccountSettings import LOOT_BOXES_INTRO_VIDEO_SHOWN

@@ -66,6 +66,10 @@
 			</teamBasePositions>
 		</ctf>
 		<comp7>
+			<boundingBox>
+				<bottomLeft>-450.000000 -400.000000</bottomLeft>
+				<upperRight>450.000000 500.000000</upperRight>
+			</boundingBox>
 			<visualScript>
 				<server>
 					<plan>PointsOfInterest/pointsOfInterest</plan>
@@ -86,27 +90,35 @@
 			<minimap>spaces/127_japort/mmap_comp7.dds</minimap>
 			<pointsOfInterestUDO>
 				<point>
-					<position>28.278803 82.847275</position>
+					<position>-150.545670 -42.051880</position>
+					<type>2</type>
+				</point>
+				<point>
+					<position>31.378820 207.106628</position>
 					<type>1</type>
 				</point>
 				<point>
-					<position>37.165329 -282.248108</position>
-					<type>1</type>
+					<position>31.670549 311.576202</position>
+					<type>2</type>
 				</point>
 				<point>
-					<position>38.335007 -445.018524</position>
+					<position>241.919800 -43.182182</position>
+					<type>2</type>
+				</point>
+				<point>
+					<position>40.049072 -225.309372</position>
 					<type>1</type>
 				</point>
 			</pointsOfInterestUDO>
 			<teamSpawnPoints>
 				<team1>
-					<position>-284.022766 -319.192963</position>
+					<position>-355.169495 148.298615</position>
 				</team1>
 				<team2>
-					<position>320.944946 -250.263641</position>
+					<position>393.984009 184.263229</position>
 				</team2>
 			</teamSpawnPoints>
-			<controlPoint>46.284744 -98.335007</controlPoint>
+			<controlPoint>25.708191 108.145897</controlPoint>
 		</comp7>
 	</gameplayTypes>
 	<roadMap/>

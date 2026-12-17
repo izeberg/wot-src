@@ -301,6 +301,48 @@
 				<id>StartScript_1</id>
 			</block>
 			<block>
+				<class>OnPreviewVehicleOrStyleSelected</class>
+				<id>OnPreviewVehicleOrStyleSelected_1</id>
+			</block>
+			<block>
+				<class>OnVehicleChanged</class>
+				<id>OnVehicleChanged_1</id>
+			</block>
+			<block>
+				<class>IsPreviewVehicleOrStyleSelected</class>
+				<id>IsPreviewVehicleOrStyleSelected_1</id>
+			</block>
+			<block>
+				<class>If</class>
+				<id>If_11</id>
+			</block>
+			<block>
+				<class>RemoveComponent</class>
+				<id>RemoveComponent_2</id>
+				<params>
+					<param>
+						Selection
+						<name>Component Type</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>If</class>
+				<id>If_12</id>
+			</block>
+			<block>
+				<class>HasComponent</class>
+				<id>HasComponent_3</id>
+				<params>
+					<param>
+						Selection
+						<name>Component Type</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
 				<class>If</class>
 				<id>If_10</id>
 			</block>
@@ -766,6 +808,12 @@
 				<output>failure</output>
 			</connection>
 			<connection>
+				<from>If_10</from>
+				<input>input</input>
+				<to>If_8</to>
+				<output>true</output>
+			</connection>
+			<connection>
 				<from>CompareString_10</from>
 				<input>value</input>
 				<to>If_8</to>
@@ -950,6 +998,60 @@
 				<input>a</input>
 				<to>CompareString_8</to>
 				<output>customizationName</output>
+			</connection>
+			<connection>
+				<from>OnPreviewVehicleOrStyleSelected_1</from>
+				<input>input</input>
+				<to>If_11</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>OnVehicleChanged_1</from>
+				<input>input</input>
+				<to>If_11</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>IsPreviewVehicleOrStyleSelected_1</from>
+				<input>value</input>
+				<to>If_11</to>
+				<output>isSelected</output>
+			</connection>
+			<connection>
+				<from>If_11</from>
+				<input>input</input>
+				<to>If_12</to>
+				<output>true</output>
+			</connection>
+			<connection>
+				<from>HasComponent_3</from>
+				<input>value</input>
+				<to>If_12</to>
+				<output>res</output>
+			</connection>
+			<connection>
+				<from>ContextGetSelf_1</from>
+				<input>gameObject</input>
+				<to>HasComponent_3</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>If_12</from>
+				<input>in</input>
+				<to>RemoveComponent_2</to>
+				<output>true</output>
+			</connection>
+			<connection>
+				<from>ContextGetSelf_1</from>
+				<input>gameObject</input>
+				<to>RemoveComponent_2</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>If_11</from>
+				<input>input</input>
+				<to>If_10</to>
+				<output>false</output>
 			</connection>
 		</connections>
 		<macros/>

@@ -169,6 +169,8 @@ package net.wg.gui.components.crosshairPanel
       
       private var _isAlternateZoomPosition:Boolean = false;
       
+      private var _altZoomPositionId:int = 0;
+      
       private var _autoreloaderSurgeActive:Boolean = false;
       
       private var _ammoClipState:String = "";
@@ -486,11 +488,13 @@ package net.wg.gui.components.crosshairPanel
          }
       }
       
-      public function as_setAlternateZoomPosition(param1:Boolean) : void
+      public function as_setAlternateZoomPosition(param1:Boolean, param2:int) : void
       {
          this._isAlternateZoomPosition = param1;
+         this._altZoomPositionId = param2;
          if(this._currentCrosshair)
          {
+            this._currentCrosshair.altZoomPositionId = this._altZoomPositionId;
             this._currentCrosshair.isUseAlternateZoomPosition = this._isAlternateZoomPosition;
          }
       }
@@ -1287,6 +1291,7 @@ package net.wg.gui.components.crosshairPanel
       {
          if(this._currentCrosshair != null)
          {
+            this._currentCrosshair.altZoomPositionId = this._altZoomPositionId;
             this._currentCrosshair.setInfo(this._healthInPercents,this._zoomStr,this._currReloadingState,this._isReloadingTimeFieldShown,this._isDistanceShown,this._distanceStr,this._playerInfoStr,this._clipCapacity,this._burst,this._clipReloadingType,this._ammoState,this._ammoQuantity,this._ammoQuantityInClip,this._ammoClipState,this._averageDamageStr,this._shellCalibrationState,this._ammoClipReloaded,this._isInControllableReload,this._isReloadBoost,this._isReloadBoostBorder,this._isReloadBoostBorderActive,this._isAlternateZoomPosition);
             this._currentCrosshair.setQuickReloadingTime(this._isQuickReloadingActive,this._intuitionCooldown);
             this._currentCrosshair.setAutoreloaderSurgeState(this._autoreloaderSurgeActive);

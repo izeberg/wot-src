@@ -11,8 +11,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: \n"
 
-msgid "info/dateAndDuration"
-msgstr "%(date)s, продолжительность: %(duration)s"
+msgid "info/date"
+msgstr "{{date}},"
 
 msgid "info/difficult/1"
 msgstr "Сложность «Стандарт»"
@@ -22,6 +22,9 @@ msgstr "Сложность «Продвинутый»"
 
 msgid "info/difficult/3"
 msgstr "Сложность «Жесть»"
+
+msgid "info/duration"
+msgstr "длительность: {{duration}}"
 
 msgid "info/mapName"
 msgstr "Последний рубеж • {mapName} • {difficulty}"

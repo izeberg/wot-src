@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import SoundGroups
 from account_helpers.settings_core.settings_constants import OnceOnlyHints
 from frameworks.wulf import ViewSettings

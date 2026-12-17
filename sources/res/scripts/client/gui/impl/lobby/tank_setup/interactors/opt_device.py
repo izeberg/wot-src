@@ -1,4 +1,7 @@
-import typing, adisp
+from __future__ import absolute_import
+import typing
+from future.utils import viewitems
+import adisp
 from wg_async import wg_async, wg_await, await_callback
 from BWUtil import AsyncReturn
 from gui.impl.gen.view_models.views.lobby.tank_setup.sub_views.base_setup_model import BaseSetupModel
@@ -147,7 +150,7 @@ class OptDeviceInteractor(BaseOptDeviceInteractor):
         optDevice = self._itemsCache.items.getItemByCD(int(itemIntCD))
         slotIdx = self.getInstalledLayout().index(optDevice)
         setupIdx = None
-        for layoutIdx, setup in self.getSetupLayout().setups.iteritems():
+        for layoutIdx, setup in viewitems(self.getSetupLayout().setups):
             if optDevice in setup:
                 setupIdx = layoutIdx
                 slotIdx = setup.index(optDevice)
@@ -201,7 +204,7 @@ class OptDeviceInteractor(BaseOptDeviceInteractor):
 
     def __canInstall--- This code section failed: ---
 
- L. 254         0  LOAD_FAST             1  'item'
+ L. 257         0  LOAD_FAST             1  'item'
                 3  LOAD_ATTR             0  'isHidden'
                 6  POP_JUMP_IF_FALSE    81  'to 81'
                 9  LOAD_FAST             1  'item'
@@ -210,11 +213,11 @@ class OptDeviceInteractor(BaseOptDeviceInteractor):
              16_0  COME_FROM             6  '6'
                16  POP_JUMP_IF_FALSE    81  'to 81'
 
- L. 255        19  LOAD_FAST             1  'item'
+ L. 258        19  LOAD_FAST             1  'item'
                22  LOAD_ATTR             2  'isInInventory'
                25  STORE_FAST            3  'isInInventory'
 
- L. 257        28  LOAD_FAST             2  'vehicle'
+ L. 260        28  LOAD_FAST             2  'vehicle'
                31  LOAD_ATTR             3  'isPostProgressionExists'
                34  POP_JUMP_IF_FALSE    77  'to 77'
                37  LOAD_FAST             3  'isInInventory'
@@ -237,7 +240,7 @@ class OptDeviceInteractor(BaseOptDeviceInteractor):
                80  RETURN_VALUE     
              81_0  COME_FROM            16  '16'
 
- L. 258        81  LOAD_GLOBAL           8  'True'
+ L. 261        81  LOAD_GLOBAL           8  'True'
                84  RETURN_VALUE     
                -1  RETURN_LAST      
 

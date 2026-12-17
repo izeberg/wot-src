@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.shared.money import Currency
 from gui.impl.wrappers.user_compound_price_model import BuyPriceModelBuilder

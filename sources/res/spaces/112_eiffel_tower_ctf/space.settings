@@ -95,4 +95,14 @@
 	<overrideSHGridQuality>0</overrideSHGridQuality>
 	<isSimplifiedSHGridQualityOverridden>false</isSimplifiedSHGridQualityOverridden>
 	<overrideSimplifiedSHGridQuality>2</overrideSimplifiedSHGridQuality>
+	<spaceVisibilityFlags>
+		<type>
+			<tag>ctf</tag>
+			<bitIndex>0</bitIndex>
+		</type>
+		<type>
+			<tag>comp7</tag>
+			<bitIndex>1</bitIndex>
+		</type>
+	</spaceVisibilityFlags>
 </root>

@@ -1,7 +1,9 @@
-import logging
+from __future__ import absolute_import
+import logging, typing
+from builtins import zip
 from functools import partial
-from itertools import izip, chain
-import typing
+from future.utils import viewvalues
+from itertools import chain
 from gui.impl import backport
 from gui.impl.auxiliary.vehicle_helper import fillVehicleInfo
 from gui.impl.gen import R
@@ -35,13 +37,13 @@ class ListTypes(object):
 @dependency.replace_none_kwargs(itemsCache=IItemsCache)
 def _getInstalledSet(itemsCache=None):
     invVehicles = itemsCache.items.getVehicles(REQ_CRITERIA.INVENTORY)
-    return set(optDevice for veh in invVehicles.itervalues() for optDevice in veh.optDevices.setupLayouts.getIntCDs())
+    return {optDevice for veh in viewvalues(invVehicles) for optDevice in veh.optDevices.setupLayouts.getIntCDs()}
 
 
 @dependency.replace_none_kwargs(itemsCache=IItemsCache)
 def _getModernizedInstalledList(itemsCache=None):
     invVehicles = itemsCache.items.getVehicles(REQ_CRITERIA.INVENTORY)
-    return [ (veh.intCD, optDevice) for veh in invVehicles.itervalues() for optDevice in veh.optDevices.setupLayouts.getUniqueItems() if optDevice.isModernized
+    return [ (veh.intCD, optDevice) for veh in viewvalues(invVehicles) for optDevice in veh.optDevices.setupLayouts.getUniqueItems() if optDevice.isModernized
            ]
 
 
@@ -221,7 +223,7 @@ class BaseOptDeviceProvider(VehicleBaseArrayProvider):
             self._fillBuyStatus(model, item, isInstalledOrMounted)
         appropriateCategories = self.__getAppropriateCategories(item, ctx.slotID)
         activeCategories = appropriateCategories & item.descriptor.categories
-        for bonusModel, kpi in izip(model.bonuses.getItems(), item.getKpi(self._getVehicle())):
+        for bonusModel, kpi in zip(model.bonuses.getItems(), item.getKpi(self._getVehicle())):
             value = bonusModel.getValues()[0]
             if activeCategories and kpi.specValue is not None:
                 value.setValue(kpi.specValue)

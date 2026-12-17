@@ -1019,11 +1019,15 @@ class Sequence(Customization):
 
 
 class Attachment(Customization):
-    __slots__ = ()
+    __slots__ = ('__serialNumber', )
 
-    def __init__(self, *args, **kwargs):
-        super(Attachment, self).__init__(*args, **kwargs)
+    def __init__(self, intCompactDescr, proxy=None, *args, **kwargs):
+        super(Attachment, self).__init__(intCompactDescr, proxy, *args, **kwargs)
         self.itemTypeID = GUI_ITEM_TYPE.ATTACHMENT
+        self.__serialNumber = None
+        if proxy is not None and proxy.isSynced() and self.isWithSerialNumber:
+            self.__serialNumber = proxy.inventory.getC11nSerialNumber(intCompactDescr)
+        return
 
     @property
     def texture(self):
@@ -1084,6 +1088,14 @@ class Attachment(Customization):
     def scaleFactorId(self):
         return self.descriptor.scaleFactorId
 
+    @property
+    def isWithSerialNumber(self):
+        return self.descriptor.isWithSerialNumber
+
+    @property
+    def serialNumber(self):
+        return self.__serialNumber
+
     def hasSlot(self, vehicle):
         for areaId in Area.ALL:
             for _, anchor in vehicle.getAnchors(self.itemTypeID, areaId):
@@ -1137,7 +1149,7 @@ class Style(Customization):
         self.__outfits = {}
         self.__dependenciesByIntCD = None
         self.__serialNumber = None
-        if proxy is not None and proxy.isSynced():
+        if proxy is not None and proxy.isSynced() and self.isWithSerialNumber:
             self.__serialNumber = proxy.inventory.getC11nSerialNumber(intCompactDescr)
         return
 

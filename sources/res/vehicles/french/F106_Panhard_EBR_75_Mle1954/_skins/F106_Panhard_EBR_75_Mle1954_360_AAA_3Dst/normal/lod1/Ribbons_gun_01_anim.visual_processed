@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+		<node>
+			<identifier>F106_gun_01_cloth_anim</identifier>
+			<transform>
+				<row0>1.000000 0.000000 0.000000</row0>
+				<row1>0.000000 1.000000 0.000000</row1>
+				<row2>0.000000 0.000000 1.000000</row2>
+				<row3>0.000000 0.000000 0.000000</row3>
+			</transform>
+			<node>
+				<identifier>root_gun_01_cloth</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.000000 0.000000 0.000000</row3>
+				</transform>
+				<node>
+					<identifier>joint_0001</identifier>
+					<transform>
+						<row0>-0.965983 -0.236242 0.105201</row0>
+						<row1>0.166963 -0.259074 0.951317</row1>
+						<row2>-0.197487 0.936520 0.289705</row2>
+						<row3>-0.958516 -0.108135 -1.454626</row3>
+					</transform>
+					<node>
+						<identifier>joint_0001_BlendBone</identifier>
+						<transform>
+							<row0>-0.965983 0.166963 -0.197487</row0>
+							<row1>-0.236242 -0.259074 0.936520</row1>
+							<row2>-0.105201 -0.951317 -0.289705</row2>
+							<row3>-0.798428 1.515833 0.333389</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0002</identifier>
+					<transform>
+						<row0>-0.891158 -0.413985 0.185618</row0>
+						<row1>0.287063 -0.197689 0.937291</row1>
+						<row2>-0.351330 0.888558 0.295012</row2>
+						<row3>-0.884350 -0.084769 -1.465606</row3>
+					</transform>
+					<node>
+						<identifier>joint_0002_BlendBone</identifier>
+						<transform>
+							<row0>-0.891158 0.287063 -0.351330</row0>
+							<row1>-0.413985 -0.197689 0.888558</row1>
+							<row2>-0.185618 -0.937291 -0.295012</row2>
+							<row3>-0.551145 1.610805 0.196994</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0003</identifier>
+					<transform>
+						<row0>-0.730512 -0.675230 0.102061</row0>
+						<row1>0.283422 -0.163804 0.944902</row1>
+						<row2>-0.621308 0.719189 0.311036</row2>
+						<row3>-0.821347 -0.040225 -1.478792</row3>
+					</transform>
+					<node>
+						<identifier>joint_0003_BlendBone</identifier>
+						<transform>
+							<row0>-0.730512 0.283422 -0.621308</row0>
+							<row1>-0.675230 -0.163804 0.719189</row1>
+							<row2>-0.102061 -0.944902 -0.311036</row2>
+							<row3>-0.476238 1.623512 -0.021422</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0004</identifier>
+					<transform>
+						<row0>-0.689119 -0.724214 -0.025090</row0>
+						<row1>0.132132 -0.159622 0.978295</row1>
+						<row2>-0.712500 0.670846 0.205691</row2>
+						<row3>-0.765972 0.015508 -1.481911</row3>
+					</transform>
+					<node>
+						<identifier>joint_0004_BlendBone</identifier>
+						<transform>
+							<row0>-0.689119 0.132133 -0.712500</row0>
+							<row1>-0.724214 -0.159622 0.670846</row1>
+							<row2>0.025090 -0.978295 -0.205691</row2>
+							<row3>-0.553796 1.553432 -0.251343</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0005</identifier>
+					<transform>
+						<row0>-0.507597 -0.857499 -0.083912</row0>
+						<row1>-0.197305 0.020883 0.980120</row1>
+						<row2>-0.838699 0.514062 -0.179789</row2>
+						<row3>-0.716704 0.075861 -1.473698</row3>
+					</transform>
+					<node>
+						<identifier>joint_0005_BlendBone</identifier>
+						<transform>
+							<row0>-0.507597 -0.197305 -0.838699</row0>
+							<row1>-0.857499 0.020883 0.514062</row1>
+							<row2>0.083912 -0.980120 0.179789</row2>
+							<row3>-0.422407 1.301407 -0.905050</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0006</identifier>
+					<transform>
+						<row0>-0.485457 -0.867155 -0.111238</row0>
+						<row1>-0.118164 -0.060989 0.991119</row1>
+						<row2>-0.866238 0.494290 -0.072859</row2>
+						<row3>-0.677620 0.143780 -1.466661</row3>
+					</transform>
+					<node>
+						<identifier>joint_0006_BlendBone</identifier>
+						<transform>
+							<row0>-0.485457 -0.118164 -0.866238</row0>
+							<row1>-0.867155 -0.060989 0.494290</row1>
+							<row2>0.111238 -0.991119 0.072859</row2>
+							<row3>-0.367424 1.382335 -0.764909</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0007</identifier>
+					<transform>
+						<row0>-0.771605 -0.611611 0.174809</row0>
+						<row1>0.584536 -0.573365 0.574082</row1>
+						<row2>-0.250885 0.545146 0.799920</row2>
+						<row3>-0.628671 0.204484 -1.466453</row3>
+					</transform>
+					<node>
+						<identifier>joint_0007_BlendBone</identifier>
+						<transform>
+							<row0>-0.771605 0.584536 -0.250885</row0>
+							<row1>-0.611611 -0.573365 0.545146</row1>
+							<row2>-0.174809 -0.574082 -0.799920</row2>
+							<row3>-0.103672 1.326588 0.903847</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0008</identifier>
+					<transform>
+						<row0>0.192959 0.133785 0.972043</row0>
+						<row1>0.130449 -0.985365 0.109724</row1>
+						<row2>0.972497 0.105630 -0.207587</row2>
+						<row3>-0.594707 0.224349 -1.520885</row3>
+					</transform>
+					<node>
+						<identifier>joint_0008_BlendBone</identifier>
+						<transform>
+							<row0>0.192959 0.130449 0.972497</row0>
+							<row1>0.133785 -0.985365 0.105630</row1>
+							<row2>-0.972043 -0.109724 0.207587</row2>
+							<row3>1.563105 0.465522 0.238936</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0009</identifier>
+					<transform>
+						<row0>0.457608 0.744018 0.486859</row0>
+						<row1>-0.299583 -0.386522 0.872267</row1>
+						<row2>0.837165 -0.545011 0.046019</row2>
+						<row3>-0.630084 0.193456 -1.579622</row3>
+					</transform>
+					<node>
+						<identifier>joint_0009_BlendBone</identifier>
+						<transform>
+							<row0>0.457608 -0.299583 0.837165</row0>
+							<row1>0.744018 -0.386522 -0.545011</row1>
+							<row2>-0.486859 -0.872268 -0.046019</row2>
+							<row3>0.913450 1.263865 0.705613</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0010</identifier>
+					<transform>
+						<row0>0.425856 0.737099 0.524720</row0>
+						<row1>-0.570791 -0.231111 0.787899</row1>
+						<row2>0.702029 -0.635037 0.322310</row2>
+						<row3>-0.661098 0.130963 -1.615919</row3>
+					</transform>
+					<node>
+						<identifier>joint_0010_BlendBone</identifier>
+						<transform>
+							<row0>0.425856 -0.570791 0.702029</row0>
+							<row1>0.737099 -0.231111 -0.635037</row1>
+							<row2>-0.524720 -0.787899 -0.322310</row2>
+							<row3>1.032905 0.926099 1.068102</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0011</identifier>
+					<transform>
+						<row0>0.525266 0.524747 0.669878</row0>
+						<row1>-0.653069 -0.256081 0.712687</row1>
+						<row2>0.545524 -0.811827 0.208186</row2>
+						<row3>-0.697530 0.081613 -1.664740</row3>
+					</transform>
+					<node>
+						<identifier>joint_0011_BlendBone</identifier>
+						<transform>
+							<row0>0.525266 -0.653069 0.545524</row0>
+							<row1>0.524747 -0.256081 -0.811827</row1>
+							<row2>-0.669878 -0.712687 -0.208186</row2>
+							<row3>1.438734 0.751803 0.793350</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0012</identifier>
+					<transform>
+						<row0>0.579673 0.328732 0.745597</row0>
+						<row1>-0.702468 -0.262094 0.661699</row1>
+						<row2>0.412938 -0.907327 0.078995</row2>
+						<row3>-0.741127 0.047306 -1.720317</row3>
+					</transform>
+					<node>
+						<identifier>joint_0012_BlendBone</identifier>
+						<transform>
+							<row0>0.579673 -0.702468 0.412938</row0>
+							<row1>0.328732 -0.262094 -0.907327</row1>
+							<row2>-0.745597 -0.661699 -0.078995</row2>
+							<row3>1.696723 0.630114 0.484857</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0013</identifier>
+					<transform>
+						<row0>0.589507 0.091588 0.802554</row0>
+						<row1>-0.772066 -0.228210 0.593156</row1>
+						<row2>0.237477 -0.969295 -0.063819</row2>
+						<row3>-0.787492 0.031480 -1.781599</row3>
+					</transform>
+					<node>
+						<identifier>joint_0013_BlendBone</identifier>
+						<transform>
+							<row0>0.589507 -0.772066 0.237477</row0>
+							<row1>0.091588 -0.228210 -0.969295</row1>
+							<row2>-0.802554 -0.593156 0.063819</row2>
+							<row3>1.891178 0.455955 0.103824</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0014</identifier>
+					<transform>
+						<row0>0.585135 0.019569 0.810700</row0>
+						<row1>-0.798655 -0.159419 0.580290</row1>
+						<row2>0.140596 -0.987017 -0.077653</row2>
+						<row3>-0.833658 0.028366 -1.845215</row3>
+					</transform>
+					<node>
+						<identifier>joint_0014_BlendBone</identifier>
+						<transform>
+							<row0>0.585135 -0.798655 0.140596</row0>
+							<row1>0.019569 -0.159419 -0.987017</row1>
+							<row2>-0.810700 -0.580290 0.077653</row2>
+							<row3>1.983162 0.409477 0.001921</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0015</identifier>
+					<transform>
+						<row0>0.586036 -0.018778 -0.810067</row0>
+						<row1>0.780023 -0.257595 0.570272</row1>
+						<row2>-0.219378 -0.966070 -0.136312</row2>
+						<row3>0.820030 0.028632 -1.824142</row3>
+					</transform>
+					<node>
+						<identifier>joint_0015_BlendBone</identifier>
+						<transform>
+							<row0>0.586036 0.780023 -0.219378</row0>
+							<row1>-0.018778 -0.257595 -0.966070</row1>
+							<row2>0.810067 -0.570272 0.136312</row2>
+							<row3>-1.957707 0.407990 -0.041096</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0016</identifier>
+					<transform>
+						<row0>0.588015 -0.175607 -0.789557</row0>
+						<row1>0.727297 -0.312363 0.611121</row1>
+						<row2>-0.353945 -0.933591 -0.055956</row2>
+						<row3>0.773954 0.034337 -1.761168</row3>
+					</transform>
+					<node>
+						<identifier>joint_0016_BlendBone</identifier>
+						<transform>
+							<row0>0.588015 0.727297 -0.353945</row0>
+							<row1>-0.175607 -0.312363 -0.933591</row1>
+							<row2>0.789557 -0.611121 0.055956</row2>
+							<row3>-1.839610 0.524117 0.207446</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0017</identifier>
+					<transform>
+						<row0>0.544007 -0.463135 -0.699687</row0>
+						<row1>0.625047 -0.332648 0.706160</row1>
+						<row2>-0.559797 -0.821493 0.108518</row2>
+						<row3>0.729116 0.059945 -1.702735</row3>
+					</transform>
+					<node>
+						<identifier>joint_0017_BlendBone</identifier>
+						<transform>
+							<row0>0.544007 0.625047 -0.559797</row0>
+							<row1>-0.463135 -0.332648 -0.821493</row1>
+							<row2>0.699687 -0.706160 -0.108518</row2>
+							<row3>-1.560263 0.766611 0.642180</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0018</identifier>
+					<transform>
+						<row0>0.503325 -0.600961 -0.620895</row0>
+						<row1>0.578651 -0.299228 0.758700</row1>
+						<row2>-0.641738 -0.741154 0.197138</row2>
+						<row3>0.689029 0.102840 -1.651040</row3>
+					</transform>
+					<node>
+						<identifier>joint_0018_BlendBone</identifier>
+						<transform>
+							<row0>0.503325 0.578651 -0.641738</row0>
+							<row1>-0.600961 -0.299228 -0.741154</row1>
+							<row2>0.620895 -0.758700 -0.197138</row2>
+							<row3>-1.310125 0.884710 0.843878</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0019</identifier>
+					<transform>
+						<row0>0.429241 -0.750834 -0.501997</row0>
+						<row1>0.509759 -0.257422 0.820902</row1>
+						<row2>-0.745586 -0.608262 0.272248</row2>
+						<row3>0.653082 0.156401 -1.607034</row3>
+					</transform>
+					<node>
+						<identifier>joint_0019_BlendBone</identifier>
+						<transform>
+							<row0>0.429241 0.509759 -0.745586</row0>
+							<row1>-0.750834 -0.257422 -0.608262</row1>
+							<row2>0.501997 -0.820902 -0.272248</row2>
+							<row3>-0.969625 1.026564 1.019573</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0020</identifier>
+					<transform>
+						<row0>0.560575 -0.503772 -0.657244</row0>
+						<row1>0.273138 -0.636777 0.721048</row1>
+						<row2>-0.781762 -0.583720 -0.219362</row2>
+						<row3>0.618718 0.211437 -1.563963</row3>
+					</transform>
+					<node>
+						<identifier>joint_0020_BlendBone</identifier>
+						<transform>
+							<row0>0.560575 0.273138 -0.781762</row0>
+							<row1>-0.503772 -0.636777 -0.583720</row1>
+							<row2>0.657244 -0.721048 0.219362</row2>
+							<row3>-1.268227 1.093335 0.264036</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0021</identifier>
+					<transform>
+						<row0>-0.483540 0.096852 -0.869948</row0>
+						<row1>-0.433517 -0.889905 0.141886</row1>
+						<row2>-0.760429 0.445744 0.472292</row2>
+						<row3>0.602158 0.221745 -1.496525</row3>
+					</transform>
+					<node>
+						<identifier>joint_0021_BlendBone</identifier>
+						<transform>
+							<row0>-0.483540 -0.433517 -0.760429</row0>
+							<row1>0.096852 -0.889906 0.445744</row1>
+							<row2>0.869948 -0.141886 -0.472292</row2>
+							<row3>-1.032207 0.670713 1.065854</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0022</identifier>
+					<transform>
+						<row0>-0.637758 0.769437 -0.035092</row0>
+						<row1>-0.355579 -0.253700 0.899555</row1>
+						<row2>0.683248 0.586177 0.435395</row2>
+						<row3>0.650267 0.184320 -1.453850</row3>
+					</transform>
+					<node>
+						<identifier>joint_0022_BlendBone</identifier>
+						<transform>
+							<row0>-0.637759 -0.355579 0.683248</row0>
+							<row1>0.769437 -0.253700 0.586177</row1>
+							<row2>0.035092 -0.899555 -0.435395</row2>
+							<row3>0.221872 1.585801 0.080662</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0023</identifier>
+					<transform>
+						<row0>-0.470030 0.863776 0.181559</row0>
+						<row1>0.135230 -0.132796 0.981875</row1>
+						<row2>0.872230 0.486063 -0.054390</row2>
+						<row3>0.693192 0.120004 -1.464297</row3>
+					</transform>
+					<node>
+						<identifier>joint_0023_BlendBone</identifier>
+						<transform>
+							<row0>-0.470030 0.135230 0.872230</row0>
+							<row1>0.863776 -0.132796 0.486063</row1>
+							<row2>-0.181559 -0.981875 0.054390</row2>
+							<row3>0.488021 1.359953 -0.742596</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0024</identifier>
+					<transform>
+						<row0>-0.555055 0.828940 0.069083</row0>
+						<row1>-0.069717 -0.129119 0.989175</row1>
+						<row2>0.828887 0.544230 0.129459</row2>
+						<row3>0.732661 0.053545 -1.476420</row3>
+					</transform>
+					<node>
+						<identifier>joint_0024_BlendBone</identifier>
+						<transform>
+							<row0>-0.555055 -0.069717 0.828887</row0>
+							<row1>0.828940 -0.129119 0.544230</row1>
+							<row2>-0.069083 -0.989175 -0.129459</row2>
+							<row3>0.464276 1.518432 -0.445297</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0025</identifier>
+					<transform>
+						<row0>-0.712027 0.701331 -0.033938</row0>
+						<row1>-0.219442 -0.176356 0.959554</row1>
+						<row2>0.666980 0.690676 0.279472</row2>
+						<row3>0.783894 -0.005466 -1.476939</row3>
+					</transform>
+					<node>
+						<identifier>joint_0025_BlendBone</identifier>
+						<transform>
+							<row0>-0.712027 -0.219442 0.666980</row0>
+							<row1>0.701331 -0.176356 0.690676</row1>
+							<row2>0.033938 -0.959554 -0.279472</row2>
+							<row3>0.511864 1.588258 -0.106303</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0026</identifier>
+					<transform>
+						<row0>-0.798423 0.596380 -0.082778</row0>
+						<row1>-0.271597 -0.234035 0.933521</row1>
+						<row2>0.537360 0.767827 0.348834</row2>
+						<row3>0.843364 -0.056167 -1.472771</row3>
+					</transform>
+					<node>
+						<identifier>joint_0026_BlendBone</identifier>
+						<transform>
+							<row0>-0.798423 -0.271597 0.537360</row0>
+							<row1>0.596380 -0.234035 0.767827</row1>
+							<row2>0.082778 -0.933521 -0.348834</row2>
+							<row3>0.584944 1.590774 0.103690</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0027</identifier>
+					<transform>
+						<row0>-0.925400 0.352938 -0.138095</row0>
+						<row1>-0.253823 -0.306577 0.917379</row1>
+						<row2>0.281441 0.883994 0.373290</row2>
+						<row3>0.910531 -0.094890 -1.463987</row3>
+					</transform>
+					<node>
+						<identifier>joint_0027_BlendBone</identifier>
+						<transform>
+							<row0>-0.925400 -0.253823 0.281441</row0>
+							<row1>0.352938 -0.306577 0.883994</row1>
+							<row2>0.138095 -0.917379 -0.373290</row2>
+							<row3>0.673926 1.545055 0.374113</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>joint_0028</identifier>
+					<transform>
+						<row0>-0.966862 0.200325 -0.158263</row0>
+						<row1>-0.222041 -0.353894 0.908546</row1>
+						<row2>0.125996 0.913580 0.386647</row2>
+						<row3>0.985418 -0.114079 -1.452003</row3>
+					</transform>
+					<node>
+						<identifier>joint_0028_BlendBone</identifier>
+						<transform>
+							<row0>-0.966862 -0.222041 0.125996</row0>
+							<row1>0.200325 -0.353894 0.913580</row1>
+							<row2>0.158263 -0.908547 -0.386648</row2>
+							<row3>0.745818 1.497644 0.541474</row3>
+						</transform>
+					</node>
+				</node>
+			</node>
+		</node>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>joint_0001_BlendBone</node>
+		<node>joint_0002_BlendBone</node>
+		<node>joint_0003_BlendBone</node>
+		<node>joint_0004_BlendBone</node>
+		<node>joint_0005_BlendBone</node>
+		<node>joint_0006_BlendBone</node>
+		<node>joint_0007_BlendBone</node>
+		<node>joint_0008_BlendBone</node>
+		<node>joint_0009_BlendBone</node>
+		<node>joint_0010_BlendBone</node>
+		<node>joint_0011_BlendBone</node>
+		<node>joint_0012_BlendBone</node>
+		<node>joint_0013_BlendBone</node>
+		<node>joint_0014_BlendBone</node>
+		<node>joint_0028_BlendBone</node>
+		<node>joint_0027_BlendBone</node>
+		<node>joint_0026_BlendBone</node>
+		<node>joint_0025_BlendBone</node>
+		<node>joint_0024_BlendBone</node>
+		<node>joint_0023_BlendBone</node>
+		<node>joint_0022_BlendBone</node>
+		<node>joint_0021_BlendBone</node>
+		<node>joint_0020_BlendBone</node>
+		<node>joint_0019_BlendBone</node>
+		<node>joint_0018_BlendBone</node>
+		<node>joint_0017_BlendBone</node>
+		<node>joint_0016_BlendBone</node>
+		<node>joint_0015_BlendBone</node>
+		<geometry>
+			<vertices>gun_01_cloth_anim_1Shape.vertices</vertices>
+			<primitive>gun_01_cloth_anim_1Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>tank_guns_skinned</identifier>
+					<fx>shaders/std_effects/PBS_ext_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/Panhard_EBR_75_Mle1954_360_AAA_3Dst_guns_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/Panhard_EBR_75_Mle1954_360_AAA_3Dst_guns_TM_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/Panhard_EBR_75_Mle1954_360_AAA_3Dst_guns_ANM.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>0</materialKind>
+					<property>
+						doubleSided
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_applyScreenSpaceMorphing
+						<Bool>false</Bool>
+					</property>
+					<property>
+						g_enableTransmission
+						<Bool>true</Bool>
+					</property>
+				</material>
+				<groupOrigin>0.000800 0.063357 1.640255</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<constraints/>
+	<boundingBox>
+		<min>-0.991031 -0.125906 -1.871362</min>
+		<max>0.992630 0.252619 -1.409148</max>
+	</boundingBox>
+	<geometrySize>6000</geometrySize>
+</root>

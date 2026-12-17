@@ -6,7 +6,7 @@ from battle_royale.gui.battle_control.controllers.radar_ctrl import IRadarListen
 import CommandMapping
 from Event import EventsSubscriber
 from account_helpers import AccountSettings
-from account_helpers.AccountSettings import TRAJECTORY_VIEW_HINT_SECTION, PRE_BATTLE_HINT_SECTION, QUEST_PROGRESS_HINT_SECTION, HELP_SCREEN_HINT_SECTION, SIEGE_HINT_SECTION, WHEELED_MODE_HINT_SECTION, HINTS_LEFT, NUM_BATTLES, LAST_DISPLAY_DAY, IBC_HINT_SECTION, DEV_MAPS_HINT_SECTION, RADAR_HINT_SECTION, TURBO_SHAFT_ENGINE_MODE_HINT_SECTION, PRE_BATTLE_ROLE_HINT_SECTION, COMMANDER_CAM_HINT_SECTION, ROCKET_ACCELERATION_MODE_HINT_SECTION, RESERVES_HINT_SECTION, MAPBOX_HINT_SECTION, TWIN_GUN_HINT_SECTION, PILLBOX_HINT_SECTION, RECHARGEABLE_NITRO_MODE_HINT_SECTION, TARGET_DESIGNATOR_MODE_HINT_SECTION, STAGED_JET_BOOSTERS_MODE_HINT_SECTION, WHEELED_DASH_MODE_HINT_SECTION, SHELL_PARAMS_SWITCHER_HINT_SECTION, BUSTLE_FEED_HINT_SECTION
+from account_helpers.AccountSettings import TRAJECTORY_VIEW_HINT_SECTION, PRE_BATTLE_HINT_SECTION, QUEST_PROGRESS_HINT_SECTION, HELP_SCREEN_HINT_SECTION, SIEGE_HINT_SECTION, WHEELED_MODE_HINT_SECTION, HINTS_LEFT, NUM_BATTLES, LAST_DISPLAY_DAY, IBC_HINT_SECTION, DEV_MAPS_HINT_SECTION, RADAR_HINT_SECTION, TURBO_SHAFT_ENGINE_MODE_HINT_SECTION, PRE_BATTLE_ROLE_HINT_SECTION, COMMANDER_CAM_HINT_SECTION, ROCKET_ACCELERATION_MODE_HINT_SECTION, RESERVES_HINT_SECTION, MAPBOX_HINT_SECTION, TWIN_GUN_HINT_SECTION, PILLBOX_HINT_SECTION, RECHARGEABLE_NITRO_MODE_HINT_SECTION, TARGET_DESIGNATOR_MODE_HINT_SECTION, STAGED_JET_BOOSTERS_MODE_HINT_SECTION, WHEELED_DASH_MODE_HINT_SECTION, SHELL_PARAMS_SWITCHER_HINT_SECTION, BUSTLE_FEED_HINT_SECTION, MENACING_GAZE_HINT_SECTION, SELF_HP_RECOVERY_HINT_SECTION
 from arena_bonus_type_caps import ARENA_BONUS_TYPE_CAPS
 from constants import VEHICLE_SIEGE_STATE as _SIEGE_STATE, ARENA_PERIOD, ARENA_GUI_TYPE, ROLE_TYPE, ROCKET_ACCELERATION_STATE, RECHARGEABLE_NITRO_STATE, TARGET_DESIGNATOR_STATE, PHASED_MECHANIC_STATE, BUSTLE_FEED_STATE
 from events_containers.common.containers import ContainersListener
@@ -34,6 +34,7 @@ from skeletons.account_helpers.settings_core import ISettingsCore, IBattleCommun
 from skeletons.gui.battle_session import IBattleSessionProvider
 from skeletons.gui.goodies import IBoostersStateProvider
 from skeletons.gui.lobby_context import ILobbyContext
+from vehicles.mechanics.mechanic_helpers import getVehicleMechanicComponent
 from vehicles.mechanics.mechanic_constants import VehicleMechanicCommand
 from vehicles.mechanics.mechanic_helpers import hasVehicleDescrMechanic, getVehicleDescrMechanics, getVehicleMechanicsComponents
 from vehicles.mechanics.mechanic_states import IMechanicStatesListenerLogic
@@ -85,6 +86,8 @@ def createPlugins():
         result['pillboxIndicatorHints'] = PillboxHelpPlugin
     if SkillActivatedHintPlugin.isSuitable():
         result['skillActivatedHints'] = SkillActivatedHintPlugin
+    if SelfHPRecoveryHintPlugin.isSuitable():
+        result['selfHPRecoveryHints'] = SelfHPRecoveryHintPlugin
     return result
 
 
@@ -270,6 +273,7 @@ class SiegeIndicatorHintPlugin(HintPanelPlugin):
         self.__hasStagedJetBoosters = False
         self.__hasWheeledDash = False
         self.__hasBustleFeed = False
+        self.__hasMenacingGaze = False
         self.__hasShellParamsSwitcher = False
         self.__isSuitableVehicle = False
         self.__period = None
@@ -281,6 +285,7 @@ class SiegeIndicatorHintPlugin(HintPanelPlugin):
         self.__stagedJetBoostersCmp = None
         self.__wheeledDashCmp = None
         self.__bustleFeedCmp = None
+        self.__menacingGazeCmp = None
         return
 
     @classmethod
@@ -299,7 +304,8 @@ class SiegeIndicatorHintPlugin(HintPanelPlugin):
          SIEGE_HINT_SECTION, WHEELED_MODE_HINT_SECTION,
          TURBO_SHAFT_ENGINE_MODE_HINT_SECTION, ROCKET_ACCELERATION_MODE_HINT_SECTION, TWIN_GUN_HINT_SECTION,
          RECHARGEABLE_NITRO_MODE_HINT_SECTION, STAGED_JET_BOOSTERS_MODE_HINT_SECTION,
-         WHEELED_DASH_MODE_HINT_SECTION, SHELL_PARAMS_SWITCHER_HINT_SECTION, BUSTLE_FEED_HINT_SECTION)}
+         WHEELED_DASH_MODE_HINT_SECTION, SHELL_PARAMS_SWITCHER_HINT_SECTION, BUSTLE_FEED_HINT_SECTION,
+         MENACING_GAZE_HINT_SECTION)}
         if vStateCtrl is not None:
             vStateCtrl.onVehicleStateUpdated += self.__onVehicleStateUpdated
             vStateCtrl.onVehicleControlling += self.__onVehicleControlling
@@ -326,6 +332,9 @@ class SiegeIndicatorHintPlugin(HintPanelPlugin):
         if self.__bustleFeedCmp:
             self.__bustleFeedCmp.commandsEvents.onMechanicCommand -= self.__onTryBustleFeedSwitch
             self.__bustleFeedCmp = None
+        if self.__menacingGazeCmp:
+            self.__menacingGazeCmp.commandsEvents.onMechanicCommand -= self.__onTryMenacingGazeActivate
+            self.__menacingGazeCmp = None
         vStateCtrl = self.sessionProvider.shared.vehicleState
         if vStateCtrl is not None:
             vStateCtrl.onVehicleStateUpdated -= self.__onVehicleStateUpdated
@@ -382,7 +391,7 @@ class SiegeIndicatorHintPlugin(HintPanelPlugin):
             return False
         if self.__hasBustleFeed:
             return True
-        return (vTypeDesc.hasSiegeMode or self.__hasRocketAcceleration or self.__hasRechargeableNitro or self.__hasStagedJetBoosters or self.__hasWheeledDash or self.__hasShellParamsSwitcher) and not (vTypeDesc.type.isDualgunVehicleType or vTypeDesc.hasAutoSiegeMode)
+        return (vTypeDesc.hasSiegeMode or self.__hasRocketAcceleration or self.__hasRechargeableNitro or self.__hasStagedJetBoosters or self.__hasWheeledDash or self.__hasShellParamsSwitcher or self.__hasMenacingGaze) and not (vTypeDesc.type.isDualgunVehicleType or vTypeDesc.hasAutoSiegeMode)
 
     def __onVehicleControlling(self, vehicle):
         vStateCtrl = self.sessionProvider.shared.vehicleState
@@ -396,6 +405,7 @@ class SiegeIndicatorHintPlugin(HintPanelPlugin):
         self.__hasTwinGun = VehicleMechanicKeys.TWIN_GUN in vehicleMechanicsComponents
         self.__hasShellParamsSwitcher = VehicleMechanicKeys.SHELL_PARAMS_SWITCHER in vehicleMechanicsComponents
         self.__hasBustleFeed = VehicleMechanicKeys.BUSTLE_FEED in vehicleMechanicsComponents
+        self.__hasMenacingGaze = VehicleMechanicKeys.MENACING_GAZE in vehicleMechanicsComponents
         self.__hasTurboshaftEngine = vTypeDesc.hasTurboshaftEngine
         self.__hasHydraulicChassis = vTypeDesc.hasHydraulicChassis
         self.__isWheeledTech = vTypeDesc.isWheeledVehicle and not self.__hasWheeledDash
@@ -430,6 +440,12 @@ class SiegeIndicatorHintPlugin(HintPanelPlugin):
             self.__bustleFeedCmp = vehicleMechanicsComponents[VehicleMechanicKeys.BUSTLE_FEED]
             if self.__bustleFeedCmp:
                 self.__bustleFeedCmp.commandsEvents.onMechanicCommand += self.__onTryBustleFeedSwitch
+        if self.__hasMenacingGaze:
+            if self.__menacingGazeCmp:
+                self.__menacingGazeCmp.commandsEvents.onMechanicCommand -= self.__onTryMenacingGazeActivate
+            self.__menacingGazeCmp = vehicleMechanicsComponents[VehicleMechanicKeys.MENACING_GAZE]
+            if self.__menacingGazeCmp:
+                self.__menacingGazeCmp.commandsEvents.onMechanicCommand += self.__onTryMenacingGazeActivate
         if vehicle.isAlive() and self.__isSuitableVehicle:
             self.__isEnabled = True
             state = VEHICLE_VIEW_STATE.SIEGE_MODE
@@ -476,6 +492,13 @@ class SiegeIndicatorHintPlugin(HintPanelPlugin):
             return
         if not self.__isObserver and not self.__isInPostmortem and self.__wheeledDashCmp:
             if self.__wheeledDashCmp.getMechanicState().state == PHASED_MECHANIC_STATE.READY:
+                self.__onHintUsed()
+
+    def __onTryMenacingGazeActivate(self, command):
+        if command is not VehicleMechanicCommand.ACTIVATE:
+            return
+        if not self.__isObserver and not self.__isInPostmortem:
+            if self.__menacingGazeCmp.getMechanicState().isReady:
                 self.__onHintUsed()
 
     def __onTryBustleFeedSwitch(self, command):
@@ -534,7 +557,7 @@ class SiegeIndicatorHintPlugin(HintPanelPlugin):
         self.__isHintShown = False
 
     def _getHint(self):
-        if self.__hasStagedJetBoosters:
+        if self.__hasStagedJetBoosters or self.__hasMenacingGaze:
             keyName = getReadableKey(CommandMapping.CMD_CM_SPECIAL_ABILITY)
             key = getVirtualKey(CommandMapping.CMD_CM_SPECIAL_ABILITY)
         else:
@@ -561,6 +584,8 @@ class SiegeIndicatorHintPlugin(HintPanelPlugin):
                 hintText = backport.text(R.strings.ingame_gui.siegeMode.hint.shellParamsSwitcher())
             elif self.__hasWheeledDash:
                 hintText = backport.text(R.strings.ingame_gui.siegeMode.hint.wheeledDash())
+            elif self.__hasMenacingGaze:
+                hintText = backport.text(R.strings.ingame_gui.siegeMode.hint.menacingGaze())
             else:
                 hintTextID = R.strings.ingame_gui.siegeMode.hint.forMode.dyn(self.__siegeState)
                 hintText = backport.text(hintTextID()) if hintTextID.exists() else None
@@ -592,6 +617,8 @@ class SiegeIndicatorHintPlugin(HintPanelPlugin):
             return self.__settings[TWIN_GUN_HINT_SECTION]
         if self.__hasShellParamsSwitcher:
             return self.__settings[SHELL_PARAMS_SWITCHER_HINT_SECTION]
+        if self.__hasMenacingGaze:
+            return self.__settings[MENACING_GAZE_HINT_SECTION]
         return {}
 
 
@@ -833,6 +860,9 @@ class PreBattleHintPlugin(HintPanelPlugin):
         if self.__hintInQueue is not None:
             self._parentObj.setBtnHint(self.__hintInQueue, self._getHint())
         return
+
+    def getHintInQueue(self):
+        return self.__hintInQueue
 
     def _getHint(self):
         serverSettings = self.lobbyContext.getServerSettings()
@@ -1716,4 +1746,191 @@ class SkillActivatedHintPlugin(HintPanelPlugin):
     def __getSuitableSetting(self):
         if self.__hasTargetDesignator:
             return self.__settings[TARGET_DESIGNATOR_MODE_HINT_SECTION]
+        return {}
+
+
+class SelfHPRecoveryHintPlugin(HintPanelPlugin):
+    _sessionProvider = dependency.descriptor(IBattleSessionProvider)
+    _settingsCore = dependency.descriptor(ISettingsCore)
+    _HINT_DAY_COOLDOWN = 30
+    _HINT_BATTLES_COOLDOWN = 10
+    _BTN_ID = CommandMapping.CMD_CM_VEHICLE_SWITCH_AUTOROTATION
+
+    def __init__(self, parentObj):
+        super(SelfHPRecoveryHintPlugin, self).__init__(parentObj)
+        self.__isInPostmortem = False
+        self.__isObserver = False
+        self._isInRecovery = False
+        self._isInProgressCircle = False
+        self._isUnderFire = False
+        self.__isInDisplayPeriod = False
+        self.__period = None
+        self.__isSuitableVehicle = False
+        self.__hasSelfHPRecovery = False
+        self.__isEnabled = False
+        self.__isHintShown = False
+        self.__callbackDelayer = CallbackDelayer()
+        self.__startCounterUpdated = False
+        self.__subscribedVehicleID = None
+        return
+
+    @classmethod
+    def isSuitable(cls):
+        return True
+
+    def start(self):
+        self.__startCounterUpdated = False
+        vStateCtrl = self._sessionProvider.shared.vehicleState
+        arenaDP = self._sessionProvider.getArenaDP()
+        self.__isObserver = arenaDP and arenaDP.getVehicleInfo().isObserver()
+        self.__settings = {setting:AccountSettings.getSettings(setting) for setting in (
+         SELF_HP_RECOVERY_HINT_SECTION,)}
+        if vStateCtrl is not None:
+            vStateCtrl.onVehicleStateUpdated += self.__onVehicleStateUpdated
+            vStateCtrl.onVehicleControlling += self.__onVehicleControlling
+            vStateCtrl.onPostMortemSwitched += self.__onPostMortemSwitched
+            vStateCtrl.onRespawnBaseMoving += self.__onRespawnBaseMoving
+        return
+
+    def stop(self):
+        cmp = self.__getSelfHPRecoveryCmp()
+        if cmp is not None:
+            cmp.commandsEvents.onMechanicCommand -= self.__onTrySelfHPRecoveryActivate
+        self.__subscribedVehicleID = None
+        vStateCtrl = self._sessionProvider.shared.vehicleState
+        if vStateCtrl is not None:
+            vStateCtrl.onVehicleStateUpdated -= self.__onVehicleStateUpdated
+            vStateCtrl.onVehicleControlling -= self.__onVehicleControlling
+            vStateCtrl.onPostMortemSwitched -= self.__onPostMortemSwitched
+            vStateCtrl.onRespawnBaseMoving -= self.__onRespawnBaseMoving
+        if not self._sessionProvider.isReplayPlaying:
+            for name, setting in viewitems(self.__settings):
+                AccountSettings.setSettings(name, setting)
+
+        self.__callbackDelayer.destroy()
+        return
+
+    def updateMapping(self):
+        if self.__isEnabled:
+            self.__updateHint()
+
+    def setPeriod(self, period):
+        if period is ARENA_PERIOD.BATTLE:
+            self.__isInDisplayPeriod = self.__period is not None
+            if self.__isSuitableVehicle:
+                self._updateCounterOnBattle(self.__getSuitableSetting())
+            if self.__isEnabled:
+                self.__updateHint()
+        self.__period = period
+        return
+
+    def __onHintUsed(self):
+        self._updateCounterOnUsed(self.__getSuitableSetting())
+
+    def __updateHint(self):
+        if self.__isInPostmortem or self.__isObserver or self._sessionProvider.isReplayPlaying:
+            return
+
+        def _showHint():
+            self._parentObj.setBtnHint(self._BTN_ID, self._getHint())
+            self.__isHintShown = True
+            self.__isInDisplayPeriod = False
+            self.__callbackDelayer.delayCallback(_HINT_TIMEOUT, self.__onHintTimeOut)
+
+        haveHintsLeft = self._haveHintsLeft(self.__getSuitableSetting())
+        if self.__isInDisplayPeriod and haveHintsLeft and not self.__areOtherIndicatorsShown():
+            _showHint()
+        elif self.__isHintShown or self.__areOtherIndicatorsShown():
+            self._parentObj.removeBtnHint(self._BTN_ID)
+            self.__isHintShown = False
+            self.__callbackDelayer.destroy()
+
+    def __onVehicleControlling(self, vehicle):
+        vTypeDesc = vehicle.typeDescriptor
+        self.__hasSelfHPRecovery = hasVehicleDescrMechanic(vTypeDesc, VehicleMechanicKeys.SELF_HP_RECOVERY)
+        self.__isSuitableVehicle = self.__hasSelfHPRecovery
+        prevCmp = self.__getSelfHPRecoveryCmp()
+        if prevCmp is not None:
+            prevCmp.commandsEvents.onMechanicCommand -= self.__onTrySelfHPRecoveryActivate
+        if self.__hasSelfHPRecovery:
+            cmp = getVehicleMechanicComponent(vehicle, VehicleMechanicKeys.SELF_HP_RECOVERY)
+            if cmp is not None:
+                cmp.commandsEvents.onMechanicCommand += self.__onTrySelfHPRecoveryActivate
+        if vehicle.isAlive() and self.__isSuitableVehicle:
+            self.__isEnabled = True
+        else:
+            if self.__isEnabled:
+                self._parentObj.removeBtnHint(self._BTN_ID)
+            self.__isEnabled = False
+        if not self.__startCounterUpdated and self.__isSuitableVehicle:
+            self._updateCounterOnStart(self.__getSuitableSetting(), self._HINT_DAY_COOLDOWN, self._HINT_BATTLES_COOLDOWN)
+        self.__startCounterUpdated = True
+        self.__subscribedVehicleID = vehicle.id
+        return
+
+    def __onTrySelfHPRecoveryActivate(self, command):
+        if command is not VehicleMechanicCommand.ACTIVATE:
+            return
+        if not self.__isObserver and not self.__isInPostmortem:
+            if self.__isHintShown:
+                self._parentObj.removeBtnHint(self._BTN_ID)
+                self.__isHintShown = False
+                self.__callbackDelayer.destroy()
+            self.__onHintUsed()
+
+    def __getSelfHPRecoveryCmp(self):
+        if self.__subscribedVehicleID is None:
+            return
+        else:
+            vehicle = BigWorld.entities.get(self.__subscribedVehicleID)
+            return getVehicleMechanicComponent(vehicle, VehicleMechanicKeys.SELF_HP_RECOVERY)
+
+    def __onVehicleStateUpdated(self, state, value):
+        if not self.__isEnabled:
+            return
+        if state == VEHICLE_VIEW_STATE.RECOVERY:
+            self._isInRecovery = value[0]
+            self.__updateHint()
+        elif state == VEHICLE_VIEW_STATE.PROGRESS_CIRCLE:
+            self._isInProgressCircle = value[1]
+            self.__updateHint()
+        elif state == VEHICLE_VIEW_STATE.UNDER_FIRE:
+            self._isUnderFire = value
+            self.__updateHint()
+        elif state == VEHICLE_VIEW_STATE.DESTROYED:
+            self.__isInDisplayPeriod = False
+            self.__updateHint()
+
+    def __onPostMortemSwitched(self, *_):
+        self.__isInPostmortem = True
+        self._parentObj.removeBtnHint(self._BTN_ID)
+        self.__isHintShown = False
+
+    def __onRespawnBaseMoving(self):
+        self.__isInPostmortem = False
+
+    def __onHintTimeOut(self):
+        if self._shouldDelayHideTimeout(self._parentObj.getActiveHint(), self._BTN_ID):
+            self.__callbackDelayer.delayCallback(_HINT_TIMEOUT, self.__onHintTimeOut)
+            return
+        self._parentObj.removeBtnHint(self._BTN_ID)
+        self.__isHintShown = False
+
+    def _getHint(self):
+        keyName = getReadableKey(CommandMapping.CMD_CM_SPECIAL_ABILITY)
+        key = getVirtualKey(CommandMapping.CMD_CM_SPECIAL_ABILITY)
+        if keyName:
+            pressText = backport.text(R.strings.ingame_gui.healthSelfRecovered.hint.press())
+            hintText = backport.text(R.strings.ingame_gui.healthSelfRecovered.hint.description())
+        else:
+            pressText = ''
+            hintText = backport.text(R.strings.ingame_gui.healthSelfRecovered.hint.noBinding())
+        return HintData(key, keyName, False, pressText, hintText, 0, 0, HintPriority.SELF_HP_RECOVERY, False, None, False)
+
+    def __areOtherIndicatorsShown(self):
+        return self._isUnderFire or self._isInRecovery or self._isInProgressCircle
+
+    def __getSuitableSetting(self):
+        if self.__hasSelfHPRecovery:
+            return self.__settings[SELF_HP_RECOVERY_HINT_SECTION]
         return {}

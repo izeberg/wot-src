@@ -3,6 +3,7 @@ import logging
 from functools import partial
 import typing
 from Event import EventsSubscriber
+from ReplayEvents import g_replayEvents
 from comp7_core.gui.shared.tooltips.comp7_core_tooltips import getRoleEquipmentTooltipParts, getPoIEquipmentDescription
 from comp7_core_constants import ROLE_EQUIPMENT_TAG
 from constants import ARENA_PERIOD
@@ -87,7 +88,7 @@ class Comp7CoreConsumablesPanel(ConsumablesPanel):
 
     def _updateEquipmentGlow(self, idx, item):
         if self.__isRoleEquipment(item) or self.__isPoiEquipment(item):
-            if item.becomeReady:
+            if item.becomeReady and not g_replayEvents.isTimeWarp:
                 self.as_setGlowS(idx, glowID=CONSUMABLES_PANEL_SETTINGS.GLOW_ID_GREEN)
         else:
             super(Comp7CoreConsumablesPanel, self)._updateEquipmentGlow(idx, item)

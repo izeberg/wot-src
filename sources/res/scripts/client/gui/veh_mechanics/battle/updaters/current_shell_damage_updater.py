@@ -1,11 +1,8 @@
 from __future__ import absolute_import
-import logging, typing
+import logging
 from gui.veh_mechanics.battle.updaters.updaters_common import ViewUpdater
 from helpers import dependency
 from skeletons.gui.battle_session import IBattleSessionProvider
-if typing.TYPE_CHECKING:
-    from typing import Any
-    from gui.battle_control.controllers.consumables.ammo_ctrl import AmmoController
 _logger = logging.getLogger(__name__)
 
 class CurrentShellDamageUpdater(ViewUpdater):
@@ -39,10 +36,12 @@ class CurrentShellDamageUpdater(ViewUpdater):
 
     def __getCurrentShellDamage(self):
         ammoCtrl = self.__sessionProvider.shared.ammo
-        currentShellCD = ammoCtrl.getCurrentShellCD()
-        if currentShellCD is None:
+        if ammoCtrl is None:
             return 0
         else:
+            currentShellCD = ammoCtrl.getCurrentShellCD()
+            if currentShellCD is None:
+                return 0
             quantity, _ = ammoCtrl.getShells(currentShellCD)
             if quantity == 0:
                 return 0

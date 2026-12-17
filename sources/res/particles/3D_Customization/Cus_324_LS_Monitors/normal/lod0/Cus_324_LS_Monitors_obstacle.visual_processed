@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<stream>colour</stream>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>obstacle_mat</identifier>
+					<fx>shaders/custom/emissive_playground.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>0</materialKind>
+					<property>
+						angleFalloffParams
+						<Vector4>0.410000 0.880000 1.000000 0.000000</Vector4>
+					</property>
+					<property>
+						animationMode
+						<Int>1</Int>
+					</property>
+					<property>
+						emissionMap
+						<Texture>particles/content_deferred/GFX_models/GFX_textures/Masks/airship_burning.dds</Texture>
+					</property>
+					<property>
+						g_chromaOffsetBlue
+						<Float>0.450000</Float>
+					</property>
+					<property>
+						g_chromaOffsetGreen
+						<Float>0.200000</Float>
+					</property>
+					<property>
+						g_contrast
+						<Float>2.000000</Float>
+					</property>
+					<property>
+						g_deferredMult
+						<Float>44.110001</Float>
+					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
+					<property>
+						g_offsetBlack
+						<Float>0.540000</Float>
+					</property>
+					<property>
+						g_tint
+						<Vector4>0.105882 0.105882 0.105882 1.000000</Vector4>
+					</property>
+					<property>
+						g_zeroPhaseLum
+						<Float>0.380000</Float>
+					</property>
+					<property>
+						pattern
+						<Texture>particles/content_deferred/GFX_models/GFX_textures/hw_mask_02.dds</Texture>
+					</property>
+					<property>
+						patternFilteringMode
+						<Int>1</Int>
+					</property>
+					<property>
+						patternNumber
+						<Int>2</Int>
+					</property>
+					<property>
+						phaseMap
+						<Texture>particles/content_deferred/GFX_models/GFX_textures/Masks/TilingMask4x_steam.dds</Texture>
+					</property>
+					<property>
+						speed
+						<Float>0.130000</Float>
+					</property>
+					<property>
+						srcBlend
+						<Int>2</Int>
+					</property>
+					<property>
+						usePhaseMap
+						<Bool>true</Bool>
+					</property>
+					<property>
+						useVersicolorMode
+						<Bool>true</Bool>
+					</property>
+					<property>
+						waveLen
+						<Float>2.680000</Float>
+					</property>
+				</material>
+				<groupOrigin>-0.145389 0.186752 0.184338</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-0.203120 0.140897 0.177721</min>
+		<max>-0.087659 0.232606 0.190954</max>
+	</boundingBox>
+	<geometrySize>1140</geometrySize>
+</root>

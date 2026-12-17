@@ -293,10 +293,10 @@ def vehicleAttributeFactors():
        'gun/extraReloadTime': 0.0, 
        'gun/isExtraFullGunReload': False, 
        'gun/needToAdjustPotentialDamage': False, 
-       'inConeVision/visionFactor': 1.0, 
-       'inConeVision/demaskFoliageFactor': 1.0, 
-       'inConeVision/demaskMovingFactor': 1.0, 
-       'inConeVision/circularVisionRadiusFactor': 1.0}
+       'inSectorVision/visionFactor': 1.0, 
+       'inSectorVision/demaskFoliageFactor': 1.0, 
+       'inSectorVision/demaskMovingFactor': 1.0, 
+       'inSectorVision/circularVisionRadiusFactor': 1.0}
     return factors
 
 
@@ -1631,10 +1631,10 @@ class VehicleDescriptor(with_metaclass(ReflectionMetaclass, object)):
            'discreteDamageFactor': 1.0, 
            'damageDistributionLowerBound': 0.0, 
            'piercingDistributionLowerBound': 0.0, 
-           'inConeVision/visionFactor': 1.0, 
-           'inConeVision/demaskFoliageFactor': 1.0, 
-           'inConeVision/demaskMovingFactor': 1.0, 
-           'inConeVision/circularVisionRadiusFactor': 1.0}
+           'inSectorVision/visionFactor': 1.0, 
+           'inSectorVision/demaskFoliageFactor': 1.0, 
+           'inSectorVision/demaskMovingFactor': 1.0, 
+           'inSectorVision/circularVisionRadiusFactor': 1.0}
         for name, params in viewitems(type.mechanicsParams):
             self.mechanicsParams[name] = params.createMechanicsParamsOrigin()
 
@@ -7066,15 +7066,6 @@ def _readCustomization(xmlPath, nationID, idsRange):
 
     res['camouflageGroups'] = camouflageGroups
     res['camouflages'] = camouflages
-    insigniaOnGun = {}
-    for _, insigniaSubsection in _xml.getChildren(xmlCtx, section, 'insigniaOnGun'):
-        rank = _xml.readInt(xmlCtx, insigniaSubsection, 'id', 0)
-        textureName = _xml.readNonEmptyString(xmlCtx, insigniaSubsection, 'texName')
-        bumpTextureName = insigniaSubsection['bumpTexName']
-        bumpTextureName = bumpTextureName.asString if bumpTextureName is not None else ''
-        insigniaOnGun[rank] = (textureName, bumpTextureName, False)
-
-    res['insigniaOnGun'] = insigniaOnGun
     tintGroups = {}
     if section.has_key('tintGroup'):
         for tintName, subsection in _xml.getChildren(xmlCtx, section, 'tintGroup'):
@@ -7857,6 +7848,14 @@ def _readMuzzleBrake(xmlCtx, section):
     return component_constants.MuzzleBrakeType[muzzleBrakeType]
 
 
+def _readParamFromSection(paramSection):
+    return (
+     paramSection.readString('name'),
+     {'value': paramSection.asString, 
+        'template': paramSection.readString('template', ''), 
+        'kpiSign': paramSection.readString('kpiSign', 'positive')})
+
+
 def _readVehicleMechanics(xmlPath):
     res = {}
     section = ResMgr.openSection(xmlPath)
@@ -7872,18 +7871,36 @@ def _readVehicleMechanics(xmlPath):
             if rank not in availableRanks:
                 _xml.raiseWrongXml(xmlPath, mechanicSection, 'invalid rank for mechanic : ' + mechanicName)
             params = []
+            paramGroups = []
             if mechanicSection.has_key('params'):
-                for paramSection in _xml.getSubsection(xmlPath, mechanicSection, 'params').values():
-                    params.append((
-                     paramSection.readString('name'),
-                     {'value': paramSection.asString, 
-                        'template': paramSection.readString('template', ''), 
-                        'kpiSign': paramSection.readString('kpiSign', 'positive')}))
+                paramsSection = _xml.getSubsection(xmlPath, mechanicSection, 'params')
+                children = list(paramsSection.values())
+                groups = [ c for c in children if c.name == 'group' ]
+                directParams = [ c for c in children if c.name != 'group' ]
+                if groups and directParams:
+                    _xml.raiseWrongXml(xmlPath, mechanicSection, ('Mixed params and groups not allowed in mechanic {}').format(mechanicName))
+                if groups:
+                    for groupSection in groups:
+                        groupId = groupSection.readString('id', '')
+                        groupParams = []
+                        for key, paramSection in groupSection.items():
+                            if key == 'param':
+                                param = _readParamFromSection(paramSection)
+                                groupParams.append(param)
+                                params.append(param)
+
+                        paramGroups.append({'id': groupId, 
+                           'params': groupParams})
+
+                else:
+                    for paramSection in directParams:
+                        params.append(_readParamFromSection(paramSection))
 
             mechanicSubtypes = _readMechanicSubtypes(xmlPath, mechanicSection, mechanicName)
             res[vehTypeCompDescr][mechanicName] = {'priority': priority, 
                'rank': rank, 
                'params': params, 
+               'paramGroups': paramGroups, 
                'mechanicSubtypes': mechanicSubtypes}
 
     ResMgr.purge(xmlPath, True)

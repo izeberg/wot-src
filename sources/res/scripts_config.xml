@@ -17,6 +17,10 @@
 				<!--BW_String-->
 			</friend>
 			<flag>1 1 1 1</flag>
+			<custom>
+				1 0.957 0.843 1
+				<!--BW_String-->
+			</custom>
 			<hangar>
 				0.992 0.780 0.259 1
 				<!--BW_String-->
@@ -42,6 +46,16 @@
 						<!--BW_String-->
 					</destructible>
 				</friend>
+				<custom>
+					<overlay>
+						1 0.957 0.843 0.5
+						<!--BW_String-->
+					</overlay>
+					<destructible>
+						0.5 0.5 0.5 0.5
+						<!--BW_String-->
+					</destructible>
+				</custom>
 			</overlaySolidColors>
 			<overlayPatternColors>
 				<enemy>
@@ -74,6 +88,21 @@
 						<!--BW_String-->
 					</destructibleForeground>
 				</friend>
+				<custom>
+					<overlay>
+						0.298 0.298 0.298 0.25
+						<!--BW_String-->
+					</overlay>
+					<overlayForeground>
+						1 0.957 0.843 1
+						<!--BW_String-->
+					</overlayForeground>
+					<destructible>
+						0.298 0.298 0.298 0.25
+						<!--BW_String-->
+					</destructible>
+					<destructibleForeground>1 1 1 1</destructibleForeground>
+				</custom>
 			</overlayPatternColors>
 		</common>
 		<colorBlind>

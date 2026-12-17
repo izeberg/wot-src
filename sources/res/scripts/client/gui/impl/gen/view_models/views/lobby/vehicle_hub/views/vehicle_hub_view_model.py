@@ -18,7 +18,7 @@ class VehicleHubViewModel(ViewModel):
     STATS = 'stats'
     ARMOR = 'armor'
 
-    def __init__(self, properties=10, commands=3):
+    def __init__(self, properties=11, commands=3):
         super(VehicleHubViewModel, self).__init__(properties=properties, commands=commands)
 
     @property
@@ -103,6 +103,12 @@ class VehicleHubViewModel(ViewModel):
     def getMenuItemsType():
         return MenuItemModel
 
+    def getResearchPurchasePluginPath(self):
+        return self._getString(10)
+
+    def setResearchPurchasePluginPath(self, value):
+        self._setString(10, value)
+
     def _initialize(self):
         super(VehicleHubViewModel, self)._initialize()
         self._addViewModelProperty('router', RouterModel())
@@ -115,6 +121,7 @@ class VehicleHubViewModel(ViewModel):
         self._addViewModelProperty('armorModel', ArmorModel())
         self._addViewModelProperty('researchPurchaseModel', ResearchPurchaseModel())
         self._addArrayProperty('menuItems', Array())
+        self._addStringProperty('researchPurchasePluginPath', '')
         self.onMoveSpace = self._addCommand('onMoveSpace')
         self.onMouseOver3dScene = self._addCommand('onMouseOver3dScene')
         self.onResize = self._addCommand('onResize')

@@ -1,4 +1,5 @@
 from __future__ import absolute_import
+import typing
 from Event import LateEvent
 from events_containers.common.containers.interfaces import IClientEventsContainer
 from events_containers.common.containers.listener import ContainersListener
@@ -6,6 +7,10 @@ from events_container import EventsContainer
 from events_debugger import EventsDebugger
 
 class ClientEventsContainer(EventsContainer, IClientEventsContainer):
+
+    @property
+    def listeners(self):
+        return self._eventManager.listeners
 
     @property
     def hasListeners(self):

@@ -76,15 +76,11 @@
 					<materialKind>0</materialKind>
 					<property>
 						colorIdMap
-						<Texture>last_stand/vehicles/british/GB24_Centurion_Mk3_LS_BOT/Centurion_Mk3_Halloween_event_hull_01_ID.dds</Texture>
+						<Texture>vehicles/russian/common/common_ID.dds</Texture>
 					</property>
 					<property>
 						crashTileMap
 						<Texture>vehicles/russian/Tank_detail/crash_tile.dds</Texture>
-					</property>
-					<property>
-						g_crashUVTiling
-						<Vector4>4.000000 4.000000 0.000000 0.000000</Vector4>
 					</property>
 				</material>
 				<groupOrigin>0.022305 -0.204183 -0.229716</groupOrigin>

@@ -227,13 +227,12 @@ class VehicleSellDialog(VehicleSellDialogMeta):
         if self.__vehicle.sellPrices.itemPrice.isActionPrice():
             vehicleAction = packItemActionTooltipData(self.__vehicle, False)
         vehType = self.__vehicle.type
-        levelText = backport.text(R.strings.dialogs.vehicleSellDialog.vehicle.level())
-        levelStr = text_styles.concatStylesWithSpace(text_styles.stats(int2roman(self.__vehicle.level)), text_styles.main(levelText))
+        levelStr = text_styles.main(backport.text(R.strings.dialogs.vehicleSellDialog.vehicle.level(), level=text_styles.stats(int2roman(self.__vehicle.level))))
         if self.__vehicle.isElite:
             description = backport.text(R.strings.tooltips.tankCaruselTooltip.vehicleType.elite.dyn(vehType.replace('-', '_'))())
         else:
             description = backport.text(R.strings.dialogs.vehicleSellDialog.vehicleType.dyn(vehType.replace('-', '_'))())
-        description = text_styles.concatStylesToSingleLine(levelStr, description)
+        description = text_styles.concatStylesWithSpace(levelStr, description)
         roleStr = getRoleTextWithLabel(self.__vehicle.role, self.__vehicle.roleLabel)
         hasCrew, crewTooltip = self.__getCrewData()
         barracksDropDownData = []

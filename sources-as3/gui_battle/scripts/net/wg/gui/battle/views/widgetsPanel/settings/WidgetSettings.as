@@ -10,11 +10,14 @@ package net.wg.gui.battle.views.widgetsPanel.settings
    import net.wg.gui.battle.views.widgetsPanel.ChargeShotWidget;
    import net.wg.gui.battle.views.widgetsPanel.ChargeableBurstWidget;
    import net.wg.gui.battle.views.widgetsPanel.ConcentrationWidget;
+   import net.wg.gui.battle.views.widgetsPanel.HpRecoveryWidget;
    import net.wg.gui.battle.views.widgetsPanel.LowChargeShotWidget;
+   import net.wg.gui.battle.views.widgetsPanel.MobilityRammingWidget;
    import net.wg.gui.battle.views.widgetsPanel.PillboxSiegeWidget;
    import net.wg.gui.battle.views.widgetsPanel.PowerWidget;
    import net.wg.gui.battle.views.widgetsPanel.PropellantGunWidget;
    import net.wg.gui.battle.views.widgetsPanel.RechargeableNitroWidget;
+   import net.wg.gui.battle.views.widgetsPanel.ReplaceableStacksWidget;
    import net.wg.gui.battle.views.widgetsPanel.RocketAcceleratorWidget;
    import net.wg.gui.battle.views.widgetsPanel.ShellCalibrationWidget;
    import net.wg.gui.battle.views.widgetsPanel.ShellParamsSwitcherWidget;
@@ -65,12 +68,15 @@ package net.wg.gui.battle.views.widgetsPanel.settings
          this._settingsList[BATTLE_WIDGETS_CONSTS.PROPELLANT_GUN] = new WidgetProperties(Linkages.PROPELLANT_GUN,PropellantGunWidget,BATTLE_VIEW_ALIASES.PROPELLANT_GUN_WIDGET);
          this._settingsList[BATTLE_WIDGETS_CONSTS.AUXILIARY_ROCKET_LAUNCHER] = new WidgetProperties(Linkages.AUXILIARY_ROCKET_LAUNCHER,AuxiliaryRocketLauncherWidget,BATTLE_VIEW_ALIASES.AUXILIARY_ROCKET_LAUNCHER_WIDGET);
          this._settingsList[BATTLE_WIDGETS_CONSTS.LOW_CHARGE_SHOT] = new WidgetProperties(Linkages.LOW_CHARGE_SHOT,LowChargeShotWidget,BATTLE_VIEW_ALIASES.LOW_CHARGE_SHOT_WIDGET);
+         this._settingsList[BATTLE_WIDGETS_CONSTS.MOBILITY_RAMMING] = new WidgetProperties(Linkages.MOBILITY_RAMMING,MobilityRammingWidget,BATTLE_VIEW_ALIASES.MOBILITY_RAMMING_WIDGET);
          this._settingsList[BATTLE_WIDGETS_CONSTS.SHELL_CALIBRATION] = new WidgetProperties(Linkages.SHELL_CALIBRATION,ShellCalibrationWidget,BATTLE_VIEW_ALIASES.SHELL_CALIBRATION_WIDGET);
          this._settingsList[BATTLE_WIDGETS_CONSTS.SHELL_PARAMS_SWITCHER] = new WidgetProperties(Linkages.SHELL_PARAMS_SWITCHER,ShellParamsSwitcherWidget,BATTLE_VIEW_ALIASES.SHELL_PARAMS_SWITCHER_WIDGET);
          this._settingsList[BATTLE_WIDGETS_CONSTS.AUTORELOADER_SURGE] = new WidgetProperties(Linkages.AUTORELOADER_SURGE,AutoreloaderSurgeWidget,BATTLE_VIEW_ALIASES.AUTORELOADER_SURGE_WIDGET);
          this._settingsList[BATTLE_WIDGETS_CONSTS.BUSTLE_FEED] = new WidgetProperties(Linkages.BUSTLE_FEED,BustleFeedWidget,BATTLE_VIEW_ALIASES.BUSTLE_FEED_WIDGET);
          this._settingsList[BATTLE_WIDGETS_CONSTS.SIGHT_POINTER_WIDGET] = new WidgetProperties(Linkages.SIGHT_POINTER_WIDGET,SightPointerWidget,BATTLE_VIEW_ALIASES.SIGHT_POINTER_WIDGET);
+         this._settingsList[BATTLE_WIDGETS_CONSTS.REPLACEABLE_STACKS] = new WidgetProperties(Linkages.REPLACEABLE_STACKS_WIDGET,ReplaceableStacksWidget,BATTLE_VIEW_ALIASES.REPLACEABLE_STACKS_WIDGET);
          this._settingsList[BATTLE_WIDGETS_CONSTS.SPEC_BOOST_MODE] = new WidgetProperties(Linkages.SPEC_BOOST_MODE,SpecBoostModeWidget,BATTLE_VIEW_ALIASES.SPEC_BOOST_MODE_WIDGET);
+         this._settingsList[BATTLE_WIDGETS_CONSTS.HP_RECOVERY] = new WidgetProperties(Linkages.HP_RECOVERY,HpRecoveryWidget,BATTLE_VIEW_ALIASES.HP_RECOVERY_WIDGET);
       }
       
       public static function get instance() : WidgetSettings

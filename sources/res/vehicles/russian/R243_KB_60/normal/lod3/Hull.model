@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/russian/R243_KB_60/normal/lod3/Hull</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/russian/R243_KB_60/normal/lod4/Hull</parent>
+	<extent>192.000000</extent>
+	<visibilityBox>
+		<min>-1.918516 -0.698040 -3.245257</min>
+		<max>1.783956 0.351514 3.386495</max>
+	</visibilityBox>
+</root>

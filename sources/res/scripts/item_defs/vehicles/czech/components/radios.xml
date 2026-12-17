@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
+	<xmlns:xmlref>http://bwt/xmlref</xmlns:xmlref>
 	<ids>
 		<Fu7A>0</Fu7A>
 		<Radiostanice_vz_29>1</Radiostanice_vz_29>
@@ -28,8 +29,14 @@
 		<Radiostanice_R_113_JA>29</Radiostanice_R_113_JA>
 		<_10_RT_26L>30</_10_RT_26L>
 		<Radiostanice_9RMO>31</Radiostanice_9RMO>
+		<Radiostanice_R_123C_Drak>33</Radiostanice_R_123C_Drak>
 		<Radiostanice_R_112_Petra>34</Radiostanice_R_112_Petra>
 		<Radiostanice_RM_31TP>35</Radiostanice_RM_31TP>
+		<Radiostanice_Tesla_vz_75_se_sifrovacim_zarizenim>36</Radiostanice_Tesla_vz_75_se_sifrovacim_zarizenim>
+		<Radiostanice_Tesla_vz_50>37</Radiostanice_Tesla_vz_50>
+		<Radiostanice_Tesla_vz_70>38</Radiostanice_Tesla_vz_70>
+		<Radiostanice_Tesla_vz_77>40</Radiostanice_Tesla_vz_77>
+		<Radiostanice_Tesla_vz_64>41</Radiostanice_Tesla_vz_64>
 		<Development_Radio>65000</Development_Radio>
 	</ids>
 	<shared>
@@ -220,6 +227,20 @@
 			<maxRegenHealth>105</maxRegenHealth>
 			<repairCost>3</repairCost>
 		</_10_RT_26L>
+		<Radiostanice_Tesla_vz_50>
+			<userString>#czech_vehicles:Radiostanice_Tesla_vz_50</userString>
+			<tags/>
+			<level>8</level>
+			<price>30000</price>
+			<weight>60</weight>
+			<distance>570</distance>
+			<maxHealth>190</maxHealth>
+			<maxRegenHealth>95</maxRegenHealth>
+			<repairCost>
+				2.5
+				<!--BW_String-->
+			</repairCost>
+		</Radiostanice_Tesla_vz_50>
 		<Radiostanice_RM_31T_56G>
 			<userString>#czech_vehicles:Radiostanice_RM_31T_56G</userString>
 			<tags/>
@@ -304,6 +325,45 @@
 				<!--BW_String-->
 			</repairCost>
 		</Radiostanice_R_113_J>
+		<Radiostanice_Tesla_vz_70>
+			<userString>#czech_vehicles:Radiostanice_Tesla_vz_70</userString>
+			<tags/>
+			<level>9</level>
+			<price>40000</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>670</distance>
+			<maxHealth>210</maxHealth>
+			<maxRegenHealth>105</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</Radiostanice_Tesla_vz_70>
+		<Radiostanice_Tesla_vz_77>
+			<userString>#czech_vehicles:Radiostanice_Tesla_vz_77</userString>
+			<tags/>
+			<level>10</level>
+			<price>55000</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>750</distance>
+			<maxHealth>230</maxHealth>
+			<maxRegenHealth>115</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</Radiostanice_Tesla_vz_77>
+		<Radiostanice_Tesla_vz_64>
+			<userString>#czech_vehicles:Radiostanice_Tesla_vz_64</userString>
+			<tags/>
+			<level>9</level>
+			<price>40000</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>670</distance>
+			<maxHealth>210</maxHealth>
+			<maxRegenHealth>105</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</Radiostanice_Tesla_vz_64>
 		<Radiostanice_R_113_JA>
 			<userString>#czech_vehicles:Radiostanice_R_113_JA</userString>
 			<tags/>
@@ -393,6 +453,21 @@
 			<maxRegenHealth>150</maxRegenHealth>
 			<repairCost>3</repairCost>
 		</Radiostanice_R_123>
+		<Radiostanice_R_123C_Drak>
+			<userString>#czech_vehicles:Radiostanice_R_123C_Drak</userString>
+			<tags/>
+			<level>8</level>
+			<price>30000</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>570</distance>
+			<maxHealth>190</maxHealth>
+			<maxRegenHealth>95</maxRegenHealth>
+			<repairCost>
+				2.5
+				<!--BW_String-->
+			</repairCost>
+		</Radiostanice_R_123C_Drak>
 		<Radiostanice_RM_31TP>
 			<userString>#czech_vehicles:Radiostanice_RM_31TP</userString>
 			<tags/>
@@ -405,6 +480,18 @@
 			<maxRegenHealth>125</maxRegenHealth>
 			<repairCost>4</repairCost>
 		</Radiostanice_RM_31TP>
+		<Radiostanice_Tesla_vz_75_se_sifrovacim_zarizenim>
+			<userString>#czech_vehicles:Radiostanice_Tesla_vz_75_se_sifrovacim_zarizenim</userString>
+			<tags/>
+			<level>11</level>
+			<price>80000</price>
+			<notInShop>true</notInShop>
+			<weight>100</weight>
+			<distance>104</distance>
+			<maxHealth>250</maxHealth>
+			<maxRegenHealth>125</maxRegenHealth>
+			<repairCost>4</repairCost>
+		</Radiostanice_Tesla_vz_75_se_sifrovacim_zarizenim>
 		<Radiostanice_RM_31T_A_CN>
 			<userString>#czech_vehicles:Radiostanice_RM_31T_A_CN</userString>
 			<tags/>

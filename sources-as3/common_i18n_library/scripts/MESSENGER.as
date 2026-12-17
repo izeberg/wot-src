@@ -2149,6 +2149,8 @@ package
       
       public static const SERVICECHANNELMESSAGES_CURRENCIESRESERVES_SMASH_TITLE:String = "#messenger:serviceChannelMessages/currenciesReserves/smash/title";
       
+      public static const SERVICECHANNELMESSAGES_CURRENCYRESERVES_OPENED_TITLE:String = "#messenger:serviceChannelMessages/currencyReserves/opened/title";
+      
       public static const SERVICECHANNELMESSAGES_WOTPLUS_UNLOCKMESSAGE_TITLE:String = "#messenger:serviceChannelMessages/wotPlus/unlockMessage/title";
       
       public static const SERVICECHANNELMESSAGES_WOTPLUS_UNLOCKCOREMESSAGE_TITLE:String = "#messenger:serviceChannelMessages/wotPlus/unlockCoreMessage/title";
@@ -2190,6 +2192,8 @@ package
       public static const SERVICECHANNELMESSAGES_WOTPLUS_GOLDRESERVE_SMASH_TITLE:String = "#messenger:serviceChannelMessages/wotPlus/goldReserve/smash/title";
       
       public static const SERVICECHANNELMESSAGES_WOTPLUS_GOLDRESERVE_ISFULL_TITLE:String = "#messenger:serviceChannelMessages/wotPlus/goldReserve/isFull/title";
+      
+      public static const SERVICECHANNELMESSAGES_FREEXPRESERVE_ISFULL_TITLE:String = "#messenger:serviceChannelMessages/freeXpReserve/isFull/title";
       
       public static const SERVICECHANNELMESSAGES_WOTPLUS_GOLDRESERVE_ISDISABLED_TITLE:String = "#messenger:serviceChannelMessages/wotPlus/goldReserve/isDisabled/title";
       

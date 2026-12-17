@@ -6505,10 +6505,6 @@
 		<switchOffTime>1</switchOffTime>
 		<engineDamageCoeff>1</engineDamageCoeff>
 		<stopEngineOnSwitch>false</stopEngineOnSwitch>
-		<soundStateChange>
-			<on>strv_siege_mode_on_PC</on>
-			<off>strv_siege_mode_off_PC</off>
-		</soundStateChange>
 	</siege_mode>
 	<prefabs>
 		<mechanicEffects>content/CGFPrefabs/Vehicle/mechanic_effects/shell_params_switcher_gun_vfx.prefab</mechanicEffects>

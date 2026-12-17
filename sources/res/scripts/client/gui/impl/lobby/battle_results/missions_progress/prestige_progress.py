@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from constants import Configs
 from gui.battle_results.pbs_helpers.common import getBattleResults
 from gui.impl.gen import R

@@ -159,7 +159,7 @@
 				<UI>
 					<stringKey>czech</stringKey>
 					<background>czech</background>
-					<order>303 309 437 380 390</order>
+					<order>303 309 437 604 380 390</order>
 				</UI>
 				<stages>
 					<stage>
@@ -168,7 +168,7 @@
 					</stage>
 				</stages>
 				<conditions>
-					<requiredAchievementIDs>303 309 437 380 390</requiredAchievementIDs>
+					<requiredAchievementIDs>303 309 437 604 380 390</requiredAchievementIDs>
 				</conditions>
 			</achievement>
 			<achievement>
@@ -835,8 +835,8 @@
 			<achievement>
 				<id>48</id>
 				<UI>
-					<stringKey>branch_germany_G73_E50_Ausf_M</stringKey>
-					<vehicle>germany:G73_E50_Ausf_M</vehicle>
+					<stringKey>branch_germany_G203_E_55</stringKey>
+					<vehicle>germany:G203_E_55</vehicle>
 					<background>germany_branch</background>
 					<iconPosition>bottom</iconPosition>
 				</UI>
@@ -847,7 +847,7 @@
 					</stage>
 				</stages>
 				<conditions>
-					<requiredAchievementIDs>49 50 51 52 53</requiredAchievementIDs>
+					<requiredAchievementIDs>49 50 51 52 53 606</requiredAchievementIDs>
 				</conditions>
 			</achievement>
 			<achievement>
@@ -1699,8 +1699,8 @@
 			<achievement>
 				<id>95</id>
 				<UI>
-					<stringKey>branch_ussr_R90_IS_4M</stringKey>
-					<vehicle>ussr:R90_IS_4M</vehicle>
+					<stringKey>branch_ussr_R245_Object_720</stringKey>
+					<vehicle>ussr:R245_Object_720</vehicle>
 					<background>ussr_branch</background>
 					<iconPosition>bottom</iconPosition>
 				</UI>
@@ -1711,7 +1711,7 @@
 					</stage>
 				</stages>
 				<conditions>
-					<requiredAchievementIDs>96 97 98 99 100</requiredAchievementIDs>
+					<requiredAchievementIDs>96 97 98 99 100 607</requiredAchievementIDs>
 				</conditions>
 			</achievement>
 			<achievement>
@@ -8859,6 +8859,174 @@
 				</stages>
 				<conditions>
 					<vehicle>germany:G200_Chi_Go</vehicle>
+				</conditions>
+			</achievement>
+			<achievement>
+				<id>498</id>
+				<deprecated>true</deprecated>
+				<UI>
+					<stringKey>G205_Jagdpanzer_7_Pfanne</stringKey>
+					<background>vehicles</background>
+				</UI>
+				<stages>
+					<stage>
+						<value>1</value>
+					</stage>
+				</stages>
+				<conditions>
+					<vehicle>germany:G205_Jagdpanzer_7_Pfanne</vehicle>
+				</conditions>
+			</achievement>
+			<achievement>
+				<id>499</id>
+				<deprecated>true</deprecated>
+				<UI>
+					<stringKey>S40_Tornrigg</stringKey>
+					<background>vehicles</background>
+				</UI>
+				<stages>
+					<stage>
+						<value>1</value>
+					</stage>
+				</stages>
+				<conditions>
+					<vehicle>sweden:S40_Tornrigg</vehicle>
+				</conditions>
+			</achievement>
+			<achievement>
+				<id>600</id>
+				<UI>
+					<stringKey>Cz48_STP_50</stringKey>
+					<background>czech</background>
+					<iconPosition>bottom</iconPosition>
+				</UI>
+				<stages>
+					<stage>
+						<value>1</value>
+						<points>10</points>
+					</stage>
+				</stages>
+				<openByUnlock/>
+				<conditions>
+					<vehicle>czech:Cz48_STP_50</vehicle>
+				</conditions>
+			</achievement>
+			<achievement>
+				<id>601</id>
+				<UI>
+					<stringKey>Cz50_STP_65</stringKey>
+					<background>czech</background>
+					<iconPosition>bottom</iconPosition>
+				</UI>
+				<stages>
+					<stage>
+						<value>1</value>
+						<points>10</points>
+					</stage>
+				</stages>
+				<openByUnlock/>
+				<conditions>
+					<vehicle>czech:Cz50_STP_65</vehicle>
+				</conditions>
+			</achievement>
+			<achievement>
+				<id>602</id>
+				<UI>
+					<stringKey>Cz51_STP_85</stringKey>
+					<background>czech</background>
+					<iconPosition>bottom</iconPosition>
+				</UI>
+				<stages>
+					<stage>
+						<value>1</value>
+						<points>10</points>
+					</stage>
+				</stages>
+				<openByUnlock/>
+				<conditions>
+					<vehicle>czech:Cz51_STP_85</vehicle>
+				</conditions>
+			</achievement>
+			<achievement>
+				<id>603</id>
+				<UI>
+					<stringKey>Cz47_Vz_75</stringKey>
+					<background>czech</background>
+					<iconPosition>bottom</iconPosition>
+				</UI>
+				<stages>
+					<stage>
+						<value>1</value>
+						<points>10</points>
+					</stage>
+				</stages>
+				<openByUnlock/>
+				<conditions>
+					<vehicle>czech:Cz47_Vz_75</vehicle>
+				</conditions>
+			</achievement>
+			<achievement>
+				<id>604</id>
+				<UI>
+					<stringKey>branch_czech_Cz47_Vz_75</stringKey>
+					<vehicle>czech:Cz47_Vz_75</vehicle>
+					<background>czech_branch</background>
+					<iconPosition>bottom</iconPosition>
+					<order>305 600 601 602 603</order>
+				</UI>
+				<stages>
+					<stage>
+						<value>1</value>
+						<points>50</points>
+					</stage>
+				</stages>
+				<conditions>
+					<requiredAchievementIDs>305 600 601 602 603</requiredAchievementIDs>
+				</conditions>
+			</achievement>
+			<achievement>
+				<id>605</id>
+				<deprecated>true</deprecated>
+				<stages>
+					<stage>
+						<value>1</value>
+					</stage>
+				</stages>
+			</achievement>
+			<achievement>
+				<id>606</id>
+				<UI>
+					<stringKey>G203_E_55</stringKey>
+					<background>germany</background>
+					<iconPosition>bottom</iconPosition>
+				</UI>
+				<stages>
+					<stage>
+						<value>1</value>
+						<points>10</points>
+					</stage>
+				</stages>
+				<openByUnlock/>
+				<conditions>
+					<vehicle>germany:G203_E_55</vehicle>
+				</conditions>
+			</achievement>
+			<achievement>
+				<id>607</id>
+				<UI>
+					<stringKey>R245_Object_720</stringKey>
+					<background>ussr</background>
+					<iconPosition>bottom</iconPosition>
+				</UI>
+				<stages>
+					<stage>
+						<value>1</value>
+						<points>10</points>
+					</stage>
+				</stages>
+				<openByUnlock/>
+				<conditions>
+					<vehicle>ussr:R245_Object_720</vehicle>
 				</conditions>
 			</achievement>
 			<achievement>

@@ -11,7 +11,7 @@ from fun_random.gui.impl.gen.view_models.views.lobby.feature.mode_selector.fun_r
 from fun_random.gui.impl.gen.view_models.views.lobby.feature.mode_selector.fun_random_sub_selector_model import FunRandomSubSelectorModel
 from fun_random.gui.impl.lobby.common.fun_view_helpers import getFormattedTimeLeft, getConditionText, packProgressionConditions, packInfiniteProgressionState, packInfiniteProgressionStage, packInfiniteProgressionConditions
 from fun_random.gui.impl.lobby.common.fun_view_helpers import packAdditionalRewards, packProgressionActiveStage, packProgressionState, defineProgressionStatus
-from fun_random.gui.impl.lobby.tooltips.fun_random_domain_tooltip_view import FunRandomDomainTooltipView
+from fun_random.gui.impl.lobby.tooltips.fun_random_domain_tooltip_view import createFunDomainTooltip
 from fun_random.gui.impl.lobby.tooltips.fun_random_loot_box_tooltip_view import FunRandomLootBoxTooltipView
 from fun_random.gui.impl.lobby.tooltips.fun_random_progression_tooltip_view import FunRandomProgressionTooltipView
 from fun_random.gui.impl.lobby.tooltips.fun_random_reward_box_tooltip_views import NearestAdditionalRewardsTooltip
@@ -87,10 +87,10 @@ class FunModeSubSelectorView(ViewImpl, FunAssetPacksMixin, FunSubModesWatcher, F
                 if packedRewards:
                     return NearestAdditionalRewardsTooltip(packedRewards)
                 return
-            if contentID == R.views.battle_modifiers.lobby.tooltips.ModifiersDomainTooltipView():
+            if contentID == R.views.battle_modifiers.mono.lobby.tooltips.modifiers_domain_tooltip():
                 subModeID = int(event.getArgument('subModeId', UNKNOWN_EVENT_ID))
                 modifiersDomain = event.getArgument('modifiersDomain', ClientDomain.UNDEFINED)
-                return FunRandomDomainTooltipView(modifiersDomain, subModeID=subModeID)
+                return createFunDomainTooltip(modifiersDomain, self.getSubMode(subModeID))
             if contentID == R.views.fun_random.mono.lobby.tooltips.loot_box_tooltip():
                 tooltipId = event.getArgument('tooltipId')
                 tooltipData = None if tooltipId is None else self.__tooltips.get(tooltipId)

@@ -1,7 +1,7 @@
 from __future__ import absolute_import
 import typing, weakref
 from functools import partial
-from future.utils import itervalues
+from future.utils import viewvalues
 from gui.impl.lobby.vehicle_hub.sub_presenters.sub_presenter_base import SubPresenterBase
 from gui.impl.gen.view_models.views.lobby.vehicle_hub.views.vehicle_hub_view_model import VehicleHubViewModel
 SubModelInfo = typing.NamedTuple('_SubModelInfo', [
@@ -21,8 +21,8 @@ class PresentersMap(object):
            VehicleHubViewModel.STATS: partial(self.__makeSubModel, VehicleHubViewModel.STATS, self.__loadStats), 
            VehicleHubViewModel.ARMOR: partial(self.__makeSubModel, VehicleHubViewModel.ARMOR, self.__loadArmor)}
 
-    def itervalues(self):
-        return itervalues(self.__presentersCache)
+    def values(self):
+        return viewvalues(self.__presentersCache)
 
     def clear(self):
         self.__loadersMap = {}

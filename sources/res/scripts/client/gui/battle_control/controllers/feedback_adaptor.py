@@ -228,6 +228,9 @@ class BattleFeedbackAdaptor(IBattleController):
     def invalidateDebuff(self, vehicleID, debuffInfo):
         self.onVehicleFeedbackReceived(_FET.VEHICLE_DEBUFF, vehicleID, debuffInfo)
 
+    def invalidateMobilityRammingMark(self, vehicleID, info):
+        self.onVehicleFeedbackReceived(_FET.VEHICLE_MOBILITY_RAMMING_MARK, vehicleID, info)
+
     def invalidateBuffEffect(self, feedbackEventID, vehicleID, data):
         self.onVehicleFeedbackReceived(feedbackEventID, vehicleID, data)
 

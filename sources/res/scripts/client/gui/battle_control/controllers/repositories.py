@@ -6,6 +6,7 @@ from debug_utils import LOG_ERROR, LOG_DEBUG
 from gui.battle_control.arena_info.interfaces import IArenaController
 from gui.battle_control.battle_constants import BATTLE_CTRL_ID, REUSABLE_BATTLE_CTRL_IDS, getBattleCtrlName
 from gui.battle_control.controllers import aiming_sounds_ctrl
+from gui.battle_control.controllers import aimed_target_ctrl
 from gui.battle_control.controllers import arena_border_ctrl, arena_load_ctrl, battle_field_ctrl, avatar_stats_ctrl, chat_cmd_ctrl, spectator_ctrl, consumables, debug_ctrl, drr_scale_ctrl, dyn_squad_functional, feedback_adaptor, game_messages_ctrl, hit_direction_ctrl, interfaces, msgs_ctrl, period_ctrl, personal_efficiency_ctrl, team_bases_ctrl, vehicle_state_ctrl, view_points_ctrl, ingame_help_ctrl, vehicle_passenger, vehicles_tracking, default_maps_ctrl, anonymizer_fakes_ctrl, game_restrictions_msgs_ctrl, callout_ctrl, deathzones_ctrl, dog_tags_ctrl, team_health_bar_ctrl, battle_notifier_ctrl, prebattle_setups_ctrl, perk_ctrl, kill_cam_ctrl, commendations_messages_ctrl, spotting_indicators_ctrl, prefab_effects_availability_ctrl
 from gui.battle_control.controllers import map_zones_ctrl
 from gui.battle_control.controllers import points_of_interest_ctrl
@@ -14,6 +15,7 @@ from gui.battle_control.controllers.appearance_cache_ctrls.event_appearance_cach
 from gui.battle_control.controllers.appearance_cache_ctrls.maps_training_appearance_cache_ctrl import MapsTrainingAppearanceCacheController
 from gui.battle_control.controllers.auto_shoot_guns.auto_shoot_ctrl import AutoShootControllerFactory
 from gui.battle_control.controllers.battle_hints import controller as battle_hints_ctrl
+from gui.battle_control.controllers import hud_state
 from gui.battle_control.controllers.prebattle_highlights.controller import PrebattleHighlightsController
 from gui.battle_control.controllers.quest_progress import quest_progress_ctrl
 from gui.battle_control.controllers.sound_ctrls.common import ShotsResultSoundController
@@ -22,6 +24,7 @@ from gui.battle_control.controllers.spam_protection import battle_spam_ctrl
 from gui.battle_control.controllers.vse_hud_settings_ctrl import vse_hud_settings_ctrl
 from gui.battle_control.controllers.w2gt import w2gt_ctrl
 from gui.shared.system_factory import registerBattleControllerRepo
+from shared_utils import safeExecute
 from skeletons.gui.battle_session import ISharedControllersLocator, IDynamicControllersLocator
 if typing.TYPE_CHECKING:
     from typing import Any, Optional
@@ -233,6 +236,14 @@ class SharedControllersLocator(_ControllersLocator, ISharedControllersLocator):
     def spottingIndicatorsCtrl(self):
         return self._repository.getController(BATTLE_CTRL_ID.SPOTTING_INDICATORS_CTRL)
 
+    @property
+    def aimedTarget(self):
+        return self._repository.getController(BATTLE_CTRL_ID.AIMED_TARGET_CTRL)
+
+    @property
+    def hudStateCtrl(self):
+        return self._repository.getController(BATTLE_CTRL_ID.HUD_STATE_CTRL)
+
 
 class DynamicControllersLocator(_ControllersLocator, IDynamicControllersLocator):
     __slots__ = ()
@@ -396,7 +407,7 @@ class _ControllersRepository(interfaces.IBattleControllersRepository):
     def destroy(self):
         while self._ctrls:
             _, ctrl = self._ctrls.popitem()
-            ctrl.stopControl()
+            safeExecute(ctrl.stopControl)
             LOG_DEBUG('GUI Controller is stopped', getBattleCtrlName(ctrl.getControllerID()))
 
     def getController(self, ctrlID):
@@ -448,13 +459,15 @@ class SharedControllersRepository(_ControllersRepository):
         repository.addController(state)
         passenger = vehicle_passenger.createVehiclePassengerController(state)
         repository.addController(passenger)
-        repository.addController(vehicles_tracking.createVehiclesTrackingController(passenger))
+        tracking = vehicles_tracking.createVehiclesTrackingController(passenger)
+        repository.addController(tracking)
         repository.addController(avatar_stats_ctrl.AvatarStatsController())
         messages = cls.getMessagesController(setup)
         feedback = feedback_adaptor.createFeedbackAdaptor(setup)
         repository.addController(feedback)
         repository.addController(messages)
         repository.addController(cls.getChatCommandsController(setup, feedback, ammo))
+        repository.addController(aimed_target_ctrl.createAimedTargetController(feedback, tracking))
         repository.addController(drr_scale_ctrl.DRRScaleController(messages))
         repository.addController(personal_efficiency_ctrl.createEfficiencyCtrl(setup, feedback, state))
         repository.addController(game_restrictions_msgs_ctrl.createGameRestrictionsMessagesController())
@@ -484,6 +497,7 @@ class SharedControllersRepository(_ControllersRepository):
         repository.addArenaController(ArmorFlashlightBattleController(), setup)
         repository.addController(spotting_indicators_ctrl.createCtrl(setup, state))
         repository.addArenaController(prefab_effects_availability_ctrl.PrefabEffectsAvailabilityController(), setup)
+        repository.addController(hud_state.createHudStateController(setup))
         return repository
 
     @classmethod

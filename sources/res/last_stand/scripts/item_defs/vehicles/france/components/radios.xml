@@ -6,6 +6,11 @@
 		<SCR_528A_LS_BOT>6504</SCR_528A_LS_BOT>
 		<SCR_619_LS_BOT>6505</SCR_619_LS_BOT>
 		<SCR_528_F_LS_BOT>6601</SCR_528_F_LS_BOT>
+		<TRVP_13_A_F72_AMX_30_LS_BOT>6602</TRVP_13_A_F72_AMX_30_LS_BOT>
+		<SCR_528_Fr_F88_AMX_13_105_LS_BOT>6603</SCR_528_Fr_F88_AMX_13_105_LS_BOT>
+		<SCR_528_F_F100_Panhard_EBR_90_LS_BOT>6604</SCR_528_F_F100_Panhard_EBR_90_LS_BOT>
+		<AN_VRC-18V_F122_VCS_6x6_TS90_LS_BOT>6605</AN_VRC-18V_F122_VCS_6x6_TS90_LS_BOT>
+		<SCR_528_F_D_F141_Durendal_LS_BOT>6606</SCR_528_F_D_F141_Durendal_LS_BOT>
 	</ids>
 	<shared>
 		<SCR_528_LS_BOT>
@@ -68,5 +73,68 @@
 			<maxRegenHealth>150</maxRegenHealth>
 			<repairCost>3</repairCost>
 		</SCR_528_F_LS_BOT>
+		<TRVP_13_A_F72_AMX_30_LS_BOT>
+			<userString>#france_vehicles:TRVP_13_A</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>700</distance>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>150</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</TRVP_13_A_F72_AMX_30_LS_BOT>
+		<SCR_528_Fr_F88_AMX_13_105_LS_BOT>
+			<userString>#france_vehicles:SCR_528_Fr</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>700</distance>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>150</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</SCR_528_Fr_F88_AMX_13_105_LS_BOT>
+		<SCR_528_F_F100_Panhard_EBR_90_LS_BOT>
+			<userString>#france_vehicles:SCR_528_F</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>700</distance>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>150</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</SCR_528_F_F100_Panhard_EBR_90_LS_BOT>
+		<AN_VRC-18V_F122_VCS_6x6_TS90_LS_BOT>
+			<userString>#france_vehicles:AN_VRC-18V</userString>
+			<tags/>
+			<level>9</level>
+			<price>40000</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>700</distance>
+			<maxHealth>210</maxHealth>
+			<maxRegenHealth>105</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</AN_VRC-18V_F122_VCS_6x6_TS90_LS_BOT>
+		<SCR_528_F_D_F141_Durendal_LS_BOT>
+			<userString>#france_vehicles:SCR_528_F_D</userString>
+			<tags/>
+			<level>10</level>
+			<price>55000</price>
+			<notInShop>true</notInShop>
+			<weight>100</weight>
+			<distance>700</distance>
+			<maxHealth>230</maxHealth>
+			<maxRegenHealth>115</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</SCR_528_F_D_F141_Durendal_LS_BOT>
 	</shared>
 </root>

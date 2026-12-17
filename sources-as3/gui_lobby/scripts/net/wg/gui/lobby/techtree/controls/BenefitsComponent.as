@@ -12,7 +12,7 @@ package net.wg.gui.lobby.techtree.controls
       
       private static const COLUMN:uint = 4;
       
-      private static const COMPACT_COLUMN:uint = 2;
+      private static const COMPACT_COLUMN:uint = 3;
       
       private static const MINIMAL_RENDERS_TO_COMPACT:uint = 4;
       

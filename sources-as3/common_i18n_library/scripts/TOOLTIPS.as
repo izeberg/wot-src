@@ -4587,6 +4587,18 @@ package
       
       public static const TANK_PARAMS_DESC_STAGEDJETBOOSTERSCOOLDOWNTIME:String = "#tooltips:tank_params/desc/stagedJetBoostersCooldownTime";
       
+      public static const TANK_PARAMS_DESC_SELFHPRECOVERYABILITYUSESPERBATTLE:String = "#tooltips:tank_params/desc/selfHPRecoveryAbilityUsesPerBattle";
+      
+      public static const TANK_PARAMS_DESC_SELFHPRECOVERYPOINTRESTORE:String = "#tooltips:tank_params/desc/selfHPRecoveryPointRestore";
+      
+      public static const TANK_PARAMS_DESC_SELFHPRECOVERYUPTIME:String = "#tooltips:tank_params/desc/selfHPRecoveryUptime";
+      
+      public static const TANK_PARAMS_DESC_SELFHPRECOVERYCOOLDOWN:String = "#tooltips:tank_params/desc/selfHPRecoveryCooldown";
+      
+      public static const TANK_PARAMS_DESC_SELFHPRECOVERYGUNTRAVERSESPEED:String = "#tooltips:tank_params/desc/selfHPRecoveryGunTraverseSpeed";
+      
+      public static const TANK_PARAMS_DESC_SELFHPRECOVERYGUNLOADINGTIME:String = "#tooltips:tank_params/desc/selfHPRecoveryGunLoadingTime";
+      
       public static const TANK_PARAMS_DESC_PROPELLANTPRELIMITDAMAGEBONUS:String = "#tooltips:tank_params/desc/propellantPreLimitDamageBonus";
       
       public static const TANK_PARAMS_DESC_PROPELLANTPOSTLIMITDAMAGESPIKE:String = "#tooltips:tank_params/desc/propellantPostLimitDamageSpike";
@@ -4653,6 +4665,28 @@ package
       
       public static const TANK_PARAMS_DESC_BUSTLEFEEDMAXSPEED:String = "#tooltips:tank_params/desc/bustleFeedMaxSpeed";
       
+      public static const TANK_PARAMS_DESC_MENACINGGAZEAVERAGEDAMAGE:String = "#tooltips:tank_params/desc/menacingGazeAverageDamage";
+      
+      public static const TANK_PARAMS_DESC_MENACINGGAZEDISPERSION:String = "#tooltips:tank_params/desc/menacingGazeDispersion";
+      
+      public static const TANK_PARAMS_DESC_MENACINGGAZEAVERAGEDAMAGEPERLEVEL:String = "#tooltips:tank_params/desc/menacingGazeAverageDamagePerLevel";
+      
+      public static const TANK_PARAMS_DESC_MENACINGGAZEDISPERSIONPERLEVEL:String = "#tooltips:tank_params/desc/menacingGazeDispersionPerLevel";
+      
+      public static const TANK_PARAMS_DESC_MENACINGGAZEMAXIMUMLEVEL:String = "#tooltips:tank_params/desc/menacingGazeMaximumLevel";
+      
+      public static const TANK_PARAMS_DESC_MENACINGGAZELEVELPERHIT:String = "#tooltips:tank_params/desc/menacingGazeLevelPerHit";
+      
+      public static const TANK_PARAMS_DESC_MENACINGGAZEABILITYDURATION:String = "#tooltips:tank_params/desc/menacingGazeAbilityDuration";
+      
+      public static const TANK_PARAMS_DESC_MENACINGGAZEABILITYCOOLDOWN:String = "#tooltips:tank_params/desc/menacingGazeAbilityCooldown";
+      
+      public static const TANK_PARAMS_DESC_MENACINGGAZELEVELOBTAINTIME:String = "#tooltips:tank_params/desc/menacingGazeLevelObtainTime";
+      
+      public static const TANK_PARAMS_DESC_MENACINGGAZELEVELDECREASETIME:String = "#tooltips:tank_params/desc/menacingGazeLevelDecreaseTime";
+      
+      public static const TANK_PARAMS_DESC_MENACINGGAZELEVELDECREASEDELAY:String = "#tooltips:tank_params/desc/menacingGazeLevelDecreaseDelay";
+      
       public static const TANK_PARAMS_DESC_SIGHTPOINTERDEPLOYTIME:String = "#tooltips:tank_params/desc/sightPointerDeployTime";
       
       public static const TANK_PARAMS_DESC_SIGHTPOINTERRELOADTIME:String = "#tooltips:tank_params/desc/sightPointerReloadTime";
@@ -4676,6 +4710,38 @@ package
       public static const TANK_PARAMS_DESC_COMBATTHROTTLEDURATION:String = "#tooltips:tank_params/desc/combatThrottleDuration";
       
       public static const TANK_PARAMS_DESC_COMBATTHROTTLECOOLDOWN:String = "#tooltips:tank_params/desc/combatThrottleCooldown";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGINITIALCHARGE:String = "#tooltips:tank_params/desc/mobilityRammingInitialCharge";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGTIMETOFULLCHARGE:String = "#tooltips:tank_params/desc/mobilityRammingTimeToFullCharge";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGCHARGEPERHIT:String = "#tooltips:tank_params/desc/mobilityRammingChargePerHit";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGCHARGEPERPENETRATION:String = "#tooltips:tank_params/desc/mobilityRammingChargePerPenetration";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGDURATION:String = "#tooltips:tank_params/desc/mobilityRammingDuration";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGTOPSPEED:String = "#tooltips:tank_params/desc/mobilityRammingTopSpeed";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGREVERSESPEED:String = "#tooltips:tank_params/desc/mobilityRammingReverseSpeed";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGENGINEPOWER:String = "#tooltips:tank_params/desc/mobilityRammingEnginePower";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGTRAVERSESPEED:String = "#tooltips:tank_params/desc/mobilityRammingTraverseSpeed";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGDAMAGEABSORPTION:String = "#tooltips:tank_params/desc/mobilityRammingDamageAbsorption";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGEFFECTDURATION:String = "#tooltips:tank_params/desc/mobilityRammingEffectDuration";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGEFFECTTOPSPEED:String = "#tooltips:tank_params/desc/mobilityRammingEffectTopSpeed";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGEFFECTREVERSESPEED:String = "#tooltips:tank_params/desc/mobilityRammingEffectReverseSpeed";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGEFFECTENGINEPOWER:String = "#tooltips:tank_params/desc/mobilityRammingEffectEnginePower";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGEFFECTTRAVERSESPEED:String = "#tooltips:tank_params/desc/mobilityRammingEffectTraverseSpeed";
+      
+      public static const TANK_PARAMS_DESC_MOBILITYRAMMINGEFFECTGUNRELOAD:String = "#tooltips:tank_params/desc/mobilityRammingEffectGunReload";
       
       public static const VEHICLEPARAMS_TITLE_VALUETEMPLATE:String = "#tooltips:vehicleParams/title/valueTemplate";
       
@@ -5198,6 +5264,12 @@ package
       public static const QUESTS_BONUSES_TOKEN_PERSONAL_MISSIONS_POINTS_HEADER:String = "#tooltips:quests/bonuses/token/personal_missions_points/header";
       
       public static const QUESTS_BONUSES_TOKEN_PERSONAL_MISSIONS_POINTS_BODY:String = "#tooltips:quests/bonuses/token/personal_missions_points/body";
+      
+      public static const QUESTS_BONUSES_TOKEN_CHALLENGEACCESS_HEADER:String = "#tooltips:quests/bonuses/token/challengeAccess/header";
+      
+      public static const QUESTS_BONUSES_TOKEN_CHALLENGEACCESS_BODY:String = "#tooltips:quests/bonuses/token/challengeAccess/body";
+      
+      public static const QUESTS_BONUSES_TOKEN_CHALLENGEACCESS_MISSIONS:String = "#tooltips:quests/bonuses/token/challengeAccess/missions";
       
       public static const QUESTS_BONUSES_ATTACHMENTS_SET_BODY:String = "#tooltips:quests/bonuses/attachments_set/body";
       
@@ -6850,6 +6922,10 @@ package
       public static const VEHICLECRYSTAL_LIMITSTATUS_PROGRESS_DESCRIPTION:String = "#tooltips:vehicleCrystal/limitStatus/progress/description";
       
       public static const VEHICLECRYSTAL_LIMITSTATUS_LIMITREACHED_DESCRIPTION:String = "#tooltips:vehicleCrystal/limitStatus/limitReached/description";
+      
+      public static const VEHICLEFREEXPRESERVE_DESCRIPTION:String = "#tooltips:vehicleFreeXpReserve/description";
+      
+      public static const VEHICLEFREEXPRESERVE_LIMITREACHED:String = "#tooltips:vehicleFreeXpReserve/limitReached";
       
       public static const ROLEEXP_STATUS_ROLEACTIONS_TITLE:String = "#tooltips:roleExp/status/roleActions/title";
       
@@ -9045,6 +9121,14 @@ package
       
       public static const SHELL_MECHANICS_LOWCHARGESHOT_INFOBLOCK:String = "#tooltips:shell/mechanics/lowChargeShot/infoBlock";
       
+      public static const SHELL_MECHANICS_REPLACEABLESTACKS_DESCRIPTION:String = "#tooltips:shell/mechanics/replaceableStacks/description";
+      
+      public static const SHELL_MECHANICS_REPLACEABLESTACKS_FOOTNOTE_BOOSTLEVEL:String = "#tooltips:shell/mechanics/replaceableStacks/footnote/boostLevel";
+      
+      public static const SHELL_MECHANICS_REPLACEABLESTACKS_FOOTNOTE_BOOSTLEVELDISTANCE:String = "#tooltips:shell/mechanics/replaceableStacks/footnote/boostLevelDistance";
+      
+      public static const SHELL_MECHANICS_REPLACEABLESTACKS_INFOBLOCK:String = "#tooltips:shell/mechanics/replaceableStacks/infoBlock";
+      
       public static const SHELL_MECHANICS_SHELLPARAMSSWITCHER_DESCRIPTION:String = "#tooltips:shell/mechanics/shellParamsSwitcher/description";
       
       public static const SHELL_MECHANICS_SHELLPARAMSSWITCHER_PARAMSHEADER_BASIC:String = "#tooltips:shell/mechanics/shellParamsSwitcher/paramsHeader/basic";
@@ -9059,11 +9143,23 @@ package
       
       public static const SPECIALMECHANICS_SHELLCALIBRATION_AVGPIERCINGPOWER:String = "#tooltips:specialMechanics/shellCalibration/avgPiercingPower";
       
+      public static const SPECIALMECHANICS_REPLACEABLESTACKS_AVGDAMAGE:String = "#tooltips:specialMechanics/replaceableStacks/avgDamage";
+      
+      public static const SPECIALMECHANICS_REPLACEABLESTACKS_AVGPIERCINGPOWER:String = "#tooltips:specialMechanics/replaceableStacks/avgPiercingPower";
+      
       public static const SHELL_MECHANICS_BUSTLEFEED_DESCRIPTION:String = "#tooltips:shell/mechanics/bustleFeed/description";
       
       public static const SHELL_MECHANICS_BUSTLEFEED_PARAMSHEADER_BASIC:String = "#tooltips:shell/mechanics/bustleFeed/paramsHeader/basic";
       
       public static const SHELL_MECHANICS_BUSTLEFEED_PARAMSHEADER_SPECIFIC:String = "#tooltips:shell/mechanics/bustleFeed/paramsHeader/specific";
+      
+      public static const SHELL_MECHANICS_MENACINGGAZE_DESCRIPTION:String = "#tooltips:shell/mechanics/menacingGaze/description";
+      
+      public static const SHELL_MECHANICS_MENACINGGAZE_PARAMSHEADER_BASIC:String = "#tooltips:shell/mechanics/menacingGaze/paramsHeader/basic";
+      
+      public static const SHELL_MECHANICS_MENACINGGAZE_PARAMSHEADER_SPECIFIC:String = "#tooltips:shell/mechanics/menacingGaze/paramsHeader/specific";
+      
+      public static const SHELL_MECHANICS_MENACINGGAZE_FOOTNOTE_ABILITYSTAGE:String = "#tooltips:shell/mechanics/menacingGaze/footnote/abilityStage";
       
       public static const NOTRECRUITEDTANKMAN_TANKMEN_BP20_1_LABEL:String = "#tooltips:notrecruitedtankman/tankmen_bp20_1/label";
       
@@ -9239,6 +9335,12 @@ package
       
       public static const NOTRECRUITEDTANKMAN_BIRTHDAY16_CREW_3_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/birthday16_crew_3/howToGetInfo";
       
+      public static const NOTRECRUITEDTANKMAN_HO27_MEN_LABEL:String = "#tooltips:notrecruitedtankman/ho27_men/label";
+      
+      public static const NOTRECRUITEDTANKMAN_HO27_MEN_DESC:String = "#tooltips:notrecruitedtankman/ho27_men/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_HO27_MEN_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ho27_men/howToGetInfo";
+      
       public static const NOTRECRUITEDTANKMAN_MUSTACHED_ENGINEER_LABEL:String = "#tooltips:notrecruitedtankman/mustached_engineer/label";
       
       public static const NOTRECRUITEDTANKMAN_MUSTACHED_ENGINEER_DESC:String = "#tooltips:notrecruitedtankman/mustached_engineer/desc";
@@ -9346,6 +9448,92 @@ package
       public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_14_DESC:String = "#tooltips:notrecruitedtankman/tankmen_bp21_14/desc";
       
       public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_14_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/tankmen_bp21_14/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27DEFAULTGIRL_EVENT:String = "#tooltips:notrecruitedtankman/ny27defaultGirl/event";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27DEFAULTGIRL_LABEL:String = "#tooltips:notrecruitedtankman/ny27defaultGirl/label";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27DEFAULTGIRL_DESC:String = "#tooltips:notrecruitedtankman/ny27defaultGirl/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27DEFAULTGIRL_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ny27defaultGirl/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_1_LABEL:String = "#tooltips:notrecruitedtankman/ny27_girl_1/label";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_1_DESC:String = "#tooltips:notrecruitedtankman/ny27_girl_1/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_1_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ny27_girl_1/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_2_LABEL:String = "#tooltips:notrecruitedtankman/ny27_girl_2/label";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_2_DESC:String = "#tooltips:notrecruitedtankman/ny27_girl_2/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_2_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ny27_girl_2/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_3_LABEL:String = "#tooltips:notrecruitedtankman/ny27_girl_3/label";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_3_DESC:String = "#tooltips:notrecruitedtankman/ny27_girl_3/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_3_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ny27_girl_3/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_4_LABEL:String = "#tooltips:notrecruitedtankman/ny27_girl_4/label";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_4_DESC:String = "#tooltips:notrecruitedtankman/ny27_girl_4/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_4_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ny27_girl_4/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_1_LABEL:String = "#tooltips:notrecruitedtankman/wdr26_1/label";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_1_DESC:String = "#tooltips:notrecruitedtankman/wdr26_1/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_1_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/wdr26_1/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_2_LABEL:String = "#tooltips:notrecruitedtankman/wdr26_2/label";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_2_DESC:String = "#tooltips:notrecruitedtankman/wdr26_2/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_2_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/wdr26_2/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_3_LABEL:String = "#tooltips:notrecruitedtankman/wdr26_3/label";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_3_DESC:String = "#tooltips:notrecruitedtankman/wdr26_3/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_3_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/wdr26_3/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_4_LABEL:String = "#tooltips:notrecruitedtankman/wdr26_4/label";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_4_DESC:String = "#tooltips:notrecruitedtankman/wdr26_4/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_4_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/wdr26_4/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_5_LABEL:String = "#tooltips:notrecruitedtankman/wdr26_5/label";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_5_DESC:String = "#tooltips:notrecruitedtankman/wdr26_5/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_5_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/wdr26_5/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP1007_1_LABEL:String = "#tooltips:notrecruitedtankman/tankmen_bp1007_1/label";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP1007_1_DESC:String = "#tooltips:notrecruitedtankman/tankmen_bp1007_1/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP1007_1_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/tankmen_bp1007_1/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP1007_2_LABEL:String = "#tooltips:notrecruitedtankman/tankmen_bp1007_2/label";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP1007_2_DESC:String = "#tooltips:notrecruitedtankman/tankmen_bp1007_2/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP1007_2_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/tankmen_bp1007_2/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_SKI_TROOPER_LABEL:String = "#tooltips:notrecruitedtankman/ski_trooper/label";
+      
+      public static const NOTRECRUITEDTANKMAN_SKI_TROOPER_DESC:String = "#tooltips:notrecruitedtankman/ski_trooper/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_SKI_TROOPER_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ski_trooper/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_SCUBA_DIVER_LABEL:String = "#tooltips:notrecruitedtankman/scuba_diver/label";
+      
+      public static const NOTRECRUITEDTANKMAN_SCUBA_DIVER_DESC:String = "#tooltips:notrecruitedtankman/scuba_diver/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_SCUBA_DIVER_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/scuba_diver/howToGetInfo";
       
       public static const ELEN_SUMMARY_RANK_ENUM:Array = [ELEN_SUMMARY_RANK_1,ELEN_SUMMARY_RANK_2,ELEN_SUMMARY_RANK_3,ELEN_SUMMARY_RANK_4,ELEN_SUMMARY_RANK_NORANK];
       

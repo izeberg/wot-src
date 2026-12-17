@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from constants import ACTION_TYPE_TO_LABEL, ROLE_TYPE_TO_LABEL
 from gui.impl.gen import R
 from gui.impl.pub import ViewImpl

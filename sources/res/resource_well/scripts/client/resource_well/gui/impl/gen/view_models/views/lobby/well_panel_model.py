@@ -1,11 +1,12 @@
-from resource_well.gui.impl.gen.view_models.views.lobby.enums import EventMode
+from resource_well.gui.impl.gen.view_models.views.lobby.enums import EventMode, ProductType
 from frameworks.wulf import ViewModel
 from gui.impl.gen.view_models.common.vehicle_info_model import VehicleInfoModel
 
 class WellPanelModel(ViewModel):
     __slots__ = ('onAction', )
+    PATH = 'coui://resource_well/gui/gameface/_dist/production/mono/plugins/lobby/vehicle_hub_panel/vehicle_hub_panel.js'
 
-    def __init__(self, properties=5, commands=1):
+    def __init__(self, properties=6, commands=1):
         super(WellPanelModel, self).__init__(properties=properties, commands=commands)
 
     @property
@@ -40,6 +41,12 @@ class WellPanelModel(ViewModel):
     def setEventMode(self, value):
         self._setString(4, value.value)
 
+    def getProductType(self):
+        return ProductType(self._getString(5))
+
+    def setProductType(self, value):
+        self._setString(5, value.value)
+
     def _initialize(self):
         super(WellPanelModel, self)._initialize()
         self._addViewModelProperty('vehicleInfo', VehicleInfoModel())
@@ -47,4 +54,5 @@ class WellPanelModel(ViewModel):
         self._addNumberProperty('regularRewardsCount', 0)
         self._addBoolProperty('isVisible', False)
         self._addStringProperty('eventMode')
+        self._addStringProperty('productType', ProductType.STYLE.value)
         self.onAction = self._addCommand('onAction')

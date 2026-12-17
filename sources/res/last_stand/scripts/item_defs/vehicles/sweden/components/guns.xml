@@ -3,6 +3,7 @@
 	<ids>
 		<_105mm_strvkan_L_45_LS_BOT>6502</_105mm_strvkan_L_45_LS_BOT>
 		<_90mm_Bofors_strvkan_L_53_LS_BOT>6503</_90mm_Bofors_strvkan_L_53_LS_BOT>
+		<_120mm_strvkan_L_40_S28_UDES_15_16_LS_BOT>6000</_120mm_strvkan_L_40_S28_UDES_15_16_LS_BOT>
 	</ids>
 	<shared>
 		<_105mm_strvkan_L_45_LS_BOT>
@@ -220,5 +221,108 @@
 				</_90mm_slsgr_m_72_LS_BOT>
 			</shots>
 		</_90mm_Bofors_strvkan_L_53_LS_BOT>
+		<_120mm_strvkan_L_40_S28_UDES_15_16_LS_BOT>
+			<userString>#sweden_vehicles:_120mm_strvkan_L_40</userString>
+			<tags/>
+			<level>10</level>
+			<price>330000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.64
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.36
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>large</recoilEffect>
+			</recoil>
+			<effects>shot_large_mb</effects>
+			<reloadEffect>reload115_152</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -12.0 1.0 -12.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10.0 1.0 10.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>20</rotationSpeed>
+			<reloadTime>10</reloadTime>
+			<maxAmmo>36</maxAmmo>
+			<aimingTime>2</aimingTime>
+			<weight>1600</weight>
+			<maxHealth>210</maxHealth>
+			<maxRegenHealth>105</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.3
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.08
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_120mm_slpprj_m_ny_S28_UDES_15_16_LS_BOT>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1000</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>254 240</piercingPower>
+				</_120mm_slpprj_m_ny_S28_UDES_15_16_LS_BOT>
+				<_120mm_psgr_m_ny_S28_UDES_15_16_LS_BOT>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>840</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>310 310</piercingPower>
+				</_120mm_psgr_m_ny_S28_UDES_15_16_LS_BOT>
+				<_120mm_sgr_m_ny_S28_UDES_15_16_LS_BOT>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>680</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>60 60</piercingPower>
+				</_120mm_sgr_m_ny_S28_UDES_15_16_LS_BOT>
+			</shots>
+		</_120mm_strvkan_L_40_S28_UDES_15_16_LS_BOT>
 	</shared>
 </root>

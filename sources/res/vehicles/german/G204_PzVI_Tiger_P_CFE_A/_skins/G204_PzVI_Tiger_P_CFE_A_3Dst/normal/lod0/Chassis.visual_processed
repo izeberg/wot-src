@@ -1081,10 +1081,6 @@
 						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
 					</property>
 					<property>
-						g_useDetailMetallic
-						<Bool>true</Bool>
-					</property>
-					<property>
 						metallicGlossMap
 						<Texture>vehicles/german/G204_PzVI_Tiger_P_CFE_A/_skins/G204_PzVI_Tiger_P_CFE_A_3Dst/PzVI_Tiger_P_CFE_A_3Dst_chassis_01_GMM.dds</Texture>
 					</property>
@@ -1099,6 +1095,31 @@
 					<property>
 						excludeMaskAndAOMap
 						<Texture>vehicles/german/G204_PzVI_Tiger_P_CFE_A/_skins/G204_PzVI_Tiger_P_CFE_A_3Dst/PzVI_Tiger_P_CFE_A_3Dst_chassis_01_AO.dds</Texture>
+					</property>
+					<property>
+						g_detailParams
+						<matrix>
+							<element>50270208</element>
+							<element>1020082760</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+						</matrix>
+					</property>
+					<property>
+						g_glossMax
+						<Float>0.904000</Float>
 					</property>
 				</material>
 				<groupOrigin>-1.299375 0.713880 -0.024580</groupOrigin>
@@ -1166,10 +1187,6 @@
 						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
 					</property>
 					<property>
-						g_useDetailMetallic
-						<Bool>true</Bool>
-					</property>
-					<property>
 						metallicGlossMap
 						<Texture>vehicles/german/G204_PzVI_Tiger_P_CFE_A/_skins/G204_PzVI_Tiger_P_CFE_A_3Dst/PzVI_Tiger_P_CFE_A_3Dst_chassis_01_GMM.dds</Texture>
 					</property>
@@ -1184,6 +1201,31 @@
 					<property>
 						excludeMaskAndAOMap
 						<Texture>vehicles/german/G204_PzVI_Tiger_P_CFE_A/_skins/G204_PzVI_Tiger_P_CFE_A_3Dst/PzVI_Tiger_P_CFE_A_3Dst_chassis_01_AO.dds</Texture>
+					</property>
+					<property>
+						g_detailParams
+						<matrix>
+							<element>50270208</element>
+							<element>1020082760</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+						</matrix>
+					</property>
+					<property>
+						g_glossMax
+						<Float>0.904000</Float>
 					</property>
 				</material>
 				<groupOrigin>1.299375 0.713880 -0.024580</groupOrigin>

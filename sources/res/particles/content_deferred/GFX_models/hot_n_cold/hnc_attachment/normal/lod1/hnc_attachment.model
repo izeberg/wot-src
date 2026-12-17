@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>particles/content_deferred/GFX_models/hot_n_cold/hnc_attachment/normal/lod2/hnc_attachment</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.547953 -0.000033 -0.719493</min>
+		<max>0.179796 0.521484 0.752677</max>
+	</visibilityBox>
+	<tank>true</tank>
+	<nodefullVisual>particles/content_deferred/GFX_models/hot_n_cold/hnc_attachment/normal/lod1/hnc_attachment</nodefullVisual>
+</root>

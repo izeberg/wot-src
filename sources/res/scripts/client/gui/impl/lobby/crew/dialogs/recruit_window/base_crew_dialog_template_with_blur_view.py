@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.lobby.crew.dialogs.base_crew_dialog_template_view import BaseCrewDialogTemplateView
 from gui.shared.view_helpers.blur_manager import CachedBlur
 

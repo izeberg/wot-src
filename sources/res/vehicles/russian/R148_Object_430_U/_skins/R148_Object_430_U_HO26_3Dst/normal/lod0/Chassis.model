@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<materialNames/>
+	<parent>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/normal/lod1/Chassis</parent>
+	<extent>32.000000</extent>
+	<visibilityBox>
+		<min>-1.532352 -0.028226 -3.040653</min>
+		<max>1.532352 0.934782 3.119229</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/normal/lod0/Chassis</nodefullVisual>
+</root>

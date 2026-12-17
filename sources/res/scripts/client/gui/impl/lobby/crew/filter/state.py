@@ -1,4 +1,8 @@
-from collections import Iterable, defaultdict
+from __future__ import absolute_import
+from collections import defaultdict
+from future.utils import viewitems
+from past.builtins import basestring, unicode
+from py2to3.moves.collections.abc import Iterable
 from account_helpers.AccountSettings import AccountSettings, TANKMEN_LIST
 from Event import Event
 from gui.impl.gen.view_models.views.lobby.crew.common.filter_toggle_group_model import ToggleGroupType
@@ -75,7 +79,7 @@ class FilterState(object):
         if not self._initialState:
             return
         else:
-            for groupID, value in self._initialState.iteritems():
+            for groupID, value in viewitems(self._initialState):
                 if isinstance(value, Iterable) and not isinstance(value, basestring):
                     for item in value:
                         self._state[groupID].add(item)
@@ -104,7 +108,7 @@ class Persistor(object):
     def load(self, stateDict):
         stored = AccountSettings.getFilter(TANKMEN_LIST)
         persistedState = stored.get(self.__key, {})
-        for groupID, items in persistedState.iteritems():
+        for groupID, items in viewitems(persistedState):
             if groupID in self.__persistentGroups:
                 exclude = set(self.__excludeKeys.get(groupID, []))
                 persistedValues = set(items) - exclude

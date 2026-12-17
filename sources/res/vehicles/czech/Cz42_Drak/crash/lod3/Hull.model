@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/czech/Cz42_Drak/crash/lod3/Hull</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/czech/Cz42_Drak/crash/lod4/Hull</parent>
+	<extent>192.000000</extent>
+	<visibilityBox>
+		<min>-1.688105 -0.894777 -3.583436</min>
+		<max>1.692207 0.540845 3.686208</max>
+	</visibilityBox>
+</root>

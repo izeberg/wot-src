@@ -115,10 +115,10 @@ class Tankman(GUIItem):
     NO_VEHICLE_INV_ID = -1
     _itemsCache = dependency.descriptor(IItemsCache)
     __slots__ = ('__descriptor', '_invID', '_nationID', '_itemTypeID', '_itemTypeName',
-                 '_combinedRoles', '_dismissedAt', '_isDismissed', '_vehicleNativeDescr',
-                 '_vehicleInvID', '_vehicleDescr', '_vehicleBonuses', '_vehicleSlotIdx',
-                 '_skills', '_skillsMap', '_bonusSkills', '_skinID', '_comparator',
-                 '__brotherhoodMarkedAsActive')
+                 '_combinedRoles', '_dismissedAt', '_isDismissed', '_vehicleNativeVehType',
+                 '_vehicleNativeDescr', '_vehicleInvID', '_vehicleDescr', '_vehicleBonuses',
+                 '_vehicleSlotIdx', '_skills', '_skillsMap', '_bonusSkills', '_skinID',
+                 '_comparator', '__brotherhoodMarkedAsActive')
 
     class ROLES(object):
         COMMANDER = 'commander'
@@ -153,8 +153,8 @@ class Tankman(GUIItem):
         self._dismissedAt = dismissedAt
         self._isDismissed = self.dismissedAt is not None
         self.__brotherhoodMarkedAsActive = False
-        self._vehicleNativeDescr = vehicles.VehicleDescr(typeID=(
-         self.nationID, _descr.vehicleTypeID))
+        self._vehicleNativeVehType = vehicles.g_cache.vehicle(self.nationID, _descr.vehicleTypeID)
+        self._vehicleNativeDescr = None
         self._vehicleInvID = self.NO_VEHICLE_INV_ID
         self._vehicleDescr = None
         self._vehicleBonuses = {}
@@ -256,7 +256,13 @@ class Tankman(GUIItem):
         return self._isDismissed
 
     @property
+    def vehicleNativeVehType(self):
+        return self._vehicleNativeVehType
+
+    @property
     def vehicleNativeDescr(self):
+        if self._vehicleNativeDescr is None:
+            self._vehicleNativeDescr = vehicles.VehicleDescr(typeID=self._vehicleNativeVehType.id)
         return self._vehicleNativeDescr
 
     @property
@@ -404,14 +410,14 @@ class Tankman(GUIItem):
 
     @property
     def isInNativeTank(self):
-        return self.isInTank and self.vehicleDescr.type.compactDescr == self.vehicleNativeDescr.type.compactDescr
+        return self.isInTank and self.vehicleDescr.type.compactDescr == self.vehicleNativeVehType.compactDescr
 
     @property
     def isInPremiumTank(self):
         if self.vehicleDescr is None:
             return False
         else:
-            return self.vehicleDescr.type.isPremium and self.vehicleDescr.type.compactDescr != self.vehicleNativeDescr.type.compactDescr
+            return self.vehicleDescr.type.isPremium and self.vehicleDescr.type.compactDescr != self.vehicleNativeVehType.compactDescr
 
     @property
     def isInSkin(self):
@@ -602,7 +608,7 @@ class Tankman(GUIItem):
 
     @property
     def vehicleNativeType(self):
-        for tag in vehicles.VEHICLE_CLASS_TAGS.intersection(self.vehicleNativeDescr.type.tags):
+        for tag in vehicles.VEHICLE_CLASS_TAGS.intersection(self.vehicleNativeVehType.tags):
             return tag
 
     @property
@@ -728,7 +734,7 @@ class Tankman(GUIItem):
         return self.roles()[1:]
 
     def rolesInNativeVehicle(self):
-        for roles in self.vehicleNativeDescr.type.crewRoles:
+        for roles in self.vehicleNativeVehType.crewRoles:
             if roles and self.role == roles[0]:
                 return roles
 

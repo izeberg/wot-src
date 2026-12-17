@@ -1,6 +1,5 @@
 from __future__ import absolute_import, division
-import logging, math
-from past.utils import old_div
+import logging
 from Event import Event, EventManager
 from exchange.personal_discounts_constants import EXCHANGE_RATE_GOLD_NAME, EXCHANGE_RATE_FREE_XP_NAME, EXCHANGE_NAME_TO_GAME_PARAM_NAME, ExchangeRate
 from exchange import personal_discounts_parser, personal_discounts_helper
@@ -115,9 +114,9 @@ class ExchangeRateWithDiscounts(IExchangeRateWithDiscounts):
 
     @property
     def exchangeDiscountPercent(self):
-        defaultRate = float(old_div(self.defaultRate.resourceRateValue, self.defaultRate.goldRateValue))
-        discountRate = float(old_div(self.discountRate.resourceRateValue, self.discountRate.goldRateValue))
-        return math.floor(float(discountRate - defaultRate) / defaultRate * 100)
+        defRes, defGold = self.defaultRate.resourceRateValue, self.defaultRate.goldRateValue
+        disRes, disGold = self.discountRate.resourceRateValue, self.discountRate.goldRateValue
+        return 100 * (disRes * defGold - defRes * disGold) // (defRes * disGold)
 
     def isDiscountAvailable(self):
         return self.__isPersonalLimitedDiscountAvailable() or self.__isAnyUnlimitedDiscountAvailable()

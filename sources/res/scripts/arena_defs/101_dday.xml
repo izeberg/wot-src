@@ -65,35 +65,31 @@
 			<minimap>spaces/101_dday/mmap_comp7.dds</minimap>
 			<pointsOfInterestUDO>
 				<point>
-					<position>193.543335 5.823074</position>
-					<type>1</type>
-				</point>
-				<point>
-					<position>-395.306702 12.400545</position>
-					<type>1</type>
-				</point>
-				<point>
-					<position>-276.373810 16.339945</position>
-					<type>1</type>
-				</point>
-				<point>
-					<position>-9.394409 -111.870407</position>
+					<position>183.375656 5.255751</position>
 					<type>2</type>
 				</point>
 				<point>
-					<position>-56.572021 93.414497</position>
-					<type>2</type>
+					<position>-245.943970 11.139150</position>
+					<type>1</type>
+				</point>
+				<point>
+					<position>-413.985596 15.618245</position>
+					<type>1</type>
 				</point>
 			</pointsOfInterestUDO>
 			<teamSpawnPoints>
 				<team1>
-					<position>164.484756 -308.034302</position>
+					<position>135.653763 -318.251862</position>
 				</team1>
 				<team2>
-					<position>199.924133 325.335052</position>
+					<position>159.651047 329.654510</position>
 				</team2>
 			</teamSpawnPoints>
-			<controlPoint>-39.719181 -3.844971</controlPoint>
+			<boundingBox>
+				<bottomLeft>-500.000000 -400.000000</bottomLeft>
+				<upperRight>350.000000 450.000000</upperRight>
+			</boundingBox>
+			<controlPoint>-65.934608 -3.539429</controlPoint>
 		</comp7>
 	</gameplayTypes>
 	<mapActivities/>

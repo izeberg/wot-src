@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/german/G203_E_55/normal/lod2/Chassis</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-1.843470 -0.000000 -3.390408</min>
+		<max>1.843470 1.342091 3.200106</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/german/G203_E_55/normal/lod1/Chassis</nodefullVisual>
+</root>

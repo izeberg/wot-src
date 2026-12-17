@@ -212,7 +212,6 @@ class SpottingIndicatorsController(ISpottingIndicatorsController):
 
 class _Replay(SpottingIndicatorsController):
     __slots__ = ()
-    __stateTransitionEvents = []
 
     def startControl(self):
         super(_Replay, self).startControl()
@@ -225,30 +224,13 @@ class _Replay(SpottingIndicatorsController):
         super(_Replay, self).stopControl()
 
     def _getIndicatorAction(self, newDetectionType, isObserved):
-        isTimeWarp = g_replayEvents.isTimeWarp
-        if isTimeWarp and g_replayEvents.isLastWarpRewind:
+        if g_replayEvents.isTimeWarp:
             return IndicatorAction.PASS
-        action = super(_Replay, self)._getIndicatorAction(newDetectionType, isObserved)
-        if not isTimeWarp:
-            return action
-        if action == IndicatorAction.SHOW:
-            self.__recordEvent(newDetectionType, True)
-        elif action == IndicatorAction.HIDE:
-            self.__recordEvent(newDetectionType, False)
-        return IndicatorAction.PASS
-
-    def _startShowTimer(self, detectionType, duration=None):
-        timeLeft = self.__getLastEventTimeLeft() if g_replayEvents.isTimeWarp else None
-        super(_Replay, self)._startShowTimer(detectionType, timeLeft)
-        return
-
-    def _onVehicleControlling(self, vehicle):
-        pass
+        return super(_Replay, self)._getIndicatorAction(newDetectionType, isObserved)
 
     def _callOnSpottingIndicatorAction(self, detectionType, isVisible):
         if g_replayEvents.isTimeWarp:
             return
-        self.__recordEvent(detectionType, isVisible)
         super(_Replay, self)._callOnSpottingIndicatorAction(detectionType, isVisible)
 
     def __onTimeWarpStart(self):
@@ -256,40 +238,6 @@ class _Replay(SpottingIndicatorsController):
 
     def __onTimeWarpFinish(self):
         self._hideSpottingIndicator(force=True)
-        events = self.__stateTransitionEvents
-        if not events:
-            return
-        if g_replayEvents.isLastWarpRewind:
-            now = BigWorld.time()
-            while 1:
-                if events:
-                    if events[(-1)][0] < now:
-                        break
-                    del events[-1]
-            else:
-                self._hideSpottingIndicator(force=True)
-                return
-
-        _, detectionType, isVisible = events[(-1)]
-        timeLeft = self.__getLastEventTimeLeft()
-        if isVisible and (timeLeft or not self._durationByType[detectionType]):
-            self._showSpottingIndicator(detectionType)
-
-    def __getLastEventTimeLeft(self):
-        events = self.__stateTransitionEvents
-        if not events:
-            return 0.0
-        startTime, detectionType, isVisible = events[(-1)]
-        if not isVisible:
-            return 0.0
-        now = BigWorld.time()
-        elapsed = now - startTime
-        duration = self._durationByType[detectionType]
-        timeLeft = max(0.0, duration - elapsed)
-        return timeLeft
-
-    def __recordEvent(self, detectionType, isVisible):
-        self.__stateTransitionEvents.append((BigWorld.time(), detectionType, isVisible))
 
     def __repr__(self):
         return '_Replay(SpottingIndicatorsController)'

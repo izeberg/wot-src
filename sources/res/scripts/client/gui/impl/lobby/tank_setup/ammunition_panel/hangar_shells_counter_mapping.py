@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from account_helpers.settings_core.ServerSettingsManager import UI_STORAGE_KEYS
 
 class ShellCounterMapping(dict):

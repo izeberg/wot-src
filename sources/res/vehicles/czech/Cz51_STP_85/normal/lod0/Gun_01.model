@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/czech/Cz51_STP_85/normal/lod1/Gun_01</parent>
+	<extent>32.000000</extent>
+	<nodefullVisual>vehicles/czech/Cz51_STP_85/normal/lod0/Gun_01</nodefullVisual>
+	<visibilityBox>
+		<min>-0.874850 -0.280445 -0.234419</min>
+		<max>0.343669 0.248886 6.491719</max>
+	</visibilityBox>
+</root>

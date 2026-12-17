@@ -5,6 +5,7 @@ from gui.impl.gen import R
 from gui.impl.lobby.dialogs.full_screen_dialog_view import FullScreenDialogWindowWrapper
 from gui.impl.pub.view_component import ViewComponent
 from helpers import dependency
+from shared_utils import nextTick
 from gui.impl.pub import ViewImpl
 from gui.impl.pub.lobby_window import LobbyWindow, LobbyNotificationWindow
 from gui.prb_control.entities.listener import IGlobalListener
@@ -37,7 +38,7 @@ class BaseView(ViewImpl, IGlobalListener):
 
     def _onEventDisabled(self):
         if not self.lsCtrl.isAvailable():
-            self._onClose()
+            nextTick(self._onClose)()
 
     def _onClose(self):
         self.destroyWindow()
@@ -65,7 +66,7 @@ class SwitcherPresenter(ViewComponent, IGlobalListener):
 
     def _onEventDisabled(self):
         if not self.lsCtrl.isAvailable():
-            self._onClose()
+            nextTick(self._onClose)()
 
     def _onClose(self):
         self.destroyWindow()

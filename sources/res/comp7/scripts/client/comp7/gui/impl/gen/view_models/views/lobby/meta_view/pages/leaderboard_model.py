@@ -13,7 +13,7 @@ class LeaderboardModel(ViewModel):
     DEFAULT_POSITION = -1
     PAGE_SIZE = 50
 
-    def __init__(self, properties=12, commands=2):
+    def __init__(self, properties=13, commands=2):
         super(LeaderboardModel, self).__init__(properties=properties, commands=commands)
 
     def getState(self):
@@ -46,47 +46,53 @@ class LeaderboardModel(ViewModel):
     def setPersonalBattlesCount(self, value):
         self._setNumber(4, value)
 
-    def getLastBestUserPosition(self):
+    def getPersonalRank(self):
         return self._getNumber(5)
 
-    def setLastBestUserPosition(self, value):
+    def setPersonalRank(self, value):
         self._setNumber(5, value)
 
-    def getLeaderboardUpdateTimestamp(self):
+    def getLastBestUserPosition(self):
         return self._getNumber(6)
 
-    def setLeaderboardUpdateTimestamp(self, value):
+    def setLastBestUserPosition(self, value):
         self._setNumber(6, value)
 
-    def getFrom(self):
+    def getLeaderboardUpdateTimestamp(self):
         return self._getNumber(7)
 
-    def setFrom(self, value):
+    def setLeaderboardUpdateTimestamp(self, value):
         self._setNumber(7, value)
 
-    def getTopPercentage(self):
+    def getFrom(self):
         return self._getNumber(8)
 
-    def setTopPercentage(self, value):
+    def setFrom(self, value):
         self._setNumber(8, value)
 
-    def getRecordsCount(self):
+    def getTopPercentage(self):
         return self._getNumber(9)
 
-    def setRecordsCount(self, value):
+    def setTopPercentage(self, value):
         self._setNumber(9, value)
 
-    def getOwnSpaID(self):
+    def getRecordsCount(self):
         return self._getNumber(10)
 
-    def setOwnSpaID(self, value):
+    def setRecordsCount(self, value):
         self._setNumber(10, value)
 
+    def getOwnSpaID(self):
+        return self._getNumber(11)
+
+    def setOwnSpaID(self, value):
+        self._setNumber(11, value)
+
     def getItems(self):
-        return self._getArray(11)
+        return self._getArray(12)
 
     def setItems(self, value):
-        self._setArray(11, value)
+        self._setArray(12, value)
 
     @staticmethod
     def getItemsType():
@@ -99,6 +105,7 @@ class LeaderboardModel(ViewModel):
         self._addNumberProperty('personalPosition', -1)
         self._addNumberProperty('personalScore', 0)
         self._addNumberProperty('personalBattlesCount', 0)
+        self._addNumberProperty('personalRank', 0)
         self._addNumberProperty('lastBestUserPosition', -1)
         self._addNumberProperty('leaderboardUpdateTimestamp', 0)
         self._addNumberProperty('from', 2000)

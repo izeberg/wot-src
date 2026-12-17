@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing, SoundGroups
 from frameworks.wulf import ViewSettings, WindowFlags
 from gui.Scaleform.Waiting import Waiting

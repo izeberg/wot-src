@@ -2,7 +2,7 @@ from __future__ import absolute_import
 import typing
 from functools import wraps
 from BWUtil import AsyncReturn
-from last_stand_common.last_stand_constants import BOOSTER_FACTOR_NAMES, BOOSTER_FACTOR_OPERATIONS
+from last_stand_common.last_stand_constants import BOOSTER_FACTOR_OPERATIONS
 from wg_async import wg_await, wg_async, forwardAsFuture
 from gui.impl.backport import getNiceNumberFormat
 from gui.server_events.awards_formatters import AWARDS_SIZES
@@ -18,6 +18,7 @@ from last_stand.skeletons.ls_quests_ui_cache import ILSQuestsUICache
 from helpers import dependency, time_utils
 from items.tankmen import MAX_SKILLS_EFFICIENCY
 from gui.shared.gui_items.Vehicle import Vehicle
+from CurrentVehicle import g_currentVehicle
 if typing.TYPE_CHECKING:
     from ids_generators import SequenceIDGenerator as IDGenerator
     from gui.server_events.awards_formatters import PreformattedBonus
@@ -91,7 +92,7 @@ def fillRewards(bonusRewards, bonusModels, maxBonuseInView, idGen, skipBonuses=N
     sortedBonuses = sorted(bonusRewards, key=getBonusPriority)
     bonusRewards = formatter.getFormattedBonuses(sortedBonuses, AWARDS_SIZES.BIG)
     for bonus in bonusRewards:
-        tooltipId = ('{}').format(idGen.next())
+        tooltipId = ('{}').format(idGen.nextSequenceID)
         bonusCache[tooltipId] = bonus
         if skipBonuses is not None and bonus.bonusName in skipBonuses:
             continue
@@ -159,14 +160,19 @@ def getBoosterFactorsParam(boosterName, ctrl=None):
     lsBoosters = ctrl.getModeSettings().lsBoostersConfig
     boosterFactors = next((booster for booster in lsBoosters if booster.get('name') == boosterName), None)
     result = {}
+    percentOperations = (BOOSTER_FACTOR_OPERATIONS.ADD_PERCENT, BOOSTER_FACTOR_OPERATIONS.MUL_PERCENT)
     for factor in boosterFactors.get('factors', []):
-        if factor['operation'] == BOOSTER_FACTOR_OPERATIONS.ADD:
-            result[factor['key'] + '_' + factor['operation']] = getNiceNumberFormat(abs(factor['value']))
-        elif factor['operation'] == BOOSTER_FACTOR_OPERATIONS.ADD_PERCENT:
-            if factor['key'] not in BOOSTER_FACTOR_NAMES.RETENTION_FACTORS:
-                result[factor['key'] + '_' + factor['operation']] = getNiceNumberFormat(abs(factor['value'] * 100))
+        operation = factor['operation']
+        paramKey = factor['key'] + '_' + operation
+        if operation == BOOSTER_FACTOR_OPERATIONS.ADD:
+            result[paramKey] = getNiceNumberFormat(abs(factor['value']))
+        elif operation in BOOSTER_FACTOR_OPERATIONS.LIMITERS:
+            result[paramKey] = getNiceNumberFormat(abs(factor['value'] - 1.0) * 100)
+        elif operation in percentOperations:
+            if factor.get('retention'):
+                result[paramKey] = getNiceNumberFormat(abs(1 + factor['value']) * 100)
             else:
-                result[factor['key'] + '_' + factor['operation']] = getNiceNumberFormat(abs(1 + factor['value']) * 100)
+                result[paramKey] = getNiceNumberFormat(abs(factor['value'] * 100))
 
     return result
 
@@ -185,8 +191,38 @@ def fillRewardPathWidgetViewModel(model, lastUnopenedArtefactId=None, lsCtrl=Non
         model.setDataAmount(lsArtefactCtrl.getArtefactProgressPointsCost(lastUnopenedArtefactId))
 
 
+_UNLOCKED_STATE_LEVELS = {Vehicle.VEHICLE_STATE.UNDAMAGED: Vehicle.VEHICLE_STATE_LEVEL.INFO, 
+   Vehicle.VEHICLE_STATE.ROTATION_GROUP_UNLOCKED: Vehicle.VEHICLE_STATE_LEVEL.INFO, 
+   Vehicle.VEHICLE_STATE.WILL_BE_UNLOCKED_IN_BATTLE: Vehicle.VEHICLE_STATE_LEVEL.ATTENTION, 
+   Vehicle.VEHICLE_STATE.AMMO_NOT_FULL: Vehicle.VEHICLE_STATE_LEVEL.CRITICAL, 
+   Vehicle.VEHICLE_STATE.CREW_NOT_FULL: Vehicle.VEHICLE_STATE_LEVEL.CRITICAL, 
+   Vehicle.VEHICLE_STATE.DAMAGED: Vehicle.VEHICLE_STATE_LEVEL.CRITICAL, 
+   Vehicle.VEHICLE_STATE.DESTROYED: Vehicle.VEHICLE_STATE_LEVEL.CRITICAL, 
+   Vehicle.VEHICLE_STATE.EXPLODED: Vehicle.VEHICLE_STATE_LEVEL.CRITICAL, 
+   Vehicle.VEHICLE_STATE.ROTATION_GROUP_LOCKED: Vehicle.VEHICLE_STATE_LEVEL.CRITICAL, 
+   Vehicle.VEHICLE_STATE.SERVER_RESTRICTION: Vehicle.VEHICLE_STATE_LEVEL.CRITICAL, 
+   Vehicle.VEHICLE_STATE.UNSUITABLE_TO_QUEUE: Vehicle.VEHICLE_STATE_LEVEL.CRITICAL, 
+   Vehicle.VEHICLE_STATE.UNSUITABLE_TO_UNIT: Vehicle.VEHICLE_STATE_LEVEL.CRITICAL}
+
+def _getUnlockedVehicleState(vehicle):
+    if not vehicle.isInInventory:
+        vState = Vehicle.VEHICLE_STATE.NOT_PRESENT
+    elif vehicle.isDisabledInRoaming:
+        vState = Vehicle.VEHICLE_STATE.SERVER_RESTRICTION
+    elif vehicle.isRotationGroupLocked:
+        vState = Vehicle.VEHICLE_STATE.ROTATION_GROUP_LOCKED
+    else:
+        vState = vehicle.checkUndamagedState(vehicle.modelState)
+    customState = vehicle.getCustomState()
+    if vState in Vehicle.CAN_SELL_STATES and customState in Vehicle.VEHICLE_STATE.UNSUITABLE:
+        vState = customState
+    return (vState, _UNLOCKED_STATE_LEVELS.get(vState, Vehicle.VEHICLE_STATE_LEVEL.WARNING))
+
+
 def getLSVehicleStatus(vehicle):
     vState, vStateLvl = vehicle.getState()
+    if vState == Vehicle.VEHICLE_STATE.IN_PREBATTLE and vehicle.invID != g_currentVehicle.invID:
+        vState, vStateLvl = _getUnlockedVehicleState(vehicle)
     if vehicle.isRotationApplied():
         if vState in (Vehicle.VEHICLE_STATE.AMMO_NOT_FULL,
          Vehicle.VEHICLE_STATE.LOCKED):

@@ -1,6 +1,7 @@
+from __future__ import absolute_import
 from collections import OrderedDict
 from itertools import chain
-from helpers.dependency import descriptor
+from future.utils import viewvalues, itervalues
 from typing import TYPE_CHECKING, NamedTuple, Generator
 import Event
 from PlayerEvents import g_playerEvents
@@ -72,7 +73,7 @@ class CrewWidget(ViewImpl, IGlobalListener):
     DEFAULT_SLOT_MODE = SlotSizeMode.DEFAULT
     itemsCache = dependency.descriptor(IItemsCache)
     wotPlusCtrl = dependency.descriptor(IWotPlusController)
-    appLoader = descriptor(IAppLoader)
+    appLoader = dependency.descriptor(IAppLoader)
 
     def __init__(self, tankmanID=NO_TANKMAN, vehicleInvID=NO_VEHICLE_ID, slotIdx=NO_SLOT, currentViewID=None, previousViewID=None, isButtonBarVisible=True):
         settings = ViewSettings(self.LAYOUT_DYN_ACCESSOR())
@@ -199,7 +200,7 @@ class CrewWidget(ViewImpl, IGlobalListener):
                 else:
                     tankman = self.itemsCache.items.getTankman(tankmanID)
                     role = tankman.role
-                    for idx, roles in enumerate(tankman.vehicleNativeDescr.type.crewRoles):
+                    for idx, roles in enumerate(tankman.vehicleNativeVehType.crewRoles):
                         if roles and role == roles[0]:
                             slotIdx = idx
                             break
@@ -368,13 +369,13 @@ class CrewWidget(ViewImpl, IGlobalListener):
             eqs = diff.get('eqs', {})
             compDescr = diff.get('compDescr', {})
             boosters = diff.get('boosters', {})
-            changedVehicles = [ vehInvID if isinstance(vehInvID, int) else vehInvID[0] for vehInvID in crews.iterkeys()
+            changedVehicles = [ vehInvID if isinstance(vehInvID, int) else vehInvID[0] for vehInvID in crews
                               ]
-            changedVehicles.extend(vehInvID for vehInvID in chain(settings.iterkeys(), eqs.iterkeys(), compDescr.iterkeys(), boosters.iterkeys()))
+            changedVehicles.extend(vehInvID for vehInvID in chain(settings, eqs, compDescr, boosters))
             if self.__currentVehicle.invID in changedVehicles:
                 self.__currentVehicle = self.itemsCache.items.getVehicle(self.__currentVehicle.invID)
                 self.__updateWidgetModel()
-        elif self.__currentTankman and any(self.__currentTankman.invID in tankmen for tankmen in crews.itervalues() if tankmen is not None):
+        elif self.__currentTankman and any(self.__currentTankman.invID in tankmen for tankmen in viewvalues(crews) if tankmen is not None):
             self.__currentTankman = self.itemsCache.items.getTankman(self.__currentTankman.invID)
             if self.__currentTankman.isInTank:
                 self.__currentVehicle = self.itemsCache.items.getVehicle(self.__currentTankman.vehicleInvID)
@@ -453,7 +454,7 @@ class CrewWidget(ViewImpl, IGlobalListener):
 
     def __findTmanData(self):
         crew = OrderedDict(sorted(self.__currentVehicle.crew, key=lambda item: item[0]))
-        tankmenDescrs = [ tman.descriptor if tman else None for tman in crew.itervalues() ]
+        tankmenDescrs = [ tman.descriptor if tman else None for tman in itervalues(crew) ]
         return getLessMasteredIDX(tankmenDescrs)
 
     def __fillVehicleInfo(self, vm):

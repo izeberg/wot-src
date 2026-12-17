@@ -6,6 +6,7 @@
 		<Heavy_LS_BOT>6002</Heavy_LS_BOT>
 		<Average_LS_BOT>6003</Average_LS_BOT>
 		<Heavy_LS_PLAYER>6004</Heavy_LS_PLAYER>
+		<fuelTank_tier_11_R228_KR_1_LS_BOT>6007</fuelTank_tier_11_R228_KR_1_LS_BOT>
 	</ids>
 	<shared>
 		<Large_LS_BOT_v2>
@@ -69,5 +70,16 @@
 				<!--BW_String-->
 			</repairCost>
 		</Heavy_LS_PLAYER>
+		<fuelTank_tier_11_R228_KR_1_LS_BOT>
+			<tags/>
+			<price>100</price>
+			<weight>300</weight>
+			<maxHealth>225</maxHealth>
+			<maxRegenHealth>90</maxRegenHealth>
+			<repairCost>
+				1.0
+				<!--BW_String-->
+			</repairCost>
+		</fuelTank_tier_11_R228_KR_1_LS_BOT>
 	</shared>
 </root>

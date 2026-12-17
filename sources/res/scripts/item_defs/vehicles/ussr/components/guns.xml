@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
+	<xmlns:xmlref>http://bwt/xmlref</xmlns:xmlref>
 	<ids>
 		<_76mm_L-11>0</_76mm_L-11>
 		<_76mm_F_32_A>1</_76mm_F_32_A>
@@ -233,6 +234,8 @@
 		<_122mm_BL_13D_dualgun>288</_122mm_BL_13D_dualgun>
 		<_122mm_BL_13D_dualgun_CFE_A>291</_122mm_BL_13D_dualgun_CFE_A>
 		<_76mm_KT_28B>290</_76mm_KT_28B>
+		<_122mm_D_83K>295</_122mm_D_83K>
+		<_122mm_D_75K>293</_122mm_D_75K>
 		<_152mm_Howitzer_ML_20_mod_1931_SU_8>2000</_152mm_Howitzer_ML_20_mod_1931_SU_8>
 		<_152mm_BR_2_S_51>2001</_152mm_BR_2_S_51>
 		<_203mm_B_4_S_51>2002</_203mm_B_4_S_51>
@@ -26247,6 +26250,224 @@
 				</_122mm_UOF-471>
 			</shots>
 		</_122-mm_D-25TA_S>
+		<_122mm_D_83K>
+			<userString>#ussr_vehicles:_122mm_D_83K</userString>
+			<tags/>
+			<level>9</level>
+			<price>200000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.62
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.4
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>large</recoilEffect>
+			</recoil>
+			<effects>shot_large_mb</effects>
+			<reloadEffect>reload115_152</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -15.0 1.0 -15.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 5.0 1.0 5.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>24</rotationSpeed>
+			<reloadTime>12</reloadTime>
+			<maxAmmo>30</maxAmmo>
+			<aimingTime>
+				2.6
+				<!--BW_String-->
+			</aimingTime>
+			<weight>2790</weight>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>100</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.4
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.08
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_122mm_UBR_483BMM>
+					<defaultPortion>
+						0.9
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>977</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>247 234</piercingPower>
+				</_122mm_UBR_483BMM>
+				<_122mm_UBR_483PBMM>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1154</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>304 280</piercingPower>
+				</_122mm_UBR_483PBMM>
+				<_122mm_UOF_483BM>
+					<defaultPortion>
+						0.1
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>858</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>68 68</piercingPower>
+				</_122mm_UOF_483BM>
+			</shots>
+		</_122mm_D_83K>
+		<_122mm_D_75K>
+			<userString>#ussr_vehicles:_122mm_D_75K</userString>
+			<tags/>
+			<level>11</level>
+			<price>500000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.62
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.4
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>large</recoilEffect>
+			</recoil>
+			<effects>shot_large_mb</effects>
+			<reloadEffect>reload115_152</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -10 1.0 -10
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10 1.0 10
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>
+				0.96
+				<!--BW_String-->
+			</rotationSpeed>
+			<reloadTime>
+				62.58
+				<!--BW_String-->
+			</reloadTime>
+			<maxAmmo>40</maxAmmo>
+			<aimingTime>
+				10.43
+				<!--BW_String-->
+			</aimingTime>
+			<weight>100</weight>
+			<maxHealth>240</maxHealth>
+			<maxRegenHealth>120</maxRegenHealth>
+			<repairCost>11</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				1.04
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.08
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_122mm_VBR_475R>
+					<defaultPortion>
+						0.9
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1050</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>100</piercingPower>
+				</_122mm_VBR_475R>
+				<_122mm_VBK_475>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>980</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>100</piercingPower>
+				</_122mm_VBK_475>
+				<_122mm_VOF_475_4>
+					<defaultPortion>
+						0.1
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>980</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>100</piercingPower>
+				</_122mm_VOF_475_4>
+			</shots>
+		</_122mm_D_75K>
 		<_130mm_S_70>
 			<userString>#ussr_vehicles:_130mm_S_70</userString>
 			<tags/>

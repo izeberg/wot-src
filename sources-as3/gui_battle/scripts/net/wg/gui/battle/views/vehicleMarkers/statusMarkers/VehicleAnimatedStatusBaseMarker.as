@@ -9,69 +9,126 @@ package net.wg.gui.battle.views.vehicleMarkers.statusMarkers
    public class VehicleAnimatedStatusBaseMarker extends MovieClip implements IDisposable
    {
       
-      protected static const STATE_SHOW:String = "show";
+      private static const LABEL_SOURCE:String = "_source";
       
-      protected static const STATE_BASE:String = "base";
+      private static const STATE_SHOW:String = "show";
       
-      protected static const STATE_HIDE:String = "hide";
+      private static const STATE_BASE:String = "base";
       
-      protected static const STATE_HIDDEN:String = "hidden";
+      private static const STATE_HIDE:String = "hide";
       
-      protected static const LABEL_SOURCE:String = "_source";
+      private static const STATE_HIDDEN:String = "hidden";
       
-      protected static const HIDDEN_STATE_STOP_FRAME:int = 52;
+      private static const HIDE_STATE_STOP_FRAME:int = 41;
       
-      protected static const HIDE_STATE_STOP_FRAME:int = 41;
+      private static const HIDE_STATE_NEXT_PLAY_FRAME:int = 44;
       
-      protected static const HIDE_STATE_NEXT_PLAY_FRAME:int = 44;
+      private static const HIDDEN_STATE_STOP_FRAME:int = 52;
        
-      
-      protected var oneShotAnimation:Boolean = false;
-      
-      protected var color:String = "";
       
       private var _atlasIconAlias:String = "";
       
-      private var _atlasSrcMode:Boolean;
+      private var _atlasSrcMode:Boolean = false;
       
       private var _statusID:int = -1;
       
-      private var _disposed:Boolean = false;
+      private var _color:String = "";
+      
+      private var _isDisposed:Boolean = false;
       
       private var _isSourceVehicle:Boolean = false;
+      
+      private var _oneShotAnimation:Boolean = false;
       
       public function VehicleAnimatedStatusBaseMarker()
       {
          super();
-         mouseChildren = false;
-         mouseEnabled = false;
-         visible = false;
+         this.initialize();
+         this.invalidateVisibility(false);
+      }
+      
+      protected function initialize() : void
+      {
+         mouseEnabled = mouseChildren = false;
+      }
+      
+      protected function invalidateVisibility(param1:Boolean) : void
+      {
+         visible = param1;
+      }
+      
+      protected function onDispose() : void
+      {
+         stop();
+         addFrameScript(this.hideStateStopFrame,null);
+         addFrameScript(this.hiddenStateStopFrame,null);
       }
       
       public final function dispose() : void
       {
-         this._disposed = true;
+         if(this._isDisposed)
+         {
+            return;
+         }
          this.onDispose();
+         this._isDisposed = true;
       }
       
-      public function hideEffectTimer(param1:Boolean = false) : void
+      public final function isDisposed() : Boolean
       {
-         this.oneShotAnimation = false;
-         if(currentFrameLabel && currentFrameLabel != STATE_HIDDEN)
+         return this._isDisposed;
+      }
+      
+      public function showEffectTimer(param1:Boolean, param2:Boolean, param3:Boolean = true, param4:Boolean = true) : void
+      {
+         this._oneShotAnimation = param2;
+         this.invalidateVisibility(true);
+         gotoAndPlay(!!param3 ? STATE_SHOW : STATE_BASE);
+         this._isSourceVehicle = param1;
+         this.updateSourceVehicle();
+      }
+      
+      public function updateEffectTimer(param1:int, param2:Boolean, param3:Boolean = false) : void
+      {
+         if(!param2)
          {
-            if(param1)
+            return;
+         }
+         if(!visible)
+         {
+            if(this._atlasSrcMode)
             {
-               gotoAndPlay(HIDE_STATE_NEXT_PLAY_FRAME);
+               this.updateAssets();
             }
-            else
+            this.invalidateVisibility(true);
+            if(!param3)
             {
-               gotoAndStop(STATE_HIDDEN);
+               gotoAndPlay(STATE_BASE);
+            }
+         }
+         if(param3)
+         {
+            gotoAndPlay(STATE_SHOW);
+         }
+      }
+      
+      public function hideEffectTimer(param1:Boolean = false) : Boolean
+      {
+         this._oneShotAnimation = false;
+         if(param1)
+         {
+            if(currentFrame < this.hideStateNextPlayFrame)
+            {
+               gotoAndPlay(this.hideStateNextPlayFrame);
+               return true;
             }
          }
          else
          {
-            visible = false;
+            gotoAndStop(STATE_HIDDEN);
+            this.invalidateVisibility(false);
          }
+         return false;
       }
       
       public function isAtlasSrcMode() : Boolean
@@ -79,30 +136,25 @@ package net.wg.gui.battle.views.vehicleMarkers.statusMarkers
          return this._atlasSrcMode;
       }
       
-      public function isDisposed() : Boolean
-      {
-         return this._disposed;
-      }
-      
       public function isVisible() : Boolean
       {
-         return visible || currentFrameLabel != STATE_HIDDEN;
+         return visible && currentFrameLabel != STATE_HIDDEN;
       }
       
       public function resetMarkerStates() : void
       {
-         this.oneShotAnimation = false;
-         visible = false;
+         this._oneShotAnimation = false;
+         this.invalidateVisibility(false);
          gotoAndStop(1);
       }
       
       public function setEffectColor(param1:String, param2:uint) : void
       {
-         if(param1 == this.color)
+         if(param1 == this._color)
          {
             return;
          }
-         this.color = param1;
+         this._color = param1;
          this.updateColorSettings(param2);
       }
       
@@ -119,7 +171,7 @@ package net.wg.gui.battle.views.vehicleMarkers.statusMarkers
          {
             return;
          }
-         visible = param1;
+         this.invalidateVisibility(param1);
          if(param1 && currentLabel != STATE_BASE && currentLabel != STATE_HIDE)
          {
             gotoAndPlay(STATE_BASE);
@@ -128,52 +180,26 @@ package net.wg.gui.battle.views.vehicleMarkers.statusMarkers
       
       public function setupFrameEvents() : void
       {
-         addFrameScript(HIDDEN_STATE_STOP_FRAME,this.onHiddenStateShowed);
-         addFrameScript(HIDE_STATE_STOP_FRAME,this.evaluateOneShotAnimationFrameStates);
-      }
-      
-      public function showEffectTimer(param1:Number, param2:Boolean, param3:Boolean, param4:Boolean = true, param5:Boolean = true) : void
-      {
-         this.oneShotAnimation = param3;
-         visible = true;
-         gotoAndPlay(!!param4 ? STATE_SHOW : STATE_BASE);
-         this._isSourceVehicle = param2;
-         this.updateSourceVehicle();
+         addFrameScript(this.hiddenStateStopFrame,this.onHiddenStateShowed);
+         addFrameScript(this.hideStateStopFrame,this.evaluateOneShotAnimationFrameStates);
       }
       
       public function updateAssets() : void
       {
       }
       
-      public function updateEffectTimer(param1:int, param2:Boolean, param3:Boolean = false) : void
+      public function updateCountdownTimer(param1:Boolean, param2:Boolean) : void
       {
-         if(!param2)
-         {
-            return;
-         }
-         if(!visible)
-         {
-            if(this._atlasSrcMode)
-            {
-               this.updateAssets();
-            }
-            visible = true;
-            if(!param3)
-            {
-               gotoAndStop(STATE_BASE);
-            }
-         }
-         if(param3)
-         {
-            gotoAndPlay(STATE_SHOW);
-         }
       }
       
-      protected function onDispose() : void
+      public function get atlasIconAlias() : String
       {
-         stop();
-         addFrameScript(HIDE_STATE_STOP_FRAME,null);
-         addFrameScript(HIDDEN_STATE_STOP_FRAME,null);
+         return this._atlasIconAlias;
+      }
+      
+      public function get arrowColorFrame() : String
+      {
+         return !!this._isSourceVehicle ? this._color + LABEL_SOURCE : this._color;
       }
       
       protected function updateColorSettings(param1:uint) : void
@@ -186,31 +212,37 @@ package net.wg.gui.battle.views.vehicleMarkers.statusMarkers
       
       protected function onHiddenStateShowed() : void
       {
-         visible = false;
-         dispatchEvent(new StatusAnimationEvent(StatusAnimationEvent.EVENT_HIDDEN,this._statusID,this.oneShotAnimation));
-         this.oneShotAnimation = false;
+         this.invalidateVisibility(false);
+         dispatchEvent(new StatusAnimationEvent(StatusAnimationEvent.EVENT_HIDDEN,this._statusID,this._oneShotAnimation));
+         this._oneShotAnimation = false;
       }
       
       protected function evaluateOneShotAnimationFrameStates() : void
       {
-         if(this.oneShotAnimation && currentFrame == HIDE_STATE_STOP_FRAME + 1)
+         if(this._oneShotAnimation)
          {
-            gotoAndPlay(HIDE_STATE_NEXT_PLAY_FRAME);
-         }
-         else if(currentFrame == HIDDEN_STATE_STOP_FRAME)
-         {
-            this.onHiddenStateShowed();
+            gotoAndPlay(this.hideStateNextPlayFrame);
          }
       }
       
-      public function get atlasIconAlias() : String
+      protected function get hideStateStopFrame() : int
       {
-         return this._atlasIconAlias;
+         return HIDE_STATE_STOP_FRAME;
       }
       
-      public function get arrowColorFrame() : String
+      protected function get hideStateNextPlayFrame() : int
       {
-         return !!this._isSourceVehicle ? this.color + LABEL_SOURCE : this.color;
+         return HIDE_STATE_NEXT_PLAY_FRAME;
+      }
+      
+      protected function get hiddenStateStopFrame() : int
+      {
+         return HIDDEN_STATE_STOP_FRAME;
+      }
+      
+      protected function get color() : String
+      {
+         return this._color;
       }
    }
 }

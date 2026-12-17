@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/czech/Cz50_STP_65/crash/lod2/Gun_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.296003 -0.271871 -0.705809</min>
+		<max>0.302826 0.331514 5.978788</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/czech/Cz50_STP_65/crash/lod1/Gun_01</nodefullVisual>
+</root>

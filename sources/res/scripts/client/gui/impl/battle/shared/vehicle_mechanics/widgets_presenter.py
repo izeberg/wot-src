@@ -1,44 +1,32 @@
 from __future__ import absolute_import
 import typing
-from future.utils import viewitems, viewvalues
+from future.utils import viewitems
 from events_handler import eventHandler
 from gui.battle_control.controllers.vehicle_passenger import hasVehiclePassengerCtrl, VehiclePassengerInfoWatcher
+from gui.impl.gen import R
 from gui.impl.pub.view_component import ViewComponent
 from gui.veh_mechanics.battle.updaters.mechanics.tracked_mechanics_updater import IVehicleTrackedMechanicsView, VehicleTrackedMechanicsUpdater
 from gui.veh_mechanics.battle.updaters.updaters_common import ViewUpdatersCollection
-from helpers import dependency
-from skeletons.gui.battle_session import IBattleSessionProvider
+from items.vehicle_mechanics_types import VehicleMechanicKeys
 if typing.TYPE_CHECKING:
     from frameworks.wulf import ViewModel
+    from gui.battle_control.controllers.vehicle_passenger import IVehiclePassengerController
     from items.vehicle_mechanics_types import VehicleMechanicKey
-_WIDGET_ALIASES_BY_MECHANIC = {}
-
-class VisibilityState(object):
-    DEFAULT = 0
-    IN_POSTMORTEM = 1
-
-    @staticmethod
-    def validate(state, value):
-        if state & VisibilityState.IN_POSTMORTEM:
-            return False
-        return value
-
+_WIDGET_ALIASES_BY_MECHANIC = {VehicleMechanicKeys.MENACING_GAZE: (
+                                     R.aliases.battle.shared.vehicle_mechanics.menacing_gaze.ability(),
+                                     R.aliases.battle.shared.vehicle_mechanics.menacing_gaze.progress())}
 
 class VehicleMechanicsWidgetsPresenter(ViewComponent, VehiclePassengerInfoWatcher, IVehicleTrackedMechanicsView):
-    __sessionProvider = dependency.descriptor(IBattleSessionProvider)
 
     def __init__(self):
         super(VehicleMechanicsWidgetsPresenter, self).__init__()
         self.__updatersCollection = ViewUpdatersCollection()
-        self.__visibilityState = VisibilityState.DEFAULT
+        self.__trackedMechanics = set()
 
     @eventHandler
     def onTrackedMechanicsUpdate(self, mechanics):
-        trackedMechanics = set(mechanics)
-        for mechanic, resIds in viewitems(_WIDGET_ALIASES_BY_MECHANIC):
-            isTracked = mechanic in trackedMechanics
-            for resId in resIds:
-                self.__enableComponent(isTracked, resId)
+        self.__trackedMechanics = set(mechanics)
+        self.__updateVisibility()
 
     @property
     def viewModel(self):
@@ -46,15 +34,6 @@ class VehicleMechanicsWidgetsPresenter(ViewComponent, VehiclePassengerInfoWatche
 
     def _getChildComponents(self):
         return ()
-
-    def _getEvents(self):
-        vehicleCtrl = self.__sessionProvider.shared.vehicleState
-        if vehicleCtrl is None:
-            return ()
-        else:
-            return (
-             (
-              vehicleCtrl.onPostMortemSwitched, self.__onSwitchToPostmortem),)
 
     def _onLoaded(self, *args, **kwargs):
         super(VehicleMechanicsWidgetsPresenter, self)._onLoaded(*args, **kwargs)
@@ -64,25 +43,28 @@ class VehicleMechanicsWidgetsPresenter(ViewComponent, VehiclePassengerInfoWatche
     def _finalize(self):
         self.stopVehiclePassengerListening(self.__onVehicleControlling)
         self.__updatersCollection.finalize()
-        self.__visibilityState = VisibilityState.DEFAULT
+        self.__trackedMechanics = set()
         super(VehicleMechanicsWidgetsPresenter, self)._finalize()
 
-    @hasVehiclePassengerCtrl()
-    def __onVehicleControlling(self, _, passengerCtrl=None):
-        pass
+    def __onVehicleControlling(self, *_, **__):
+        self.__updateVisibility()
 
-    def __onSwitchToPostmortem(self, _, __):
-        self.__visibilityState |= VisibilityState.IN_POSTMORTEM
-        for resIds in viewvalues(_WIDGET_ALIASES_BY_MECHANIC):
+    @hasVehiclePassengerCtrl(defReturn=False)
+    def __getVisibleByPassenger(self, passengerCtrl=None):
+        return passengerCtrl.isCurrentVehicleAlive and passengerCtrl.isCurrentVehicleFPV
+
+    def __updateVisibility(self):
+        isVisibleForPassenger = self.__getVisibleByPassenger()
+        for mechanic, resIds in viewitems(_WIDGET_ALIASES_BY_MECHANIC):
+            isMechanicVisible = isVisibleForPassenger and mechanic in self.__trackedMechanics
             for resId in resIds:
-                self.__enableComponent(False, resId)
+                self.__enableComponent(isMechanicVisible, resId)
 
-    def __enableComponent(self, value, resId):
-        value = VisibilityState.validate(self.__visibilityState, value)
+    def __enableComponent(self, isVisible, resId):
         child = self.getChildByPosId(resId)
         if child is None:
-            if value:
+            if isVisible:
                 self._constructChild(resId)
         else:
-            child.setEnabled(value)
+            child.setEnabled(isVisible)
         return

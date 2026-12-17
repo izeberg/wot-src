@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from enum import IntEnum
 from gui.impl.gen.view_models.constants.item_highlight_types import ItemHighlightTypes

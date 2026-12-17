@@ -213,7 +213,7 @@ msgid "guaranteed/tooltip/count/first"
 msgstr "%(count)-е"
 
 msgid "guaranteed/tooltip/count/other"
-msgstr "%(count)-е"
+msgstr "%(count)-м"
 
 msgid "guaranteed/tooltip/count/second"
 msgstr "%(count)-е"
@@ -222,7 +222,7 @@ msgid "guaranteed/tooltip/count/third"
 msgstr "%(count)-е"
 
 msgid "guaranteed/tooltip/description/count"
-msgstr "каждом %(count)-м открытии"
+msgstr "каждом %(count) открытии"
 
 msgid "guaranteed/tooltip/description/item"
 msgstr "Машина"
@@ -313,9 +313,6 @@ msgstr "%"
 
 msgid "multipleRewardView/footer/openNextButton"
 msgstr "Открыть больше"
-
-msgid "multipleRewardView/header/subTitle"
-msgstr "Из %(name) (открыто %(boxesCount) Коробок)"
 
 msgid "multipleRewardView/header/title"
 msgstr "ПОЛУЧЕННЫЕ НАГРАДЫ"

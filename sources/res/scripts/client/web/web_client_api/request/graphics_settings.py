@@ -11,7 +11,7 @@ class GraphicsSettingsWebApiMixin(object):
         settingNames = ('TEXTURE_QUALITY', 'LIGHTING_QUALITY', 'SHADOWS_QUALITY', 'SNIPER_MODE_GRASS_ENABLED',
                         'EFFECTS_QUALITY', 'SNIPER_MODE_EFFECTS_QUALITY', 'FLORA_QUALITY',
                         'POST_PROCESSING_QUALITY', 'VEHICLE_DUST_ENABLED', 'CUSTOM_AA_MODE',
-                        'MSAA_QUALITY', 'RENDER_PIPELINE')
+                        'MSAA_QUALITY')
         for settingName in settingNames:
             setting = graphics.getGraphicsSetting(settingName)
             if setting is not None:

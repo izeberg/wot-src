@@ -2,6 +2,7 @@ import logging
 from collections import namedtuple
 from math import ceil
 from typing import TYPE_CHECKING
+from challenges_common import ChallengeTokenPrefixes
 from constants import LOOTBOX_TOKEN_PREFIX, PREMIUM_ENTITLEMENTS, RESOURCE_TOKEN_PREFIX
 from exchange.personal_discounts_constants import EXCHANGE_RATE_FREE_XP_NAME, EXCHANGE_RATE_GOLD_NAME
 from goodies.goodie_constants import MENTORING_LICENSE_GOODIE_ID
@@ -187,6 +188,7 @@ def getDefaultFormattersMap():
        'tokens': tokenBonusFormatter, 
        'tankwomanBonus': TankwomanBonusFormatter(), 
        'battleToken': tokenBonusFormatter, 
+       'challengeAccessToken': tokenBonusFormatter, 
        'lootBox': tokenBonusFormatter, 
        'tankmen': TankmenBonusFormatter(), 
        'customizations': CustomizationsBonusFormatter(), 
@@ -783,6 +785,9 @@ class TokenBonusFormatter(SimpleBonusFormatter):
             formatted = self._formatResource(token, bonus)
         elif tokenID.startswith(EXCHANGE_RATE_FREE_XP_NAME) or tokenID.startswith(EXCHANGE_RATE_GOLD_NAME):
             formatted = self._formatExchangeRateToken(token, bonus)
+        elif tokenID.startswith(ChallengeTokenPrefixes.ACCESS):
+            formatted = PreformattedBonus(bonusName=bonus.getName(), images=self.__getBonusFactorImages('challengeAccessToken'), tooltip=TOOLTIPS_CONSTANTS.CHALLENGE_ACCESS_TOKEN, isWulfTooltip=True, isSpecial=False, specialArgs=[
+             tokenID])
         return formatted
 
     def _formatBRComplexToken(self, complexToken, token, bonus):

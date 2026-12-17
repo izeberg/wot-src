@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from constants import GF_RES_PROTOCOL
 from gui.shared.utils.functions import getAbsoluteUrl

@@ -41,13 +41,15 @@ _TIMERS_PRIORITY = {(_TIMER_STATES.FIRE, _TIMER_STATES.WARNING_VIEW): 1,
    (_TIMER_STATES.MAP_DEATH_ZONE, _TIMER_STATES.WARNING_VIEW): 6, 
    (_TIMER_STATES.WARNING_ZONE, _TIMER_STATES.WARNING_VIEW): 7, 
    (_TIMER_STATES.DROWN, _TIMER_STATES.WARNING_VIEW): 8, 
-   (_TIMER_STATES.TARGET_DESIGNATOR_SPOTTED_MARKER, _TIMER_STATES.WARNING_VIEW): 9, 
-   (_TIMER_STATES.STUN, _TIMER_STATES.WARNING_VIEW): 10, 
-   (_TIMER_STATES.INSPIRE, _TIMER_STATES.WARNING_VIEW): 11, 
-   (_TIMER_STATES.INSPIRE_SOURCE, _TIMER_STATES.WARNING_VIEW): 11, 
-   (_TIMER_STATES.INSPIRE_INACTIVATION_SOURCE, _TIMER_STATES.WARNING_VIEW): 11}
+   (_TIMER_STATES.STUN, _TIMER_STATES.WARNING_VIEW): 9, 
+   (_TIMER_STATES.TARGET_DESIGNATOR_SPOTTED_MARKER, _TIMER_STATES.WARNING_VIEW): 10, 
+   (_TIMER_STATES.MOBILITY_RAMMING_MARK, _TIMER_STATES.WARNING_VIEW): 11, 
+   (_TIMER_STATES.INSPIRE, _TIMER_STATES.WARNING_VIEW): 12, 
+   (_TIMER_STATES.INSPIRE_SOURCE, _TIMER_STATES.WARNING_VIEW): 12, 
+   (_TIMER_STATES.INSPIRE_INACTIVATION_SOURCE, _TIMER_STATES.WARNING_VIEW): 12}
 _SECONDARY_TIMERS = (
  _TIMER_STATES.STUN,
+ _TIMER_STATES.MOBILITY_RAMMING_MARK,
  _TIMER_STATES.CAPTURE_BLOCK,
  _TIMER_STATES.INSPIRE,
  _TIMER_STATES.INSPIRE_CD,
@@ -65,6 +67,7 @@ _ON_VEHICLE_CONTROLLING_UPDATE = (
  VEHICLE_VIEW_STATE.DESTROY_TIMER,
  VEHICLE_VIEW_STATE.DEATHZONE_TIMER,
  VEHICLE_VIEW_STATE.STUN,
+ VEHICLE_VIEW_STATE.MOBILITY_RAMMING_MARK,
  VEHICLE_VIEW_STATE.CAPTURE_BLOCKED,
  VEHICLE_VIEW_STATE.DANGER_ZONE,
  VEHICLE_VIEW_STATE.WARNING_ZONE,
@@ -76,8 +79,13 @@ _ON_VEHICLE_CONTROLLING_UPDATE = (
 _MAX_DISPLAYED_SECONDARY_STATUS_TIMERS = 2
 _VERTICAL_SHIFT_WITH_AUTOLOADER_IN_SNIPER_MODE = 60
 
-def _showTimerView(typeID, viewID, view, totalTime, isBubble, currentTime=0, secondInRow=False, isRestored=False):
+def _showTimerView(typeID, viewID, view, totalTime, finishTime, isBubble, secondInRow=False, isRestored=False):
     if typeID in _SECONDARY_TIMERS:
+        if totalTime > 0:
+            totalTime = math.ceil(totalTime)
+            currentTime = totalTime - (finishTime - BigWorld.serverTime())
+        else:
+            currentTime = 0
         view.as_showSecondaryTimerS(typeID, totalTime, currentTime, secondInRow, isRestored)
     else:
         view.as_showS(typeID, viewID, isBubble)
@@ -107,7 +115,7 @@ class _ActionScriptTimer(TimerComponent):
         pass
 
     def _showView(self, isBubble):
-        _showTimerView(self._typeID, self._viewID, self._viewObject, self._totalTime, isBubble, BigWorld.serverTime() - self._startTime, secondInRow=self._secondInRow, isRestored=self._isRestored)
+        _showTimerView(self._typeID, self._viewID, self._viewObject, self._totalTime, self._finishTime, isBubble, secondInRow=self._secondInRow, isRestored=self._isRestored)
 
     def _hideView(self):
         _hideTimerView(self._typeID, self._viewObject)
@@ -121,7 +129,7 @@ class _PythonTimer(PythonTimer):
         super(_PythonTimer, self).__init__(*args, **kwargs)
 
     def _showView(self, isBubble):
-        _showTimerView(self._typeID, self._viewID, self._viewObject, self._totalTime, isBubble, BigWorld.serverTime() - self._startTime, secondInRow=self._secondInRow, isRestored=self._isRestored)
+        _showTimerView(self._typeID, self._viewID, self._viewObject, self._totalTime, self._finishTime, isBubble, secondInRow=self._secondInRow, isRestored=self._isRestored)
 
     def _hideView(self):
         _hideTimerView(self._typeID, self._viewObject)
@@ -468,7 +476,8 @@ class TimersPanel(TimersPanelMeta, MethodsRules):
         link = BATTLE_NOTIFICATIONS_TIMER_LINKAGES.SECONDARY_TIMER_UI
         data = [
          self._getNotificationTimerData(_TIMER_STATES.TARGET_DESIGNATOR_SPOTTED_MARKER, BATTLE_NOTIFICATIONS_TIMER_LINKAGES.TARGET_DESIGNATOR_ICON, link, noiseVisible=False, text=INGAME_GUI.SPOTTED_INDICATOR),
-         self._getNotificationTimerData(_TIMER_STATES.STUN, BATTLE_NOTIFICATIONS_TIMER_LINKAGES.STUN_ICON, link, noiseVisible=True, text=INGAME_GUI.STUN_INDICATOR)]
+         self._getNotificationTimerData(_TIMER_STATES.STUN, BATTLE_NOTIFICATIONS_TIMER_LINKAGES.STUN_ICON, link, noiseVisible=True, text=INGAME_GUI.STUN_INDICATOR),
+         self._getNotificationTimerData(_TIMER_STATES.MOBILITY_RAMMING_MARK, BATTLE_NOTIFICATIONS_TIMER_LINKAGES.MOBILITY_RAMMING_ICON, link, noiseVisible=False, text=INGAME_GUI.MOBILITYRAMMINGMARK_INDICATOR)]
         return data
 
     def _getNotificationTimerData(self, typeId, iconName, linkage, color=BATTLE_NOTIFICATIONS_TIMER_COLORS.ORANGE, noiseVisible=False, pulseVisible=False, text='', countdownVisible=True, isCanBeMainType=False, priority=10000, iconOffsetY=0, description=''):
@@ -649,6 +658,13 @@ class TimersPanel(TimersPanelMeta, MethodsRules):
             self._hideTimer(_TIMER_STATES.STUN)
         return
 
+    def __showMobilityRammingMarkTimer(self, value):
+        typeID = _TIMER_STATES.MOBILITY_RAMMING_MARK
+        if value.duration <= 0.0:
+            self._hideTimer(typeID)
+            return
+        self._showTimer(typeID, value.totalTime, _TIMER_STATES.WARNING_VIEW, value.endTime, value.startTime)
+
     def __showCaptureBlockTimer(self, value):
         if value:
             self._showTimer(_TIMER_STATES.CAPTURE_BLOCK, value, _TIMER_STATES.WARNING_VIEW, None)
@@ -749,6 +765,8 @@ class TimersPanel(TimersPanelMeta, MethodsRules):
             self._showDeathZoneTimer(value)
         elif state == VEHICLE_VIEW_STATE.STUN:
             self.__showStunTimer(value)
+        elif state == VEHICLE_VIEW_STATE.MOBILITY_RAMMING_MARK:
+            self.__showMobilityRammingMarkTimer(value)
         elif state == VEHICLE_VIEW_STATE.CAPTURE_BLOCKED:
             self.__showCaptureBlockTimer(value)
         elif state == VEHICLE_VIEW_STATE.SMOKE:

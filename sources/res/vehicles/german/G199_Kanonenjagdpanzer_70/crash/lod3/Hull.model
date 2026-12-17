@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/german/G199_Kanonenjagdpanzer_70/crash/lod3/Hull</nodefullVisual>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-1.753937 -0.943325 -3.467582</min>
+		<max>1.761759 0.513763 3.490114</max>
+	</visibilityBox>
+	<parent>vehicles/german/G199_Kanonenjagdpanzer_70/crash/lod4/Hull</parent>
+	<extent>192.000000</extent>
+</root>

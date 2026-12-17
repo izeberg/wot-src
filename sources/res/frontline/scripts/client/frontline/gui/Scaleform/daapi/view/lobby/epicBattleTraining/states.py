@@ -5,6 +5,10 @@ from gui.Scaleform.genConsts.PREBATTLE_ALIASES import PREBATTLE_ALIASES
 from gui.impl import backport
 from gui.impl.gen.resources import R
 from gui.lobby_state_machine.states import SubScopeSubLayerState, SFViewLobbyState, LobbyStateDescription
+from gui.prb_control import prbDispatcherProperty
+from gui.prb_control.entities.base.ctx import PrbAction
+if typing.TYPE_CHECKING:
+    from gui.prb_control import _PreBattleDispatcher
 
 def registerStates(machine):
     machine.addState(EpicTrainingListState())
@@ -32,3 +36,14 @@ class EpicTrainingRoomState(SFViewLobbyState):
 
     def getNavigationDescription(self):
         return LobbyStateDescription(backport.text(R.strings.menu.headerButtons.battle.types.epicTraining()))
+
+    @prbDispatcherProperty
+    def prbDispatcher(self):
+        return
+
+    def _onEntered(self, event):
+        if self.prbDispatcher is not None:
+            action = PrbAction('', extData={'setReady': True, 'isInRoom': True})
+            self.prbDispatcher.doAction(action)
+        super(EpicTrainingRoomState, self)._onEntered(event)
+        return

@@ -110,7 +110,7 @@ package net.wg.gui.battle.components
             }
             invalidateSize();
          }
-         if(this._statusData != null && isInvalid(InvalidationType.SIZE))
+         if(isInvalid(InvalidationType.SIZE))
          {
             this.titleTF.width = TITLE_TF_MAX_WIDTH;
             if(this.titleTF.numLines == 1)

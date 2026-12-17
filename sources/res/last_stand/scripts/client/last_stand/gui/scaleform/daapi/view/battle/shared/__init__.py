@@ -8,10 +8,10 @@ from gui.Scaleform.framework.package_layout import PackageBusinessHandler
 from gui.Scaleform.genConsts.BATTLE_VIEW_ALIASES import BATTLE_VIEW_ALIASES
 from gui.app_loader import settings as app_settings
 from gui.shared import EVENT_BUS_SCOPE
-from last_stand.gui.impl.battle.full_stats import FullEventStatsView
 from helpers import dependency
 from skeletons.gui.impl import IGuiLoader
 from last_stand.gui.impl.battle.help_view import HelpWindow, HelpView
+from last_stand.gui.ls_gui_constants import VIEW_ALIAS as LS_VIEW_ALIAS
 if typing.TYPE_CHECKING:
     from gui.shared.events import LoadViewEvent
 __all__ = ('SharedPage', )
@@ -100,5 +100,5 @@ class BattlePackageBusinessHandler(PackageBusinessHandler):
             return
 
     def __isFullStatsShown(self):
-        fullStats = self.__guiLoader.windowsManager.getViewByLayoutID(FullEventStatsView.getLayoutID())
-        return fullStats is not None
+        page = self.findViewByAlias(WindowLayer.VIEW, LS_VIEW_ALIAS.LAST_STAND_BATTLE_PAGE)
+        return page is not None and page.hasTabScreen

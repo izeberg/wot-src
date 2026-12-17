@@ -3,6 +3,7 @@ package net.wg.gui.battle.views.damagePanel.components.stunIndicator
    import flash.display.MovieClip;
    import flash.events.Event;
    import flash.text.TextField;
+   import flash.utils.getTimer;
    import net.wg.data.constants.Values;
    import net.wg.infrastructure.interfaces.entity.IDisposable;
    import net.wg.utils.IScheduler;
@@ -31,6 +32,8 @@ package net.wg.gui.battle.views.damagePanel.components.stunIndicator
       public var noiseMc:MovieClip = null;
       
       private var _stunTime:Number;
+      
+      private var _startTime:int = 0;
       
       private var _repeatCount:int = -1;
       
@@ -96,6 +99,7 @@ package net.wg.gui.battle.views.damagePanel.components.stunIndicator
          var _loc3_:Boolean = this._repeatCount > 0 && this._currentRepeatCount <= this._repeatCount;
          this.clearTimeout();
          this._stunTime = param1 * MS_IN_SEC;
+         this._startTime = getTimer();
          this._repeatCount = this._stunTime / REPEAT_INTERVAL;
          this._lastDisplayedTime = -1;
          if(this._repeatCount <= 0)
@@ -141,7 +145,7 @@ package net.wg.gui.battle.views.damagePanel.components.stunIndicator
          }
          else
          {
-            _loc1_ = Math.ceil((this._stunTime - this._currentRepeatCount * REPEAT_INTERVAL) / MS_IN_SEC);
+            _loc1_ = Math.max(Math.ceil((this._stunTime - (getTimer() - this._startTime)) / MS_IN_SEC),1);
             this.setStunText(_loc1_);
          }
       }

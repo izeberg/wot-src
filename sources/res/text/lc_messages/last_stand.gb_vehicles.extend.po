@@ -31,23 +31,63 @@ msgstr "?empty?"
 msgid "Chassis_GB83_FV4005_LS_BOT"
 msgstr "?empty?"
 
+msgid "GB100_Manticore_LS_BOT"
+msgstr "Арчер"
+
+msgid "GB100_Manticore_LS_BOT_descr"
+msgstr "?empty?"
+
+msgid "GB100_Manticore_LS_BOT_short"
+msgstr "Арчер"
+
+msgid "GB106_Cobra_LS_BOT"
+msgstr "Эхо Cobra"
+
+msgid "GB106_Cobra_LS_BOT_descr"
+msgstr "?empty?"
+
+msgid "GB106_Cobra_LS_BOT_short"
+msgstr "Эхо"
+
+msgid "GB115_Gonsalo_LS_BOT"
+msgstr "Эхо Gonsalo"
+
+msgid "GB115_Gonsalo_LS_BOT_descr"
+msgstr "?empty?"
+
+msgid "GB115_Gonsalo_LS_BOT_short"
+msgstr "Эхо"
+
+msgid "GB120_Concept_No_5_LS_BOT"
+msgstr "Эхо Concept 5"
+
+msgid "GB120_Concept_No_5_LS_BOT_descr"
+msgstr "?empty?"
+
+msgid "GB120_Concept_No_5_LS_BOT_short"
+msgstr "Эхо"
+
 msgid "GB125_Saladin_LS_BOT"
 msgstr "Детонатор"
 
 msgid "GB125_Saladin_LS_BOT_descr"
-msgstr ""
-"Бронеавтомобиль FV601 Saladin, разработанный Alvis Car and Engineering "
-"Company, должен был заменить AEC Armoured Car. Начало работ датировано 1946 "
-"годом, но практическая стадия началась лишь в первой половине 50-х. "
-"Отличительные черты машины — шасси с колёсной формулой 6х6 и вынесенная "
-"наружу подвеска. Первые два образца FV 601(B) были готовы в 1955-м. Спустя "
-"два года изготовили 6 предсерийных бронемашин, а в 1958-м началось серийное "
-"производство. Броневик производили до 1972 года, чаще всего в модификации "
-"Saladin Mk. 2. Всего было выпущено 1177 экземпляров. Машина активно "
-"использовалась на Ближнем Востоке и в Африке."
+msgstr "?empty?"
 
 msgid "GB125_Saladin_LS_BOT_short"
 msgstr "Детонатор"
+
+msgid "GB12_Conqueror_LS_PLAYER"
+msgstr "Каратель"
+
+msgid "GB12_Conqueror_LS_PLAYER_long_special"
+msgstr ""
+"Тяжёлый танк, наносящий стабильный урон. Может держать оборону и оказывать "
+"постоянное огневое давление, добивая повреждённые машины до того, как они "
+"успеют отступить. Оснащён прочной башней, позволяющей пережить немало "
+"попаданий."
+
+msgid "GB12_Conqueror_LS_PLAYER_short"
+msgstr "Каратель"
 
 msgid "GB24_Centurion_Mk3_LS_BOT"
 msgstr "Искажённый Цербер"
@@ -59,6 +99,15 @@ msgstr ""
 
 msgid "GB24_Centurion_Mk3_LS_BOT_short"
 msgstr "Искажённый"
+
+msgid "GB48_FV215b_183_LS_BOT"
+msgstr "?empty?"
+
+msgid "GB48_FV215b_183_LS_BOT_descr"
+msgstr "?empty?"
+
+msgid "GB48_FV215b_183_LS_BOT_short"
+msgstr "?empty?"
 
 msgid "GB80_Charioteer_LS_PLAYER"
 msgstr "Charioteer"
@@ -77,10 +126,7 @@ msgid "GB81_FV4004_LS_BOT"
 msgstr "Альфа Conway"
 
 msgid "GB81_FV4004_LS_BOT_descr"
-msgstr ""
-"Опытный образец ПТ-САУ, созданный на базе британского среднего танка "
-"Centurion. Разрабатывался для борьбы с тяжёлыми танками того периода, "
-"включая ИС-3."
+msgstr "?empty?"
 
 msgid "GB81_FV4004_LS_BOT_short"
 msgstr "Альфа"
@@ -89,21 +135,34 @@ msgid "GB83_FV4005_LS_BOT"
 msgstr "Альфа FV4005"
 
 msgid "GB83_FV4005_LS_BOT_descr"
-msgstr ""
-"Проект тяжёлой противотанковой САУ, разрабатывавшийся в первой половине "
-"1950-х годов с использованием узлов и агрегатов Centurion Mk3. Первоначально"
-" САУ испытывалась с механизированной боеукладкой, однако та не "
-"соответствовала габаритам башни, и от неё решили отказаться. Был изготовлен "
-"один образец, проходивший испытания, однако серийно машина не выпускалась."
+msgstr "?empty?"
 
 msgid "GB83_FV4005_LS_BOT_short"
 msgstr "Альфа"
+
+msgid "GB86_Centurion_Action_X_LS_BOT"
+msgstr "Аргус"
+
+msgid "GB86_Centurion_Action_X_LS_BOT_descr"
+msgstr "?empty?"
+
+msgid "GB86_Centurion_Action_X_LS_BOT_short"
+msgstr "Аргус"
+
+msgid "GB97_Chimera_LS_BOT"
+msgstr "Эхо Chimera"
+
+msgid "GB97_Chimera_LS_BOT_descr"
+msgstr "?empty?"
+
+msgid "GB97_Chimera_LS_BOT_short"
+msgstr "Эхо"
 
 msgid "GB99_Turtle_Mk1_LS_BOT"
 msgstr "Бастион"
 
 msgid "GB99_Turtle_Mk1_LS_BOT_descr"
-msgstr "Бастион"
+msgstr "?empty?"
 
 msgid "GB99_Turtle_Mk1_LS_BOT_short"
 msgstr "Бастион"

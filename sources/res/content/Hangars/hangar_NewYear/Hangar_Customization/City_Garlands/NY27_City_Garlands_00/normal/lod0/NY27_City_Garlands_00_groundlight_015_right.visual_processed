@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd2</identifier>
+					<fx>shaders/std_effects/glow.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>108</materialKind>
+					<property>
+						destBlend
+						<Int>3</Int>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Groundlight/Groundlight_05_EU/Groundlight_05_EU_AM.dds</Texture>
+					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
+					<property>
+						selfIllumination
+						<Float>2.000000</Float>
+					</property>
+					<property>
+						srcBlend
+						<Int>3</Int>
+					</property>
+				</material>
+				<groupOrigin>-0.001358 1.537352 0.001331</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				1
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/std_effects/PBS_ext.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						normalMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Groundlight/Groundlight_05_EU/Groundlight_05_EU_ANM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Groundlight/Groundlight_05_EU/Groundlight_05_EU_GMM.dds</Texture>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/Groundlight/Groundlight_05_EU/Groundlight_05_EU_AM.dds</Texture>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						alphaReference
+						<Int>64</Int>
+					</property>
+				</material>
+				<groupOrigin>0.000005 1.702169 0.000000</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				2
+				<material>
+					<identifier>s_nd1</identifier>
+					<fx>shaders/std_effects/glow.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>110</materialKind>
+					<property>
+						selfIllumination
+						<Float>7.000000</Float>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>content/Hangars/hangar_NewYear/Environment/NY_UniversalTextures/NY_UniversalDecor/NY_UniversalDecor_AM.dds</Texture>
+					</property>
+					<property>
+						destBlend
+						<Int>2</Int>
+					</property>
+					<property>
+						g_tintColor
+						<Vector4>0.662745 0.682353 0.850980 1.000000</Vector4>
+					</property>
+					<property>
+						srcBlend
+						<Int>9</Int>
+					</property>
+				</material>
+				<groupOrigin>-0.000322 1.614306 0.000315</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-7.489297 0.000000 -0.163921</min>
+		<max>7.489306 3.404337 0.163921</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>58608</geometrySize>
+</root>

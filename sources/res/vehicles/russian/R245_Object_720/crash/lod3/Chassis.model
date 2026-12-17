@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/russian/R245_Object_720/crash/lod3/Chassis</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/russian/R245_Object_720/crash/lod4/Chassis</parent>
+	<extent>192.000000</extent>
+	<visibilityBox>
+		<min>-1.645644 -0.000000 -3.418757</min>
+		<max>1.645986 1.156979 3.229965</max>
+	</visibilityBox>
+</root>

@@ -12,9 +12,8 @@ class VehicleDecal(object):
     @staticmethod
     def getDecalType():
         decalType = VehicleDecal.DECALS_OFF
-        if not BigWorld.isForwardPipeline():
-            if BigWorld.isShadowsEnabled() and BigWorld.isSSAOEnabled():
-                decalType = VehicleDecal.OCCLUSION_DECAL
+        if BigWorld.isShadowsEnabled() and BigWorld.isSSAOEnabled():
+            decalType = VehicleDecal.OCCLUSION_DECAL
         return decalType
 
     def __init__(self, appearance):

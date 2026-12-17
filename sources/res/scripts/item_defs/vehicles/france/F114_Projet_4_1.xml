@@ -1850,14 +1850,15 @@
 			<slot>
 				<slotType>attachment</slotType>
 				<slotId>18000</slotId>
-				<position>
-					-0.323843 0.291 -3.478
+				<position>0.000005 0.493872 -3.633789</position>
+				<rotation>
+					0 -1.570797 1.570797
 					<!--BW_String-->
-				</position>
-				<rotation>3.141593 1.570796 -1.570796</rotation>
+				</rotation>
 				<scale>0.999997 0.999996 0.999998</scale>
 				<applyType>universal</applyType>
 				<size>medium</size>
+				<hangerId>11</hangerId>
 			</slot>
 			<slot>
 				<slotType>attachment</slotType>

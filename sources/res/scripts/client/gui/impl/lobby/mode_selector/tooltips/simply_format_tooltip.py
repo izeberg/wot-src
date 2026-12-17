@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.gen import R
 from gui.impl.pub import ViewImpl
 from frameworks.wulf import ViewSettings

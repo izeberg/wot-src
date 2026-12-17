@@ -2,6 +2,8 @@
 <root>
 	<ids>
 		<_57_mm_automaticky_dvojkanon_535T_LS_BOT>5999</_57_mm_automaticky_dvojkanon_535T_LS_BOT>
+		<_75mm_Skoda_A26_LS_BOT>6000</_75mm_Skoda_A26_LS_BOT>
+		<_37_mm_automaticky_dvojkanon_LS_BOT>6001</_37_mm_automaticky_dvojkanon_LS_BOT>
 	</ids>
 	<shared>
 		<_57_mm_automaticky_dvojkanon_535T_LS_BOT>
@@ -107,5 +109,208 @@
 				</_57_JF_AMDvK_535T_LS_BOT>
 			</shots>
 		</_57_mm_automaticky_dvojkanon_535T_LS_BOT>
+		<_75mm_Skoda_A26_LS_BOT>
+			<userString>#czech_vehicles:_75mm_Skoda_A26</userString>
+			<tags/>
+			<level>7</level>
+			<price>100000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.38
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.36
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>medium</recoilEffect>
+			</recoil>
+			<effects>shot_medium</effects>
+			<reloadEffect>reload_automat_reloading_50_75</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -20.0 1.0 -20.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10.0 1.0 10.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>40</rotationSpeed>
+			<reloadTime>
+				4.04
+				<!--BW_String-->
+			</reloadTime>
+			<maxAmmo>60</maxAmmo>
+			<aimingTime>
+				4.04
+				<!--BW_String-->
+			</aimingTime>
+			<weight>1300</weight>
+			<maxHealth>130</maxHealth>
+			<maxRegenHealth>65</maxRegenHealth>
+			<repairCost>5</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.4
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.16
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					4.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_75mm_Prurazny_vz_48_LS_BOT>
+					<defaultPortion>1</defaultPortion>
+					<speed>900</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>142 123</piercingPower>
+				</_75mm_Prurazny_vz_48_LS_BOT>
+				<_75mm_Prurazny_vz_48_s_wolf_jadrem_LS_BOT>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1090</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>188 157</piercingPower>
+				</_75mm_Prurazny_vz_48_s_wolf_jadrem_LS_BOT>
+				<_75mm_Narazovy_vz_48_LS_BOT>
+					<defaultPortion>0</defaultPortion>
+					<speed>680</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>38 38</piercingPower>
+				</_75mm_Narazovy_vz_48_LS_BOT>
+			</shots>
+		</_75mm_Skoda_A26_LS_BOT>
+		<_37_mm_automaticky_dvojkanon_LS_BOT>
+			<userString>#czech_vehicles:_37_mm_automaticky_dvojkanon</userString>
+			<tags/>
+			<level>8</level>
+			<price>137000</price>
+			<notInShop>true</notInShop>
+			<effects>shot_small</effects>
+			<reloadEffect>reload_autoshoot_reloading_20_45</reloadEffect>
+			<pitchLimits>
+				<minPitch>0 -25 1 -25</minPitch>
+				<maxPitch>0 10 1 10</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>
+				43.75
+				<!--BW_String-->
+			</rotationSpeed>
+			<reloadTime>22</reloadTime>
+			<maxAmmo>1664</maxAmmo>
+			<aimingTime>
+				2.5
+				<!--BW_String-->
+			</aimingTime>
+			<weight>206</weight>
+			<maxHealth>170</maxHealth>
+			<maxRegenHealth>85</maxRegenHealth>
+			<repairCost>7</repairCost>
+			<invisibilityFactorAtShot>
+				0.135
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.43
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.1
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>3</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<clip>
+				<count>104</count>
+				<rate>1950</rate>
+			</clip>
+			<autoShoot>
+				<shotDispersionPerShot>
+					0.03846154
+					<!--BW_String-->
+				</shotDispersionPerShot>
+				<maxShotDispersion>10</maxShotDispersion>
+				<groupSize>1</groupSize>
+			</autoShoot>
+			<shots>
+				<_37_JPNh_AMDvK_LS_BOT>
+					<defaultPortion>
+						0.375
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>900</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>163 152</piercingPower>
+				</_37_JPNh_AMDvK_LS_BOT>
+				<_37_JPNhWJ_AMDvK_LS_BOT>
+					<defaultPortion>
+						0.375
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1120</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>217 195</piercingPower>
+				</_37_JPNhWJ_AMDvK_LS_BOT>
+				<_37_JF_AMDvK_LS_BOT>
+					<defaultPortion>
+						0.25
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>720</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>37 37</piercingPower>
+				</_37_JF_AMDvK_LS_BOT>
+			</shots>
+		</_37_mm_automaticky_dvojkanon_LS_BOT>
 	</shared>
 </root>

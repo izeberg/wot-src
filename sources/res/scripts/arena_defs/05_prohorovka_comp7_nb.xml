@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<name>#arenas:05_prohorovka_comp7_nb/name</name>
+	<description>#arenas:05_prohorovka_comp7_nb/description</description>
+	<geometry>spaces/05_prohorovka_comp7_nb</geometry>
+	<estimatedLoad>
+		0.3
+		<!--BW_String-->
+	</estimatedLoad>
+	<boundingBox>
+		<bottomLeft>-500.000000 -500.000000</bottomLeft>
+		<upperRight>500.000000 500.000000</upperRight>
+	</boundingBox>
+	<roundLength>900</roundLength>
+	<minimap>spaces/05_prohorovka_comp7_nb/mmap.dds</minimap>
+	<minimapLayers>
+		<layer>
+			<layerId>layer1</layerId>
+			<layerType>base</layerType>
+			<path>spaces/05_prohorovka_comp7_nb/mmap_crash01_plane_alley_zone.dds</path>
+		</layer>
+		<layer>
+			<layerId>layer2</layerId>
+			<layerType>base</layerType>
+			<path>spaces/05_prohorovka_comp7_nb/mmap_crash01_plane_alley_destroyed.dds</path>
+		</layer>
+	</minimapLayers>
+	<vehicleCamouflageKind>summer</vehicleCamouflageKind>
+	<umbraEnabled>1</umbraEnabled>
+	<batchingEnabled>0</batchingEnabled>
+	<defaultGroundEffect>ground</defaultGroundEffect>
+	<wwmusicSetup>
+		<wwmusicLoading>music_prokhorovka_loading_screen</wwmusicLoading>
+		<wwmusicIntensive>music_prokhorovka_dron_intensive</wwmusicIntensive>
+		<wwmusicRelaxed>music_prokhorovka_dron_relaxed</wwmusicRelaxed>
+		<wwmusicStop>music_dron_stop</wwmusicStop>
+		<wwmusicEndbattleStop>music_dron_endbattle_stop</wwmusicEndbattleStop>
+		<wwmusicResultWin>music_prokhorovka_result_win</wwmusicResultWin>
+		<wwmusicResultDrawn>music_prokhorovka_result_drawn</wwmusicResultDrawn>
+		<wwmusicResultDefeat>music_prokhorovka_result_defeat</wwmusicResultDefeat>
+	</wwmusicSetup>
+	<wwambientSound>ambient_wind_autumn_01</wwambientSound>
+	<soundRemapping>
+		<loadBanks>
+			<bank>
+				<name>destructible_objects.bnk</name>
+			</bank>
+			<bank>
+				<name>destructible_objects.pck</name>
+			</bank>
+		</loadBanks>
+	</soundRemapping>
+	<water>
+		<texScale>0</texScale>
+		<freqX>0</freqX>
+		<freqZ>0</freqZ>
+	</water>
+	<gameplayTypes>
+		<comp7>
+			<boundingBox>
+				<bottomLeft>
+					-500.0 -400.0
+					<!--BW_String-->
+				</bottomLeft>
+				<upperRight>
+					300.0 400.0
+					<!--BW_String-->
+				</upperRight>
+			</boundingBox>
+			<visualScript>
+				<server>
+					<plan>PointsOfInterest/pointsOfInterest</plan>
+				</server>
+			</visualScript>
+			<minimap>spaces/05_prohorovka_comp7_nb/mmap_comp7.dds</minimap>
+			<recon>
+				<flyDirections>
+					<flyDirection>
+						<team>1</team>
+						<direction>0 0 1</direction>
+					</flyDirection>
+					<flyDirection>
+						<team>2</team>
+						<direction>0 0 1</direction>
+					</flyDirection>
+				</flyDirections>
+			</recon>
+			<pointsOfInterestUDO>
+				<point>
+					<position>-367.538055 109.224442</position>
+					<type>3</type>
+				</point>
+				<point>
+					<position>238.352493 14.065578</position>
+					<type>3</type>
+				</point>
+				<point>
+					<position>-144.345505 13.792422</position>
+					<type>1</type>
+				</point>
+				<point>
+					<position>-362.920563 -175.327728</position>
+					<type>3</type>
+				</point>
+				<point>
+					<position>-294.691437 -9.340135</position>
+					<type>1</type>
+				</point>
+			</pointsOfInterestUDO>
+			<teamSpawnPoints>
+				<team1>
+					<position>-54.481041 364.451477</position>
+				</team1>
+				<team2>
+					<position>10.233442 -339.277588</position>
+				</team2>
+			</teamSpawnPoints>
+			<controlPoint>87.177795 12.534485</controlPoint>
+		</comp7>
+	</gameplayTypes>
+	<mapActivities>
+		<scenario>
+			<startTime>30.000000 30.000000</startTime>
+			<possibility>1.000000</possibility>
+			<interval>450.000000</interval>
+			<arenaPeriod>3</arenaPeriod>
+			<name>prohorovka_defense_sc1</name>
+			<trajectories>
+				<warplane>
+					<preset>prohorovka_defense_sc1_a1</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc1_a2</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc1_a3</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc1_a4</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc1_a5</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc1_a6</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+			</trajectories>
+		</scenario>
+		<scenario>
+			<startTime>170.000000 170.000000</startTime>
+			<possibility>1.000000</possibility>
+			<interval>450.000000</interval>
+			<arenaPeriod>3</arenaPeriod>
+			<name>prohorovka_defense_sc2</name>
+			<trajectories>
+				<warplane>
+					<preset>prohorovka_defense_sc2_a1</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc2_a2</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc2_a3</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc2_a4</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+			</trajectories>
+		</scenario>
+		<scenario>
+			<startTime>290.000000 290.000000</startTime>
+			<possibility>1.000000</possibility>
+			<interval>450.000000</interval>
+			<arenaPeriod>3</arenaPeriod>
+			<name>prohorovka_defense_sc3</name>
+			<trajectories>
+				<warplane>
+					<preset>prohorovka_defense_sc3_a1</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc3_a2</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc3_a3</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc3_a4</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+			</trajectories>
+		</scenario>
+		<scenario>
+			<startTime>410.000000 410.000000</startTime>
+			<possibility>1.000000</possibility>
+			<interval>450.000000</interval>
+			<arenaPeriod>3</arenaPeriod>
+			<name>prohorovka_defense_sc4</name>
+			<trajectories>
+				<warplane>
+					<preset>prohorovka_defense_sc4_a1</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>0.000000 0.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc4_a2</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>6.000000 6.000000</startTime>
+				</warplane>
+				<warplane>
+					<preset>prohorovka_defense_sc4_a3</preset>
+					<position>0.000000 0.000000 0.000000</position>
+					<yaw>0.000000</yaw>
+					<possibility>1.000000</possibility>
+					<startTime>6.000000 6.000000</startTime>
+				</warplane>
+			</trajectories>
+		</scenario>
+	</mapActivities>
+	<modules>
+		<common>
+			<module>BW::CgfCameraModule</module>
+			<module>BW::CollisionSceneModule</module>
+			<module>cgf::network::ClientNetworkModule</module>
+			<module>BW::CompoundModule</module>
+			<module>cgf::network::NetworkModule</module>
+			<module>vehicle::hierarchy::EntityHelpersModule</module>
+			<module>vehicle::hierarchy::VehicleHierarchyModule</module>
+			<module>BW::EffectsDebugModule</module>
+			<module>BW::ControlPointModule</module>
+			<module>BW::EntityFiltersModule</module>
+			<module>BW::EffectHandlersModule</module>
+			<module>BW::EffectsModule</module>
+			<module>BW::ArmorFlashlight::ArmorFlashlightModule</module>
+			<module>BW::VisibilityTunnelModule</module>
+			<module>BW::input::InputModule</module>
+			<module>BW::RompModule</module>
+			<module>cgf::events::EventsModule</module>
+			<module>cgf::FoundationModule</module>
+			<module>cgf::TriggersModule</module>
+			<module>BW::ConstraintsModule</module>
+			<module>BW::CGF::GenericComponentsModule</module>
+			<module>BW::tags::TagsModule</module>
+			<module>BW::variables::VariablesModule</module>
+			<module>vehicle::hierarchy::HierarchyModule</module>
+			<module>BW::DebugSoundRenderModule</module>
+			<module>cgf_debug_render::Module</module>
+			<module>BW::VisualScriptModule</module>
+			<module>BW::GameLogicModule</module>
+			<module>BW::SoundModule</module>
+			<module>BW::SoundSpatialModule</module>
+			<module>wot_physics::Module</module>
+			<module>BW::GpuDecalsModule</module>
+			<module>BW::WotRenderModule</module>
+			<module>BW::WULF::Module</module>
+			<module>BW::VehicleBasicModule</module>
+			<module>BW::VehicleCommonModule</module>
+			<module>BW::VehicleDrivetrainModule</module>
+			<module>BW::VehicleAudioModule</module>
+			<module>BW::VehicleTracksModule</module>
+			<module>BW::VehicleGunModule</module>
+			<module>script::AfterburningModule</module>
+			<module>script::ClientCommonModule</module>
+			<module>script::ClientUiModule</module>
+			<module>script::VehicleAppearanceModule</module>
+			<module>BW::SpaceZonesModule</module>
+			<module>script::AfterburningModule</module>
+			<module>script::CommonServerModule</module>
+			<module>script::VehicleRuleModule</module>
+			<module>script::ClientKillCamModule</module>
+			<module>script::ClientAbilitiesModule</module>
+			<module>script::RamDebugModule</module>
+			<module>script::VehicleSystemsModule</module>
+			<module>script::CommonScriptsModule</module>
+			<module>BW::ServerModule</module>
+			<module>BW::VehicleStatusesModule</module>
+			<module>BW::VehicleTriggersModule</module>
+			<module>BW::CGF::CGFBWCompatibilityModule</module>
+		</common>
+		<comp7>
+			<module>script::PointsOfInterestModule</module>
+		</comp7>
+	</modules>
+</root>

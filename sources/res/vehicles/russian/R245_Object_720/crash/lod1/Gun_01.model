@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/russian/R245_Object_720/crash/lod1/Gun_01</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/russian/R245_Object_720/crash/lod2/Gun_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.431388 -0.361680 -1.262198</min>
+		<max>0.762062 0.376253 5.726415</max>
+	</visibilityBox>
+</root>

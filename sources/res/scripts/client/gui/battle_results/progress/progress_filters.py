@@ -13,7 +13,7 @@ from gui.impl.lobby.challenges.views_helpers import parseChallengeQuestId
 from skeletons.gui.game_control import IBattlePassController
 from skeletons.gui.challenges import IChallengesController
 if typing.TYPE_CHECKING:
-    from typing import List, Tuple
+    from typing import List, Optional, Tuple
     from gui.battle_results.reusable import _ReusableInfo
     from gui.server_events.event_items import PersonalMission
     from gui.server_events.personal_missions_cache import PersonalMissionsCache
@@ -75,29 +75,47 @@ def prestigeProgressFilter(reusable):
     return getPrestigeProgress(reusable)
 
 
+def _getPersonalMissionProgress(pmQuest, commonQuestsProgress):
+    mainProgress = commonQuestsProgress.get(pmQuest.getMainQuestID())
+    if mainProgress is None:
+        return
+    else:
+        _, mainPrevious, mainCurrent = mainProgress
+        if not mainPrevious and (not mainCurrent or max(itervalues(mainCurrent)) == 0):
+            return
+        updatedPMQuest = copy.deepcopy(pmQuest)
+        updatedPMQuest.getConditionsProgress().update({'battlesUniqueVehicles': mainCurrent.get('battlesUniqueVehicles', {})})
+        previousBonusCounts = [
+         mainPrevious.get('bonusCount', 0)]
+        addProgress = commonQuestsProgress.get(pmQuest.getAddQuestID())
+        if addProgress is not None:
+            previousBonusCounts.append(addProgress[1].get('bonusCount', 0))
+        previous = dict(mainPrevious, bonusCount=min(previousBonusCounts))
+        return (updatedPMQuest, isQuestCompleted(mainProgress[0], previous, mainCurrent))
+
+
 @dependency.replace_none_kwargs(eventsCache=IEventsCache)
 def personalMissionProgressFilter(reusable, eventsCache=None):
     personalMissions = eventsCache.getPersonalMissions()
     commonQuestsProgress = reusable.personal.getQuestsProgress()
     if not commonQuestsProgress:
         return []
-    pmQuests = personalMissions.getAllQuests(PM_BRANCH.WITHOUT_AWARD_LIST_BRANCHES)
-    personalMissionWithProgress = []
-    for qID, qProgress in commonQuestsProgress.items():
-        if isWithoutAwardListBranchQuest(qID) and personal_missions.g_cache.isPersonalMission(qID):
-            pmID = personal_missions.g_cache.getPersonalMissionIDByUniqueID(qID)
-            currentPMQuest = pmQuests[pmID]
-            if personalMissions.isEnabled(getBranchByOperationId(currentPMQuest.getOperationID())) and isPMOperationAndMissionEnabled(currentPMQuest):
-                _, pPrev, pCur = qProgress
-                if pPrev or max(itervalues(pCur)) != 0:
-                    updatedPMQuest = copy.deepcopy(currentPMQuest)
-                    currentBattlesUniqueVehicles = pCur.get('battlesUniqueVehicles', {})
-                    updatedPMQuest.getConditionsProgress().update({'battlesUniqueVehicles': currentBattlesUniqueVehicles})
-                    data = (
-                     updatedPMQuest, isQuestCompleted(*qProgress))
-                    personalMissionWithProgress.append(data)
+    else:
+        pmQuests = personalMissions.getAllQuests(PM_BRANCH.WITHOUT_AWARD_LIST_BRANCHES)
+        personalMissionWithProgress = []
+        processedPMIDs = set()
+        for qID in commonQuestsProgress:
+            if isWithoutAwardListBranchQuest(qID) and personal_missions.g_cache.isPersonalMission(qID):
+                pmID = personal_missions.g_cache.getPersonalMissionIDByUniqueID(qID)
+                if pmID not in processedPMIDs:
+                    processedPMIDs.add(pmID)
+                    currentPMQuest = pmQuests[pmID]
+                    if personalMissions.isEnabled(getBranchByOperationId(currentPMQuest.getOperationID())) and isPMOperationAndMissionEnabled(currentPMQuest):
+                        data = _getPersonalMissionProgress(currentPMQuest, commonQuestsProgress)
+                        if data is not None:
+                            personalMissionWithProgress.append(data)
 
-    return personalMissionWithProgress
+        return personalMissionWithProgress
 
 
 def vehicleProgressFilter(reusable):

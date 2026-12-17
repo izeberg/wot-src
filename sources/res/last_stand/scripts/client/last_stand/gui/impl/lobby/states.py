@@ -24,7 +24,7 @@ from gui.prb_control import prbEntityProperty
 from last_stand.gui.impl.lobby.pre_battle_queue_view import PreBattleQueueView
 from last_stand.gui.ls_gui_constants import VIEW_ALIAS
 from last_stand.gui.scaleform.genConsts.LAST_STAND_HANGAR_ALIASES import LAST_STAND_HANGAR_ALIASES
-from last_stand.gui.shared.event_dispatcher import showMetaIntroView, showIntroVideo, showNarrationWindowView
+from last_stand.gui.shared.event_dispatcher import showMetaIntroView, showIntroVideo, showNarrationWindowView, showWelcomeScreenView, isWelcomeScreenPending
 from last_stand.skeletons.ls_controller import ILSController
 from skeletons.gui.app_loader import IAppLoader
 from helpers import dependency
@@ -121,10 +121,13 @@ class LastStandHangarState(SFViewLobbyState):
     def _onEntered(self, event):
         super(LastStandHangarState, self)._onEntered(event)
         self.__cachedParams = event.params
-        if getSettings(AccountSettingsKeys.IS_EVENT_NEW):
+        isEventNew = getSettings(AccountSettingsKeys.IS_EVENT_NEW)
+        if isEventNew:
             showIntroVideo()
-            showNarrationWindowView()
             setSettings(AccountSettingsKeys.IS_EVENT_NEW, False)
+        if isEventNew or isWelcomeScreenPending():
+            showWelcomeScreenView()
+            showNarrationWindowView()
 
     def _onExited(self):
         self.__cachedParams = {}

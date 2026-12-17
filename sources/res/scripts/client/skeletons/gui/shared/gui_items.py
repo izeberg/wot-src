@@ -77,7 +77,7 @@ class IGuiItemsFactory(object):
     def createCustomization(self, intCompactDescr, proxy=None):
         raise NotImplementedError
 
-    def createOutfit(self, strCompactDescr=None, component=None, vehicleCD=''):
+    def createOutfit(self, strCompactDescr=None, component=None, vehicleCD='', vehicleDescr=None):
         raise NotImplementedError
 
     def createVehPostProgression(self, vehIntCD, state, vehType):

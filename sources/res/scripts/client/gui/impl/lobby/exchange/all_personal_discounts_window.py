@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing
 from frameworks.wulf import WindowFlags, WindowLayer, ViewSettings
 from gui.impl.gen.view_models.views.lobby.exchange.exchange_rate_all_personal_discounts_model import ExchangeRateAllPersonalDiscountsModel, CurrencyType
@@ -51,10 +52,11 @@ class AllPersonalDiscountsView(ViewImpl):
         return
 
     def __updateAllModel(self):
-        if len(self.exchangeRate.allPersonalLimitedDiscounts) < 1:
+        if not self.exchangeRate.allPersonalLimitedDiscounts:
             _logger.debug('There are not enough discounts for this window')
-            return self.__onClose()
-        self.__createModel()
+            self.__onClose()
+        else:
+            self.__createModel()
 
     def __createModel(self):
         with self.viewModel.transaction() as (model):

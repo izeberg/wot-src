@@ -1,10 +1,10 @@
 from __future__ import absolute_import
 import typing
 from account_helpers.AccountSettings import ChallengesMissions
-from challenges_common import ChallengeDifficulties, ChallengeMainRewardTypes
+from challenges_common import ChallengeDifficulties
 from gui.Scaleform.daapi.view.lobby.storage.storage_helpers import getVehicleCDForStyle
 from gui.challenges.challenges_decorators import createTooltipContentDecorator
-from gui.challenges.challenges_helpers import getSettings, setSettings, setVisitedChallenge
+from gui.challenges.challenges_helpers import ChallengeBonusTypes, getSettings, setSettings, setVisitedChallenge
 from gui.customization.shared import getPurchaseGoldForCredits
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.customization.attachments_preview.attachments_preview_model import AttachmentsPreviewFeature
@@ -222,13 +222,13 @@ class ChallengeMissionsTab(UpdateChildrenMixin, ViewComponent[ChallengeMissions]
 
     @args2params(str, int, int, str)
     def __openPreview(self, bonusType, bonusId, styleID, attachmentsToken):
-        if bonusType == ChallengeMainRewardTypes.ATTACHMENTS_SET.value:
+        if bonusType == ChallengeBonusTypes.ATTACHMENTS_SET.value:
             showAttachmentsSetPreview(attachmentsToken, AttachmentsPreviewFeature.CHALLENGES)
-        elif bonusType == ChallengeMainRewardTypes.STYLE_2D.value:
+        elif bonusType in (ChallengeBonusTypes.STYLE_2D.value, ChallengeBonusTypes.STYLE_3D.value):
             style = self.__customizationService.getItemByID(GUI_ITEM_TYPE.STYLE, bonusId)
             vehicleCD = getVehicleCDForStyle(style)
             showStylePreview(vehicleCD, style)
-        elif bonusType == ChallengeMainRewardTypes.VEHICLE.value:
+        elif bonusType == ChallengeBonusTypes.VEHICLE.value:
             vehicle = self.__itemsCache.items.getItemByCD(bonusId)
             if vehicle is None:
                 return

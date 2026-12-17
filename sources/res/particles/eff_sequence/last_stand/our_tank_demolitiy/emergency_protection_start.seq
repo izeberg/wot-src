@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>2.000000</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+	</sequenceObject>
+	<sequenceObject>
+		<name>flash</name>
+		<type>particle</type>
+		<resource>particles/Environment/last_stand/our_tank_demolitiy/emergency_protection_start.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000 0.500000 0.000000</value>
+				<inTangent>0.000000 -0.250000 0.000000</inTangent>
+				<outTangent>0.000000 -0.250000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>-0.000000 -0.250000 -0.000000</inTangent>
+				<outTangent>-0.000000 -0.250000 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.033333</startTime>
+				<value>0.000000</value>
+				<inTangent>30.000298</inTangent>
+				<outTangent>30.000298</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.066667</startTime>
+				<value>1.000000</value>
+				<inTangent>30.000298</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.966667</startTime>
+				<value>1.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-30.000351</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>-30.000351</inTangent>
+				<outTangent>-30.000351</outTangent>
+				<tangentMode>514</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>bubble</name>
+		<type>model</type>
+		<resource>particles/content_deferred/GFX_models/environment/last_stand/our_tank_demolitiy/tank_bubble_defense.model</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000 0.500000 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000 0.500000 0.000000</value>
+				<inTangent>-0.000000 -0.000000 -0.000000</inTangent>
+				<outTangent>-0.000000 -0.000000 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>scale</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.000000 1.000000 1.000000</value>
+				<inTangent>0.749999 0.749999 0.749999</inTangent>
+				<outTangent>0.749999 0.749999 0.749999</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.066667</startTime>
+				<value>1.050000 1.050000 1.050000</value>
+				<inTangent>0.317307 0.317307 0.317307</inTangent>
+				<outTangent>0.317307 0.317307 0.317307</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.500000</startTime>
+				<value>1.000000 1.000000 1.000000</value>
+				<inTangent>-0.115385 -0.115385 -0.115385</inTangent>
+				<outTangent>-0.115385 -0.115385 -0.115385</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>material property color</name>
+			<type>vector4</type>
+			<identifier>lambert10</identifier>
+			<property>TintlColor</property>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.086275 0.145098 0.474510 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000 0.700000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 0.700000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.500000</startTime>
+				<value>0.086275 0.145098 0.474510 0.350000</value>
+				<inTangent>0.000000 0.000000 0.000000 0.350000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 0.350000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>0.086275 0.145098 0.474510 0.350000</value>
+				<inTangent>0.000000 0.000000 0.000000 0.975001</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 0.975001</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.086275 0.145098 0.474510 1.000000</value>
+				<inTangent>-0.000000 -0.000000 -0.000000 1.950002</inTangent>
+				<outTangent>-0.000000 -0.000000 -0.000000 1.950002</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>material property color</name>
+			<type>vector4</type>
+			<identifier>lambert11</identifier>
+			<property>TintlColor</property>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>0.321569 0.247059 0.792157 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000 0.225000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 0.225000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>0.321569 0.247059 0.792157 0.150000</value>
+				<inTangent>0.000000 0.000000 0.000000 0.697501</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 0.697501</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.321569 0.247059 0.792157 0.540000</value>
+				<inTangent>-0.000000 -0.000000 -0.000000 1.170001</inTangent>
+				<outTangent>-0.000000 -0.000000 -0.000000 1.170001</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>bubble_flash</name>
+		<type>model</type>
+		<resource>particles/content_deferred/GFX_models/environment/last_stand/our_tank_demolitiy/tank_bubble_defense_flash.model</resource>
+		<castsShadow>false</castsShadow>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000 0.500000 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000 0.500000 0.000000</value>
+				<inTangent>-0.000000 -0.000000 -0.000000</inTangent>
+				<outTangent>-0.000000 -0.000000 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>scale</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>1.000000 1.000000 1.000000</value>
+				<inTangent>0.749996 0.749996 0.749996</inTangent>
+				<outTangent>0.749996 0.749996 0.749996</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.066667</startTime>
+				<value>1.050000 1.050000 1.050000</value>
+				<inTangent>0.317306 0.317306 0.317306</inTangent>
+				<outTangent>0.317306 0.317306 0.317306</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.500000</startTime>
+				<value>1.000000 1.000000 1.000000</value>
+				<inTangent>-0.115385 -0.115385 -0.115385</inTangent>
+				<outTangent>-0.115385 -0.115385 -0.115385</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>material property color</name>
+			<type>vector4</type>
+			<identifier>lambert10</identifier>
+			<property>TintlColor</property>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.098039 0.094118 0.788235 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>material property color</name>
+			<type>vector4</type>
+			<identifier>lambert11</identifier>
+			<property>TintlColor</property>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.098039 0.094118 0.788235 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000 14.999999</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 14.999999</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.066667</startTime>
+				<value>0.098039 0.094118 0.788235 1.000000</value>
+				<inTangent>0.000000 0.000000 0.000000 7.299101</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 7.299101</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.500000</startTime>
+				<value>0.098039 0.094118 0.788235 0.825920</value>
+				<inTangent>0.000000 0.000000 0.000000 -1.560615</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 -1.560615</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>0.098039 0.094118 0.788235 0.584758</value>
+				<inTangent>0.000000 0.000000 0.000000 -1.270497</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 -1.270497</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>0.098039 0.094118 0.788235 0.036268</value>
+				<inTangent>0.000000 0.000000 0.000000 -0.465769</inTangent>
+				<outTangent>0.000000 0.000000 0.000000 -0.465769</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.098039 0.094118 0.788235 0.000000</value>
+				<inTangent>-0.000000 -0.000000 -0.000000 -0.108804</inTangent>
+				<outTangent>-0.000000 -0.000000 -0.000000 -0.108804</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>material property vector4</name>
+			<type>vector4</type>
+			<identifier>lambert11</identifier>
+			<property>lightMultipliers</property>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000 0.400000 3.000000 0.000000</value>
+				<inTangent>16.000000 0.000000 0.000000 0.000000</inTangent>
+				<outTangent>16.000000 0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.500000</startTime>
+				<value>8.000000 0.400000 3.000000 0.000000</value>
+				<inTangent>-0.443694 0.000000 0.000000 0.000000</inTangent>
+				<outTangent>-0.443694 0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.000000</startTime>
+				<value>7.000000 0.400000 3.000000 0.000000</value>
+				<inTangent>-9.563484 0.000000 0.000000 0.000000</inTangent>
+				<outTangent>-9.563484 0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.666667</startTime>
+				<value>0.270356 0.400000 3.000000 0.000000</value>
+				<inTangent>-6.249998 0.000000 0.000000 0.000000</inTangent>
+				<outTangent>-6.249998 0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>771</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.000000</startTime>
+				<value>0.000000 0.400000 3.000000 0.000000</value>
+				<inTangent>-0.811068 -0.000000 -0.000000 -0.000000</inTangent>
+				<outTangent>-0.811068 -0.000000 -0.000000 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

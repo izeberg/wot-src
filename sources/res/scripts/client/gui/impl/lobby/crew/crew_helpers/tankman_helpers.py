@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import time, BigWorld
 from constants import GRACE_PERIOD_RESET_PERK
 from helpers import dependency
@@ -47,7 +48,7 @@ def isPremiumRetrainWarning(tmenIds, vehicleCD, itemsCache=None):
         return False
     for tmanId in tmenIds:
         tman = itemsCache.items.getTankman(tmanId)
-        if tman.vehicleNativeDescr.type.compactDescr != vehicleCD:
+        if tman.vehicleNativeVehType.compactDescr != vehicleCD:
             return True
 
     return False

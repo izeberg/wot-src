@@ -19,7 +19,9 @@ from items import vehicles as veh_core
 from shared_utils import CONST_CONTAINER, findFirst
 if typing.TYPE_CHECKING:
     from gui.shared.gui_items.vehicle_mechanics.module_mechanic_item import ModuleMechanicItem
-    from items.vehicles import VehicleDescr
+    from gui.shared.gui_items.vehicle_mechanics.shell_mechanic_item import ShellMechanicItem
+    from items.vehicles import VehicleDescriptor
+    from Vehicle import Vehicle
 MODULE_TYPES_ORDER = ('vehicleGun', 'vehicleTurret', 'vehicleEngine', 'vehicleChassis',
                       'vehicleRadio', 'vehicleFuelTank')
 MODULE_TYPES_ORDER_INDICES = {n:i for i, n in enumerate(MODULE_TYPES_ORDER)}

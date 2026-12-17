@@ -409,10 +409,10 @@ msgid "battlesIndicatorTooltip/season/heading"
 msgstr "Проведённые бои за сезон: %(battlesCount)s"
 
 msgid "battlesIndicatorTooltip/soloBattlesCount"
-msgstr "В одиночку/Во взводе: %(soloBattlesCount)s"
+msgstr "В одиночку: %(soloBattlesCount)s"
 
 msgid "battlesIndicatorTooltip/superPlatoonBattlesCount"
-msgstr "Супервзвод: %(superPlatoonBattlesCount)s"
+msgstr "Во взводе: %(superPlatoonBattlesCount)s"
 
 msgid "calendarDay/serverName"
 msgstr "%(server)s"
@@ -577,19 +577,22 @@ msgid "entryPoint/points"
 msgstr "Очки рейтинга"
 
 msgid "entryPoint/pointsCounter"
-msgstr "%(score)s%(divider)s%(scoreToNextDivision)s"
+msgstr "{{score}}{{divider}}{{scoreToNextDivision}}"
 
 msgid "entryPoint/qualification/battles"
 msgstr "Боёв проведено"
 
 msgid "entryPoint/qualification/battlesCounter"
-msgstr "%(battleIcon)s%(battlesCount)s%(divider)s%(maxBattlesCount)s"
+msgstr "{{battleIcon}}{{battlesCount}}{{divider}}{{maxBattlesCount}}"
 
 msgid "entryPoint/qualification/waiting"
-msgstr "%(timer)sОжидание результатов"
+msgstr "{{timer}}Ожидание результатов..."
 
 msgid "entryPoint/qualification/waitingShort"
-msgstr "%(timer)sОжидание результатов"
+msgstr "{{timer}}Ожидание результатов"
+
+msgid "entryPoint/seasonEnd"
+msgstr "Сезон завершён"
 
 msgid "entryPointTooltip/description"
 msgstr ""
@@ -678,10 +681,9 @@ msgstr ""
 
 msgid "intro/description/nightMaps"
 msgstr ""
-"Ночные карты позволяют с другой стороны взглянуть на знакомые поля сражений "
-"с помощью особых условий, новых Наблюдательных постов, обновлённых ключевых "
-"позиций и изменённых механик обнаружения. Текущий набор карт включает "
-"«Штиль», «Песчаную реку», «Заставу» и «Степи»."
+"Ночные карты преображают знакомые локации, добавляя особые ночные условия, "
+"новые Наблюдательные посты, обновлённые ключевые позиции и изменённые "
+"механики обнаружения."
 
 msgid "intro/description/onslaughtModifiers"
 msgstr ""
@@ -774,12 +776,18 @@ msgstr "Таблица лидеров обновляется каждые %(coun
 msgid "lastUpdateNote/tooltip/info"
 msgstr "Последнее обновление: %(date)s"
 
-msgid "leaderboard/currentPosition/body"
-msgstr "Моя позиция"
+msgid "leaderboard/currentPosition/eliteRank"
+msgstr "Ваша позиция — ранг «{{currentRank}}»"
 
-msgid "leaderboard/currentPosition/none"
+msgid "leaderboard/currentPosition/lowRank"
 msgstr ""
-"Для отображения в таблице лидеров достигните ранга «Чемпион» или «Легенда»."
+"Ваша позиция — ранг «{{currentRank}}». Для отображения в таблице лидеров "
+"достигните ранга «Чемпион» или «Легенда»."
+
+msgid "leaderboard/currentPosition/noRank"
+msgstr ""
+"Без ранга. Для отображения в таблице лидеров достигните ранга «Чемпион» или "
+"«Легенда»."
 
 msgid "leaderboard/error/buttonText"
 msgstr "Обновить"
@@ -967,28 +975,39 @@ msgstr ""
 "{ede6d9e5_Open}топ-%(topPercentage)%{ede6d9e5_Close} игроков таблицы "
 "лидеров."
 
-msgid "pbs/tooltip/prestige_points_info_tooltip/bullet"
-msgstr "•"
-
-msgid "pbs/tooltip/prestige_points_info_tooltip/footer"
-msgstr "Узнайте подробности на странице «О Натиске»."
-
-msgid "pbs/tooltip/prestige_points_info_tooltip/header"
-msgstr "Очки престижа"
-
-msgid "pbs/tooltip/prestige_points_info_tooltip/listContent"
-msgstr ""
-"Нанесение урона;\n"
-"передача разведданных;\n"
-"обездвиживание;\n"
-"критические попадания;\n"
-"уничтожение техники противника;\n"
-"прочее."
-
-msgid "pbs/tooltip/prestige_points_info_tooltip/listHeader"
+msgid "pbs/tooltip/prestigePointsInfoTooltip/description"
 msgstr ""
 "Особый ресурс, влияющий на количество получаемых и теряемых в сражении очков"
 " рейтинга. Очки престижа можно заработать за следующие действия в бою:"
+
+msgid "pbs/tooltip/prestigePointsInfoTooltip/footer"
+msgstr ""
+"Данные округлены до целых чисел, поэтому их сумма может отличаться от указанной на экране результатов боя.\n"
+"Подробности смотрите на странице режима «Натиск» на портале."
+
+msgid "pbs/tooltip/prestigePointsInfoTooltip/header"
+msgstr "Очки престижа"
+
+msgid "pbs/tooltip/prestigePointsInfoTooltip/items/battleAssist"
+msgstr ""
+"Содействие в бою (обездвиживание, оглушение, уничтожение или нанесение "
+"критического урона технике противника; использование «Воодушевления»)"
+
+msgid "pbs/tooltip/prestigePointsInfoTooltip/items/causingDamage"
+msgstr "Нанесение урона (выстрелами, тараном, поджогом или с помощью умений)"
+
+msgid "pbs/tooltip/prestigePointsInfoTooltip/items/reconAssist"
+msgstr "Помощь в разведке (передача разведданных, обнаружение)"
+
+msgid "pbs/tooltip/prestigePointsInfoTooltip/items/support"
+msgstr ""
+"Поддержка (использование брони, получение урона, восстановление ОП "
+"союзников)"
+
+msgid "pbs/tooltip/prestigePointsInfoTooltip/items/tacticalActivity"
+msgstr ""
+"Тактическая активность (захват ключевых позиций или баз, защита баз, время в"
+" бою)"
 
 msgid "percentage"
 msgstr "%(percentageValue)s%"
@@ -1014,6 +1033,22 @@ msgstr ""
 
 msgid "prestigeIndicatorTooltip/prestigeRecord/season/heading"
 msgstr "Максимальное количество очков престижа за сезон: %(recordPrestige)s"
+
+msgid "primeTimeScheduleTooltip/header"
+msgstr "Невозможно выйти в бой"
+
+msgid "primeTimeScheduleTooltip/schedule"
+msgstr "Расписание"
+
+msgid "primeTimeScheduleTooltip/servers/multiple"
+msgstr "Режим временно недоступен на всех серверах. Смотрите расписание ниже."
+
+msgid "primeTimeScheduleTooltip/servers/single"
+msgstr ""
+"Режим временно недоступен на текущем сервере. Смотрите расписание ниже."
+
+msgid "primeTimeScheduleTooltip/timePeriod"
+msgstr "{{start}}–{{end}}"
 
 msgid "primeTimeView/status/seasonDisabled/first"
 msgstr "Сезон Лазурного феникса на сервере %(server)s завершился."
@@ -1096,6 +1131,9 @@ msgstr "Доступно для восстановления на Складе"
 
 msgid "products/style3d"
 msgstr "3D-cтиль %(name)s"
+
+msgid "progressionPage/button/seasonStats"
+msgstr "К статистике сезона"
 
 msgid "progressionPage/chartHeader/backToGeneral"
 msgstr "НАЗАД К СТАТИСТИКЕ СЕЗОНА"
@@ -1301,34 +1339,33 @@ msgid "progressionTableTooltip/topRank"
 msgstr "Лучшие %(topPercentage)s% игроков по рейтингу"
 
 msgid "progressionTooltip/division"
-msgstr "Дивизион %(divisionName)s"
+msgstr "Дивизион {{divisionName}}"
 
 msgid "progressionTooltip/divisionDescription"
 msgstr ""
-"В этом дивизионе находятся игроки, набравшие {eeede9e6_Open}от %(fromScore) "
-"до %(toScore){eeede9e6_Close} очков рейтинга."
+"В этом дивизионе находятся игроки, набравшие {{@ colorLegacy 'EEEDE9E6'}}от "
+"{{fromScore}} до {{toScore}}{{/}} очков рейтинга."
 
 msgid "progressionTooltip/info/fifth"
 msgstr ""
-"Ранг «Чемпион» присваивается игрокам, набравшим {eeede9e6_Open}не менее "
-"%(fromScore){eeede9e6_Close} очков рейтинга."
+"Ранг «Чемпион» присваивается игрокам, набравшим {{@ colorLegacy "
+"'EEEDE9E6'}}не менее {{fromScore}}{{/}} очков рейтинга."
 
 msgid "progressionTooltip/info/sixth"
 msgstr ""
-"Ранг «Легенда» присваивается "
-"{eeede9e6_Open}топ-%(topPercentage)%{eeede9e6_Close} игроков таблицы "
-"лидеров."
+"Ранг «Легенда» присваивается {{@ colorLegacy "
+"'EEEDE9E6'}}топ-{{topPercentage}}%{{/}} игроков таблицы лидеров."
 
 msgid "progressionTooltip/qualification/condition"
 msgid_plural "plural/progressionTooltip/qualification/condition"
 msgstr[0] ""
-"Проведите %(maxBattlesCount)s бой в режиме для определения уровня вашего "
+"Проведите {{maxBattlesCount}} бой в режиме для определения уровня вашего "
 "мастерства и присвоения ранга."
 msgstr[1] ""
-"Проведите %(maxBattlesCount)s боя в режиме для определения уровня вашего "
+"Проведите {{maxBattlesCount}} боя в режиме для определения уровня вашего "
 "мастерства и присвоения ранга."
 msgstr[2] ""
-"Проведите %(maxBattlesCount)s боёв в режиме для определения уровня вашего "
+"Проведите {{maxBattlesCount}} боёв в режиме для определения уровня вашего "
 "мастерства и присвоения ранга."
 
 msgid "progressionTooltip/qualificationName"
@@ -1336,23 +1373,23 @@ msgstr "Квалификация"
 
 msgid "progressionTooltip/rankInactivity/daysLeft"
 msgstr ""
-"Дней до снижения рейтинга: "
-"{eeede9e6_Open}%(rankInactivityCount)s{eeede9e6_Close}"
+"Дней до снижения рейтинга: {{@ colorLegacy "
+"'EEEDE9E6'}}{{rankInactivityCount}}{{/}}"
 
 msgid "progressionTooltip/rankInactivity/description/active"
 msgid_plural "plural/progressionTooltip/rankInactivity/description/active"
 msgstr[0] ""
-"Без участия в сражениях «Натиска» вы потеряете "
-"{eeede9e6_Open}%(count)s{eeede9e6_Close} очко рейтинга."
+"Без участия в сражениях «Натиска» вы потеряете {{@ colorLegacy "
+"'EEEDE9E6'}}{{count}}{{/}} очко рейтинга."
 msgstr[1] ""
-"Без участия в сражениях «Натиска» вы потеряете "
-"{eeede9e6_Open}%(count)s{eeede9e6_Close} очка рейтинга."
+"Без участия в сражениях «Натиска» вы потеряете {{@ colorLegacy "
+"'EEEDE9E6'}}{{count}}{{/}} очка рейтинга."
 msgstr[2] ""
-"Без участия в сражениях «Натиска» вы потеряете "
-"{eeede9e6_Open}%(count)s{eeede9e6_Close} очков рейтинга."
+"Без участия в сражениях «Натиска» вы потеряете {{@ colorLegacy "
+"'EEEDE9E6'}}{{count}}{{/}} очков рейтинга."
 
 msgid "progressionTooltip/rankInactivity/header/active"
-msgstr "%(icon)s Ранговая неактивность влияет на ваш рейтинг."
+msgstr "{{icon}} Ранговая неактивность влияет на ваш рейтинг."
 
 msgid "progressionTooltip/rankInactivity/warning"
 msgstr "Проведите бой до конца дня, чтобы сохранить текущий ранг."
@@ -1909,12 +1946,12 @@ msgid "seasonStatistics/section/statistics/title"
 msgstr "СТАТИСТИКА СЕЗОНА"
 
 msgid "seasonStatistics/section/statistics/winSeries/additional"
-msgstr "Супервзводом: %(additional)s"
+msgstr "Взводом: %(additional)s"
 
 msgid "seasonStatistics/section/statistics/winSeries/main"
 msgstr ""
 "Серия побед\n"
-"(в одиночку / взводом)"
+"(в одиночку)"
 
 msgid "seasonStatistics/section/vehicles/battles"
 msgstr "Боёв"
@@ -2305,7 +2342,7 @@ msgstr "Полное расписание"
 msgid "tournament/visitShop/description/ols"
 msgstr ""
 "Если выбранная вами команда победит, вы получите уникальную золотую нашивку "
-"OLS 2026. Поддержите своих фаворитов!"
+"OLS 2027. Поддержите своих фаворитов!"
 
 msgid "tournament/visitShop/description/wci"
 msgstr ""
@@ -2347,7 +2384,7 @@ msgstr ""
 "рождением новых легенд!"
 
 msgid "tournamentsEntryPointTooltip/heading/ols"
-msgstr "Седьмой сезон OLS"
+msgstr "Восьмой сезон OLS"
 
 msgid "tournamentsEntryPointTooltip/heading/wci"
 msgstr "WCI 2026"
@@ -2493,61 +2530,27 @@ msgid "whatsNewView/banner/heading"
 msgstr "Насладитесь последними моментами года Феникса!"
 
 msgid "whatsNewView/banner/title/large"
-msgstr "СЕЗОН ЛАЗУРНОГО ФЕНИКСА"
+msgstr "СЕЗОН АЛОГО ФЕНИКСА"
 
 msgid "whatsNewView/banner/title/small"
 msgstr "НАТИСК. ЧТО НОВОГО?"
 
 msgid "whatsNewView/button/ok"
-msgstr "Раздуйте пламя!"
-
-msgid "whatsNewView/drawConditions/description"
-msgstr ""
-"Если по истечении времени ни одна из команд не победила однозначно, исход "
-"боя определяется по дополнительным критериям в следующем порядке: количество"
-" оставшихся машин, нанесённый урон, первая уничтоженная машина. Если ни одна"
-" команда не нанесла урона, объявляется ничья."
-
-msgid "whatsNewView/drawConditions/heading"
-msgstr "Обновлённое определение ничьей {{tag}}"
+msgstr "Зажгите в этом сезоне!"
 
 msgid "whatsNewView/mapChanges/heading"
 msgstr "Карты"
 
-msgid "whatsNewView/newLTRoles/description"
-msgstr ""
-"Обновление 2.4 включает новые роли для лёгких танков и ребаланс "
-"характеристик техники. Опробуйте их в бою!"
-
-msgid "whatsNewView/newLTRoles/heading"
-msgstr "Новые роли лёгких танков {{tag}}"
-
-msgid "whatsNewView/nightMaps/description"
-msgstr ""
-"Свежий геймплей на знакомых картах. Ночные условия, новые Наблюдательные "
-"посты, перемещение ключевых позиций и изменённые механики обнаружения. Всё "
-"это меняет ход боя, а внимательность, тайминг и тактические манёвры "
-"становятся важны как никогда."
-
-msgid "whatsNewView/nightMaps/heading"
-msgstr "Ночные карты уже здесь! {{tag}}"
-
-msgid "whatsNewView/noSuperPlatoons/description"
-msgstr ""
-"Из-за невысокой популярности супервзводы были отключены. Мы работаем над "
-"другими командными форматами в «Натиске». Турниры в формате 7 на 7 доступны "
-"на постоянной основе."
-
-msgid "whatsNewView/noSuperPlatoons/heading"
-msgstr "Супервзводов больше нет {{tag}}"
+msgid "whatsNewView/newVehicles/heading"
+msgstr "Новые машины, доступные в «Натиске»"
 
 msgid "whatsNewView/rentalVehicles/heading"
 msgstr "Арендная техника"
 
 msgid "whatsNewView/seasonalBalanceChanges/description"
 msgstr ""
-"• Карты: «Эрленберг» удалён. Ключевые позиции на карте «Аэродром» перемещены. На карте «Промзона» внесены незначительные изменения.\n"
-"• Техника: Vz. 60S Dravec удалён. Добавлен новый немецкий тяжёлый танк Kampfpanzer 67."
+"• Обновлён баланс навыков для следующих ролей: ТТ прорыва, ТТ поддержки, универсальные ТТ, СТ поддержки, снайперские СТ, снайперские ПТ-САУ.\n"
+"• Обновлён баланс ключевых позиций «Наблюдательный пост». Точные значения смотрите на странице события."
 
 msgid "whatsNewView/seasonalBalanceChanges/heading"
 msgstr "Сезонные балансные изменения {{tag}}"
@@ -2578,6 +2581,15 @@ msgstr "Переработано"
 
 msgid "whatsNewView/tag/seasonUpdate"
 msgstr "Сезонное обновление"
+
+msgid "whatsNewView/turnOver/description"
+msgstr ""
+"Перевернувшаяся техника будет автоматически возвращаться на гусеницы после "
+"небольшой задержки. Больше не придётся беспомощно лежать на боку до конца "
+"боя."
+
+msgid "whatsNewView/turnOver/heading"
+msgstr "Автоматическое восстановление после переворота {{tag}}"
 
 msgid "whatsNewView/watchVideo"
 msgstr "Смотреть видео"
@@ -2682,7 +2694,7 @@ msgid "yearlyRewards/stageDescription/active"
 msgstr "Активный этап"
 
 msgid "yearlyStatistics/battles"
-msgstr "Бои (один./взводн.)"
+msgstr "Бои (одиночные)"
 
 msgid "yearlyStatistics/generationOfStatistics"
 msgstr "Расчёт сезонной статистики..."
@@ -2700,13 +2712,13 @@ msgid "yearlyStatistics/rating"
 msgstr "Очки рейтинга"
 
 msgid "yearlyStatistics/seasonDate/0"
-msgstr "Осень 2025"
+msgstr "Осень 2026"
 
 msgid "yearlyStatistics/seasonDate/1"
-msgstr "Зима 2026"
+msgstr "Зима 2027"
 
 msgid "yearlyStatistics/seasonDate/2"
-msgstr "Весна 2026"
+msgstr "Весна 2027"
 
 msgid "yearlyStatistics/seasonDateInterval"
 msgstr "%(start)s–%(end)s"
@@ -2727,7 +2739,7 @@ msgid "yearlyStatistics/seasonStatus/end"
 msgstr "Завершён"
 
 msgid "yearlyStatistics/superPlatoonBattles"
-msgstr "Бои (супервзвод)"
+msgstr "Бои (взводные)"
 
 msgid "yearlyStatistics/wins"
 msgstr "Процент побед"

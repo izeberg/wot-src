@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging
 from frameworks.wulf import ViewSettings, Array
 from frameworks.wulf.view.array import fillStringsArray

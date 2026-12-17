@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<hint>
+		<clientSchema>hot_n_cold.gui.battle_hints.heat_lock_hints:heatLockHintSchema</clientSchema>
+		<props>
+			<name>heatLockAllyTeam</name>
+			<scope>hot_n_cold</scope>
+			<component>hotNColdHeatLockRibbon</component>
+			<priority>100</priority>
+		</props>
+		<sound>
+			<fx>ev_fep_hc_heat_lock_PC</fx>
+		</sound>
+		<lifecycle>
+			<showTime>
+				5.3
+				<!--BW_String-->
+			</showTime>
+		</lifecycle>
+		<history>
+			<perBattleCount>1</perBattleCount>
+		</history>
+	</hint>
+	<hint>
+		<clientSchema>hot_n_cold.gui.battle_hints.heat_lock_hints:heatLockHintSchema</clientSchema>
+		<props>
+			<name>heatLockEnemyTeam</name>
+			<scope>hot_n_cold</scope>
+			<component>hotNColdHeatLockRibbon</component>
+			<priority>100</priority>
+		</props>
+		<sound>
+			<fx>ev_fep_hc_heat_lock_NPC</fx>
+		</sound>
+		<lifecycle>
+			<showTime>
+				5.3
+				<!--BW_String-->
+			</showTime>
+		</lifecycle>
+		<history>
+			<perBattleCount>1</perBattleCount>
+		</history>
+	</hint>
+</root>

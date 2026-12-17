@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/german/G206_VK_29_01/normal/lod2/Hull</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-1.679766 -0.683927 -3.337054</min>
+		<max>1.679766 0.816432 3.319814</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/german/G206_VK_29_01/normal/lod1/Hull</nodefullVisual>
+</root>

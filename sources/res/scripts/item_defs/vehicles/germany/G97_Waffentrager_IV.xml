@@ -7434,32 +7434,35 @@
 					<slotType>attachment</slotType>
 					<slotId>38000</slotId>
 					<position>
-						-0.630312 1.466 -0.183907
+						-1.110999 1.381594 0.139
 						<!--BW_String-->
 					</position>
-					<rotation>-0 -0 0</rotation>
+					<rotation>0 0 -0</rotation>
 					<scale>1 1 1</scale>
 					<applyType>gunMantlet</applyType>
 					<size>medium</size>
 					<enableVisTunnel>true</enableVisTunnel>
-					<hangerId>2</hangerId>
+					<hangerId>1</hangerId>
 					<hangerRotation>
-						-0 -2.792527 0
+						0 -1.009673 0
 						<!--BW_String-->
 					</hangerRotation>
 				</slot>
 				<slot>
 					<slotType>attachment</slotType>
 					<slotId>38001</slotId>
-					<position>0.682914 1.466001 -0.261714</position>
-					<rotation>-0 -0 0</rotation>
+					<position>
+						1.176 1.123 0.237
+						<!--BW_String-->
+					</position>
+					<rotation>-0 0 0</rotation>
 					<scale>1 1 1</scale>
 					<applyType>turret</applyType>
 					<size>medium</size>
 					<enableVisTunnel>true</enableVisTunnel>
-					<hangerId>5</hangerId>
+					<hangerId>1</hangerId>
 					<hangerRotation>
-						-0 2.792527 0
+						0 1.063604 -0
 						<!--BW_String-->
 					</hangerRotation>
 				</slot>

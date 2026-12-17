@@ -585,6 +585,18 @@
 				</params>
 			</block>
 			<block>
+				<class>SetVariable</class>
+				<id>SetVariable_21</id>
+				<buddy>Variable_15</buddy>
+				<params>
+					<param>
+						EPhasedMechanicStateT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
 				<class>OnVehicleMechanicCommand</class>
 				<id>OnVehicleMechanicCommand_2</id>
 				<params>
@@ -733,17 +745,6 @@
 				<id>PlayGlobalSound_6</id>
 			</block>
 			<block>
-				<class>SwitchOnEnum</class>
-				<id>SwitchOnEnum_3</id>
-				<params>
-					<param>
-						EPhasedMechanicStateT
-						<name>Enum Type</name>
-						<type>TypeT</type>
-					</param>
-				</params>
-			</block>
-			<block>
 				<class>GetVariable</class>
 				<id>GetVariable_9</id>
 				<buddy>Variable_15</buddy>
@@ -751,6 +752,17 @@
 					<param>
 						EPhasedMechanicStateT
 						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>SwitchOnEnum</class>
+				<id>SwitchOnEnum_3</id>
+				<params>
+					<param>
+						EPhasedMechanicStateT
+						<name>Enum Type</name>
 						<type>TypeT</type>
 					</param>
 				</params>
@@ -1070,6 +1082,18 @@
 				<input>value</input>
 				<to>SetVariable_1</to>
 				<output>root</output>
+			</connection>
+			<connection>
+				<from>OnCombatThrottleState_1</from>
+				<input>input</input>
+				<to>SetVariable_21</to>
+				<output>onStatePrepared</output>
+			</connection>
+			<connection>
+				<from>OnCombatThrottleState_1</from>
+				<input>value</input>
+				<to>SetVariable_21</to>
+				<output>state</output>
 			</connection>
 			<connection>
 				<from>OnVehiclePassengerInfo_1</from>

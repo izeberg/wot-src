@@ -116,15 +116,42 @@ _TABS_SORT_ORDER = {GUI_ITEM_TYPE.ATTACHMENT: 1,
    GUI_ITEM_TYPE.MODIFICATION: 10}
 
 class _VehiclesFilter(object):
-    __slots__ = ('vehicles', )
 
     def __init__(self, invVehicles):
         self.vehicles = {nation:{level:[] for level in LEVELS_RANGE} for nation in nations.MAP}
+        self._vehiclesByCD = {}
         for vehicle in invVehicles:
             vehicleType = vehicle.descriptor.type
             self.vehicles[vehicleType.customizationNationID][vehicle.level].append(vehicle)
+            self._vehiclesByCD[vehicleType.compactDescr] = vehicle
 
     def getVehicles(self, item):
+        nationsVeh, levels = self.__getNationsAndLevels(item)
+        for nation in nationsVeh:
+            for level in levels:
+                for vehicle in self.vehicles[nation][level]:
+                    yield vehicle
+
+    def getInstallCandidates(self, item):
+        itemFilter = item.descriptor.filter
+        include = itemFilter.include if itemFilter is not None else None
+        if not include or not all(node.vehicles for node in include):
+            for vehicle in self.getVehicles(item):
+                yield vehicle
+
+            return
+        seen = set()
+        for node in include:
+            for vehCD in node.vehicles:
+                vehicle = self._vehiclesByCD.get(vehCD)
+                if vehicle is not None and vehCD not in seen:
+                    seen.add(vehCD)
+                    yield vehicle
+
+        return
+
+    @staticmethod
+    def __getNationsAndLevels(item):
         itemFilter = item.descriptor.filter
         levels = []
         nationsVeh = []
@@ -137,12 +164,7 @@ class _VehiclesFilter(object):
 
         levels = levels or LEVELS_RANGE
         nationsVeh = nationsVeh or nations.MAP.keys()
-        for nation in nationsVeh:
-            for level in levels:
-                for vehicle in self.vehicles[nation][level]:
-                    yield vehicle
-
-        return
+        return (nationsVeh, levels)
 
 
 def _getCustomizationCriteria(invVehicles):
@@ -153,7 +175,7 @@ def _getCustomizationCriteria(invVehicles):
             if boundVehicles:
                 inventoryVehicles = set(vehicle.intCD for vehicle in invVehicles.getVehicles(item))
                 return not boundVehicles.issubset(inventoryVehicles)
-        return all(not item.mayInstall(vehicle) for vehicle in invVehicles.getVehicles(item))
+        return all(not item.mayInstall(vehicle) for vehicle in invVehicles.getInstallCandidates(item))
 
     return criteria
 
@@ -161,6 +183,18 @@ def _getCustomizationCriteria(invVehicles):
 class StorageCategoryCustomizationView(StorageCategoryCustomizationViewMeta):
     _service = dependency.descriptor(ICustomizationService)
     filterItems = _TYPE_FILTER_ITEMS
+
+    def __init__(self, *args, **kwargs):
+        super(StorageCategoryCustomizationView, self).__init__(*args, **kwargs)
+        self.__vehiclesFilter = None
+        self.__vehiclesFilterSource = None
+        return
+
+    def _dispose(self):
+        self.__vehiclesFilter = None
+        self.__vehiclesFilterSource = None
+        super(StorageCategoryCustomizationView, self)._dispose()
+        return
 
     @dependency.replace_none_kwargs(c11nService=ICustomizationService)
     def navigateToCustomization(self, c11nService=None):
@@ -210,8 +244,14 @@ class StorageCategoryCustomizationView(StorageCategoryCustomizationViewMeta):
     def _getRequestCriteria(self, invVehicles):
         criteria = REQ_CRITERIA.CUSTOMIZATION.FULL_INVENTORY
         if invVehicles:
-            criteria |= REQ_CRITERIA.CUSTOM(_getCustomizationCriteria(_VehiclesFilter(invVehicles)))
+            criteria |= REQ_CRITERIA.CUSTOM(_getCustomizationCriteria(self.__getVehiclesFilter(invVehicles)))
         return criteria
+
+    def __getVehiclesFilter(self, invVehicles):
+        if self.__vehiclesFilter is None or self.__vehiclesFilterSource is not invVehicles:
+            self.__vehiclesFilter = _VehiclesFilter(invVehicles)
+            self.__vehiclesFilterSource = invVehicles
+        return self.__vehiclesFilter
 
     def _getInvVehicleCriteria(self):
         criteria = REQ_CRITERIA.INVENTORY
@@ -246,11 +286,12 @@ class StorageCategoryCustomizationView(StorageCategoryCustomizationViewMeta):
              self._getVO(item)]
         else:
             voList = []
-            inventoryVehicles = tuple(_VehiclesFilter(self._invVehicles).getVehicles(item))
+            vehiclesFilter = self.__getVehiclesFilter(self._invVehicles)
             if item.boundInventoryCount() > 0:
+                inventoryVehicles = tuple(vehiclesFilter.getVehicles(item))
                 vehicleDiff = item.getBoundVehicles().difference(vehicle.intCD for vehicle in inventoryVehicles)
                 voList = [ self._getVO(item, vehicle) for vehicle in vehicleDiff if item.boundInventoryCount(vehicle) ]
-            if item.inventoryCount > 0 and all(not item.mayInstall(vehicle) for vehicle in inventoryVehicles):
+            if item.inventoryCount > 0 and all(not item.mayInstall(vehicle) for vehicle in vehiclesFilter.getInstallCandidates(item)):
                 voList.append(self._getVO(item))
         return voList
 

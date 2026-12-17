@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.Scaleform.framework import ScopeTemplates
 from gui.Scaleform.framework.entities.View import ViewKey
 from gui.impl.gen import R

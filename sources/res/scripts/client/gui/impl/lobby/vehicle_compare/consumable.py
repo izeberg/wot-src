@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.Scaleform.daapi.view.lobby.vehicle_compare import cmp_helpers
 from gui.impl.lobby.tank_setup.array_providers.consumable import ConsumableDeviceProvider
 from gui.impl.lobby.tank_setup.configurations.consumable import ConsumableTabsController, ConsumableTabs

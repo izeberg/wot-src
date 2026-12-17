@@ -1,6 +1,7 @@
 package net.wg.gui.lobby.personalMissions.components.chainsPanel
 {
    import flash.display.MovieClip;
+   import flash.events.MouseEvent;
    import flash.filters.DropShadowFilter;
    import net.wg.data.constants.ComponentState;
    import net.wg.gui.components.controls.SoundButtonEx;
@@ -16,6 +17,8 @@ package net.wg.gui.lobby.personalMissions.components.chainsPanel
       private static const STATE_UNTOGGLE:String = "untoggle";
       
       private static const TUTORIAL_TEXT_STYLE_FILTER:DropShadowFilter = new DropShadowFilter(0,0,16711680,1,16,16,2,2);
+      
+      private static const MUTED_SOUND_TYPES:Array = [MouseEvent.MOUSE_DOWN];
        
       
       public var background:MovieClip;
@@ -33,7 +36,7 @@ package net.wg.gui.lobby.personalMissions.components.chainsPanel
       public function ChainButton()
       {
          super();
-         soundEnabled = false;
+         mutedSoundTypes = MUTED_SOUND_TYPES;
       }
       
       override protected function showTooltip() : void
@@ -65,9 +68,8 @@ package net.wg.gui.lobby.personalMissions.components.chainsPanel
       
       override protected function setState(param1:String) : void
       {
-         var _loc3_:Boolean = false;
          var _loc2_:String = param1;
-         _loc3_ = selected && (param1 == ComponentState.TOGGLE || param1 == ComponentState.SELECTING);
+         var _loc3_:Boolean = selected && (param1 == ComponentState.TOGGLE || param1 == ComponentState.SELECTING);
          var _loc4_:Boolean = !selected && (param1 == ComponentState.TOGGLE || param1 == ComponentState.SELECTING);
          this.background.visible = !selected;
          if(_loc3_)

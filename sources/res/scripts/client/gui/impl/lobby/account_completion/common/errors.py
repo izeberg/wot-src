@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.backport import text as loc
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.account_completion.common.field_email_model import FieldEmailModel

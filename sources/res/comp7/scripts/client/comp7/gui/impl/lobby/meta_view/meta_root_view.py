@@ -9,6 +9,7 @@ from comp7.gui.impl.gen.view_models.views.lobby.meta_view.root_view_model import
 from comp7.gui.impl.gen.view_models.views.lobby.meta_view.tab_model import TabModel
 from comp7.gui.impl.gen.view_models.views.lobby.season_model import SeasonState
 from comp7.gui.impl.gen.view_models.views.lobby.year_model import YearState
+from comp7.gui.impl.lobby.comp7_helpers import comp7_shared
 from comp7.gui.impl.lobby.comp7_helpers.comp7_lobby_sounds import getComp7MetaSoundSpace, playComp7MetaViewTabSound
 from comp7.gui.impl.lobby.meta_view.pages.leaderboard_page import LeaderboardPage
 from comp7.gui.impl.lobby.meta_view.pages.progression_page import ProgressionPage
@@ -160,6 +161,7 @@ class MetaRootView(ViewImpl, BaseStateObserver):
         self.__products = self.__comp7ShopController.getProducts()
         self.updateTabNotifications()
         comp7_core_model_helpers.setScheduleInfo(self.viewModel.scheduleInfo, self.__comp7Controller, COMP7_TOOLTIPS.COMP7_CALENDAR_DAY_INFO, SeasonState, YearState, SeasonName)
+        self.__updateSeasonEnd()
         self.__updateWeeklyQuestsClaimRewardsModel()
         self.__addListeners()
         return
@@ -176,6 +178,7 @@ class MetaRootView(ViewImpl, BaseStateObserver):
         self.viewModel.sidebar.onSideBarTabChange += self.__onSideBarTabChanged
         self.viewModel.scheduleInfo.season.pollServerTime += self.__onScheduleUpdated
         self.__comp7Controller.onModeConfigChanged += self.__onScheduleUpdated
+        self.__comp7Controller.onModeConfigChanged += self.__updateSeasonEnd
         self.__comp7Controller.onStatusUpdated += self.__onStatusUpdated
         self.__comp7Controller.onOfflineStatusUpdated += self.__onOfflineStatusUpdated
         self.__comp7ShopController.onShopStateChanged += self.__onShopStateChanged
@@ -191,6 +194,7 @@ class MetaRootView(ViewImpl, BaseStateObserver):
         self.viewModel.sidebar.onSideBarTabChange -= self.__onSideBarTabChanged
         self.viewModel.scheduleInfo.season.pollServerTime -= self.__onScheduleUpdated
         self.__comp7Controller.onModeConfigChanged -= self.__onScheduleUpdated
+        self.__comp7Controller.onModeConfigChanged -= self.__updateSeasonEnd
         self.__comp7Controller.onStatusUpdated -= self.__onStatusUpdated
         self.__comp7Controller.onOfflineStatusUpdated -= self.__onOfflineStatusUpdated
         self.__comp7ShopController.onShopStateChanged -= self.__onShopStateChanged
@@ -218,10 +222,14 @@ class MetaRootView(ViewImpl, BaseStateObserver):
             showHangar()
         else:
             comp7_core_model_helpers.setScheduleInfo(self.viewModel.scheduleInfo, self.__comp7Controller, COMP7_TOOLTIPS.COMP7_CALENDAR_DAY_INFO, SeasonState, YearState, SeasonName)
+            self.__updateSeasonEnd()
 
     def __onOfflineStatusUpdated(self):
         if self.__comp7Controller.isOffline:
             showHangar()
+
+    def __updateSeasonEnd(self, *_):
+        self.viewModel.setIsSeasonEnd(comp7_shared.isSeasonEnd())
 
     def __updateWeeklyQuestsClaimRewardsModel(self):
         rewardsCount = Comp7SelectableRewardManager.getRemainedChoicesForFeature()

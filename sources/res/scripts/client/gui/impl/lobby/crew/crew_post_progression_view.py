@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import lfilter
 from frameworks.wulf import ViewSettings, ViewFlags, WindowFlags, WindowLayer
 from gui import SystemMessages
 from gui.impl import backport
@@ -13,7 +15,7 @@ from items.components.crew_books_constants import CREW_BOOK_RARITY
 from helpers import dependency
 from skeletons.gui.impl import IGuiLoader
 from skeletons.gui.shared import IItemsCache
-from crew_sounds import CREW_SOUND_OVERLAY_SPACE
+from gui.impl.lobby.crew.crew_sounds import CREW_SOUND_OVERLAY_SPACE
 from PlayerEvents import g_playerEvents
 
 class CrewPostProgressionView(ViewImpl):
@@ -52,11 +54,11 @@ class CrewPostProgressionView(ViewImpl):
           'stats.XPpp', self.__onUpdateXpp),)
 
     def __amountXpForBook(self):
-        return self.__itemsCache.items.getItems(GUI_ITEM_TYPE.CREW_BOOKS, REQ_CRITERIA.CREW_ITEM.BOOK_RARITIES(CREW_BOOK_RARITY.UNIVERSAL_GUIDE)).values()[0].getXP()
+        return next(iter(self.__itemsCache.items.getItems(GUI_ITEM_TYPE.CREW_BOOKS, REQ_CRITERIA.CREW_ITEM.BOOK_RARITIES(CREW_BOOK_RARITY.UNIVERSAL_GUIDE)).values())).getXP()
 
     def __setPause(self, vm):
         tmen = self.__itemsCache.items.getTankmen(REQ_CRITERIA.TANKMAN.IS_POST_PROGRESSION_AVAILABLE | REQ_CRITERIA.TANKMAN.ACTIVE).values()
-        tmenWithLowEfficiency = filter(REQ_CRITERIA.TANKMAN.IS_LOW_EFFICIENCY, tmen)
+        tmenWithLowEfficiency = lfilter(REQ_CRITERIA.TANKMAN.IS_LOW_EFFICIENCY, tmen)
         reason = PauseReasonType.NONE
         if not tmen:
             reason = PauseReasonType.RETIRE

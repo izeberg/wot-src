@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from collections import namedtuple
 import logging, typing
 from frameworks.wulf import ViewFlags, ViewSettings
@@ -15,7 +16,6 @@ from gui.impl.gen.view_models.constants.dialog_presets import DialogPresets
 from gui.impl.pub import ViewImpl
 from gui.impl.gen.view_models.views.lobby.customization.customization_cart.cart_model import CartModel
 from gui.impl.gen.view_models.views.lobby.customization.customization_cart.cart_slot_model import CartSlotModel
-from gui.impl.gen.view_models.views.lobby.customization.customization_cart.cart_season_model import CartSeasonModel
 from gui.Scaleform.daapi.view.dialogs.ExchangeDialogMeta import InfoItemBase
 from gui.shop import showBuyGoldForCustomization
 from gui.customization.processors.cart import SeparateItemsProcessor, StyleItemsProcessor, EditableStyleItemsProcessor
@@ -30,7 +30,6 @@ from gui.shared.gui_items.customization import CustomizationTooltipContext
 from shared_utils import first
 from vehicle_outfit.outfit import Area
 from gui.shared.money import Currency
-from gui.shared.utils.graphics import isRendererPipelineDeferred
 from items.components.c11n_constants import SeasonType
 from helpers import dependency, uniprof
 from skeletons.gui.customization import ICustomizationService
@@ -45,6 +44,7 @@ from gui.impl.gen import R
 from tutorial.hints_manager import HINT_SHOWN_STATUS
 if typing.TYPE_CHECKING:
     from gui.impl.gen.view_models.views.lobby.customization.customization_cart.cart_seasons_model import CartSeasonsModel
+    from gui.impl.gen.view_models.views.lobby.customization.customization_cart.cart_season_model import CartSeasonModel
 _logger = logging.getLogger(__name__)
 _SelectItemData = namedtuple('_SelectItemData', (
  'season', 'quantity', 'purchaseIndices', 'idx', 'intCD', 'dependents', 'dependentOn'))
@@ -225,7 +225,7 @@ class CustomizationCartView(ViewImpl):
         purchase.setIsGoldPrice(Currency.GOLD in shortage.getCurrency())
         purchase.setPurchasedCount(cart.boughtCount)
         model.setIsAnySelected(isAnySelected)
-        model.setIsRendererPipelineDeferred(isRendererPipelineDeferred())
+        model.setIsRendererPipelineDeferred(True)
 
     def __addListeners(self):
         model = self.viewModel
@@ -456,8 +456,7 @@ class _ItemUIDataPacker(_BaseUIDataPacker):
         else:
             model.setIcon(item.iconUrl)
         model.setRarity(item.rarity)
-        canShow = item.itemTypeID == GUI_ITEM_TYPE.MODIFICATION or item.itemTypeID == GUI_ITEM_TYPE.PROJECTION_DECAL and item.isProgressive
-        model.setShowUnsupportedAlert(canShow and not isRendererPipelineDeferred())
+        model.setShowUnsupportedAlert(False)
         isSpecial = item.isVehicleBound and (item.buyCount > 0 or item.inventoryCount > 0) and not item.isProgressionAutoBound or item.isLimited and item.buyCount > 0
         model.setIsSpecial(isSpecial)
         return model

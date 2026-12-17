@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodelessVisual>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/crash/lod2/Gun_01</nodelessVisual>
+	<tank>true</tank>
+	<parent>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/crash/lod3/Gun_01</parent>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-0.358907 -0.307888 -1.610970</min>
+		<max>0.358713 0.300266 5.427276</max>
+	</visibilityBox>
+</root>

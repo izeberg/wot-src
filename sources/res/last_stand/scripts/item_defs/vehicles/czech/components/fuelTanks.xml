@@ -2,6 +2,8 @@
 <root>
 	<ids>
 		<Large_LS_BOT>5999</Large_LS_BOT>
+		<Heavy_LS_BOT>6000</Heavy_LS_BOT>
+		<Average_LS_BOT>6001</Average_LS_BOT>
 	</ids>
 	<shared>
 		<Large_LS_BOT>
@@ -16,5 +18,29 @@
 				<!--BW_String-->
 			</repairCost>
 		</Large_LS_BOT>
+		<Heavy_LS_BOT>
+			<tags/>
+			<price>100</price>
+			<notInShop>True</notInShop>
+			<weight>275</weight>
+			<maxHealth>175</maxHealth>
+			<maxRegenHealth>70</maxRegenHealth>
+			<repairCost>
+				1.0
+				<!--BW_String-->
+			</repairCost>
+		</Heavy_LS_BOT>
+		<Average_LS_BOT>
+			<tags/>
+			<price>100</price>
+			<weight>250</weight>
+			<maxHealth>150</maxHealth>
+			<maxRegenHealth>60</maxRegenHealth>
+			<repairCost>
+				1.0
+				<!--BW_String-->
+			</repairCost>
+			<notInShop>True</notInShop>
+		</Average_LS_BOT>
 	</shared>
 </root>

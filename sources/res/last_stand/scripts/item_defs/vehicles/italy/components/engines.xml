@@ -4,6 +4,8 @@
 		<MB_838_LS_BOT>6002</MB_838_LS_BOT>
 		<SPA_343_LS_BOT>6500</SPA_343_LS_BOT>
 		<FIAT_RA1050I_C_A_LS_BOT>6501</FIAT_RA1050I_C_A_LS_BOT>
+		<MB_837_Ea_It12_Prototipo_Standard_B_LS_BOT>6000</MB_837_Ea_It12_Prototipo_Standard_B_LS_BOT>
+		<Daimler_Benz_Typ_MB_838_It15_Rinoceronte_LS_BOT>6001</Daimler_Benz_Typ_MB_838_It15_Rinoceronte_LS_BOT>
 	</ids>
 	<shared>
 		<MB_838_LS_BOT>
@@ -66,5 +68,45 @@
 			<rpm_min>460</rpm_min>
 			<rpm_max>2125</rpm_max>
 		</FIAT_RA1050I_C_A_LS_BOT>
+		<MB_837_Ea_It12_Prototipo_Standard_B_LS_BOT>
+			<userString>#italy_vehicles:MB_837_Ea</userString>
+			<tags>diesel</tags>
+			<level>9</level>
+			<price>115000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_mtu_mb_838_PC</wwsoundPC>
+			<wwsoundNPC>eng_mtu_mb_838_NPC</wwsoundNPC>
+			<power>690</power>
+			<weight>1420</weight>
+			<maxHealth>360</maxHealth>
+			<maxRegenHealth>170</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<fireStartingChance>
+				0.1
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>305</rpm_min>
+			<rpm_max>2285</rpm_max>
+		</MB_837_Ea_It12_Prototipo_Standard_B_LS_BOT>
+		<Daimler_Benz_Typ_MB_838_It15_Rinoceronte_LS_BOT>
+			<userString>#italy_vehicles:Daimler_Benz_Typ_MB_838</userString>
+			<tags>diesel</tags>
+			<level>10</level>
+			<price>129000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_mtu_mb_838_PC</wwsoundPC>
+			<wwsoundNPC>eng_mtu_mb_838_NPC</wwsoundNPC>
+			<power>700</power>
+			<weight>2500</weight>
+			<maxHealth>360</maxHealth>
+			<maxRegenHealth>180</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<fireStartingChance>
+				0.1
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>300</rpm_min>
+			<rpm_max>2300</rpm_max>
+		</Daimler_Benz_Typ_MB_838_It15_Rinoceronte_LS_BOT>
 	</shared>
 </root>

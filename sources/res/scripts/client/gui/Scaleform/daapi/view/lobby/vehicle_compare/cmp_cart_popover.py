@@ -8,7 +8,7 @@ from gui.Scaleform.locale.RES_ICONS import RES_ICONS
 from gui.Scaleform.locale.VEH_COMPARE import VEH_COMPARE
 from gui.prb_control.dispatcher import g_prbLoader
 from gui.shared.event_dispatcher import showVehicleCompare
-from gui.shared.formatters import text_styles
+from gui.shared.formatters import icons, text_styles
 from gui.shared.gui_items.Vehicle import getTypeSmallIconPath
 from helpers import dependency
 from helpers.i18n import makeString as _ms
@@ -76,22 +76,20 @@ class VehicleCompareCartPopover(VehicleCompareCartPopoverMeta):
     def __updateButtonsState(self):
         count = self.comparisonBasket.getVehiclesCount()
         buttonsEnabled = count > 0
+        addBtnLabel = _ms(VEH_COMPARE.CARTPOPOVER_GOTOCOMPAREBTN_LABEL, value=count)
         if self.comparisonBasket.isFull():
             addBtnTT = VEH_COMPARE.CARTPOPOVER_FULLBASKETCMPBTN_TOOLTIP
-            addBtnIcon = RES_ICONS.MAPS_ICONS_LIBRARY_ALERTICON
+            addBtnLabel = text_styles.concatStylesWithSpace(icons.alert(), addBtnLabel)
         else:
             addBtnTT = VEH_COMPARE.CARTPOPOVER_OPENCMPBTN_TOOLTIP
-            addBtnIcon = None
         isNavigationEnabled = not g_prbLoader.getDispatcher().getFunctionalState().isNavigationDisabled()
-        self.as_updateToCmpBtnPropsS({'btnLabel': _ms(VEH_COMPARE.CARTPOPOVER_GOTOCOMPAREBTN_LABEL, value=count), 
+        self.as_updateToCmpBtnPropsS({'btnLabel': addBtnLabel, 
            'btnTooltip': addBtnTT, 
-           'btnEnabled': buttonsEnabled and isNavigationEnabled, 
-           'btnIcon': addBtnIcon})
+           'btnEnabled': buttonsEnabled and isNavigationEnabled})
         isBasketLocked = self.comparisonBasket.isLocked
         self.as_updateClearBtnPropsS({'btnLabel': VEH_COMPARE.CARTPOPOVER_REMOVEALLBTN_LABEL, 
            'btnTooltip': VEH_COMPARE.CARTPOPOVER_REMOVEBTNLOCKED_TOOLTIP if isBasketLocked else VEH_COMPARE.CARTPOPOVER_REMOVEALLBTN_TOOLTIP, 
            'btnEnabled': buttonsEnabled and not isBasketLocked})
-        return
 
     def __onServerSettingChanged(self, diff):
         if 'sessionStats' in diff or ('sessionStats', '_r') in diff:

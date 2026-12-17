@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging
 from functools import partial
 from account_helpers.offers.events_data import OfferGift, OfferEventData

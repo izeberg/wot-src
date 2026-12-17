@@ -200,6 +200,7 @@ class LobbyContext(ILobbyContext):
             confirmed = yield confirmator()
             if not confirmed:
                 callback(False)
+                return
 
         callback(True)
 
@@ -217,6 +218,7 @@ class LobbyContext(ILobbyContext):
             confirmed = yield confirmator()
             if not confirmed:
                 callback(False)
+                return
 
         callback(True)
 
@@ -234,6 +236,7 @@ class LobbyContext(ILobbyContext):
             confirmed = yield confirmator()
             if not confirmed:
                 callback(False)
+                return
 
         callback(True)
 

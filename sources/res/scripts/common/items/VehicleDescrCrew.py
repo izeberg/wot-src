@@ -48,6 +48,7 @@ class VehicleDescrCrew(object):
         self._useCachedLevelIncrease = False
         self.lastUsedLevels = {}
         self._extendedSkills = {}
+        self._extendedSkillProcessors = {}
         self._disabledProcessorsBySkillName = {
          'radioman_finder'}
         return
@@ -70,10 +71,10 @@ class VehicleDescrCrew(object):
             return
 
     def callSkillProcessor(self, skillName, *args):
+        skillProcessor = self._extendedSkillProcessors.get(skillName) or self._skillProcessors.get(skillName)
+        if skillProcessor is None or skillName in self._disabledProcessorsBySkillName:
+            return
         try:
-            skillProcessor = self._skillProcessors.get(skillName)
-            if skillProcessor is None or skillName in self._disabledProcessorsBySkillName:
-                return
             equipment = self._boostedSkills.get(skillName)
             if equipment is not None:
                 equipment.updateCrewSkill(*args)
@@ -87,13 +88,13 @@ class VehicleDescrCrew(object):
     def extendSkillProcessor(self, skillName, skillData, skillProcessor):
         if not skillData or skillName in self._skills:
             return
-        self._skillProcessors[skillName] = skillProcessor
+        self._extendedSkillProcessors[skillName] = skillProcessor
         self._extendedSkills[skillName] = skillData
         self._factorsDirty = True
 
     def contractSkillProcessor(self, skillName):
-        if skillName in self._skillProcessors:
-            self._skillProcessors.pop(skillName)
+        if skillName in self._extendedSkillProcessors:
+            self._extendedSkillProcessors.pop(skillName)
         if skillName in self._extendedSkills:
             self._extendedSkills.pop(skillName)
         self._factorsDirty = True

@@ -4274,6 +4274,15 @@
 					<applyType>universal</applyType>
 					<size>small</size>
 				</slot>
+				<slot>
+					<slotType>attachment</slotType>
+					<slotId>38003</slotId>
+					<attachNode>HP_sword</attachNode>
+					<position>0 0 0</position>
+					<rotation>0 0 0</rotation>
+					<hiddenForUser>true</hiddenForUser>
+					<scale>1 1 1</scale>
+				</slot>
 			</customizationSlots>
 			<customization>
 				<customizableVehicleAreas>

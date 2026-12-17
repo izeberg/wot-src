@@ -4,6 +4,16 @@ BATTLE_RESULTS = [
  (
   'comp7PrestigePoints', int, 0, None, 'sum', ENTRY_TYPE.VEHICLE_ALL),
  (
+  'comp7PrestigePointsCausingDamage', int, 0, None, 'skip', ENTRY_TYPE.VEHICLE_SELF),
+ (
+  'comp7PrestigePointsReconAssist', int, 0, None, 'skip', ENTRY_TYPE.VEHICLE_SELF),
+ (
+  'comp7PrestigePointsBattleAssist', int, 0, None, 'skip', ENTRY_TYPE.VEHICLE_SELF),
+ (
+  'comp7PrestigePointsSupport', int, 0, None, 'skip', ENTRY_TYPE.VEHICLE_SELF),
+ (
+  'comp7PrestigePointsTacticalActivity', int, 0, None, 'skip', ENTRY_TYPE.VEHICLE_SELF),
+ (
   'roleSkillUsed', int, 0, None, 'sum', ENTRY_TYPE.VEHICLE_ALL),
  (
   'healthRepair', int, 0, None, 'sum', ENTRY_TYPE.VEHICLE_ALL),

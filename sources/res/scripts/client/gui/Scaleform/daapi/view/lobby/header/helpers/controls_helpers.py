@@ -22,6 +22,10 @@ class ILobbyHeaderControlsHelper(object):
         raise NotImplementedError
 
     @classmethod
+    def getFightControlTooltipContentId(cls, prbValidation, isInSquad, isFightBtnDisabled, isNavigationEnabled):
+        return 0
+
+    @classmethod
     def getSquadControlTooltipData(cls, prbValidation, isInSquad):
         raise NotImplementedError
 

@@ -1,9 +1,13 @@
 from __future__ import absolute_import
+import typing
 from collections import namedtuple
 from string import Template
+from past.builtins import basestring
 from chat_commands_consts import BATTLE_CHAT_COMMAND_NAMES, CHAT_COMMANDS_THAT_IGNORE_COOLDOWNS, GENERIC_MESSENGER_ARGS
 from constants import IS_CLIENT, IS_CHINA
 from math_common import decimal_round
+if typing.TYPE_CHECKING:
+    from typing import Any, Optional
 _g_id = None
 
 def _makeID(start=None, range=None):
@@ -76,6 +80,18 @@ class MESSENGER_LIMITS():
 
 VOIP_CREDS_MODE_DEFAULT = 0
 VOIP_CREDS_MODE_CHANNEL_REFRESH = 1
+_LIVEKIT_SESSION_IDENTITY_PREFIX = 's'
+
+def makeLiveKitSessionIdentity(avatarSessionID):
+    return _LIVEKIT_SESSION_IDENTITY_PREFIX + avatarSessionID
+
+
+def getSessionIDFromLiveKitIdentity(identity):
+    if isinstance(identity, basestring) and identity.startswith(_LIVEKIT_SESSION_IDENTITY_PREFIX):
+        return str(identity[len(_LIVEKIT_SESSION_IDENTITY_PREFIX):]) or None
+    else:
+        return
+
 
 class MESSENGER_ACTION_IDS():
     RESPONSE_SUCCESS = _makeID(start=0)

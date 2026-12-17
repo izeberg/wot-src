@@ -797,6 +797,13 @@
 			<attachmentLogic>prefab</attachmentLogic>
 		</attachment>
 		<attachment>
+			<id>176</id>
+			<name>F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst</name>
+			<modelName>particles/Tank/customization/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst.prefab</modelName>
+			<hangarModelName>particles/Tank/customization/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_hangar.prefab</hangarModelName>
+			<attachmentLogic>prefab</attachmentLogic>
+		</attachment>
+		<attachment>
 			<id>177</id>
 			<name>GB142_FV230_Canopener_KS_3Dst</name>
 			<modelName>particles/Tank/customization/GB142_FV230_Canopener_KS_3Dst/GB142_FV230_Canopener_KS_3Dst.prefab</modelName>
@@ -830,6 +837,12 @@
 			<modelName>particles/Tank/customization/Ch47_BZ_176_KS_3Dst/Ch47_BZ_176_KS_3Dst.prefab</modelName>
 			<hangarModelName>particles/Tank/customization/Ch47_BZ_176_KS_3Dst/Ch47_BZ_176_KS_3Dst_hangar.prefab</hangarModelName>
 			<attachmentLogic>prefab</attachmentLogic>
+		</attachment>
+		<attachment>
+			<id>211</id>
+			<name>GB130_FV225_Collector_DMC_3Dst_Sword</name>
+			<modelName>vehicles/british/GB130_FV225_Collector/_skins/GB130_FV225_Collector_DMC_3Dst/normal/lod0/sword.model</modelName>
+			<attachmentLogic>flagPart</attachmentLogic>
 		</attachment>
 		<attachment>
 			<id>195</id>
@@ -920,6 +933,27 @@
 			<attachmentLogic>prefab</attachmentLogic>
 		</attachment>
 		<attachment>
+			<id>201</id>
+			<name>G198_Kampfpanzer_67_HO26_3Dst</name>
+			<modelName>particles/Tank/customization/G198_Kampfpanzer_67_HO26_3Dst/G198_Kampfpanzer_67_HO26_3Dst.prefab</modelName>
+			<hangarModelName>particles/Tank/customization/G198_Kampfpanzer_67_HO26_3Dst/G198_Kampfpanzer_67_HO26_3Dst_hangar.prefab</hangarModelName>
+			<attachmentLogic>prefab</attachmentLogic>
+		</attachment>
+		<attachment>
+			<id>202</id>
+			<name>J40_Type_71_HO26_3Dst</name>
+			<modelName>particles/Tank/customization/J40_Type_71_HO26_3Dst/J40_Type_71_HO26_3Dst.prefab</modelName>
+			<hangarModelName>particles/Tank/customization/J40_Type_71_HO26_3Dst/J40_Type_71_HO26_3Dst_hangar.prefab</hangarModelName>
+			<attachmentLogic>prefab</attachmentLogic>
+		</attachment>
+		<attachment>
+			<id>203</id>
+			<name>R148_Object_430_U_HO26_3Dst</name>
+			<modelName>particles/Tank/customization/R148_Object_430_U_HO26_3Dst/R148_Object_430_U_HO26_3Dst.prefab</modelName>
+			<hangarModelName/>
+			<attachmentLogic>prefab</attachmentLogic>
+		</attachment>
+		<attachment>
 			<id>204</id>
 			<name>G183_Fossa_VM_68_3Dst</name>
 			<modelName>particles/Tank/customization/G183_Fossa_VM_68_3Dst/G183_Fossa_VM_68_3Dst.prefab</modelName>
@@ -939,6 +973,20 @@
 			<modelName>particles/Tank/rocket_accelerator/G204_PzVI_Tiger_P_CFE_A_Rocket.prefab</modelName>
 			<attachmentLogic>prefab</attachmentLogic>
 			<hangarModelName/>
+		</attachment>
+		<attachment>
+			<id>208</id>
+			<name>GB120_Concept_No_5_HO26_3Dst</name>
+			<modelName>particles/Tank/customization/GB120_Concept_No_5_HO26_3Dst/GB120_Concept_No_5_HO26_3Dst.prefab</modelName>
+			<hangarModelName>particles/Tank/customization/GB120_Concept_No_5_HO26_3Dst/GB120_Concept_No_5_HO26_3Dst_hangar.prefab</hangarModelName>
+			<attachmentLogic>prefab</attachmentLogic>
+		</attachment>
+		<attachment>
+			<id>209</id>
+			<name>F64_AMX_50Fosh_HO26_3Dst</name>
+			<modelName>particles/Tank/customization/F64_AMX_50Fosh_HO26_3Dst/F64_AMX_50Fosh_HO26_3Dst.prefab</modelName>
+			<hangarModelName>particles/Tank/customization/F64_AMX_50Fosh_HO26_3Dst/F64_AMX_50Fosh_HO26_3Dst_hangar.prefab</hangarModelName>
+			<attachmentLogic>prefab</attachmentLogic>
 		</attachment>
 	</itemGroup>
 </root>

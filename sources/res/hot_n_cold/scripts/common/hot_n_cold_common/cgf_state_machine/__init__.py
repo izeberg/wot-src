@@ -1,0 +1,8 @@
+from __future__ import absolute_import
+from .transitions import damage_transition, expiry_transition, heat_lock_expiry_transition, heat_lock_transition
+from cgf_state_machine.registrar import TransitionsRegistrar
+g_transitionsRegistrar = TransitionsRegistrar()
+g_transitionsRegistrar.regTransitionsFromModule(damage_transition)
+g_transitionsRegistrar.regTransitionsFromModule(expiry_transition)
+g_transitionsRegistrar.regTransitionsFromModule(heat_lock_expiry_transition)
+g_transitionsRegistrar.regTransitionsFromModule(heat_lock_transition)

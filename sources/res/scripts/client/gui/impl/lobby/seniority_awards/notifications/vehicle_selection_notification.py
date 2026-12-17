@@ -23,15 +23,20 @@ class VehicleSelectionNotification(NotificationBase):
          (
           self.viewModel.onClick, self.__onClick),
          (
-          self.viewModel.onClose, self.__onClose))
+          self.viewModel.onClose, self.__onClose),
+         (
+          self.__seniorityAwardsController.onEntryPointUpdated, self._update))
 
     def _update(self):
         data = self._getPayload()
         with self.viewModel.transaction() as (tx):
             tx.setIsPopUp(self._isPopUp)
             tx.setCount(data.get('count', 0))
+            tx.setIsDisabled(not self.__seniorityAwardsController.isEntryPointActive)
 
     def __onClick(self):
+        if not self.__seniorityAwardsController.isEntryPointActive:
+            return
         self.__uiVehicleSelectionNotificationLogger.handleClickAction()
         if self.__seniorityAwardsController.isVehicleSelectionAvailable:
             showSeniorityRewardVehiclesWindow()

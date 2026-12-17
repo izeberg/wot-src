@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
+	<xmlns:xmlref>http://bwt/xmlref</xmlns:xmlref>
 	<ids>
 		<FuG2>1</FuG2>
 		<FuG5>2</FuG5>
@@ -77,9 +78,12 @@
 		<SEM25_1_CFE_A>285</SEM25_1_CFE_A>
 		<Fu_57>286</Fu_57>
 		<FuG_7_45_01>288</FuG_7_45_01>
+		<_10WSh>290</_10WSh>
 		<FuG15>291</FuG15>
 		<FuG5_T_34>289</FuG5_T_34>
 		<SEM_25D>292</SEM_25D>
+		<SEM_25_VHF_FM>293</SEM_25_VHF_FM>
+		<FuG12B>295</FuG12B>
 		<FuG5_SH>314</FuG5_SH>
 		<FuG7_SH>315</FuG7_SH>
 		<FuG12_SH>316</FuG12_SH>
@@ -776,6 +780,18 @@
 			<maxRegenHealth>75</maxRegenHealth>
 			<repairCost>3</repairCost>
 		</FuG12A>
+		<FuG12B>
+			<userString>#germany_vehicles:FuG12B</userString>
+			<tags/>
+			<level>9</level>
+			<price>40000</price>
+			<notInShop>true</notInShop>
+			<weight>100</weight>
+			<distance>670</distance>
+			<maxHealth>210</maxHealth>
+			<maxRegenHealth>105</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</FuG12B>
 		<SEM25>
 			<userString>#germany_vehicles:SEM25</userString>
 			<tags/>
@@ -1061,6 +1077,18 @@
 			<maxRegenHealth>125</maxRegenHealth>
 			<repairCost>4</repairCost>
 		</Fu_8>
+		<_10WSh>
+			<userString>#germany_vehicles:_10WSh</userString>
+			<tags/>
+			<level>11</level>
+			<price>80000</price>
+			<notInShop>true</notInShop>
+			<weight>100</weight>
+			<distance>100</distance>
+			<maxHealth>250</maxHealth>
+			<maxRegenHealth>125</maxRegenHealth>
+			<repairCost>4</repairCost>
+		</_10WSh>
 		<SEM_25H>
 			<userString>#germany_vehicles:SEM_25H</userString>
 			<tags/>
@@ -1129,6 +1157,21 @@
 			<maxRegenHealth>150</maxRegenHealth>
 			<repairCost>3</repairCost>
 		</R113>
+		<SEM_25_VHF_FM>
+			<userString>#germany_vehicles:SEM_25_VHF_FM</userString>
+			<tags/>
+			<level>10</level>
+			<price>55000</price>
+			<notInShop>true</notInShop>
+			<weight>100</weight>
+			<distance>750</distance>
+			<maxHealth>230</maxHealth>
+			<maxRegenHealth>115</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</SEM_25_VHF_FM>
 		<Kenttaradioasema_P_12_7>
 			<userString>#germany_vehicles:Kenttaradioasema_P_12_7</userString>
 			<tags/>

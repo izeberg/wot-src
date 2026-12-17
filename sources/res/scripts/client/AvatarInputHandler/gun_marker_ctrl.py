@@ -577,10 +577,16 @@ class _GunMarkersDecorator(IGunMarkerController):
 
     def setFlag(self, positive, bit):
         if positive:
+            wasSet = self.__gunMarkersFlags & bit
             self.__gunMarkersFlags |= bit
             if bit == _MARKER_FLAG.SERVER_MODE_ENABLED:
                 self.__serverMarker.setPosition(self.__clientMarker.getPosition())
                 self.__serverMarker.setSizes(self.__clientMarker.getSizes())
+            elif bit == _MARKER_FLAG.CLIENT_MODE_ENABLED and not wasSet:
+                self.__clientMarker.setPosition(self.__clientState[0].position)
+                self.__clientMarker.setSizes(self.__serverMarker.getSizes())
+                self.__dualAccMarker.setPosition(self.__dualAccState[0].position)
+                self.__dualAccMarker.setSizes(self.__serverMarker.getSizes())
         else:
             self.__gunMarkersFlags &= ~bit
 

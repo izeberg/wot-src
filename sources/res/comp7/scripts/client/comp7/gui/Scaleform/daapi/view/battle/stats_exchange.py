@@ -1,13 +1,15 @@
 from __future__ import absolute_import
 import VOIP
-from comp7.gui.Scaleform.daapi.view.meta.Comp7BattleStatisticDataControllerMeta import Comp7BattleStatisticDataControllerMeta
 from comp7.gui.Scaleform.genConsts.TOOLTIPS_BATTLE_CONSTANTS import TOOLTIPS_BATTLE_CONSTANTS
 from comp7.gui.battle_control.arena_info import vos_collections
+from comp7.gui.Scaleform.daapi.view.battle.poi_summary import Comp7PoiSummaryController
 from comp7.gui.battle_control.arena_info.arena_vos import Comp7Keys
 from comp7.gui.impl.lobby.comp7_helpers.comp7_i18n_helpers import RANK_MAP, DIVISION_MAP
+from comp7_core.gui.Scaleform.daapi.view.meta.Comp7BattleStatisticDataControllerMeta import Comp7BattleStatisticDataControllerMeta
 from comp7_core.gui.battle_control.arena_info.arena_vos import Comp7CoreKeys
 from comp7_core.gui.comp7_core_constants import BATTLE_CTRL_ID
 from constants import ROLE_TYPE_TO_LABEL
+from gui import GUI_SETTINGS
 from gui.Scaleform.daapi.view.battle.classic.stats_exchange import DynamicVehicleStatsComponent
 from gui.Scaleform.daapi.view.battle.shared.points_of_interest.stats_exchange import PointsOfInterestStatsController
 from gui.Scaleform.daapi.view.battle.shared.stats_exchange import broker, createExchangeBroker, vehicle
@@ -64,6 +66,7 @@ class Comp7StatisticsDataController(Comp7BattleStatisticDataControllerMeta):
     def __init__(self):
         super(Comp7StatisticsDataController, self).__init__()
         self.__poiStatsController = None
+        self.__poiSummaryController = None
         self.__arenaInfoComponent = None
         return
 
@@ -87,10 +90,13 @@ class Comp7StatisticsDataController(Comp7BattleStatisticDataControllerMeta):
         super(Comp7StatisticsDataController, self).startControl(battleCtx, arenaVisitor)
         self.__poiStatsController = PointsOfInterestStatsController(self)
         self.__poiStatsController.startControl()
+        self.__poiSummaryController = Comp7PoiSummaryController(self.as_updatePoiSummaryS)
+        self.__poiSummaryController.startControl()
         voipMgr = VOIP.getVOIPManager()
         if voipMgr is not None:
             voipMgr.onChannelAvailable += self.__onChannelUpdated
             voipMgr.onChannelLost += self.__onChannelUpdated
+            voipMgr.onBattlePlayerSpeaking += self.__onBattlePlayerSpeaking
         return
 
     def stopControl(self):
@@ -98,11 +104,19 @@ class Comp7StatisticsDataController(Comp7BattleStatisticDataControllerMeta):
         if voipMgr is not None:
             voipMgr.onChannelAvailable -= self.__onChannelUpdated
             voipMgr.onChannelLost -= self.__onChannelUpdated
+            voipMgr.onBattlePlayerSpeaking -= self.__onBattlePlayerSpeaking
         if self.__poiStatsController is not None:
             self.__poiStatsController.stopControl()
             self.__poiStatsController = None
+        if self.__poiSummaryController is not None:
+            self.__poiSummaryController.stopControl()
+            self.__poiSummaryController = None
         super(Comp7StatisticsDataController, self).stopControl()
         return
 
     def __onChannelUpdated(self, *_, **__):
         self.invalidateVehiclesInfo(self.sessionProvider.getArenaDP())
+
+    def __onBattlePlayerSpeaking(self, vehicleID, isSpeaking):
+        if GUI_SETTINGS.voiceChat:
+            self.as_setSpeakingByVehicleIDS(vehicleID, bool(isSpeaking))

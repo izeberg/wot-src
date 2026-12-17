@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from wg_async import wg_async, wg_await
 from helpers import dependency
@@ -9,7 +10,7 @@ if typing.TYPE_CHECKING:
 class ValidationRequestWrapper(object):
     __slots__ = ('_isDisposed', )
     _wgnpDemoAccCtrl = dependency.descriptor(IWGNPDemoAccRequestController)
-    _instances = list()
+    _instances = []
 
     def __init__(self):
         super(ValidationRequestWrapper, self).__init__()

@@ -116,10 +116,15 @@
 			<priority>265</priority>
 		</equipCoin>
 		<tmanToken>
-			<tankwoman>
+			<override>
+				<id>men1</id>
+				<priority>240</priority>
+			</override>
+			<override>
+				<id>women1</id>
 				<priority>250</priority>
-			</tankwoman>
-			<priority>240</priority>
+			</override>
+			<priority>340</priority>
 		</tmanToken>
 		<tokens>
 			<override>
@@ -158,7 +163,7 @@
 				<priority>101</priority>
 			</override>
 			<override>
-				<id>122512</id>
+				<id>121004 122512</id>
 				<priority>90</priority>
 			</override>
 			<override>

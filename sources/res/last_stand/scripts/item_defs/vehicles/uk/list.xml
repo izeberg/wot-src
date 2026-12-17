@@ -38,7 +38,7 @@
 		<price>2470000</price>
 		<notInShop>true</notInShop>
 		<cannotBeBought>true</cannotBeBought>
-		<tags>AT-SPG role_ATSPG_sniper HD mediumAT-SPG AT-SPG1 improvedVentilation_class2_user tankRammer_class2_user extraHealthReserve_class3_user antifragmentationLining_medium_user event_battles secret private mode_hidden cannot_be_sold lockOutfit lockCrew lockCrewSkills</tags>
+		<tags>AT-SPG lsrole_sentry role_ATSPG_sniper HD mediumAT-SPG AT-SPG1 improvedVentilation_class2_user tankRammer_class2_user extraHealthReserve_class3_user antifragmentationLining_medium_user event_battles secret private mode_hidden cannot_be_sold lockOutfit lockCrew lockCrewSkills</tags>
 		<level>8</level>
 	</GB80_Charioteer_LS_PLAYER>
 	<GB125_Saladin_LS_BOT>
@@ -81,4 +81,97 @@
 		<tags>AT-SPG lsrole_bastion role_ATSPG_assault HD heavyAT-SPG improvedVentilation_class1_user tankRammer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user event_battles lockCrew secret lockOutfit private</tags>
 		<level>8</level>
 	</GB99_Turtle_Mk1_HARD_LS_BOT>
+	<GB48_FV215b_183_LS_BOT>
+		<id>6001</id>
+		<userString>#last_stand.gb_vehicles.extend:GB48_FV215b_183_LS_BOT</userString>
+		<description>#last_stand.gb_vehicles.extend:GB48_FV215b_183_LS_BOT_descr</description>
+		<shortUserString>#last_stand.gb_vehicles.extend:GB48_FV215b_183_LS_BOT_short</shortUserString>
+		<price>
+			5
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>AT-SPG lsrole_sentry role_ATSPG_support HD special heavyAT-SPG AT-SPG2 improvedVentilation_class1_user tankRammer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>10</level>
+	</GB48_FV215b_183_LS_BOT>
+	<GB86_Centurion_Action_X_LS_BOT>
+		<id>6005</id>
+		<userString>#last_stand.gb_vehicles.extend:GB86_Centurion_Action_X_LS_BOT</userString>
+		<description>#last_stand.gb_vehicles.extend:GB86_Centurion_Action_X_LS_BOT_descr</description>
+		<shortUserString>#last_stand.gb_vehicles.extend:GB86_Centurion_Action_X_LS_BOT_short</shortUserString>
+		<price>6100000</price>
+		<notInShop>true</notInShop>
+		<tags>mediumTank role_MT_universal HD improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user earn_crystals event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>10</level>
+	</GB86_Centurion_Action_X_LS_BOT>
+	<GB97_Chimera_LS_BOT>
+		<id>6006</id>
+		<userString>#last_stand.gb_vehicles.extend:GB97_Chimera_LS_BOT</userString>
+		<description>#last_stand.gb_vehicles.extend:GB97_Chimera_LS_BOT_descr</description>
+		<shortUserString>#last_stand.gb_vehicles.extend:GB97_Chimera_LS_BOT_short</shortUserString>
+		<price>
+			7600
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>mediumTank lsrole_sentry role_MT_universal HD special mediumTank3 improvedVentilation_class2_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>8</level>
+	</GB97_Chimera_LS_BOT>
+	<GB100_Manticore_LS_BOT>
+		<id>6007</id>
+		<userString>#last_stand.gb_vehicles.extend:GB100_Manticore_LS_BOT</userString>
+		<description>#last_stand.gb_vehicles.extend:GB100_Manticore_LS_BOT_descr</description>
+		<shortUserString>#last_stand.gb_vehicles.extend:GB100_Manticore_LS_BOT_short</shortUserString>
+		<price>6100000</price>
+		<notInShop>true</notInShop>
+		<tags>lightTank lsrole_archer role_LT_scout HD scout improvedVentilation_class3_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_light_user earn_crystals event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>10</level>
+	</GB100_Manticore_LS_BOT>
+	<GB106_Cobra_LS_BOT>
+		<id>6008</id>
+		<userString>#last_stand.gb_vehicles.extend:GB106_Cobra_LS_BOT</userString>
+		<description>#last_stand.gb_vehicles.extend:GB106_Cobra_LS_BOT_descr</description>
+		<shortUserString>#last_stand.gb_vehicles.extend:GB106_Cobra_LS_BOT_short</shortUserString>
+		<price>
+			17500
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>mediumTank lsrole_sentry role_MT_support HD improvedVentilation_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user special builtinRepairkit_user event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>9</level>
+	</GB106_Cobra_LS_BOT>
+	<GB115_Gonsalo_LS_BOT>
+		<id>6009</id>
+		<userString>#last_stand.gb_vehicles.extend:GB115_Gonsalo_LS_BOT</userString>
+		<description>#last_stand.gb_vehicles.extend:GB115_Gonsalo_LS_BOT_descr</description>
+		<shortUserString>#last_stand.gb_vehicles.extend:GB115_Gonsalo_LS_BOT_short</shortUserString>
+		<price>
+			10200
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>heavyTank lsrole_sentry role_HT_support HD tankRammer_class1_user improvedVentilation_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>8</level>
+	</GB115_Gonsalo_LS_BOT>
+	<GB120_Concept_No_5_LS_BOT>
+		<id>6010</id>
+		<userString>#last_stand.gb_vehicles.extend:GB120_Concept_No_5_LS_BOT</userString>
+		<shortUserString>#last_stand.gb_vehicles.extend:GB120_Concept_No_5_LS_BOT_short</shortUserString>
+		<description>#last_stand.gb_vehicles.extend:GB120_Concept_No_5_LS_BOT_descr</description>
+		<level>10</level>
+		<price>6100000</price>
+		<notInShop>true</notInShop>
+		<tags>mediumTank lsrole_sentry role_MT_sniper HD wheeledVehicle improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user earn_crystals event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+	</GB120_Concept_No_5_LS_BOT>
+	<GB12_Conqueror_LS_PLAYER>
+		<id>6011</id>
+		<userString>#last_stand.gb_vehicles.extend:GB12_Conqueror_LS_PLAYER</userString>
+		<shortUserString>#last_stand.gb_vehicles.extend:GB12_Conqueror_LS_PLAYER_short</shortUserString>
+		<longDescriptionSpecial>#last_stand.gb_vehicles.extend:GB12_Conqueror_LS_PLAYER_long_special</longDescriptionSpecial>
+		<price>3600000</price>
+		<notInShop>true</notInShop>
+		<cannotBeBought>true</cannotBeBought>
+		<tags>heavyTank role_HT_universal HD improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user event_battles lockCrew secret private mode_hidden lockCrewSkills lockOutfit cannot_be_sold</tags>
+		<level>9</level>
+	</GB12_Conqueror_LS_PLAYER>
 </root>

@@ -7,7 +7,6 @@ from gui.impl.gen import R
 from gui.shared.formatters import getItemPricesVO, text_styles
 from gui.shared.gui_items import GUI_ITEM_TYPE
 from gui.shared.gui_items.gui_item_economics import ITEM_PRICE_EMPTY
-from gui.shared.utils.graphics import isRendererPipelineDeferred
 from items.components.c11n_components import EditingStyleReason
 from items.components.c11n_constants import ProjectionDecalFormTags, EDITING_STYLE_REASONS
 _ICON_ALPHA_BY_GUI_ITEM_TYPE = {GUI_ITEM_TYPE.PAINT: 1, 
@@ -64,7 +63,7 @@ def buildCustomizationItemDataVO(item, count=None, isApplied=False, isDarked=Fal
         lockText = backport.text(R.strings.vehicle_customization.customization.unsuitable())
     else:
         lockText = backport.text(R.strings.vehicle_customization.customization.UnsupportedForm())
-    showAlert = __isNeedToShowAlert(item)
+    showAlert = False
     imageCached = item.itemTypeID is not GUI_ITEM_TYPE.PROJECTION_DECAL
     editingReason, editableIcon = __getEditableBlockData(item, vehicle)
     editBtnEnabled = bool(editingReason)
@@ -248,16 +247,6 @@ def __isItemSpecial(item):
             return True
     if item.isLimited and item.buyCount > 0:
         return True
-    return False
-
-
-def __isNeedToShowAlert(item):
-    if isRendererPipelineDeferred():
-        return False
-    if item.itemTypeID == GUI_ITEM_TYPE.MODIFICATION:
-        return True
-    if item.itemTypeID == GUI_ITEM_TYPE.PROJECTION_DECAL:
-        return bool(item.descriptor.glossTexture)
     return False
 
 

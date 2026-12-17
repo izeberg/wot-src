@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.shared.gui_items import GUI_ITEM_TYPE
 _MODULES_ORDER = (
  GUI_ITEM_TYPE.GUN,
@@ -12,8 +13,8 @@ def _getModuleOrderByType(itemType):
     return -1
 
 
-def modulesSortFunction(i1, i2):
-    return cmp(_getModuleOrderByType(i1.getTypeID()), _getModuleOrderByType(i2.getTypeID()))
+def modulesSortKey(i):
+    return _getModuleOrderByType(i.getTypeID())
 
 
 def isFreeInstalling(item, vehicle):

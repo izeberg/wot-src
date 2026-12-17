@@ -2,11 +2,19 @@ from __future__ import absolute_import
 import CGF
 from cgf_client_common.entity_dyn_components import ReplicableDynamicScriptComponent
 from cgf_script.registration import registerReplicableComponent
+from constants import HAS_DEV_RESOURCES
 from CgfStateMachine import StateMachineComponent
 
 @registerReplicableComponent
 class StateMachineNetworkSync(ReplicableDynamicScriptComponent):
     editorTitle = 'CGF State Machine Network Sync'
+    if HAS_DEV_RESOURCES:
+
+        def setPaused(self, isPaused):
+            self.cell.setPaused(isPaused)
+
+        def setStateByName(self, stateName):
+            self.cell.setStateByName(stateName)
 
 
 class StateMachineNetworkSyncSystem(CGF.System):
@@ -17,5 +25,7 @@ class StateMachineNetworkSyncSystem(CGF.System):
         for stateMachineComponent, networkSync in self.reaction(self.StateMachineIterate):
             if networkSync.replicableStateIndex is not None:
                 stateMachineComponent.replicatedActiveStateIndex = networkSync.replicableStateIndex
+            if HAS_DEV_RESOURCES and networkSync.replicableTransitionsDebugText is not None:
+                stateMachineComponent.replicatedTransitionsDebugText = networkSync.replicableTransitionsDebugText
 
         return

@@ -5,9 +5,9 @@ from collections import OrderedDict
 from future.utils import iteritems
 from past.utils import old_div
 from constants import SHELL_TYPES, SHELL_MECHANICS_TYPE
-from gui.shared.items_parameters import calcShellParams, getShellDescriptors, NO_DATA, isShellCalibration, isBustleFeedShotGun
+from gui.shared.items_parameters import calcShellParams, getShellDescriptors, NO_DATA, isShellCalibration, isBustleFeedShotGun, isMenacingGaze
 from gui.shared.items_parameters.base_params import CompatibleParams, ParamsDictProxy
-from gui.shared.items_parameters.functions import isStunParamVisible, getBasicShell, getBustleFeedDamage, getShellCalibrationDamage, getShellCalibrationPiercingPower
+from gui.shared.items_parameters.functions import isStunParamVisible, getBasicShell, getBustleFeedDamage, getShellCalibrationDamage, getShellCalibrationPiercingPower, getMenacingGazeStageDamages
 from gui.shared.items_parameters.params_constants import AUTOCANNON_SHOT_DISTANCE, PIERCING_DISTANCES, EPSILON
 from gui.shared.utils import AVG_DAMAGE_PER_SECOND, DAMAGE_PROP_NAME, PIERCING_POWER_PROP_NAME, NORMALIZATION_ANGLE, RICOCHET_ANGLE, CRITICAL_HIT_CHANCE, PENETRATION_LOSS
 from gui.shared.utils.functions import getShellImpactParams
@@ -145,6 +145,13 @@ class ShellParams(CompatibleParams):
 
             return result
         return
+
+    @property
+    def menacingGazeStageDamages(self):
+        if not isMenacingGaze(self._vehicleDescr):
+            return None
+        else:
+            return getMenacingGazeStageDamages(self._vehicleDescr, self.avgDamage)
 
     @property
     def maxShotDistance(self):

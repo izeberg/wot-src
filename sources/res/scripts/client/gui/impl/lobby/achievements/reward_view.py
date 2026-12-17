@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, SoundGroups
 from gui.server_events.bonuses import DogTagComponentBonus
 from gui.shared.event_dispatcher import showAdvancedAchievementsRewardView, showAdvancedAchievementsView

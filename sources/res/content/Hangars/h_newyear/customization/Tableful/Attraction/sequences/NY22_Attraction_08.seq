@@ -74,7 +74,7 @@
 	<sequenceObject>
 		<name>Model 1</name>
 		<type>model</type>
-		<resource>content/Hangars/CharacterAnimations/h30_newyear/normal/lod0/ny_Girl_02_noRabbit.model</resource>
+		<resource>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/ny_Girl/normal/lod0/ny_Girl_02_noRabbit.model</resource>
 		<castsShadow>false</castsShadow>
 		<track>
 			<name>animation</name>
@@ -82,7 +82,7 @@
 			<frame>
 				<startTime>0.000000</startTime>
 				<duration>6.666667</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_Loop.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_Loop.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -96,7 +96,7 @@
 			<frame>
 				<startTime>6.666667</startTime>
 				<duration>27.966667</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_Start.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_Start.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -110,7 +110,7 @@
 			<frame>
 				<startTime>34.766670</startTime>
 				<duration>49.500000</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_Idle.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_Idle.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -124,7 +124,7 @@
 			<frame>
 				<startTime>84.133339</startTime>
 				<duration>30.700005</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_End.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_End.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -171,7 +171,7 @@
 	<sequenceObject>
 		<name>Model 2</name>
 		<type>model</type>
-		<resource>content/Hangars/CharacterAnimations/h30_newyear/normal/lod0/ny_Man_04.model</resource>
+		<resource>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/ny_Man/normal/lod0/ny_Man_04.model</resource>
 		<castsShadow>false</castsShadow>
 		<track>
 			<name>animation</name>
@@ -179,7 +179,7 @@
 			<frame>
 				<startTime>0.000000</startTime>
 				<duration>27.966667</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_08/NY22_Attraction_08_Man_Start.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_08/NY22_Attraction_08_Man_Start.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -193,7 +193,7 @@
 			<frame>
 				<startTime>27.900002</startTime>
 				<duration>49.333336</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_08/NY22_Attraction_08_Man_Idle.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_08/NY22_Attraction_08_Man_Idle.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -207,7 +207,7 @@
 			<frame>
 				<startTime>76.000008</startTime>
 				<duration>27.299995</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_08/NY22_Attraction_08_Man_End.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_08/NY22_Attraction_08_Man_End.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -221,7 +221,7 @@
 			<frame>
 				<startTime>101.866669</startTime>
 				<duration>12.966728</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_08/NY22_Attraction_08_Man_Loop.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_08/NY22_Attraction_08_Man_Loop.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -268,7 +268,7 @@
 	<sequenceObject>
 		<name>Model 3</name>
 		<type>model</type>
-		<resource>content/Hangars/CharacterAnimations/h30_newyear/normal/lod0/ny_Girl_02_noRabbit.model</resource>
+		<resource>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/ny_Girl/normal/lod0/ny_Girl_02_noRabbit.model</resource>
 		<castsShadow>false</castsShadow>
 		<track>
 			<name>animation</name>
@@ -276,7 +276,7 @@
 			<frame>
 				<startTime>0.000000</startTime>
 				<duration>6.666667</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_Loop.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_Loop.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -290,7 +290,7 @@
 			<frame>
 				<startTime>6.666667</startTime>
 				<duration>27.966667</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_Start.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_Start.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -304,7 +304,7 @@
 			<frame>
 				<startTime>34.633335</startTime>
 				<duration>49.499996</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_Idle.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_Idle.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -318,7 +318,7 @@
 			<frame>
 				<startTime>84.133339</startTime>
 				<duration>30.700005</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_End.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Girl_End.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -354,7 +354,7 @@
 	<sequenceObject>
 		<name>Model 4</name>
 		<type>model</type>
-		<resource>content/Hangars/CharacterAnimations/h30_newyear/normal/lod0/ny_Boy_01.model</resource>
+		<resource>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/ny_Boy/normal/lod0/ny_Boy_01.model</resource>
 		<castsShadow>false</castsShadow>
 		<track>
 			<name>animation</name>
@@ -362,7 +362,7 @@
 			<frame>
 				<startTime>0.000000</startTime>
 				<duration>6.666667</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Loop.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Loop.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -376,7 +376,7 @@
 			<frame>
 				<startTime>3.633333</startTime>
 				<duration>27.966669</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Start.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Start.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -390,7 +390,7 @@
 			<frame>
 				<startTime>29.266668</startTime>
 				<duration>51.366669</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Idle.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Idle.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -404,7 +404,7 @@
 			<frame>
 				<startTime>78.966667</startTime>
 				<duration>30.700005</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_End.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_End.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -418,7 +418,7 @@
 			<frame>
 				<startTime>107.966675</startTime>
 				<duration>6.666664</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Loop.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Loop.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -454,7 +454,7 @@
 	<sequenceObject>
 		<name>Model 5</name>
 		<type>model</type>
-		<resource>content/Hangars/CharacterAnimations/h30_newyear/normal/lod0/ny_Man_01.model</resource>
+		<resource>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/ny_Man/normal/lod0/ny_Man_01.model</resource>
 		<castsShadow>false</castsShadow>
 		<track>
 			<name>animation</name>
@@ -462,7 +462,7 @@
 			<frame>
 				<startTime>0.000000</startTime>
 				<duration>27.966667</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_08/NY22_Attraction_08_Man_Start.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_08/NY22_Attraction_08_Man_Start.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -476,7 +476,7 @@
 			<frame>
 				<startTime>27.966667</startTime>
 				<duration>49.333336</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_08/NY22_Attraction_08_Man_Idle.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_08/NY22_Attraction_08_Man_Idle.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -490,7 +490,7 @@
 			<frame>
 				<startTime>76.066673</startTime>
 				<duration>27.299995</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_08/NY22_Attraction_08_Man_End.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_08/NY22_Attraction_08_Man_End.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -504,7 +504,7 @@
 			<frame>
 				<startTime>101.800003</startTime>
 				<duration>12.966667</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_08/NY22_Attraction_08_Man_Loop.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_08/NY22_Attraction_08_Man_Loop.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -551,7 +551,7 @@
 	<sequenceObject>
 		<name>Model 6</name>
 		<type>model</type>
-		<resource>content/Hangars/CharacterAnimations/h30_newyear/normal/lod0/ny_Boy_02.model</resource>
+		<resource>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/ny_Boy/normal/lod0/ny_Boy_02.model</resource>
 		<castsShadow>false</castsShadow>
 		<track>
 			<name>animation</name>
@@ -559,7 +559,7 @@
 			<frame>
 				<startTime>0.000000</startTime>
 				<duration>6.666667</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Loop.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Loop.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -573,7 +573,7 @@
 			<frame>
 				<startTime>3.100000</startTime>
 				<duration>27.966667</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Start.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Start.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -587,7 +587,7 @@
 			<frame>
 				<startTime>29.266668</startTime>
 				<duration>51.333336</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Idle.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Idle.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -601,7 +601,7 @@
 			<frame>
 				<startTime>78.600006</startTime>
 				<duration>30.699997</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_End.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_End.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>
@@ -615,7 +615,7 @@
 			<frame>
 				<startTime>108.166672</startTime>
 				<duration>6.666664</duration>
-				<resourceID>content/Hangars/h_newyear/customization/Tableful/Attraction/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Loop.fbx</resourceID>
+				<resourceID>content/Hangars/Characters/NY_hangar/NY_hangar_crowd/Common/animation/NY22_Attraction_05/NY22_Attraction_05_Boy_Loop.fbx</resourceID>
 				<clipName/>
 				<speed>1.000000</speed>
 				<layer>0</layer>

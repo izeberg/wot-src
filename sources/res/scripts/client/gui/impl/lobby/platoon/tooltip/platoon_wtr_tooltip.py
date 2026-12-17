@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.gen import R
 from frameworks.wulf import ViewSettings
 from gui.impl.gen.view_models.views.lobby.platoon.common_player_data_model import CommonPlayerDataModel

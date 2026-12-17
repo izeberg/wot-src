@@ -5,6 +5,7 @@ from gui.impl.gen.view_models.views.lobby.user_missions.constants.event_banner_s
 from gui.impl.pub import ViewImpl
 from gui.impl.wrappers.function_helpers import replaceNoneKwargsModel
 from helpers import dependency, time_utils
+from resource_well.gui.feature.resource_well_helpers import getRewardProductType
 from resource_well.gui.impl.gen.view_models.views.lobby.tooltips.event_banner_tooltip_model import EventBannerTooltipModel
 from resource_well.gui.impl.gen.view_models.views.lobby.tooltips.reward_info_model import RewardInfoModel
 from skeletons.gui.resource_well import IResourceWellController
@@ -49,6 +50,7 @@ class EventBannerTooltip(ViewImpl):
             if vehicle is not None:
                 rewardModel = RewardInfoModel()
                 rewardModel.setVehicleName(vehicle.shortUserName)
+                rewardModel.setProductType(getRewardProductType(rewardID, resourceWell=self.__resourceWell))
                 rewards.addViewModel(rewardModel)
 
         rewards.invalidate()

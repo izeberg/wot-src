@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_301_Retro_LAN/normal/lod2/Cus_301_Retro_LAN</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.559896 -0.005665 -0.737400</min>
+		<max>0.055521 0.447437 0.729073</max>
+	</visibilityBox>
+	<nodefullVisual>content/3D_Customization/Cus_301_Retro_LAN/normal/lod1/Cus_301_Retro_LAN</nodefullVisual>
+	<tank>true</tank>
+</root>

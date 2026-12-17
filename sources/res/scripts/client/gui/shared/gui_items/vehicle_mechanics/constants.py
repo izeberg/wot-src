@@ -24,12 +24,14 @@ VEHICLE_MECHANICS_GUI_MAP = {VehicleMechanicKeys.ACCURACY_STACKS: MechanicsEnum.
    VehicleMechanicKeys.IMPROVED_RAMMING: MechanicsEnum.IMPROVED_RAMMING, 
    VehicleMechanicKeys.LOW_CHARGE_SHOT: MechanicsEnum.LOW_CHARGE_SHOT, 
    VehicleMechanicKeys.MAGAZINE_GUN: MechanicsEnum.MAGAZINE_GUN, 
+   VehicleMechanicKeys.MOBILITY_RAMMING: MechanicsEnum.MOBILITY_RAMMING, 
    VehicleMechanicKeys.OVERHEAT_GUN: MechanicsEnum.OVERHEAT_GUN, 
    VehicleMechanicKeys.OVERHEAT_STACKS: MechanicsEnum.OVERHEAT_STACKS, 
    VehicleMechanicKeys.PILLBOX_SIEGE_MODE: MechanicsEnum.PILLBOX_SIEGE_MODE, 
    VehicleMechanicKeys.POWER_MODE: MechanicsEnum.POWER_MODE, 
    VehicleMechanicKeys.PROPELLANT_GUN: MechanicsEnum.PROPELLANT_GUN, 
    VehicleMechanicKeys.RECHARGEABLE_NITRO: MechanicsEnum.RECHARGEABLE_NITRO, 
+   VehicleMechanicKeys.REPLACEABLE_STACKS: MechanicsEnum.REPLACEABLE_STACKS, 
    VehicleMechanicKeys.ROCKET_ACCELERATION: MechanicsEnum.ROCKET_ACCELERATION, 
    VehicleMechanicKeys.SIEGE_MODE: MechanicsEnum.SIEGE_MODE, 
    VehicleMechanicKeys.SHELL_CALIBRATION: MechanicsEnum.SHELL_CALIBRATION, 
@@ -44,7 +46,9 @@ VEHICLE_MECHANICS_GUI_MAP = {VehicleMechanicKeys.ACCURACY_STACKS: MechanicsEnum.
    VehicleMechanicKeys.TRACK_WITHIN_TRACK: MechanicsEnum.TRACK_WITHIN_TRACK, 
    VehicleMechanicKeys.TURBOSHAFT_ENGINE: MechanicsEnum.TURBOSHAFT_ENGINE, 
    VehicleMechanicKeys.TWIN_GUN: MechanicsEnum.TWIN_GUN, 
-   VehicleMechanicKeys.WHEELED_DASH: MechanicsEnum.WHEELED_DASH}
+   VehicleMechanicKeys.WHEELED_DASH: MechanicsEnum.WHEELED_DASH, 
+   VehicleMechanicKeys.MENACING_GAZE: MechanicsEnum.MENACING_GAZE, 
+   VehicleMechanicKeys.SELF_HP_RECOVERY: MechanicsEnum.SELF_HP_RECOVERY}
 MECHANIC_OVERRIDES = {GUI_ITEM_TYPE.GUN: {VehicleMechanicKeys.AUTO_LOADER_GUN_BOOST: {
                                                                  VehicleMechanicKeys.AUTO_LOADER_GUN, VehicleMechanicKeys.MAGAZINE_GUN}, 
                        VehicleMechanicKeys.AUTO_LOADER_GUN: {

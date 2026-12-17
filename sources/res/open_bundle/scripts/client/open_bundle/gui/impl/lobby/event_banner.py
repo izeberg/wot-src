@@ -12,7 +12,7 @@ from open_bundle.gui.constants import OPEN_BUNDLE_ENTRY_POINT_NAME
 from open_bundle.gui.impl.lobby.tooltips.event_banner_tooltip import EventBannerTooltip
 from open_bundle.gui.shared.event_dispatcher import showOpenBundleMainView
 from open_bundle.helpers.account_settings import isEntryPointShown
-from open_bundle.helpers.resources import getBannerImagesPath, getDefaultTextResource, getTextResource
+from open_bundle.helpers.resources import getBannerImagesPath, getBannerVideosPath, getDefaultTextResource, getTextResource
 from open_bundle.skeletons.open_bundle_controller import IOpenBundleController
 from shared_utils import findFirst
 if typing.TYPE_CHECKING:
@@ -57,6 +57,13 @@ class OpenBundleEventBanner(StandardEventBanner):
             return getBannerImagesPath(self.__bundleID)
 
     @property
+    def videosPath(self):
+        if self.__bundleID is None:
+            return ''
+        else:
+            return getBannerVideosPath(self.__bundleID)
+
+    @property
     def introDescription(self):
         return self.__getText(['banner', 'intro', 'description'])
 
@@ -65,15 +72,22 @@ class OpenBundleEventBanner(StandardEventBanner):
         return self.__getText(['banner', 'inProgress', 'description'])
 
     def prepare(self):
-        self.__bundleID = findFirst(self.__openBundle.isBundleActive, self.__openBundle.bundleIDs)
-        self.__state = self.__getState()
-        self.__timerValue = self.__openBundle.getBundleTimeLeft(self.__bundleID)
-        self.__playAppearAnim = False
-        settings = AccountSettings.getSettings(OPEN_BUNDLE_ENTRY_POINT_ANIMATION_SHOWN)
-        if self.__bundleID not in settings:
-            self.__playAppearAnim = True
-            settings.add(self.__bundleID)
-            AccountSettings.setSettings(OPEN_BUNDLE_ENTRY_POINT_ANIMATION_SHOWN, settings)
+        bundleID = findFirst(self.__openBundle.isBundleActive, self.__openBundle.bundleIDs)
+        if bundleID is None and self.__bundleID is not None:
+            self.__timerValue = 0
+            self.__playAppearAnim = False
+            return
+        else:
+            self.__bundleID = bundleID
+            self.__state = self.__getState()
+            self.__timerValue = self.__openBundle.getBundleTimeLeft(self.__bundleID)
+            self.__playAppearAnim = False
+            settings = AccountSettings.getSettings(OPEN_BUNDLE_ENTRY_POINT_ANIMATION_SHOWN)
+            if self.__bundleID not in settings:
+                self.__playAppearAnim = True
+                settings.add(self.__bundleID)
+                AccountSettings.setSettings(OPEN_BUNDLE_ENTRY_POINT_ANIMATION_SHOWN, settings)
+            return
 
     @property
     def showTimerBeforeEventEnd(self):

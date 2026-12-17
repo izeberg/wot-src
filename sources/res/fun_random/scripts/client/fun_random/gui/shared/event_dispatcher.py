@@ -1,4 +1,6 @@
 from __future__ import absolute_import
+from functools import partial
+import BigWorld
 from frameworks.wulf import WindowLayer
 from gui.Scaleform.daapi.settings.views import VIEW_ALIAS
 from gui.impl.gen import R
@@ -24,7 +26,7 @@ def showFunRandomTierList(parent=None):
 
 def showFunRandomBattleResults(arenaUniqueID, subModeImpl):
     from fun_random.gui.impl.lobby.feature.states import FunPostBattleResultsState
-    FunPostBattleResultsState.goTo(arenaUniqueID=arenaUniqueID, subModeImpl=subModeImpl)
+    BigWorld.callback(0.0, partial(FunPostBattleResultsState.goTo, arenaUniqueID=arenaUniqueID, subModeImpl=subModeImpl))
 
 
 def showFunRandomInfoPage(infoPageUrl):

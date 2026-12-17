@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from helpers.dependency import replace_none_kwargs
 from gui.impl.gen import R

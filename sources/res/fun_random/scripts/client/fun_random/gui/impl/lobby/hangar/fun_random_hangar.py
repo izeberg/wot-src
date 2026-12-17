@@ -81,6 +81,7 @@ class FunRandomHangar(ViewComponent[RouterModel], IRoutableView, FunSubModesWatc
         self.__carouselFilter = FunRandomCarouselFilter()
         self.__vehicleInvFilter = FunRandomVehiclesFilterComponent(REQ_CRITERIA.INVENTORY)
         self.__blur = RandomHangarBlur()
+        self.__builtSubModeID = None
         return
 
     @property
@@ -148,11 +149,25 @@ class FunRandomHangar(ViewComponent[RouterModel], IRoutableView, FunSubModesWatc
         g_currentPreviewVehicle.selectNoVehicle()
         if g_currentVehicle.isPresent():
             g_currentVehicle.refreshModel()
+        desiredSubMode = self.getDesiredSubMode()
+        self.__builtSubModeID = desiredSubMode.getSubModeID() if desiredSubMode is not None else None
         self.__processAccountSettings()
+        return
 
     def __onSubModeChanged(self, funSelectionEvent):
-        if funSelectionEvent.selectedSubModeID is not None and funSelectionEvent.selectedSubModeID != UNKNOWN_EVENT_ID:
+        subModeID = funSelectionEvent.selectedSubModeID
+        if subModeID is not None and subModeID != UNKNOWN_EVENT_ID:
+            self.__rebuildForSubMode(subModeID)
             self.__processAccountSettings()
+        return
+
+    def __rebuildForSubMode(self, subModeID):
+        builtSubModeID, self.__builtSubModeID = self.__builtSubModeID, subModeID
+        if builtSubModeID is None or builtSubModeID == subModeID or not g_currentVehicle.isPresent():
+            return
+        vehicleDescr = g_currentVehicle.item.descriptor
+        if any(subMode.getHangarVehicleOutfit(vehicleDescr) is not None for subMode in self.getSubModes([builtSubModeID, subModeID])):
+            g_currentVehicle.refreshModel()
         return
 
     @hasDesiredSubMode()

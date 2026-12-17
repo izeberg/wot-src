@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, GUI
 from gui.Scaleform.managers.battle_input import BattleGUIKeyHandler
 from gui.app_loader.settings import APP_NAME_SPACE
@@ -32,7 +33,7 @@ class QuitGameDialogWindow(DialogWindow, BattleGUIKeyHandler):
         with self.viewModel.transaction() as (model):
             self._addButton(DialogButtons.SUBMIT, R.strings.dialogs.quit.submit())
             self._addButton(DialogButtons.CANCEL, R.strings.dialogs.quit.cancel(), isFocused=True, invalidateAll=True)
-            width = GUI.screenResolution()
+            width = GUI.screenResolution()[0]
             if width > _RESIZE_TRIGER_WIDTH:
                 image = R.images.gui.maps.uiKit.dialogs.quit_bg_big()
             else:

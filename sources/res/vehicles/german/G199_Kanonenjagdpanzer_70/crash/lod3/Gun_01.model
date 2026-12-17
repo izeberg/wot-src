@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-0.371836 -0.354671 -1.316234</min>
+		<max>0.371874 0.353696 6.190166</max>
+	</visibilityBox>
+	<parent>vehicles/german/G199_Kanonenjagdpanzer_70/crash/lod4/Gun_01</parent>
+	<extent>192.000000</extent>
+	<nodefullVisual>vehicles/german/G199_Kanonenjagdpanzer_70/crash/lod3/Gun_01</nodefullVisual>
+</root>

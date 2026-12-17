@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/czech/Cz49_PTK_100_Radar/normal/lod2/Chassis</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-1.613076 -0.004991 -3.303474</min>
+		<max>1.606186 1.177006 3.314992</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/czech/Cz49_PTK_100_Radar/normal/lod1/Chassis</nodefullVisual>
+</root>

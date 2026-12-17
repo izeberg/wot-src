@@ -258,6 +258,22 @@
 		<name>128_last_frontier_v_comp7_nb</name>
 	</map>
 	<map>
+		<id>2023</id>
+		<name>05_prohorovka_comp7_nb</name>
+	</map>
+	<map>
+		<id>2024</id>
+		<name>13_erlenberg_hc</name>
+	</map>
+	<map>
+		<id>2025</id>
+		<name>38_mannerheim_line_hc</name>
+	</map>
+	<map>
+		<id>2026</id>
+		<name>115_sweden_hc</name>
+	</map>
+	<map>
 		<isHangar>True</isHangar>
 		<name>h33_battle_royale_2021</name>
 	</map>
@@ -272,11 +288,6 @@
 	<map>
 		<isHangar>true</isHangar>
 		<name>hangar_v4_last_stand</name>
-		<isDevelopment>false</isDevelopment>
-	</map>
-	<map>
-		<isHangar>true</isHangar>
-		<name>hangar_v4_advent_2027</name>
 		<isDevelopment>false</isDevelopment>
 	</map>
 </root>

@@ -11,6 +11,8 @@ from skeletons.gui.game_control import IComp7Controller, IPlatoonController
 if typing.TYPE_CHECKING:
     from gui.prb_control.items import ValidationResult
     from gui.impl.pub.view_component import ViewComponent
+_SCHEDULE_TOOLTIP_RESTRICTIONS = (
+ PRE_QUEUE_RESTRICTION.MODE_NOT_AVAILABLE, PRE_QUEUE_RESTRICTION.MODE_NOT_SET)
 
 class Comp7LobbyHeaderHelper(DefaultLobbyHeaderHelper):
     __slots__ = ()
@@ -20,6 +22,13 @@ class Comp7LobbyHeaderHelper(DefaultLobbyHeaderHelper):
     @classmethod
     def _getDisabledFightTooltipData(cls, prbValidation, isInSquad):
         return (getComp7FightBtnTooltipData(prbValidation, isInSquad), False)
+
+    @classmethod
+    def getFightControlTooltipContentId(cls, prbValidation, isInSquad, isFightBtnDisabled, isNavigationEnabled):
+        isDisabledTooltip = isFightBtnDisabled and isNavigationEnabled
+        if isDisabledTooltip and prbValidation.restriction in _SCHEDULE_TOOLTIP_RESTRICTIONS:
+            return R.views.comp7.mono.lobby.tooltips.prime_time_schedule_tooltip()
+        return 0
 
     @classmethod
     def _getOutSquadTooltipData(cls, prbValidation):

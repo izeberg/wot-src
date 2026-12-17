@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import WindowFlags
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.winback.winback_umg_intro_view_model import WinbackUmgIntroViewModel

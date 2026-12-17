@@ -1,16 +1,19 @@
 package net.wg.gui.battle.random.views.teamBasesPanel
 {
    import flash.events.Event;
+   import flash.geom.Rectangle;
    import flash.utils.Dictionary;
    import net.wg.data.constants.Linkages;
    import net.wg.data.constants.Values;
    import net.wg.infrastructure.base.meta.ITeamBasesPanelMeta;
    import net.wg.infrastructure.base.meta.impl.TeamBasesPanelMeta;
    import net.wg.infrastructure.events.ColorSchemeEvent;
+   import net.wg.infrastructure.layoutPart.ILayoutBoundsProvider;
+   import net.wg.infrastructure.layoutPart.LayoutBounds;
    import net.wg.infrastructure.managers.IColorSchemeManager;
    import scaleform.clik.motion.Tween;
    
-   public class TeamBasesPanel extends TeamBasesPanelMeta implements ITeamBasesPanelMeta
+   public class TeamBasesPanel extends TeamBasesPanelMeta implements ITeamBasesPanelMeta, ILayoutBoundsProvider
    {
       
       private static const RENDERER_HEIGHT:Number = 34;
@@ -39,6 +42,12 @@ package net.wg.gui.battle.random.views.teamBasesPanel
       private var _fadeOutTweens:Dictionary = null;
       
       private var _panelHeight:int = 0;
+      
+      private var _topOffset:int = 0;
+      
+      private var _barWidth:Number = 0;
+      
+      private var _barPivotX:Number = 0;
       
       public function TeamBasesPanel()
       {
@@ -80,6 +89,7 @@ package net.wg.gui.battle.random.views.teamBasesPanel
       {
          var _loc8_:TeamCaptureBar = null;
          var _loc9_:TeamCaptureBar = null;
+         var _loc10_:Rectangle = null;
          if(this._fadeOutTweens[param1])
          {
             this.removeFadeOutTween(param1);
@@ -98,6 +108,12 @@ package net.wg.gui.battle.random.views.teamBasesPanel
          _loc8_ = this._cachedBars.pop();
          addChild(_loc8_);
          _loc8_.setData(param1,param2,param3,param4,param5,param6,param7);
+         if(this._barWidth == Values.ZERO)
+         {
+            _loc10_ = _loc8_.bg.getBounds(this);
+            this._barWidth = _loc10_.width;
+            this._barPivotX = _loc10_.x;
+         }
          this._captureBars.push(_loc8_);
          this._captureBars.sort(sortBarsFn);
          this.updateBuildIndexByIDCache();
@@ -245,6 +261,9 @@ package net.wg.gui.battle.random.views.teamBasesPanel
             removeChild(_loc1_);
             this._cachedBars.push(_loc1_);
          }
+         this._panelHeight = Values.ZERO;
+         this._topOffset = Values.ZERO;
+         updateLayoutProperties();
       }
       
       private function disposeBar(param1:TeamCaptureBar, param2:Boolean) : void
@@ -275,9 +294,11 @@ package net.wg.gui.battle.random.views.teamBasesPanel
          var _loc3_:uint = 0;
          var _loc1_:uint = this._captureBars.length;
          this._panelHeight = Values.ZERO;
+         this._topOffset = Values.ZERO;
          if(_loc1_ > 0)
          {
             _loc2_ = this._needBarOffset && this._captureBars[0].colorType == TeamCaptureFeel.COLOR_TYPE_RED ? Number(RENDERER_HEIGHT) : Number(0);
+            this._topOffset = _loc2_;
             _loc3_ = 0;
             while(_loc3_ < _loc1_)
             {
@@ -288,6 +309,7 @@ package net.wg.gui.battle.random.views.teamBasesPanel
             this._panelHeight = _loc2_;
          }
          dispatchEvent(new Event(Event.CHANGE));
+         updateLayoutProperties();
       }
       
       protected function getCaptureBarById(param1:Number) : TeamCaptureBar
@@ -323,6 +345,15 @@ package net.wg.gui.battle.random.views.teamBasesPanel
       public function get panelHeight() : int
       {
          return this._panelHeight;
+      }
+      
+      public function getLayoutBounds() : LayoutBounds
+      {
+         if(this._captureBars == null || this._captureBars.length == 0)
+         {
+            return new LayoutBounds();
+         }
+         return new LayoutBounds(this._barWidth,this._panelHeight - this._topOffset,this._barPivotX,this._topOffset);
       }
       
       private function onColorSchemeMgrSchemasUpdatedHandler(param1:ColorSchemeEvent) : void

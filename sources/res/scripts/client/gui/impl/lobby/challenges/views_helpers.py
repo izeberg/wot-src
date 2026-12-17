@@ -1,6 +1,9 @@
 from __future__ import absolute_import
 import typing, constants
 from challenges_common import CHALLENGE_MIN_VEHICLE_LEVEL
+from gui.challenges.challenges_award_manager import AwardsManager
+from gui.challenges.challenges_bonuses_packers import getChallengesBonusPacker
+from gui.impl.lobby.common.view_helpers import packBonusModelAndTooltipData
 from gui.shared.missions.packers.events import ChallengeMissionUIDataPacker
 from helpers import dependency
 from shared_utils import first
@@ -38,10 +41,15 @@ def updateChallengeModel(challengeItem, tooltipData, challenges=None):
         missionsModel.addViewModel(packer.pack())
         tooltipData[quest.getID()] = packer.getTooltipData()
 
-    model.setMainRewardType(challengeItem.mainRewardType.value)
+    packMainReward(challengeItem, model.getMainReward())
     model.setCompletions(challengeProgress['wins'])
     model.setAllowedCompletions(challengeItem.allowedCompletions)
     return model
+
+
+def packMainReward(challengeItem, bonusesModel, tooltipData=None):
+    bonuses = AwardsManager.composeVisibleBonuses(challengeItem.mainReward, reverse=True)
+    packBonusModelAndTooltipData(bonuses, bonusesModel, tooltipData, getChallengesBonusPacker(), showAttachmentsSets=True)
 
 
 @dependency.replace_none_kwargs(itemsCache=IItemsCache)

@@ -164,6 +164,10 @@
 						normalMap
 						<Texture>vehicles/german/G185_Leopard_120_Verbessert/Leopard_120_Verbessert_proxy_ANM.dds</Texture>
 					</property>
+					<property>
+						colorIdMap
+						<Texture>vehicles/russian/common/common_ID.dds</Texture>
+					</property>
 				</material>
 				<groupOrigin>0.065523 0.544231 2.067531</groupOrigin>
 			</primitiveGroup>

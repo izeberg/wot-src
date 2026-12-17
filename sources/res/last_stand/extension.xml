@@ -23,6 +23,7 @@
 			<LSBuffNitroComponent/>
 			<LSBuffNitroAccelerationComponent/>
 			<LSBuffFactorsComponent/>
+			<LSBuffBoosterFactorsComponent/>
 			<LSBuffSequencesComponent/>
 			<LSBuffWithBoosterSequencesComponent/>
 			<LSArenaVehicleKillComponent/>
@@ -65,6 +66,8 @@
 			<LSBuffShootComponent/>
 			<LSVehicleInstantShotComponent/>
 			<LSVehicleShotChargerComponent/>
+			<LSVehicleHitPointShotChargerComponent/>
+			<LSAoEHitPointFXComponent/>
 			<LSBuffStunVehicleComponent/>
 			<LSVehicleMultiAuraHandlerComponent/>
 			<LSVehicleShellsComponent/>
@@ -74,11 +77,23 @@
 			<LSVehicleInvulnerableMarkerComponent/>
 			<LSBuffAddDynGroupOnEventComponent/>
 			<LSVehicleBoosterFactorsComponent/>
+			<LSVehicleRolePassiveProviderComponent/>
+			<LSPassiveFatalBlockComponent/>
+			<LSPassiveMiriumPowerComponent/>
+			<LSPassiveReloadBoostComponent/>
+			<LSPassivePrecisionRewardComponent/>
+			<LSPassiveAgilityBoostComponent/>
+			<LSPassiveReflectiveArmorComponent/>
+			<LSPassiveSupportRepairComponent/>
+			<LSPassiveMiriumConversionComponent/>
+			<LSPassiveLongRangeDamageComponent/>
+			<LSPassiveMiriumRegenerationComponent/>
 			<LSObeliskInfoComponent/>
 			<LSBeamTargetComponent/>
 			<LSBuffNotificationComponent/>
 			<LSVehicleContinuousTurretRotator/>
 			<LSVehicleDrownedComponent/>
+			<LSAvatarInBattleVehicleSwitch/>
 		</DynamicComponents>
 	</Components>
 	<Entities>
@@ -93,6 +108,8 @@
 	<cgf>
 		<script>
 			<module>client.last_stand.last_stand_module</module>
+			<module>client.last_stand.ls_battle_module</module>
+			<module>cell.last_stand_cell.ls_battle_module</module>
 		</script>
 	</cgf>
 </root>

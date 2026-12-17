@@ -69,7 +69,7 @@ def getComp7ProgressionStyle(seasonNum=None, comp7Ctrl=None, eventsCache=None, c
 
 @dependency.replace_none_kwargs(itemsCache=IItemsCache, comp7Controller=IComp7Controller)
 def getStylePreviewVehicle(style, defaultVehicle=None, itemsCache=None, comp7Controller=None):
-    if g_currentVehicle.isPresent() and style.mayInstall(g_currentVehicle.item):
+    if g_currentVehicle.isPresent() and style.mayInstall(g_currentVehicle.item) and not g_currentVehicle.item.isOutfitLocked:
         return g_currentVehicle.item.intCD
     else:
         comp7Season = comp7Controller.getActualSeasonNumber()
@@ -81,10 +81,10 @@ def getStylePreviewVehicle(style, defaultVehicle=None, itemsCache=None, comp7Con
                 sortedVehicles = sorted(vehicles.items(), key=lambda vStat: vStat[1].battlesCount, reverse=True)
                 for vehicleCD, _ in sortedVehicles:
                     vehicle = itemsCache.items.getItemByCD(vehicleCD)
-                    if style.mayInstall(vehicle):
+                    if not vehicle.isOutfitLocked and style.mayInstall(vehicle):
                         return vehicleCD
 
-        styleCriteria = REQ_CRITERIA.CUSTOM(style.mayInstall)
+        styleCriteria = REQ_CRITERIA.VEHICLE.CAN_INSTALL_C11N(GUI_ITEM_TYPE.STYLE, items=[style])
         invVehicles = itemsCache.items.getVehicles(getComp7Criteria() | styleCriteria).values()
         vehicles = sorted(invVehicles, key=lambda v: v.level, reverse=True)
         if vehicles:

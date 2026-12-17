@@ -1,6 +1,8 @@
-import json
+from __future__ import absolute_import
+import json, typing
+from future.utils import viewitems
 from logging import getLogger
-import typing, Event, nations
+import Event, nations
 from account_helpers import AccountSettings
 from account_helpers.AccountSettings import NATIONS_VISITED
 from frameworks_common.state_machine import BaseStateObserver, visitor
@@ -322,13 +324,13 @@ class TechTreeView(ViewImpl, IRoutableView):
     def __fillTechTreeNodes(self, vm, techTreeNodesDump):
         techTreeNodes = vm.getTechTreeNodes()
         techTreeNodes.clear()
-        for vehId, vehData in techTreeNodesDump.iteritems():
+        for vehId, vehData in viewitems(techTreeNodesDump):
             techTreeNodes.set(vehId, json.dumps(vehData))
 
     def __fillNodeOverrides(self, vm, nodeOverridesDump):
         nodeOverrides = vm.getNodeOverrides()
         nodeOverrides.clear()
-        for vehId, vehData in nodeOverridesDump.iteritems():
+        for vehId, vehData in viewitems(nodeOverridesDump):
             nodeOverrides.set(vehId, json.dumps(vehData))
 
     def __updateAllNodeOverrides(self):
@@ -371,7 +373,7 @@ class TechTreeView(ViewImpl, IRoutableView):
 
     def invalidateVTypeXP(self, xps):
         nodesToUpdate = set()
-        for vehCD, xp in xps.iteritems():
+        for vehCD, xp in viewitems(xps):
             node = self.__nationTreeData.getNodeByItemCD(vehCD)
             if node:
                 node.setEarnedXP(xp)

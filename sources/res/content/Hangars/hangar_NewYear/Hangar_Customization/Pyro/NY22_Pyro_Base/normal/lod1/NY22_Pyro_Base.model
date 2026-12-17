@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/Hangars/hangar_NewYear/Hangar_Customization/Pyro/NY22_Pyro_Base/normal/lod2/NY22_Pyro_Base</parent>
+	<extent>60.000000</extent>
+	<visibilityBox>
+		<min>-6.900363 -0.561499 -11.084801</min>
+		<max>2.916919 3.946501 4.936131</max>
+	</visibilityBox>
+	<nodelessVisual>content/Hangars/hangar_NewYear/Hangar_Customization/Pyro/NY22_Pyro_Base/normal/lod1/NY22_Pyro_Base</nodelessVisual>
+</root>

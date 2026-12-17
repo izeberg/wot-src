@@ -1,7 +1,9 @@
 from __future__ import absolute_import
-import SoundGroups, typing
+import typing
 from functools import partial
 from future.utils import listvalues
+from past.builtins import basestring
+import SoundGroups
 from account_helpers.settings_core.settings_constants import PersonalMission3, PersonalMission4
 from constants import DAILY_QUESTS_CONFIG, Configs
 from frameworks.wulf import ViewFlags, ViewSettings, WindowFlags
@@ -72,7 +74,7 @@ class MainView(ViewImpl):
         settings.model = MainViewModel()
         super(MainView, self).__init__(settings)
         self.__blur = CachedBlur()
-        self.__initState = MainScreenState.PROGRESSION if state is None else MainScreenState(state) if isinstance(state, str) else state
+        self.__initState = MainScreenState.PROGRESSION if state is None else MainScreenState(state) if isinstance(state, basestring) else state
         self.__assemblingManager = assemblingManager
         self.__tooltipData = {}
         self.__quests = {}

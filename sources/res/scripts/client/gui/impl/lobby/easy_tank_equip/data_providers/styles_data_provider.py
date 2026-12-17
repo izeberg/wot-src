@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import random
 from typing import TYPE_CHECKING
 from gui.Scaleform.daapi.view.lobby.customization.shared import getStyledModeRequestData

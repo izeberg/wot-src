@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import lfilter, viewitems
 from frameworks.wulf import Array
 from functools import partial
 from gui.impl.lobby.tank_setup.tank_setup_helper import NONE_ID
@@ -106,7 +108,7 @@ class VehicleBaseArrayProvider(BaseArrayProvider):
     def getItemsList(self):
         items = self.getUnfilteredItemsList()
         criteria = self._getCriteria()
-        suitableItems = filter(criteria, items)
+        suitableItems = lfilter(criteria, items)
         self.__hasUnfitItems = len(items) != len(suitableItems)
         return suitableItems
 
@@ -134,7 +136,7 @@ class VehicleBaseArrayProvider(BaseArrayProvider):
             setupLayoutIdx = self._getSetupLayout().layoutIndex
         else:
             model.setInstalledSlotId(NONE_ID)
-            for layoutIndex, setup in self._getSetupLayout().setups.iteritems():
+            for layoutIndex, setup in viewitems(self._getSetupLayout().setups):
                 if item in setup:
                     setupLayoutIdx = layoutIndex
                     setupSlotIdx = setup.index(item)

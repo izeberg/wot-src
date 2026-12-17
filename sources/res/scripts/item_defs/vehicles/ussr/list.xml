@@ -2404,7 +2404,7 @@
 		</price>
 		<notInShop>true</notInShop>
 		<cannotBeBought>true</cannotBeBought>
-		<tags>heavyTank role_HT_break HD improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user private secret cannot_be_sold comp7 earn_crystals special</tags>
+		<tags>heavyTank role_HT_break HD improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user private secret cannot_be_sold comp7 earn_crystals special lockCrew lockCrewSkills lockOptionalDevices</tags>
 		<level>10</level>
 	</R155_Object_277_7x7>
 	<R203_Object_168N>
@@ -2606,11 +2606,11 @@
 		<shortDescriptionSpecial>#ussr_vehicles:R233_NK_1_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#ussr_vehicles:R233_NK_1_long_special</longDescriptionSpecial>
 		<price>
-			100
+			11300
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>heavyTank role_HT_break HD improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals secret testTank regular_battles</tags>
+		<tags>heavyTank role_HT_break HD improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals</tags>
 		<level>9</level>
 	</R233_NK_1>
 	<R235_KB_52>
@@ -2725,13 +2725,38 @@
 		<shortDescriptionSpecial>#ussr_vehicles:R241_T_26_76_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#ussr_vehicles:R241_T_26_76_long_special</longDescriptionSpecial>
 		<price>
+			500
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>lightTank HD improvedVentilation_class3_user extraHealthReserve_class3_user</tags>
+		<level>3</level>
+	</R241_T_26_76>
+	<R243_KB_60>
+		<id>287</id>
+		<userString>#ussr_vehicles:R243_KB_60</userString>
+		<shortUserString>#ussr_vehicles:R243_KB_60_short</shortUserString>
+		<description>#ussr_vehicles:R243_KB_60_desc</description>
+		<shortDescriptionSpecial>#ussr_vehicles:R243_KB_60_short_special</shortDescriptionSpecial>
+		<longDescriptionSpecial>#ussr_vehicles:R243_KB_60_long_special</longDescriptionSpecial>
+		<price>
 			100
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>lightTank HD improvedVentilation_class3_user extraHealthReserve_class3_user secret testTank regular_battles</tags>
-		<level>3</level>
-	</R241_T_26_76>
+		<tags>heavyTank role_HT_universal HD heavyTank1 improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals secret testTank regular_battles</tags>
+		<level>9</level>
+	</R243_KB_60>
+	<R245_Object_720>
+		<id>165</id>
+		<userString>#ussr_vehicles:R245_Object_720</userString>
+		<description>#ussr_vehicles:R245_Object_720_descr</description>
+		<shortUserString>#ussr_vehicles:R245_Object_720_short</shortUserString>
+		<longDescriptionSpecial>#ussr_vehicles:R245_Object_720_long_special</longDescriptionSpecial>
+		<price>7400000</price>
+		<tags>heavyTank role_HT_assault HD sinai heavyTank1 improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals</tags>
+		<level>11</level>
+	</R245_Object_720>
 	<R45_IS-7_7x7>
 		<id>279</id>
 		<userString>#ussr_vehicles:R45_IS-7_7x7</userString>

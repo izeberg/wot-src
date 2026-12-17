@@ -914,6 +914,16 @@
 			<languageMode>tankmen_bp21_14</languageMode>
 		</tankman>
 		<tankman>
+			<tag>tankmen_bp1007_1</tag>
+			<gender>male</gender>
+			<languageMode>tankmen_bp1007_1</languageMode>
+		</tankman>
+		<tankman>
+			<tag>tankmen_bp1007_2</tag>
+			<gender>male</gender>
+			<languageMode>tankmen_bp1007_2</languageMode>
+		</tankman>
+		<tankman>
 			<tag>tankmen_mtlb4_1</tag>
 			<gender>male</gender>
 			<languageMode>tankmen_mtlb4_1</languageMode>
@@ -933,6 +943,11 @@
 			<specialModes>
 				<isFullCrew>gup_leopon_crew</isFullCrew>
 			</specialModes>
+		</tankman>
+		<tankman>
+			<tag>celebrity27SpecialVoice</tag>
+			<gender>male</gender>
+			<languageMode>ho27_men</languageMode>
 		</tankman>
 	</voiceover>
 	<arenaMusic>

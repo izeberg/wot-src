@@ -1,5 +1,5 @@
+from __future__ import absolute_import
 import BigWorld
-from base_crew_dialog_template_view import BaseCrewDialogTemplateView
 from gui import SystemMessages
 from gui.ClientUpdateManager import g_clientUpdateManager
 from gui.Scaleform.locale.SYSTEM_MESSAGES import SYSTEM_MESSAGES
@@ -15,6 +15,7 @@ from gui.impl.gen.view_models.views.dialogs.default_dialog_place_holders import 
 from gui.impl.gen.view_models.views.dialogs.sub_views.currency_view_model import CurrencySize
 from gui.impl.gen.view_models.views.lobby.crew.dialogs.restore_tankman_dialog_model import RestoreTankmanDialogModel
 from gui.impl.lobby.crew.crew_helpers.model_setters import setTankmanModel, setTmanSkillsModel
+from gui.impl.lobby.crew.dialogs.base_crew_dialog_template_view import BaseCrewDialogTemplateView
 from gui.impl.pub.dialog_window import DialogButtons
 from gui.shared import event_dispatcher
 from gui.shared.gui_items.Tankman import Tankman, NO_SLOT
@@ -82,7 +83,7 @@ class RestoreTankmanDialog(BaseCrewDialogTemplateView):
             SystemMessages.pushI18nMessage(SYSTEM_MESSAGES.RESTORE_TANKMAN_ERROR, tankman=self._tankman.fullUserName, type=SystemMessages.SM_TYPE.Error)
             self._setResult(DialogButtons.CANCEL)
         tm = vm.tankman
-        setTankmanModel(tm, self._tankman, tmanNativeVeh=self._itemsCache.items.getItemByCD(self._tankman.vehicleNativeDescr.type.compactDescr))
+        setTankmanModel(tm, self._tankman, tmanNativeVeh=self._itemsCache.items.getItemByCD(self._tankman.vehicleNativeVehType.compactDescr))
         setTmanSkillsModel(tm.skills, self._tankman, fillBonusSkills=False)
         tm.setTimeToDismiss(time)
 

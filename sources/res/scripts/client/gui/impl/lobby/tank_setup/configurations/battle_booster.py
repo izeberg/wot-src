@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.common.tabs_controller import tabUpdateFunc
 from gui.impl.lobby.tank_setup.array_providers.battle_booster import OptDeviceBattleBoosterProvider, CrewBattleBoosterProvider
 from gui.impl.lobby.tank_setup.configurations.base import BaseTankSetupTabsController

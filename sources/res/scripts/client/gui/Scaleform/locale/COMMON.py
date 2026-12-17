@@ -6,6 +6,7 @@ class COMMON(object):
     COMMON_DASH = '#common:common/dash'
     COMMON_SEMI_DASH = '#common:common/semi_dash'
     COMMON_DASHES = '#common:common/dashes'
+    COMMON_DOUBLE_DASH = '#common:common/double_dash'
     COMMON_SLASH = '#common:common/slash'
     COMMON_OPEN_QUOTES = '#common:common/open_quotes'
     COMMON_CLOSE_QUOTES = '#common:common/close_quotes'

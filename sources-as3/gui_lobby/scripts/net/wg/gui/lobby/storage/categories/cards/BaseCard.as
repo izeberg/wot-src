@@ -826,12 +826,12 @@ package net.wg.gui.lobby.storage.categories.cards
          {
             this._tooltipHitArea = new Sprite();
             this._tooltipHitArea.name = TOOLTIP_HIT_AREA_NAME;
-            this._tooltipHitArea.buttonMode = this._data.enabled;
             this._tooltipHitArea.addEventListener(MouseEvent.ROLL_OVER,this.onTooltipHitAreaRollOver);
             this._tooltipHitArea.addEventListener(MouseEvent.ROLL_OUT,this.onTooltipHitAreaRollOut);
             _loc2_ = getChildIndex(this.upgradeButton || this.sellButton);
             addChildAt(this._tooltipHitArea,_loc2_);
          }
+         this._tooltipHitArea.buttonMode = this._data.enabled;
          var _loc1_:Graphics = this._tooltipHitArea.graphics;
          _loc1_.clear();
          _loc1_.beginFill(0,0);

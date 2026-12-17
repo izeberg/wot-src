@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing
 from adisp import adisp_async, adisp_process
 from gui.impl.lobby.awards import SupportedTokenTypes

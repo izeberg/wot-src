@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.lobby.crew.container_vews.common.base_personal_case_events import BasePersonalCaseComponentViewEvents
 
 class PersonalFileComponentViewEvents(BasePersonalCaseComponentViewEvents):

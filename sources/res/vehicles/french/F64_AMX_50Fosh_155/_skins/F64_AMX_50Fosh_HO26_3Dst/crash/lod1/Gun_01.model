@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodelessVisual>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/crash/lod1/Gun_01</nodelessVisual>
+	<tank>true</tank>
+	<parent>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/crash/lod2/Gun_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.399223 -0.402594 -1.261355</min>
+		<max>0.407037 0.402064 6.378837</max>
+	</visibilityBox>
+</root>

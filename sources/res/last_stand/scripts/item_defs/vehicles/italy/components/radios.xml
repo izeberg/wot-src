@@ -3,6 +3,8 @@
 	<ids>
 		<Selex_STR_70_LS_BOT>6601</Selex_STR_70_LS_BOT>
 		<R_F_2_C_A_LS_BOT>6500</R_F_2_C_A_LS_BOT>
+		<RV_4_It12_Prototipo_Standard_B_LS_BOT>6000</RV_4_It12_Prototipo_Standard_B_LS_BOT>
+		<SEM_25_It15_Rinoceronte_LS_BOT>6001</SEM_25_It15_Rinoceronte_LS_BOT>
 	</ids>
 	<shared>
 		<Selex_STR_70_LS_BOT>
@@ -35,5 +37,35 @@
 				<!--BW_String-->
 			</repairCost>
 		</R_F_2_C_A_LS_BOT>
+		<RV_4_It12_Prototipo_Standard_B_LS_BOT>
+			<userString>#italy_vehicles:RV_4</userString>
+			<tags/>
+			<level>10</level>
+			<price>54500</price>
+			<notInShop>true</notInShop>
+			<weight>45</weight>
+			<distance>700</distance>
+			<maxHealth>250</maxHealth>
+			<maxRegenHealth>75</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</RV_4_It12_Prototipo_Standard_B_LS_BOT>
+		<SEM_25_It15_Rinoceronte_LS_BOT>
+			<userString>#italy_vehicles:SEM_25</userString>
+			<tags/>
+			<level>10</level>
+			<price>54500</price>
+			<notInShop>true</notInShop>
+			<weight>17</weight>
+			<distance>700</distance>
+			<maxHealth>250</maxHealth>
+			<maxRegenHealth>75</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</SEM_25_It15_Rinoceronte_LS_BOT>
 	</shared>
 </root>

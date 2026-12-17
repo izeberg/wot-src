@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from constants import PREMIUM_TYPE
 from gui.impl.gen.view_models.views.lobby.user_missions.hub.tabs.basic_missions.reward_progress.reward_progress_block_model import RewardProgressTypes

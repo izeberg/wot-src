@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, BigWorld, typing
 from frameworks.wulf import ViewSettings
 from constants import DOG_TAGS_CONFIG

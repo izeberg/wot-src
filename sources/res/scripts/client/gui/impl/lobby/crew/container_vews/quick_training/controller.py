@@ -1,4 +1,5 @@
-import BigWorld, typing, SoundGroups
+from __future__ import absolute_import
+import typing, BigWorld, SoundGroups
 from goodies import goodie_constants
 from gui.impl.dialogs import dialogs
 from gui.impl.gen.view_models.views.lobby.crew.help_navigate_from import HelpNavigateFrom
@@ -74,7 +75,7 @@ class QuickTrainingInteractionController(InteractionController):
             updatedVehicleIDs = [ k[0] if isinstance(k, tuple) else k for k in updatedCrew.keys() ]
             if self.context.vehicle and self.context.vehicle.invID not in updatedVehicleIDs:
                 return
-            if self.context.tankmanID not in updatedCrew.values()[0]:
+            if self.context.tankmanID not in next(iter(updatedCrew.values())):
                 self.context.update()
             self.__clearAllSelection()
             self.context.updateOnGlobalSync()

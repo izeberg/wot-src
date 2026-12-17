@@ -79,7 +79,7 @@ class PreviewTankman(Tankman):
 
     @property
     def previewVehicleName(self):
-        return self.vehicleNativeDescr.type.userString
+        return self.vehicleNativeVehType.userString
 
 
 def isValidCrewForVehicle(tankmenItems, roles):

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from typing import TYPE_CHECKING
 from frameworks.wulf import ViewSettings
 from gui.goodies.goodie_items import ClanReservePresenter, getFullNameForBoosterIcon

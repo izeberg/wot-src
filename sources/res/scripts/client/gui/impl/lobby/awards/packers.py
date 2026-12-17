@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing
 from adisp import adisp_async, adisp_process
 from constants import RentType, OFFER_TOKEN_PREFIX
@@ -92,7 +93,7 @@ class _MultiProductAwardTokenBonusUIPacker(BaseBonusUIPacker):
         yield lambda callback: callback(True)
         result = []
         bonusTokens = bonus.getTokens()
-        for tID in bonusTokens.iterkeys():
+        for tID in bonusTokens:
             if tID.startswith(OFFER_TOKEN_PREFIX):
                 offers = self.__offersProvider.getAvailableOffersByToken(tID)
                 if not offers:
@@ -127,7 +128,7 @@ class _MultiProductAwardTokenBonusUIPacker(BaseBonusUIPacker):
         yield lambda callback: callback(True)
         result = []
         bonusTokens = bonus.getTokens()
-        for tID in bonusTokens.iterkeys():
+        for tID in bonusTokens:
             if tID.startswith(OFFER_TOKEN_PREFIX):
                 offers = self.__offersProvider.getAvailableOffersByToken(tID)
                 if not offers:
@@ -150,7 +151,7 @@ class _MultiProductAwardTokenBonusUIPacker(BaseBonusUIPacker):
     def _getContentId(cls, bonus):
         result = []
         bonusTokens = bonus.getTokens()
-        for tID in bonusTokens.iterkeys():
+        for tID in bonusTokens:
             if tID.startswith(OFFER_TOKEN_PREFIX):
                 offers = cls.__offersProvider.getAvailableOffersByToken(tID)
                 if not offers:
@@ -168,9 +169,9 @@ class MultiAwardVehiclesBonusUIPacker(VehiclesBonusUIPacker):
     _SPECIAL_ALIAS = TOOLTIPS_CONSTANTS.EXTENDED_AWARD_VEHICLE
 
     @classmethod
-    def _packVehicleBonusModel(cls, bonus, vInfo, isRent, vehicle):
+    def _packVehicleBonusModel(cls, bonus, vehInfo, isRent, vehicle):
         model = RewardModel()
-        gpRentType, rentValue = bonus.getRentInfo(vInfo)
+        gpRentType, rentValue = bonus.getRentInfo(vehInfo)
         model.setVehicleRentType(_convertRentType(gpRentType))
         model.setVehicleRentValue(rentValue)
         model.setName(cls._createUIName(bonus, isRent))
@@ -257,7 +258,7 @@ class _TmanTemplateProductBonusPacker(BaseBonusUIPacker):
     def asyncPack(self, bonus, callback=None):
         yield lambda callback: callback(True)
         result = []
-        tankmenTokens = bonus.getTokens().iterkeys()
+        tankmenTokens = bonus.getTokens()
         for tokenID in tankmenTokens:
             if tokenID.startswith(tankmen.RECRUIT_TMAN_TOKEN_PREFIX):
                 packed = yield self._packTmanTemplateToken(tokenID, bonus)
@@ -274,7 +275,7 @@ class _TmanTemplateProductBonusPacker(BaseBonusUIPacker):
     def asyncGetToolTip(self, bonus, callback=None):
         yield lambda callback: callback(True)
         tooltipData = []
-        for tokenID in bonus.getTokens().iterkeys():
+        for tokenID in bonus.getTokens():
             if tokenID.startswith(tankmen.RECRUIT_TMAN_TOKEN_PREFIX):
                 tooltipData.append(TooltipData(tooltip=None, isSpecial=True, specialAlias=TOOLTIPS_CONSTANTS.TANKMAN_NOT_RECRUITED, specialArgs=[
                  tokenID]))

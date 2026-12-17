@@ -93,9 +93,9 @@ package net.wg.gui.battle.eventBattle.views.minimap.entries
          var _loc4_:Array = null;
          var _loc5_:int = 0;
          var _loc6_:int = 0;
-         var _loc7_:Matrix = null;
-         var _loc8_:int = 0;
-         var _loc9_:uint = 0;
+         var _loc7_:int = 0;
+         var _loc8_:Matrix = null;
+         var _loc9_:int = 0;
          var _loc10_:Array = null;
          super.draw();
          if(isInvalid(InvalidationType.DATA))
@@ -107,10 +107,10 @@ package net.wg.gui.battle.eventBattle.views.minimap.entries
             _loc2_.lineStyle(this._lineThickness,this._lineColor,this._lineAlpha,false,LineScaleMode.VERTICAL,CapsStyle.NONE,JointStyle.MITER,MITER_LIMIT);
             if(this._useGradient)
             {
-               _loc7_ = new Matrix();
-               _loc8_ = this._gradientSize >> 1;
-               _loc7_.createGradientBox(this._gradientSize,this._gradientSize,0,-_loc8_,-_loc8_);
-               _loc1_.beginGradientFill(GradientType.RADIAL,[this._fillColor,this._gradientColor],[this._fillAlpha,this._gradientAlpha],[0,MAX_GRADIENT],_loc7_,SpreadMethod.PAD);
+               _loc8_ = new Matrix();
+               _loc9_ = this._gradientSize >> 1;
+               _loc8_.createGradientBox(this._gradientSize,this._gradientSize,0,-_loc9_,-_loc9_);
+               _loc1_.beginGradientFill(GradientType.RADIAL,[this._fillColor,this._gradientColor],[this._fillAlpha,this._gradientAlpha],[0,MAX_GRADIENT],_loc8_,SpreadMethod.PAD);
             }
             else
             {
@@ -120,6 +120,7 @@ package net.wg.gui.battle.eventBattle.views.minimap.entries
             _loc4_ = null;
             _loc5_ = 0;
             _loc6_ = 0;
+            _loc7_ = 0;
             _loc6_ = 0;
             while(_loc6_ < _loc3_)
             {
@@ -127,12 +128,12 @@ package net.wg.gui.battle.eventBattle.views.minimap.entries
                _loc5_ = _loc4_.length;
                _loc1_.moveTo(_loc4_[X_INDEX],_loc4_[Y_INDEX]);
                _loc2_.moveTo(_loc4_[X_INDEX],_loc4_[Y_INDEX]);
-               _loc9_ = COORD_STEP;
-               while(_loc9_ < _loc5_)
+               _loc7_ = COORD_STEP;
+               while(_loc7_ < _loc5_)
                {
-                  _loc1_.lineTo(_loc4_[_loc9_],_loc4_[_loc9_ + 1]);
-                  _loc2_.lineTo(_loc4_[_loc9_],_loc4_[_loc9_ + 1]);
-                  _loc9_ += COORD_STEP;
+                  _loc1_.lineTo(_loc4_[_loc7_],_loc4_[_loc7_ + 1]);
+                  _loc2_.lineTo(_loc4_[_loc7_],_loc4_[_loc7_ + 1]);
+                  _loc7_ += COORD_STEP;
                }
                _loc2_.lineTo(_loc4_[X_INDEX],_loc4_[Y_INDEX]);
                _loc6_ += 1;
@@ -145,12 +146,12 @@ package net.wg.gui.battle.eventBattle.views.minimap.entries
                _loc5_ = _loc4_.length;
                _loc1_.moveTo(_loc4_[X_INDEX],_loc4_[Y_INDEX]);
                _loc2_.moveTo(_loc4_[X_INDEX],_loc4_[Y_INDEX]);
-               _loc9_ = COORD_STEP;
-               while(_loc9_ < _loc5_)
+               _loc7_ = COORD_STEP;
+               while(_loc7_ < _loc5_)
                {
-                  _loc1_.lineTo(_loc4_[_loc9_],_loc4_[_loc9_ + 1]);
-                  _loc2_.lineTo(_loc4_[_loc9_],_loc4_[_loc9_ + 1]);
-                  _loc9_ += COORD_STEP;
+                  _loc1_.lineTo(_loc4_[_loc7_],_loc4_[_loc7_ + 1]);
+                  _loc2_.lineTo(_loc4_[_loc7_],_loc4_[_loc7_ + 1]);
+                  _loc7_ += COORD_STEP;
                }
                _loc2_.lineTo(_loc4_[X_INDEX],_loc4_[Y_INDEX]);
                _loc6_ += 1;

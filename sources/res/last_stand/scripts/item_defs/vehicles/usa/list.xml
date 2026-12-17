@@ -7,7 +7,7 @@
 		<shortUserString>#last_stand.usa_vehicles.extend:A100_T49_LS_BOT_short</shortUserString>
 		<price>1</price>
 		<notInShop>true</notInShop>
-		<tags>lightTank improvedVentilation_class1_user scout secret event_battles cannot_be_sold private lockOutfit HD lockCrew</tags>
+		<tags>lightTank lsrole_sentry improvedVentilation_class1_user scout secret event_battles cannot_be_sold private lockOutfit HD lockCrew</tags>
 		<level>9</level>
 	</A100_T49_LS_BOT>
 	<A12_T32_LS_BOT>
@@ -67,7 +67,7 @@
 		<price>2610000</price>
 		<notInShop>true</notInShop>
 		<cannotBeBought>true</cannotBeBought>
-		<tags>heavyTank role_HT_universal HD improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user event_battles secret private mode_hidden cannot_be_sold lockOutfit lockCrew lockCrewSkills</tags>
+		<tags>heavyTank lsrole_sentry role_HT_universal HD improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user event_battles secret private mode_hidden cannot_be_sold lockOutfit lockCrew lockCrewSkills</tags>
 		<level>8</level>
 	</A12_T32_LS_PLAYER>
 	<A130_Super_Hellcat_LS_BOT>
@@ -80,4 +80,59 @@
 		<tags>AT-SPG lsrole_archer role_ATSPG_sniper HD special lockExceptProgression mediumAT-SPG tankRammer_class2_user extraHealthReserve_class2_user antifragmentationLining_medium_user event_battles lockCrew secret lockOutfit private</tags>
 		<level>7</level>
 	</A130_Super_Hellcat_LS_BOT>
+	<A116_XM551_LS_BOT>
+		<id>6001</id>
+		<userString>#last_stand.usa_vehicles.extend:A116_XM551_LS_BOT</userString>
+		<shortUserString>#last_stand.usa_vehicles.extend:A116_XM551_LS_BOT_short</shortUserString>
+		<description>#last_stand.usa_vehicles.extend:A116_XM551_LS_BOT_descr</description>
+		<price>6100000</price>
+		<notInShop>true</notInShop>
+		<tags>lightTank lsrole_sentry role_LT_support HD scout improvedVentilation_class3_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_light_user earn_crystals event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>10</level>
+	</A116_XM551_LS_BOT>
+	<A120_M48A5_LS_BOT>
+		<id>6002</id>
+		<userString>#last_stand.usa_vehicles.extend:A120_M48A5_LS_BOT</userString>
+		<description>#last_stand.usa_vehicles.extend:A120_M48A5_LS_BOT_descr</description>
+		<shortUserString>#last_stand.usa_vehicles.extend:A120_M48A5_LS_BOT_short</shortUserString>
+		<price>6100000</price>
+		<notInShop>true</notInShop>
+		<tags>mediumTank lsrole_sentry role_MT_universal HD patton mediumTank3 improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_medium_user earn_crystals event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>10</level>
+	</A120_M48A5_LS_BOT>
+	<A152_M47_Patton_Improved_LS_BOT>
+		<id>6003</id>
+		<userString>#last_stand.usa_vehicles.extend:A152_M47_Patton_Improved_LS_BOT</userString>
+		<description>#last_stand.usa_vehicles.extend:A152_M47_Patton_Improved_LS_BOT_descr</description>
+		<shortUserString>#last_stand.usa_vehicles.extend:A152_M47_Patton_Improved_LS_BOT_short</shortUserString>
+		<price>
+			8000
+			<gold/>
+		</price>
+		<notInShop>True</notInShop>
+		<tags>mediumTank lsrole_sentry role_MT_assault patton HD mediumTank3 lockExceptProgression improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>8</level>
+	</A152_M47_Patton_Improved_LS_BOT>
+	<A182_T803_LS_BOT>
+		<id>6004</id>
+		<userString>#last_stand.usa_vehicles.extend:A182_T803_LS_BOT</userString>
+		<description>#last_stand.usa_vehicles.extend:A182_T803_LS_BOT_descr</description>
+		<shortUserString>#last_stand.usa_vehicles.extend:A182_T803_LS_BOT_short</shortUserString>
+		<longDescriptionSpecial>#last_stand.usa_vehicles.extend:A182_T803_LS_BOT_long_special</longDescriptionSpecial>
+		<price>7400000</price>
+		<notInShop>true</notInShop>
+		<tags>heavyTank lsrole_sentry role_HT_universal HD improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>11</level>
+	</A182_T803_LS_BOT>
+	<A63_M46_Patton_LS_PLAYER>
+		<id>6006</id>
+		<userString>#last_stand.usa_vehicles.extend:A63_M46_Patton_LS_PLAYER</userString>
+		<shortUserString>#last_stand.usa_vehicles.extend:A63_M46_Patton_LS_PLAYER_short</shortUserString>
+		<longDescriptionSpecial>#last_stand.usa_vehicles.extend:A63_M46_Patton_LS_PLAYER_long_special</longDescriptionSpecial>
+		<price>3450000</price>
+		<notInShop>true</notInShop>
+		<cannotBeBought>true</cannotBeBought>
+		<tags>mediumTank role_MT_universal HD patton improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user event_battles lockCrew secret private mode_hidden lockCrewSkills lockOutfit cannot_be_sold</tags>
+		<level>9</level>
+	</A63_M46_Patton_LS_PLAYER>
 </root>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<DetailLevel>MY_VEHICLE</DetailLevel>
+	<Properties>
+		<isCharged>
+			<Type>BOOL</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</isCharged>
+	</Properties>
+	<ofEntity>
+		<Vehicle/>
+	</ofEntity>
+</root>

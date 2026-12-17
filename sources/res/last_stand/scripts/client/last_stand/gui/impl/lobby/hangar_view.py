@@ -30,6 +30,7 @@ from last_stand.gui.impl.lobby.vehicles_data_providers.ls_vehicle_inventory_pres
 from last_stand.gui.impl.lobby.vehicles_data_providers.ls_vehicle_statistics_presenter import LSVehiclesStatisticsPresenter
 from last_stand.gui.impl.lobby.vehicles_data_providers.ls_vehicles_filter_component import LSVehiclesFilterComponent
 from last_stand.gui.impl.lobby.widgets.ls_loadout import LastStandLoadoutPresenter
+from last_stand.gui.impl.lobby.widgets.ls_role_passives_presenter import LSRolePassivesPresenter
 from last_stand.gui.impl.lobby.widgets.parallax_view import ParallaxView
 from last_stand.skeletons.difficulty_level_controller import IDifficultyLevelController
 from frameworks.wulf import WindowStatus, WindowFlags
@@ -156,6 +157,7 @@ class HangarView(ViewComponent[HangarViewModel], IRoutableView):
            lastStand.VehiclesDaily(): lambda : LSVehiclesDailyPresenter(self.__accountVehicleFilter), 
            coreRandom.Loadout(): LastStandLoadoutPresenter, 
            coreRandom.Crew(): LSCrewPresenter, 
+           lastStand.RolePassives(): LSRolePassivesPresenter, 
            coreRandom.VehiclesInfo(): lambda : VehiclesInfoPresenter(self.__allModeVehicleFilter), 
            coreRandom.VehiclesStatistics(): lambda : LSVehiclesStatisticsPresenter(self.__accountVehicleFilter, self.__accountStyles), 
            coreRandom.VehicleParams(): LSVehicleParamsPresenter, 

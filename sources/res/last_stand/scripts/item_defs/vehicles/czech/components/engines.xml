@@ -2,6 +2,8 @@
 <root>
 	<ids>
 		<UTD_20_71TD_LS_BOT>5999</UTD_20_71TD_LS_BOT>
+		<Skoda_V8_turbodiesel_LS_BOT>6000</Skoda_V8_turbodiesel_LS_BOT>
+		<UTD_20_64B_LS_BOT>6001</UTD_20_64B_LS_BOT>
 	</ids>
 	<shared>
 		<UTD_20_71TD_LS_BOT>
@@ -24,5 +26,45 @@
 			<rpm_min>346</rpm_min>
 			<rpm_max>2160</rpm_max>
 		</UTD_20_71TD_LS_BOT>
+		<Skoda_V8_turbodiesel_LS_BOT>
+			<userString>#czech_vehicles:Skoda_V8_turbodiesel</userString>
+			<tags>diesel</tags>
+			<level>7</level>
+			<price>39000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>470</power>
+			<weight>1100</weight>
+			<maxHealth>190</maxHealth>
+			<maxRegenHealth>95</maxRegenHealth>
+			<repairCost>7</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>394</rpm_min>
+			<rpm_max>2016</rpm_max>
+		</Skoda_V8_turbodiesel_LS_BOT>
+		<UTD_20_64B_LS_BOT>
+			<userString>#czech_vehicles:UTD_20_64B</userString>
+			<tags>diesel</tags>
+			<level>8</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_Hetzer_pc</wwsoundPC>
+			<wwsoundNPC>eng_Hetzer_npc</wwsoundNPC>
+			<power>420</power>
+			<weight>665</weight>
+			<maxHealth>255</maxHealth>
+			<maxRegenHealth>127</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>212</rpm_min>
+			<rpm_max>2274</rpm_max>
+		</UTD_20_64B_LS_BOT>
 	</shared>
 </root>

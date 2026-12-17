@@ -1,4 +1,5 @@
-from itertools import izip
+from __future__ import absolute_import
+from builtins import zip
 import adisp
 from wg_async import wg_await, wg_async, await_callback
 from BWUtil import AsyncReturn
@@ -14,7 +15,7 @@ from gui.shared.money import ZERO_MONEY
 from gui.shared.utils import decorators
 
 def _hasChanged(leftLayout, rightLayout):
-    for leftShell, rightShell in izip(leftLayout, rightLayout):
+    for leftShell, rightShell in zip(leftLayout, rightLayout):
         if leftShell.intCD != rightShell.intCD or leftShell.count != rightShell.count:
             return True
 

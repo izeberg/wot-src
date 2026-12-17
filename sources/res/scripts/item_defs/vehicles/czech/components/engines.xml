@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
+	<xmlns:xmlref>http://bwt/xmlref</xmlns:xmlref>
 	<ids>
 		<Skoda_16_ADH_140>1</Skoda_16_ADH_140>
 		<Hanomag_WD_50PS>2</Hanomag_WD_50PS>
@@ -54,8 +55,16 @@
 		<Skoda_16_AH_145J>56</Skoda_16_AH_145J>
 		<V_59T>58</V_59T>
 		<Skoda_16_ADH_140O>59</Skoda_16_ADH_140O>
+		<V_12_5_Drak>61</V_12_5_Drak>
 		<DNT_10_Petra>62</DNT_10_Petra>
 		<CKD_AXL_P>63</CKD_AXL_P>
+		<CKD_vicepalivovy_vysokovykonny_diesel_vz_75>64</CKD_vicepalivovy_vysokovykonny_diesel_vz_75>
+		<CKD_V12_vznetovy_vz_49>65</CKD_V12_vznetovy_vz_49>
+		<CKD_V12_vznetovy_vz_50>66</CKD_V12_vznetovy_vz_50>
+		<ZTS_Martin_V12_vznetovy_vz_70>67</ZTS_Martin_V12_vznetovy_vz_70>
+		<Tatra_T_930_preplnovany_s_mezichladicem>69</Tatra_T_930_preplnovany_s_mezichladicem>
+		<Tatra_T_930>70</Tatra_T_930>
+		<Tatra_T_930_preplnovany>71</Tatra_T_930_preplnovany>
 		<Skoda_16_ADH_140A_TVP>2000</Skoda_16_ADH_140A_TVP>
 		<Skoda_V12_19_8_liter_24>2001</Skoda_V12_19_8_liter_24>
 		<Development_Engine>65000</Development_Engine>
@@ -408,6 +417,44 @@
 			<rpm_min>360</rpm_min>
 			<rpm_max>2120</rpm_max>
 		</V_2_34M>
+		<CKD_V12_vznetovy_vz_49>
+			<userString>#czech_vehicles:CKD_V12_vznetovy_vz_49</userString>
+			<tags>diesel</tags>
+			<level>7</level>
+			<price>40000</price>
+			<wwsoundPC>eng_Hetzer_pc</wwsoundPC>
+			<wwsoundNPC>eng_Hetzer_npc</wwsoundNPC>
+			<power>360</power>
+			<weight>750</weight>
+			<maxHealth>240</maxHealth>
+			<maxRegenHealth>120</maxRegenHealth>
+			<repairCost>7</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>239</rpm_min>
+			<rpm_max>2220</rpm_max>
+		</CKD_V12_vznetovy_vz_49>
+		<CKD_V12_vznetovy_vz_50>
+			<userString>#czech_vehicles:CKD_V12_vznetovy_vz_50</userString>
+			<tags>diesel</tags>
+			<level>8</level>
+			<price>60000</price>
+			<wwsoundPC>eng_Hetzer_pc</wwsoundPC>
+			<wwsoundNPC>eng_Hetzer_npc</wwsoundNPC>
+			<power>400</power>
+			<weight>750</weight>
+			<maxHealth>275</maxHealth>
+			<maxRegenHealth>138</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>221</rpm_min>
+			<rpm_max>2256</rpm_max>
+		</CKD_V12_vznetovy_vz_50>
 		<Skoda_16_ADH_140_P>
 			<userString>#czech_vehicles:Skoda_16_ADH_140_P</userString>
 			<tags>diesel</tags>
@@ -1133,6 +1180,26 @@
 			<rpm_min>280</rpm_min>
 			<rpm_max>2360</rpm_max>
 		</Skoda_16_AH_145_A>
+		<V_12_5_Drak>
+			<userString>#czech_vehicles:V_12_5_Drak</userString>
+			<tags>diesel</tags>
+			<level>8</level>
+			<price>60000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>1000</power>
+			<weight>1700</weight>
+			<maxHealth>275</maxHealth>
+			<maxRegenHealth>138</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>253</rpm_min>
+			<rpm_max>2440</rpm_max>
+		</V_12_5_Drak>
 		<DNT_10_Petra>
 			<userString>#czech_vehicles:DNT_10_Petra</userString>
 			<tags>diesel</tags>
@@ -1173,6 +1240,104 @@
 			<rpm_min>306</rpm_min>
 			<rpm_max>2280</rpm_max>
 		</CKD_AXL_P>
+		<CKD_vicepalivovy_vysokovykonny_diesel_vz_75>
+			<userString>#czech_vehicles:CKD_vicepalivovy_vysokovykonny_diesel_vz_75</userString>
+			<tags>diesel</tags>
+			<level>11</level>
+			<notInShop>true</notInShop>
+			<price>150000</price>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>10</power>
+			<weight>100</weight>
+			<maxHealth>380</maxHealth>
+			<maxRegenHealth>190</maxRegenHealth>
+			<repairCost>11</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>373</rpm_min>
+			<rpm_max>2080</rpm_max>
+		</CKD_vicepalivovy_vysokovykonny_diesel_vz_75>
+		<ZTS_Martin_V12_vznetovy_vz_70>
+			<userString>#czech_vehicles:ZTS_Martin_V12_vznetovy_vz_70</userString>
+			<tags>diesel</tags>
+			<level>9</level>
+			<price>90000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>480</power>
+			<weight>900</weight>
+			<maxHealth>310</maxHealth>
+			<maxRegenHealth>155</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>392</rpm_min>
+			<rpm_max>2024</rpm_max>
+		</ZTS_Martin_V12_vznetovy_vz_70>
+		<Tatra_T_930>
+			<userString>#czech_vehicles:Tatra_T_930</userString>
+			<tags>diesel</tags>
+			<level>8</level>
+			<price>60000</price>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>570</power>
+			<weight>900</weight>
+			<maxHealth>275</maxHealth>
+			<maxRegenHealth>138</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>368</rpm_min>
+			<rpm_max>2096</rpm_max>
+		</Tatra_T_930>
+		<Tatra_T_930_preplnovany>
+			<userString>#czech_vehicles:Tatra_T_930_preplnovany</userString>
+			<tags>diesel</tags>
+			<level>9</level>
+			<price>90000</price>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>620</power>
+			<weight>900</weight>
+			<maxHealth>310</maxHealth>
+			<maxRegenHealth>155</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>354</rpm_min>
+			<rpm_max>2136</rpm_max>
+		</Tatra_T_930_preplnovany>
+		<Tatra_T_930_preplnovany_s_mezichladicem>
+			<userString>#czech_vehicles:Tatra_T_930_preplnovany_s_mezichladicem</userString>
+			<tags>diesel</tags>
+			<level>10</level>
+			<price>120000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>610</power>
+			<weight>1050</weight>
+			<maxHealth>345</maxHealth>
+			<maxRegenHealth>173</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>357</rpm_min>
+			<rpm_max>2128</rpm_max>
+		</Tatra_T_930_preplnovany_s_mezichladicem>
 		<Development_Engine>
 			<userString>Development Engine</userString>
 			<tags>diesel</tags>

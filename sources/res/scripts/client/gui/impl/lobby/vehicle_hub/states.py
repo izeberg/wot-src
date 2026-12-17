@@ -1,5 +1,6 @@
 from __future__ import absolute_import
-import logging, math, typing, BigWorld
+import logging, math, typing
+from future.utils import viewvalues
 from CurrentVehicle import g_currentPreviewVehicle
 from WeakMethod import WeakMethodProxy
 from armor_inspector_common.schemas import armorInspectorConfigSchema
@@ -17,6 +18,7 @@ from gui.impl.lobby.vehicle_hub.sound_constants import VH_SOUND_SPACE
 from gui.lobby_state_machine.states import SFViewLobbyState, SubScopeSubLayerState, LobbyState, LobbyStateFlags, LobbyStateDescription
 from gui.shared import g_eventBus, events, EVENT_BUS_SCOPE
 from gui.shared.event_dispatcher import showBrowserOverlayView, showHangar
+from gui.shared.system_factory import collectDynamicVehicleHubPresenters
 from gui.shared.utils.module_upd_available_helper import updateViewedItems
 from gui.shared.view_helpers.blur_manager import CachedBlur
 from gui.subhangar.subhangar_observer import selectItemByTankSize, hangarVehicleAABB
@@ -30,9 +32,20 @@ from skeletons.gui.shared.utils import IHangarSpace
 from sound_gui_manager import ViewSoundExtension
 if typing.TYPE_CHECKING:
     from gui.impl.lobby.vehicle_hub.vehicle_hub_main_view import VehicleHubCtx, VehicleHubMainView
+    from sound_gui_manager import CommonSoundSpaceSettings
 _logger = logging.getLogger(__name__)
 _CAMERA_TRANSITION_DURATION = 0.8
 _TANK_SIZE_LOWER_BOUNDS = (float('-inf'), 5.0, 8.0)
+
+def _getSoundSpace(vhCtx):
+    if vhCtx is not None and vhCtx.featureCtx is not None:
+        for presenter in viewvalues(collectDynamicVehicleHubPresenters()):
+            soundSpace = presenter.getSoundSpace(vhCtx)
+            if soundSpace is not None:
+                return soundSpace
+
+    return VH_SOUND_SPACE
+
 
 def registerStates(machine):
     machine.addState(VehicleHubState())
@@ -93,11 +106,11 @@ class VehicleHubState(SFViewLobbyState, EventsHandler, SubhangarStateGroupConfig
     VIEW_KEY = ViewKey(VIEW_ALIAS.VEHICLE_HUB)
     __hangarSpace = dependency.descriptor(IHangarSpace)
     __itemsCache = dependency.descriptor(IItemsCache)
-    __soundExtension = ViewSoundExtension(VH_SOUND_SPACE)
 
     def __init__(self, flags=StateFlags.UNDEFINED):
         super(VehicleHubState, self).__init__(flags=flags | LobbyStateFlags.HANGAR)
         self.__cameraMover = None
+        self.__soundExtension = None
         return
 
     @property
@@ -141,6 +154,7 @@ class VehicleHubState(SFViewLobbyState, EventsHandler, SubhangarStateGroupConfig
     def _onEntered(self, event):
         super(VehicleHubState, self)._onEntered(event)
         self._subscribe()
+        self.__soundExtension = ViewSoundExtension(_getSoundSpace(event.params.get('vhCtx')))
         self.__soundExtension.initSoundManager()
         self.__soundExtension.startSoundSpace()
         self.__setupTankTransformation()
@@ -149,12 +163,11 @@ class VehicleHubState(SFViewLobbyState, EventsHandler, SubhangarStateGroupConfig
     def __setupTankTransformation(self):
         from gui.ClientHangarSpace import customizationHangarCFG
         cfg = customizationHangarCFG()
-        isForwardPipeline = BigWorld.getGraphicsSetting('RENDER_PIPELINE') == 1
         targetPos = cfg['v_start_pos']
         yaw = math.radians(cfg['v_start_angles'][0])
         pitch = math.radians(cfg['v_start_angles'][1])
         roll = math.radians(cfg['v_start_angles'][2])
-        shadowYOffset = cfg['shadow_forward_y_offset'] if isForwardPipeline else cfg['shadow_deferred_y_offset']
+        shadowYOffset = cfg['shadow_deferred_y_offset']
         g_eventBus.handleEvent(events.HangarCustomizationEvent(events.HangarCustomizationEvent.CHANGE_VEHICLE_MODEL_TRANSFORM, ctx={'targetPos': targetPos, 
            'rotateYPR': (
                        yaw, pitch, roll), 
@@ -165,7 +178,9 @@ class VehicleHubState(SFViewLobbyState, EventsHandler, SubhangarStateGroupConfig
         self.__cameraMover = None
         self.getMachine().getRelatedView(self).stateExited()
         super(VehicleHubState, self)._onExited()
-        self.__soundExtension.destroySoundManager()
+        if self.__soundExtension is not None:
+            self.__soundExtension.destroySoundManager()
+            self.__soundExtension = None
         g_currentPreviewVehicle.selectNoVehicle()
         g_eventBus.handleEvent(events.HangarCustomizationEvent(events.HangarCustomizationEvent.RESET_VEHICLE_MODEL_TRANSFORM), scope=EVENT_BUS_SCOPE.LOBBY)
         if self.__hangarSpace.spaceInited:

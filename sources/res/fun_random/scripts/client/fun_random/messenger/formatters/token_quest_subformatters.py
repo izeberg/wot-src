@@ -3,7 +3,7 @@ from future.utils import viewkeys, viewvalues
 from typing import Dict, List
 from adisp import adisp_async, adisp_process
 from constants import LOOTBOX_TOKEN_PREFIX
-from fun_random.gui.feature.fun_constants import FEP_MODE_ITEMS_QUEST_ID, FEP_PROGRESSION_EXECUTOR_QUEST_ID
+from fun_random.gui.feature.fun_constants import FEP_MODE_ITEMS_QUEST_ID, FEP_PROGRESSION_EXECUTOR_QUEST_ID, FEP_PROGRESSION_UNLIMITED_EXECUTOR_QUEST_ID
 from fun_random.gui.feature.util.fun_helpers import getProgressionInfoByExecutor
 from fun_random.gui.feature.util.fun_mixins import FunAssetPacksMixin, FunProgressionWatcher
 from fun_random.gui.feature.util.fun_wrappers import hasActiveProgression
@@ -26,7 +26,7 @@ class FunProgressionRewardsBaseFormatter(ServiceChannelFormatter, TokenQuestsSub
 
     @classmethod
     def _isQuestOfThisGroup(cls, questID):
-        return questID.startswith(FEP_PROGRESSION_EXECUTOR_QUEST_ID)
+        return questID.startswith(FEP_PROGRESSION_EXECUTOR_QUEST_ID) or questID.startswith(FEP_PROGRESSION_UNLIMITED_EXECUTOR_QUEST_ID)
 
     def _getAchievesFormatter(self):
         raise NotImplementedError
@@ -37,7 +37,7 @@ class FunProgressionRewardsBaseFormatter(ServiceChannelFormatter, TokenQuestsSub
         completedQuestsInfo = {qID:getProgressionInfoByExecutor(qID) for qID in completedQuestIDs}
         messageDataList = []
         for qID in sorted(completedQuestIDs, key=lambda qID: completedQuestsInfo[qID]):
-            messageDataList.append(self._formatSingleQuestCompletion(completedQuestsInfo[qID], getRewardsForQuests(message, {qID})))
+            messageDataList.append(self._formatSingleQuestCompletion(completedQuestsInfo[qID], getRewardsForQuests(message, {qID}), qID))
 
         return messageDataList
 
@@ -60,22 +60,26 @@ class FunProgressionRewardsBaseFormatter(ServiceChannelFormatter, TokenQuestsSub
             return messageText
 
     @hasActiveProgression(defReturn=MessageData(None, None))
-    def _formatSingleQuestCompletion(self, qInfo, rewards):
+    def _formatSingleQuestCompletion(self, qInfo, rewards, questID):
         pName, pCounter = qInfo
         currProgression = self.getActiveProgression()
+        isUnlimitedExecutor = self._funRandomCtrl.progressions.isProgressionUnlimitedExecutor(questID)
         messageHeader = backport.text(self.__RES_SHORTCUT.congratulation())
         rewardsFmt = self._getAchievesFormatter().formatQuestAchieves(rewards, asBattleFormatter=False)
-        messageText, template, priority, decorator = (None, self.__INFO_TEMPLATE, NotificationPriorityLevel.MEDIUM, None)
-        if rewardsFmt and currProgression.config.name == pName and pCounter in currProgression.config.executors:
+        messageText, priority = None, NotificationPriorityLevel.MEDIUM
+        template, decorator = self.__PROGRESSION_STAGE_TEMPLATE, FunRandomProgressionStageMessageDecorator
+        if rewardsFmt and currProgression.config.name == pName and isUnlimitedExecutor:
+            messageText = backport.text(self.__RES_SHORTCUT.progressionStageComplete.infinite(), modeName=self.getModeUserName())
+            messageText = text_styles.concatStylesToMultiLine(messageText, rewardsFmt)
+        elif rewardsFmt and currProgression.config.name == pName and pCounter in currProgression.config.executors:
             executors = currProgression.config.executors
             if pCounter != executors[(-1)]:
                 stageIndex = executors.index(pCounter) + 1
-                template, decorator = self.__PROGRESSION_STAGE_TEMPLATE, FunRandomProgressionStageMessageDecorator
                 messageText = backport.text(self.__RES_SHORTCUT.progressionStageComplete(), modeName=self.getModeUserName(), stage=stageIndex)
                 messageText = text_styles.concatStylesToMultiLine(messageText, rewardsFmt)
             else:
                 messageText = self._formatProgressionCompletion(currProgression, rewardsFmt)
-                priority = NotificationPriorityLevel.HIGH
+                template, decorator, priority = self.__INFO_TEMPLATE, None, NotificationPriorityLevel.HIGH
         if messageText:
             return MessageData(g_settings.msgTemplates.format(template, {'header': messageHeader, 'text': messageText}), self._getGuiSettings(None, key=template, priorityLevel=priority, decorator=decorator))
         else:

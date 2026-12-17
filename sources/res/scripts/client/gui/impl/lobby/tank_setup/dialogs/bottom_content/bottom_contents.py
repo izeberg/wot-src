@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.common.base_sub_model_view import BaseSubModelView
 from gui.impl.lobby.tank_setup.configurations.base import BaseDealPanel
 from gui.impl.wrappers.user_compound_price_model import BuyPriceModelBuilder

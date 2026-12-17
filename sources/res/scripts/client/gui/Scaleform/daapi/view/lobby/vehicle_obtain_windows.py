@@ -180,7 +180,7 @@ class VehicleBuyWindow(VehicleBuyWindowMeta):
 
     def _getOptainHeaderData(self, vehicle):
         from helpers import int2roman
-        levelStr = text_styles.concatStylesWithSpace(text_styles.stats(int2roman(vehicle.level)), text_styles.main(i18n.makeString(DIALOGS.VEHICLESELLDIALOG_VEHICLE_LEVEL)))
+        levelStr = text_styles.main(i18n.makeString(DIALOGS.VEHICLESELLDIALOG_VEHICLE_LEVEL, level=text_styles.stats(int2roman(vehicle.level))))
         if vehicle.isElite:
             description = TOOLTIPS.tankcaruseltooltip_vehicletype_elite(vehicle.type)
         else:

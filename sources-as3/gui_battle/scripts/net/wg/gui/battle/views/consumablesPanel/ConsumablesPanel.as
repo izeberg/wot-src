@@ -87,6 +87,8 @@ package net.wg.gui.battle.views.consumablesPanel
       
       private var _basePanelPosX:int = 0;
       
+      private var _basePanelPosY:int = 0;
+      
       private var _shellButtonLinkage:String = "";
       
       private var _tween:Tween = null;
@@ -688,7 +690,7 @@ package net.wg.gui.battle.views.consumablesPanel
             this._tween.onComplete(this._tween);
          }
          x = this._basePanelPosX = this._stageWidth - this._basePanelWidth >> 1;
-         y = this._stageHeight - this._bottomPadding;
+         y = this._basePanelPosY = this._stageHeight - this._bottomPadding;
          dispatchEvent(new ConsumablesPanelEvent(ConsumablesPanelEvent.UPDATE_POSITION));
       }
       
@@ -795,6 +797,11 @@ package net.wg.gui.battle.views.consumablesPanel
       public function get panelPosX() : Number
       {
          return this._basePanelPosX;
+      }
+      
+      public function get panelPosY() : Number
+      {
+         return this._basePanelPosY;
       }
    }
 }

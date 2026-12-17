@@ -1,9 +1,11 @@
+from __future__ import absolute_import
 import typing
 from collections import OrderedDict
+from future.utils import viewvalues, iteritems
 import Event
 from account_helpers.AccountSettings import CREW_SKINS_VIEWED
 from account_helpers import AccountSettings
-from base_crew_view import BaseCrewView, IS_FROM_ESCAPE_PARAM
+from gui.impl.lobby.crew.base_crew_view import BaseCrewView, IS_FROM_ESCAPE_PARAM
 from frameworks.wulf import ViewSettings, ViewFlags
 from gui.impl.auxiliary.vehicle_helper import fillVehicleInfo
 from gui.impl.gen import R
@@ -93,7 +95,7 @@ class TankmanContainerView(BaseCrewView):
 
     def _setWidgets(self, **kwargs):
         super(TankmanContainerView, self)._setWidgets(**kwargs)
-        self.paramsView = VehicleSkillPreviewParamsPresenter()
+        self.paramsView = VehicleSkillPreviewParamsPresenter(self.vehicleID)
         self.setChildView(R.views.lobby.hangar.subViews.VehicleParams(), self.paramsView)
 
     def _onLoading(self, *args, **kwargs):
@@ -107,7 +109,7 @@ class TankmanContainerView(BaseCrewView):
         tabs = vm.getTabs()
         vm.setCurrentTabId(self._activeTab)
         vm.setNation(nation)
-        for resId, viewCls in TABS.iteritems():
+        for resId, viewCls in iteritems(TABS):
             tabModel = TankmanContainerTabModel()
             tabModel.setId(resId)
             tabModel.setTitle(viewCls.TITLE)
@@ -116,9 +118,7 @@ class TankmanContainerView(BaseCrewView):
             tabs.addViewModel(tabModel)
 
         tabs.invalidate()
-        currentVehicle = g_currentVehicle.item
-        if currentVehicle:
-            fillVehicleInfo(vm.vehicleInfo, currentVehicle, separateIGRTag=True)
+        self.__fillVehicleInfo(vm)
 
     def _setBackButtonLabel(self, vm):
         vm.setBackButtonLabel((self._isHangar or R.strings.crew.common.navigation.toBarracks)() if 1 else R.invalid())
@@ -192,7 +192,7 @@ class TankmanContainerView(BaseCrewView):
     def __getNewSkinsAmount(self):
         items = self.itemsCache.items.getItems(GUI_ITEM_TYPE.CREW_SKINS, REQ_CRITERIA.CREW_ITEM.IN_ACCOUNT)
         amount = 0
-        for item in items.itervalues():
+        for item in viewvalues(items):
             amount += item.getNewCount()
 
         return amount
@@ -202,9 +202,18 @@ class TankmanContainerView(BaseCrewView):
         tankman = self.itemsCache.items.getTankman(tankmanInvID)
         if not tankman:
             return
-        self.vehicleID = tankman.vehicleInvID
+        if self.vehicleID != tankman.vehicleInvID:
+            self.vehicleID = tankman.vehicleInvID
+            self.paramsView.setVehicleInvID(self.vehicleID)
+            with self.viewModel.transaction() as (vm):
+                self.__fillVehicleInfo(vm)
         self.__updateTabs(tankmanInvID)
         self._crewWidget.updateTankmanId(tankmanInvID)
+
+    def __fillVehicleInfo(self, vm):
+        vehicle = self.itemsCache.items.getVehicle(self.vehicleID) or g_currentVehicle.item
+        if vehicle:
+            fillVehicleInfo(vm.vehicleInfo, vehicle, separateIGRTag=True)
 
     def __changeTab(self, tabID):
         if tabID == self._activeTab:

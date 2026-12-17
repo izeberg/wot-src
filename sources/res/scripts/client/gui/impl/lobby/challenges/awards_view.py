@@ -7,6 +7,7 @@ from gui.challenges.sounds import CHALLENGE_AWARDS_SOUND_SPACE
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.challenges.awards_view_model import AwardsViewModel
 from gui.impl.gui_decorators import args2params
+from gui.impl.lobby.challenges.views_helpers import packMainReward
 from gui.impl.lobby.common.view_wrappers import createBackportTooltipDecorator
 from gui.impl.pub import ViewImpl
 from gui.impl.pub.lobby_window import LobbyNotificationWindow
@@ -52,11 +53,12 @@ class ChallengesAwardsView(ViewImpl):
         challengeProgress = self.__challenges.getChallengeProgress(challenge.challengeID)
         self.__isCompleted = self.__challenge.allowedCompletions == challengeProgress['wins']
         with self.viewModel as (model):
+            model.setChallengeID(self.__challenge.challengeID)
             model.setChallengeName(self.__challenge.name)
-            model.setMainRewardType(self.__challenge.mainRewardType.value)
             model.setIsCompleted(self.__isCompleted)
             model.setIsAvailable(bool(self.__challenges.challengesAvailableForCompletions()))
             self.__setRewards(rewardsData, model)
+            packMainReward(self.__challenge, model.getMainReward(), self.__tooltipItems)
 
     def _finalize(self):
         self.__tooltipItems.clear()

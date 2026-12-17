@@ -342,6 +342,12 @@ class Weaver(object):
     def __init__(self):
         self.__pointcuts = []
 
+    def __repr__(self):
+        return str(self.__pointcuts)
+
+    def hasPointcuts(self):
+        return bool(self.__pointcuts)
+
     def weave(self, *args, **kwargs):
         pointcut = kwargs.pop('pointcut', Pointcut)
         aspects = kwargs.pop('aspects', ())

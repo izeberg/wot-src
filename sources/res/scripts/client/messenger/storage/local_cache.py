@@ -22,6 +22,9 @@ class SimpleCachedStorage(object):
     def init(self):
         pass
 
+    def fini(self):
+        self.clear()
+
     def clear(self):
         pass
 
@@ -59,9 +62,12 @@ class RevCachedStorage(SimpleCachedStorage):
         self.__reset()
         self.settingsCache.onSyncCompleted += self.__onSyncCompleted
 
+    def fini(self):
+        self.settingsCache.onSyncCompleted -= self.__onSyncCompleted
+        super(RevCachedStorage, self).fini()
+
     def clear(self):
         self.__reset()
-        self.settingsCache.onSyncCompleted -= self.__onSyncCompleted
         super(RevCachedStorage, self).clear()
 
     def makeRecordInCache(self):

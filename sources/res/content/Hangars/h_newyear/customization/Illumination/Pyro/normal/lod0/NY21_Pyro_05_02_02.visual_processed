@@ -58,7 +58,15 @@
 					</property>
 					<property>
 						selfIllumination
-						<Float>7.700000</Float>
+						<Float>8.500000</Float>
+					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
+					<property>
+						destBlend
+						<Int>2</Int>
 					</property>
 				</material>
 				<groupOrigin>0.000000 0.000000 0.000000</groupOrigin>

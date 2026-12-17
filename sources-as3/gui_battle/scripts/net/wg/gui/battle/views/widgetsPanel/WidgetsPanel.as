@@ -19,21 +19,21 @@ package net.wg.gui.battle.views.widgetsPanel
       
       public static const REVERES_PROGRESSION_MAX_FRAME:uint = 100;
       
-      private static const MECHANICS_SNIPER_RIGHT_X:int = 190;
+      public static const MECHANICS_SNIPER_RIGHT_X:int = 190;
       
-      private static const MECHANICS_SNIPER_RIGHT_Y:int = 190;
+      public static const MECHANICS_SNIPER_RIGHT_Y:int = 190;
       
-      private static const MECHANICS_ARCADE_RIGHT_X:int = 150;
+      public static const MECHANICS_ARCADE_RIGHT_X:int = 150;
       
-      private static const MECHANICS_ARCADE_RIGHT_Y:int = 100;
+      public static const MECHANICS_ARCADE_RIGHT_Y:int = 100;
       
-      private static const MECHANICS_SNIPER_LEFT_X:int = -190;
+      public static const MECHANICS_SNIPER_LEFT_X:int = -190;
       
-      private static const MECHANICS_SNIPER_LEFT_Y:int = 190;
+      public static const MECHANICS_SNIPER_LEFT_Y:int = 190;
       
-      private static const MECHANICS_ARCADE_LEFT_X:int = -150;
+      public static const MECHANICS_ARCADE_LEFT_X:int = -150;
       
-      private static const MECHANICS_ARCADE_LEFT_Y:int = 100;
+      public static const MECHANICS_ARCADE_LEFT_Y:int = 100;
       
       private static const INFO_OFFSET:int = 47;
       

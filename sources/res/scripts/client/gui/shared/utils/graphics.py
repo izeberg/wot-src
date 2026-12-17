@@ -192,15 +192,15 @@ def isGammaSupported():
         else:
             isNativeSelected = False
         return isNativeSelected
-    return isRendererPipelineDeferred()
+    return True
 
 
 def isRendererPipelineDeferred():
-    return not BigWorld.isForwardPipeline()
+    return True
 
 
 def isLowPreset():
-    return BigWorld.isForwardPipeline() or BigWorld.isSimplifiedPipeline()
+    return BigWorld.isSimplifiedPipeline()
 
 
 def getGraphicsEngineValue():

@@ -172,7 +172,7 @@ class VehiclePreview(LobbySelectableView, VehiclePreviewMeta):
         if not self.__isHeroTank:
             self._hangarSpace.removeVehicle()
         g_currentPreviewVehicle.selectHeroTank(self.__isHeroTank)
-        self.__uiMetricsLogger, self.__uiFlowLogger = getPreviewUILoggers(bool(self._itemsPack), str(self._vehicleCD), self.__buyParams)
+        self.__uiMetricsLogger, self.__uiFlowLogger = getPreviewUILoggers(bool(self._itemsPack), str(self._vehicleCD), self.__buyParams, self._backAlias == VIEW_ALIAS.LOBBY_STORE)
         return
 
     def setTopPanel(self):
@@ -287,6 +287,7 @@ class VehiclePreview(LobbySelectableView, VehiclePreviewMeta):
         if ctx['state'] == CameraMovementStates.MOVING_TO_OBJECT and not isinstance(entity, HeroTank):
             if entity.id == self._hangarSpace.space.vehicleEntityId:
                 self._processBackClick({'entity': entity})
+                self.closeView()
         return
 
     def _highlight3DEntityAndShowTT(self, entity):

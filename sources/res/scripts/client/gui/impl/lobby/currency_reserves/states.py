@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.Scaleform.framework import ScopeTemplates
 from gui.Scaleform.framework.entities.View import ViewKey
@@ -18,7 +19,7 @@ def registerTransitions(machine):
 @SubScopeTopLayerState.parentOf
 class CurrencyReservesState(GuiImplViewLobbyState):
     STATE_ID = 'currencyReserves'
-    VIEW_KEY = ViewKey(R.views.lobby.currency_reserves.CurrencyReserves())
+    VIEW_KEY = ViewKey(R.views.mono.reserves.currency_reserves())
 
     def __init__(self):
         super(CurrencyReservesState, self).__init__(CurrencyReservesView, scope=ScopeTemplates.LOBBY_SUB_SCOPE)

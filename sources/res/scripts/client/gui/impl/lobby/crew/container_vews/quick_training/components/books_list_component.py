@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.impl import backport
 from gui.impl.gen import R
@@ -17,8 +18,10 @@ class BooksListComponent(ComponentBase):
     def createToolTipContent(self, event, contentID):
         if contentID == R.views.lobby.crew.tooltips.QuickTrainingLostXpTooltip():
             return QuickTrainingLostXpTooltip()
-        if contentID == R.views.lobby.crew.tooltips.CrewBookMouseTooltip():
-            return CrewBookMouseTooltip()
+        else:
+            if contentID == R.views.lobby.crew.tooltips.CrewBookMouseTooltip():
+                return CrewBookMouseTooltip()
+            return
 
     def _getViewModel(self, vm):
         return vm.books
@@ -95,5 +98,5 @@ class BooksListComponent(ComponentBase):
         bookItem.setHasPotentialLoss(not book.isPersonal() and self.context.hasCrewMaxedTman)
         if hasMaxedTankmen and book.getBookType() == rewardBook.getBookType():
             bookItem.setIsPostProgressionShown(True)
-            bookItem.setPostProgressionClaimCount(self.context.postProgressionXp / rewardBook.getXP())
+            bookItem.setPostProgressionClaimCount(self.context.postProgressionXp // rewardBook.getXP())
         return bookItem

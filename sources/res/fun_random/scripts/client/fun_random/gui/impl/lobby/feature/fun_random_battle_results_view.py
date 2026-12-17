@@ -88,6 +88,7 @@ class FunRandomBattleResultsView(ViewImpl):
 
 
 class FunPostBattleResultsWindow(WindowImpl):
+    __background_alpha__ = 1.0
 
     def __init__(self, layer, **kwargs):
         super(FunPostBattleResultsWindow, self).__init__(content=FunRandomBattleResultsView(**kwargs), wndFlags=WindowFlags.WINDOW, layer=layer)

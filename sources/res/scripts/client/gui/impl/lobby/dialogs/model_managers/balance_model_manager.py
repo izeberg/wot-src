@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, constants
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.impl.gen.view_models.views.common_balance_content_model import CommonBalanceContentModel

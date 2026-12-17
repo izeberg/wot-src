@@ -1633,7 +1633,8 @@ SYS_MESSAGE_TYPE = Enumeration('systemMessageType', [
  'wotPlusUpgrade',
  'piggyBankCreditsFull',
  'challengeMissionFail',
- 'personalMission4Quest'])
+ 'personalMission4Quest',
+ 'piggyBankFreeXpFull'])
 SYS_MESSAGE_IMPORTANCE = Enumeration('systemMessageImportance', [
  'normal',
  'high'])

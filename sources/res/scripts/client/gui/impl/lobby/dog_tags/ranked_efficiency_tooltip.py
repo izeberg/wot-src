@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, BigWorld
 from frameworks.wulf import ViewSettings
 from gui.impl.gen import R
@@ -7,6 +8,7 @@ from gui.impl.pub import ViewImpl
 from gui.ranked_battles.constants import RankedDossierKeys, SeasonResultTokenPatterns
 from helpers import dependency
 from dog_tags_common.config.common import ComponentViewType
+from math_common import decimal_round
 from skeletons.gui.game_control import IRankedBattlesController
 from skeletons.gui.shared import IItemsCache
 if typing.TYPE_CHECKING:
@@ -43,7 +45,7 @@ class RankedEfficiencyTooltip(ViewImpl):
         previousSeasonId = previousSeason.getSeasonID() if previousSeason else None
         playerDogTag = BigWorld.player().dogTags.getDisplayableDT()
         engraving = playerDogTag.getComponentByType(ComponentViewType.ENGRAVING)
-        currentEngravingValue = round(engraving.value, EFFICIENCY_DIGITS)
+        currentEngravingValue = decimal_round(engraving.value, EFFICIENCY_DIGITS)
         for seasonID in seasons:
             if seasonID == previousSeasonId and self.__rankedController.isSeasonRewarding():
                 itemsArr.addViewModel(self.__getSeasonModel(0, RankedSeasonEfficiencyModel.WAITING_AWARDS))
@@ -94,7 +96,7 @@ class RankedEfficiencyTooltip(ViewImpl):
         stats = accountDossier.getSeasonRankedStats(seasonKey, seasonID)
         stepsEfficiency = stats.getStepsEfficiency()
         if stepsEfficiency is not None:
-            return round(stepsEfficiency * 100, EFFICIENCY_DIGITS)
+            return decimal_round(stepsEfficiency * 100, EFFICIENCY_DIGITS)
         else:
             return 0
 

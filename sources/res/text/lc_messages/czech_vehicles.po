@@ -34,6 +34,15 @@ msgstr "ČKD AXL GW"
 msgid "CKD_AXL_P"
 msgstr "ČKD AXL-P"
 
+msgid "CKD_V12_vznetovy_vz_49"
+msgstr "ČKD V12 vznětový vz. 49"
+
+msgid "CKD_V12_vznetovy_vz_50"
+msgstr "ČKD V12 vznětový vz. 50"
+
+msgid "CKD_vicepalivovy_vysokovykonny_diesel_vz_75"
+msgstr "ČKD vícepalivový vysokovýkonný diesel vz. 75"
+
 msgid "Chassis_Cz01_Skoda_T40"
 msgstr "Škoda T 40"
 
@@ -196,11 +205,35 @@ msgstr "DBV-152"
 msgid "Chassis_Cz41_Petra"
 msgstr "Petra"
 
+msgid "Chassis_Cz42_Drak"
+msgstr "Drak"
+
 msgid "Chassis_Cz43_Ogar"
 msgstr "Ogar"
 
 msgid "Chassis_Cz46_Vz_63P"
 msgstr "Vz. 63P"
+
+msgid "Chassis_Cz47_Vz_75"
+msgstr "Vz. 75 Lovec"
+
+msgid "Chassis_Cz48_STP_50"
+msgstr "STP-50 první model"
+
+msgid "Chassis_Cz48_STP_50_2"
+msgstr "STP-50 druhý model"
+
+msgid "Chassis_Cz49_PTK_100_Radar"
+msgstr "PTK-100 Radar"
+
+msgid "Chassis_Cz50_STP_65"
+msgstr "STP-65 první model"
+
+msgid "Chassis_Cz50_STP_65_2"
+msgstr "STP-65 druhý model"
+
+msgid "Chassis_Cz51_STP_85"
+msgstr "STP-85"
 
 msgid "Cz01_Skoda_T40"
 msgstr "Škoda T 40"
@@ -902,13 +935,19 @@ msgstr ""
 " обеспечения дополнительной защиты экипажа. Проект остался на бумаге."
 
 msgid "Cz36_Jezevec_long_special"
-msgstr "?empty?"
+msgstr ""
+"Drak — чехословацкий универсальный тяжёлый танк VIII уровня. Точное и "
+"скорострельное 115-мм орудие обеспечивает высокий для тяжёлого танка урон в "
+"минуту, а прочная лобовая броня, хорошая максимальная скорость и "
+"манёвренность позволяют участвовать в любых сражениях. Однако у него меньше "
+"очков прочности, чем у большинства «тяжей» этого уровня, поэтому размен на "
+"открытой местности — не лучший вариант."
 
 msgid "Cz36_Jezevec_short"
 msgstr "Jezevec"
 
 msgid "Cz36_Jezevec_short_special"
-msgstr "?empty?"
+msgstr "Комфортные УВН, хорошая мобильность"
 
 msgid "Cz37_SDT_58_Vlkodav"
 msgstr "SDT-58 Vlkodav"
@@ -1049,6 +1088,34 @@ msgstr "Petra"
 msgid "Cz41_Petra_short_special"
 msgstr "Спаренная орудийная установка, прочная броня"
 
+msgid "Cz42_Drak"
+msgstr "Drak"
+
+msgid "Cz42_Drak_descr"
+msgstr ""
+"К началу 1960-х годов вооружённые силы Чехословацкой Республики "
+"сформулировали требования к новому танку, который должен был стать первым "
+"серийным тяжёлым танком страны. К 1966 году был готов аванпроект машины, "
+"совмещавшей лучшие решения советской и западной школ. Однако к тому времени "
+"мировое танкостроение пришло к концепции единого «основного боевого танка», "
+"сочетающего огневую мощь тяжёлых и подвижность средних машин. В связи с этим"
+" от серийного производства нового тяжёлого танка отказались."
+
+msgid "Cz42_Drak_long_special"
+msgstr ""
+"Drak — чехословацкий универсальный тяжёлый танк VIII уровня. Точное и "
+"скорострельное 115-мм орудие обеспечивает высокий для тяжёлого танка урон в "
+"минуту, а прочная лобовая броня, хорошая максимальная скорость и "
+"манёвренность позволяют участвовать в любых сражениях. Однако у него меньше "
+"очков прочности, чем у большинства «тяжей» этого уровня, поэтому размен на "
+"открытой местности — не лучший вариант."
+
+msgid "Cz42_Drak_short"
+msgstr "Drak"
+
+msgid "Cz42_Drak_short_special"
+msgstr "Комфортные УВН, хорошая мобильность"
+
 msgid "Cz43_Ogar"
 msgstr "ZŤS Vz.63-1 Ogar"
 
@@ -1103,6 +1170,117 @@ msgstr ""
 
 msgid "Cz46_Vz_63P_short"
 msgstr "Vz. 63P"
+
+msgid "Cz47_Vz_75"
+msgstr "Vz. 75 Lovec"
+
+msgid "Cz47_Vz_75_descr"
+msgstr ""
+"В конце 1970-х годов в странах Варшавского договора активно формировались "
+"новые требования к самоходной артиллерии и противотанковым средствам, в "
+"связи с чем компания Konštrukta Trenčín в инициативном порядке разработала "
+"проект истребителя танков Vz. 75. Машина получила полностью вращающуюся "
+"сварную башню и мощную 100-мм нарезную пушку с дополнительной опорой ствола "
+"(кожухом). Особенностью стал радиолокационный прицел, позволявший "
+"обнаруживать и сопровождать цели в любое время суток и при любых погодных "
+"условиях. Из-за жёсткой централизации военно-промышленного планирования и "
+"приоритета советских разработок проект не вышел из стадии эскизного "
+"проектирования."
+
+msgid "Cz47_Vz_75_long_special"
+msgstr ""
+"Как и другие чехословацкие ПТ-САУ, Vz. 75 Lovec в первую очередь полагается "
+"на скорость и точность, а не на защиту. Башня кругового вращения, высокая "
+"максимальная скорость и исключительно точное скорострельное орудие позволяют"
+" машине свободно менять позиции, а особый прибор наведения помогает "
+"эффективнее поражать цели."
+
+msgid "Cz47_Vz_75_short"
+msgstr "Lovec"
+
+msgid "Cz48_STP_50"
+msgstr "STP-50"
+
+msgid "Cz48_STP_50_descr"
+msgstr ""
+"После окончания Второй мировой войны в Чехословакии развернули поставки, а "
+"затем и производство советской техники. Конструкторы в инициативном порядке "
+"начали разработку нескольких проектов противотанковых САУ с полноценной "
+"башней кругового вращения. Ориентируясь на подвижность, скорострельность и "
+"точность огня, они использовали советские наработки по недавно принятому на "
+"вооружение Т-44 и уже массовому Т-34-85. Однако, несмотря на многочисленные "
+"заимствования, пострадавшая от войны промышленность не смогла наладить "
+"производство этих машин, в том числе из-за давления руководства СССР и "
+"планов по приобретению лицензий на советскую технику."
+
+msgid "Cz48_STP_50_short"
+msgstr "STP-50"
+
+msgid "Cz49_PTK_100_Radar"
+msgstr "PTK-100 Radar"
+
+msgid "Cz49_PTK_100_Radar_descr"
+msgstr ""
+"В начале 1970-х годов в Чехословакии возник интерес к созданию "
+"высокотехнологичной противотанковой машины нового поколения. В рамках этой "
+"концепции разработали проект лёгкой боевой машины с трёхместным экипажем, "
+"автоматом заряжания и длинноствольным 100-мм орудием с возможностью "
+"установки 90-мм системы западного стандарта для экспорта. Машина получила "
+"автоматизированную башню и радиолокационную станцию в её кормовой части для "
+"обнаружения целей ночью и в сложных погодных условиях. Однако высокая "
+"стоимость, сложность новых систем и переход к противотанковым ракетным "
+"комплексам оставили проект на стадии проработки."
+
+msgid "Cz49_PTK_100_Radar_long_special"
+msgstr ""
+"PTK-100 Radar наследует главные особенности чехословацких ПТ-САУ: высокую "
+"мобильность, слабое бронирование , башню кругового вращения, а также точное "
+"и скорострельное орудие. Это позволяет заходить противнику во фланг и "
+"скрываться до ответного выстрела, а особый прибор наведения помогает "
+"эффективно поражать выбранную цель."
+
+msgid "Cz49_PTK_100_Radar_short"
+msgstr "Radar"
+
+msgid "Cz49_PTK_100_Radar_short_special"
+msgstr "Высокий урон в минуту, башня кругового вращения"
+
+msgid "Cz50_STP_65"
+msgstr "STP-65"
+
+msgid "Cz50_STP_65_descr"
+msgstr ""
+"В первой половине 1960-х годов в Чехословакии разрабатывалась лёгкая "
+"плавающая противотанковая САУ для сопровождения моторизованных и "
+"разведывательных подразделений. Машина должна была сочетать малую массу, "
+"высокую подвижность и достаточную огневую мощь, а также быстро преодолевать "
+"водные преграды без инженерной подготовки. Для обнаружения крупных "
+"движущихся целей ночью и в тумане планировалось установить простую обзорную "
+"радиолокационную станцию. Несмотря на удачные ходовые испытания и хорошие "
+"показатели на воде, ограничения по защищённости и сложность размещения "
+"тяжёлого вооружения привели к отказу от проекта в пользу более универсальных"
+" БМП и противотанковых ракетных комплексов."
+
+msgid "Cz50_STP_65_short"
+msgstr "STP-65"
+
+msgid "Cz51_STP_85"
+msgstr "STP-85"
+
+msgid "Cz51_STP_85_descr"
+msgstr ""
+"В конце 1970-х годов в Чехословакии предприняли попытку создать современную "
+"противотанковую САУ. Ставка делалась на упрощение конструкции при сохранении"
+" высокой огневой эффективности за счёт длинноствольного 85-мм орудия с "
+"повышенной начальной скоростью полёта снаряда. Ключевой особенностью стала "
+"радиолокационная станция обнаружения, адаптированная для стрельбы прямой "
+"наводкой и разведки целей на малых дистанциях. Однако развитие "
+"противотанковых управляемых ракет и унификация бронетехники в рамках "
+"Варшавского договора снизили интерес к специализированным пушечным ПТ-САУ. В"
+" результате проект остался на стадии опытной проработки."
+
+msgid "Cz51_STP_85_short"
+msgstr "STP-85"
 
 msgid "DG_TK_61"
 msgstr "DG-TK-61"
@@ -1215,11 +1393,29 @@ msgstr "Radiostanice R-120D"
 msgid "Radiostanice_R_123"
 msgstr "Radiostanice R-123"
 
+msgid "Radiostanice_R_123C_Drak"
+msgstr "Radiostanice R-123Č (Drak)"
+
 msgid "Radiostanice_R_123S"
 msgstr "Radiostanice R-123S"
 
 msgid "Radiostanice_R_123T"
 msgstr "Radiostanice R-123T"
+
+msgid "Radiostanice_Tesla_vz_50"
+msgstr "Radiostanice Tesla vz. 50"
+
+msgid "Radiostanice_Tesla_vz_64"
+msgstr "Radiostanice Tesla vz. 64"
+
+msgid "Radiostanice_Tesla_vz_70"
+msgstr "Radiostanice Tesla vz. 70"
+
+msgid "Radiostanice_Tesla_vz_75_se_sifrovacim_zarizenim"
+msgstr "Radiostanice Tesla vz. 75 se šifrovacím zařízením"
+
+msgid "Radiostanice_Tesla_vz_77"
+msgstr "Radiostanice Tesla vz. 77"
 
 msgid "Radiostanice_vz_29"
 msgstr "Radiostanice vz. 29"
@@ -1310,6 +1506,15 @@ msgstr "Škoda V8 diesel"
 
 msgid "Skoda_V8_turbodiesel"
 msgstr "Škoda V8 turbodiesel"
+
+msgid "Tatra_T_930"
+msgstr "Tatra T 930"
+
+msgid "Tatra_T_930_preplnovany"
+msgstr "Tatra T 930 přeplňovaný"
+
+msgid "Tatra_T_930_preplnovany_s_mezichladicem"
+msgstr "Tatra T 930 přeplňovaný s mezichladičem"
 
 msgid "Turret_1_Cz01_Skoda_T40"
 msgstr "Škoda T 40"
@@ -1431,11 +1636,29 @@ msgstr "DBV-152"
 msgid "Turret_1_Cz41_Petra"
 msgstr "Petra"
 
+msgid "Turret_1_Cz42_Drak"
+msgstr "Drak"
+
 msgid "Turret_1_Cz43_Ogar"
 msgstr "Ogar"
 
 msgid "Turret_1_Cz46_Vz_63P"
 msgstr "Vz. 63P"
+
+msgid "Turret_1_Cz47_Vz_75"
+msgstr "Vz. 75 Lovec"
+
+msgid "Turret_1_Cz48_STP_50"
+msgstr "STP-50"
+
+msgid "Turret_1_Cz49_PTK_100_Radar"
+msgstr "PTK-100 Radar"
+
+msgid "Turret_1_Cz50_STP_65"
+msgstr "STP-65"
+
+msgid "Turret_1_Cz51_STP_85"
+msgstr "STP-85"
 
 msgid "Turret_2_Cz02_TVP_T50"
 msgstr "Škoda T 50 (1950)"
@@ -1497,6 +1720,9 @@ msgstr "V12 TD"
 msgid "V_12F"
 msgstr "V-12F"
 
+msgid "V_12_5_Drak"
+msgstr "V-12-5 (Drak)"
+
 msgid "V_2_34"
 msgstr "V-2-34"
 
@@ -1506,8 +1732,30 @@ msgstr "V-2-34M"
 msgid "V_59T"
 msgstr "V-59T"
 
+msgid "ZTS_Martin_V12_vznetovy_vz_70"
+msgstr "ZŤS Martin V12 дизельный обр. 70"
+
+msgid "_100_mm_Narazovy_vz_75"
+msgstr "Nárazový vz. 75"
+
+msgid "_100_mm_Prurazny_vz_75"
+msgstr "Průrazný vz. 75"
+
+msgid "_100_mm_Prurazny_vz_75_s_jadrem"
+msgstr "Průrazný vz. 75 (s jádrem)"
+
 msgid "_100_mm_S_3"
 msgstr "100 mm S-3"
+
+msgid ""
+"_100_mm_kanon_vz_75_se_zlepsenou_balistikou_podperou_hlavne_a_radiolokacnim_sledovanim_cile"
+msgstr ""
+"100 mm kanón vz. 75 se zlepšenou balistikou, podpěrou hlavně a radiolokačním"
+" sledováním cíle"
+
+msgid ""
+"_100_mm_kanon_vz_75_se_zlepsenou_balistikou_podperou_hlavne_a_radiolokacnim_sledovanim_cile_short"
+msgstr "100 mm kan. vz. 75 ZB s PdH a RSC"
 
 msgid "_100mm_A20"
 msgstr "100 mm A20"
@@ -1685,6 +1933,18 @@ msgstr "10-RT-26"
 
 msgid "_10_RT_26L"
 msgstr "10-RT-26L"
+
+msgid "_115mm_Narazovy_vz_62_66_Drak"
+msgstr "Nárazový vz. 62/66"
+
+msgid "_115mm_Prupalny_vz_62_66_Drak"
+msgstr "Průpalný vz. 62/66"
+
+msgid "_115mm_Prurazny_vz_62_66_s_wolf_jadrem_Drak"
+msgstr "Průrazný vz. 62/66 (s wolf. jádrem)"
+
+msgid "_115mm_Vz_62_Drak"
+msgstr "115 mm Vz. 62 (Drak)"
 
 msgid "_122mm_BR_741D"
 msgstr "BR-741D"
@@ -2043,11 +2303,26 @@ msgstr "57-JPNh-AMDvK 535Š"
 msgid "_57_JPNh_AMDvK_535T"
 msgstr "57-JPNh-AMDvK 535T"
 
+msgid "_57_mm_Narazovy_vz_63"
+msgstr "Nárazový vz. 63"
+
+msgid "_57_mm_Prurazny_vz_63"
+msgstr "Průrazný vz. 63"
+
+msgid "_57_mm_Prurazny_vz_63_s_jadrem"
+msgstr "Průrazný vz. 63 (s jádrem)"
+
 msgid "_57_mm_automaticky_dvojkanon_535S"
 msgstr "57 mm automatický dvojkanón 535Š"
 
 msgid "_57_mm_automaticky_dvojkanon_535T"
 msgstr "57 mm automatický dvojkanón 535T"
+
+msgid "_57_mm_rychlopalny_kanon_vz_63"
+msgstr "57 mm rychlopalný kanón vz. 63"
+
+msgid "_57_mm_rychlopalny_kanon_vz_63_short"
+msgstr "57 mm rychl. kan. vz. 63"
 
 msgid "_5_TD_DBV"
 msgstr "5TD"
@@ -2126,6 +2401,70 @@ msgstr "75 mm Škoda A18 (auto)"
 
 msgid "_75mm_Skoda_A26"
 msgstr "75 mm Škoda A26"
+
+msgid "_85_mm_Narazovy_vz_45"
+msgstr "Nárazový vz. 45"
+
+msgid "_85_mm_Narazovy_vz_46"
+msgstr "Nárazový vz. 46"
+
+msgid "_85_mm_Narazovy_vz_65"
+msgstr "Nárazový vz. 65"
+
+msgid "_85_mm_Narazovy_vz_77"
+msgstr "Nárazový vz. 77"
+
+msgid "_85_mm_Prurazny_vz_45"
+msgstr "Průrazný vz. 45"
+
+msgid "_85_mm_Prurazny_vz_45_s_jadrem"
+msgstr "Průrazný vz. 45 (s jádrem)"
+
+msgid "_85_mm_Prurazny_vz_46"
+msgstr "Průrazný vz. 46"
+
+msgid "_85_mm_Prurazny_vz_46_s_jadrem"
+msgstr "Průrazný vz. 46 (s jádrem)"
+
+msgid "_85_mm_Prurazny_vz_65"
+msgstr "Průrazný vz. 65"
+
+msgid "_85_mm_Prurazny_vz_65_s_jadrem"
+msgstr "Průrazný vz. 65 (s jádrem)"
+
+msgid "_85_mm_Prurazny_vz_77"
+msgstr "Průrazný vz. 77"
+
+msgid "_85_mm_Prurazny_vz_77_s_jadrem"
+msgstr "Průrazný vz. 77 (s jádrem)"
+
+msgid "_85_mm_kanon_vz_49_s_ustovou_brzdou"
+msgstr "85 mm kanón vz. 49 s úsťovou brzdou"
+
+msgid "_85_mm_kanon_vz_49_s_ustovou_brzdou_short"
+msgstr "85 mm kan. vz. 49 s ÚB"
+
+msgid "_85_mm_kanon_vz_50_s_prodlouzenou_hlavni"
+msgstr "85 mm kanón vz. 50 s prodlouženou hlavní"
+
+msgid "_85_mm_kanon_vz_50_s_prodlouzenou_hlavni_short"
+msgstr "85 mm kan. vz. 50 s PH"
+
+msgid "_85_mm_kanon_vz_65_s_radiolokacnim_dalkomerem"
+msgstr "85 mm kanón vz. 65 s radiolokačním dálkoměrem"
+
+msgid "_85_mm_kanon_vz_65_s_radiolokacnim_dalkomerem_short"
+msgstr "85 mm kan. vz. 65 s RD"
+
+msgid ""
+"_85_mm_kanon_vz_77_se_zlepsenou_balistikou_a_vysuvnym_radiolokacnim_zamerovacem"
+msgstr ""
+"85 mm kanón vz. 77 se zlepšenou balistikou a výsuvným radiolokačním "
+"zaměřovačem"
+
+msgid ""
+"_85_mm_kanon_vz_77_se_zlepsenou_balistikou_a_vysuvnym_radiolokacnim_zamerovacem_short"
+msgstr "85 mm kan. vz. 77 ZB s VRZ"
 
 msgid "_85mm_D_58J"
 msgstr "85 mm D-58J"
@@ -2213,3 +2552,20 @@ msgstr "Vz. 41N OPG"
 
 msgid "_88mm_vz_42N_OPG"
 msgstr "Vz. 42N OPG"
+
+msgid "_90_mm_Narazovy_vz_68"
+msgstr "Nárazový vz. 68"
+
+msgid "_90_mm_Prurazny_vz_68"
+msgstr "Průrazný vz. 68"
+
+msgid "_90_mm_Prurazny_vz_68_s_jadrem"
+msgstr "Průrazný vz. 68 (s jádrem)"
+
+msgid "_90_mm_kanon_vz_68_se_zlepsenou_balistikou_a_radiolokacnim_zamerovacem"
+msgstr ""
+"90 mm kanón vz. 68 se zlepšenou balistikou a radiolokačním zaměřovačem"
+
+msgid ""
+"_90_mm_kanon_vz_68_se_zlepsenou_balistikou_a_radiolokacnim_zamerovacem_short"
+msgstr "90-мм kan. vz. 68 ZB s RZ"

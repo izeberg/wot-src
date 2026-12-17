@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, weakref
 from collections import OrderedDict
 from BWUtil import AsyncReturn
@@ -441,8 +442,9 @@ class EasyTankEquipPresenter(ViewComponent[EasyTankEquipViewModel]):
         provider = self.__providers.get(ProposalType.CREW)
         if not provider:
             _logger.warning('The crew provider for the card was not found when applying preset.')
-            return
-        return provider.getPresetDataForApplying()
+            return None
+        else:
+            return provider.getPresetDataForApplying()
 
     def __saveAccountSettings(self):
         for provider in self.__providers.values():

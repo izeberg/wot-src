@@ -214,12 +214,14 @@ package net.wg.gui.components.ribbon.data
          RIBBON_TYPES_MAP[BATTLE_EFFICIENCY_TYPES.FIRE_DAMAGE_ZONE] = new RibbonSettingByType(_loc2_,BATTLEATLAS.RIBBONS_BURN_ENEMY,_loc3_,BATTLEATLAS.RIBBONS_BURN_ENEMY_BLIND,1);
          RIBBON_TYPES_MAP[BATTLE_EFFICIENCY_TYPES.HE_ROCKET] = new RibbonSettingByType(_loc1_,BATTLEATLAS.RIBBONS_HE_ROCKET,_loc1_,BATTLEATLAS.RIBBONS_HE_ROCKET,1);
          RIBBON_TYPES_MAP[BATTLE_EFFICIENCY_TYPES.RECEIVED_HE_ROCKET] = new RibbonSettingByType(_loc2_,BATTLEATLAS.RIBBONS_HE_ROCKET_ENEMY,_loc3_,BATTLEATLAS.RIBBONS_HE_ROCKET_ENEMY_BLIND,1);
+         RIBBON_TYPES_MAP[BATTLE_EFFICIENCY_TYPES.VEHICLE_HEALTH_SELF_RECOVERED] = new RibbonSettingByType(_loc1_,BATTLEATLAS.RIBBONS_HEALTH_SELF_RECOVERED,_loc1_,BATTLEATLAS.RIBBONS_HEALTH_SELF_RECOVERED,1);
          BACKGROUNDS[_loc1_] = new BackgroundAtlasNames(_loc1_);
          BACKGROUNDS[_loc4_] = new BackgroundAtlasNames(_loc4_);
          BACKGROUNDS[_loc2_] = new BackgroundAtlasNames(_loc2_);
          BACKGROUNDS[RibbonColors.ORANGE] = new BackgroundAtlasNames(RibbonColors.ORANGE);
          BACKGROUNDS[RibbonColors.YELLOW] = new BackgroundAtlasNames(RibbonColors.YELLOW);
          BACKGROUNDS[_loc3_] = new BackgroundAtlasNames(_loc3_);
+         BACKGROUNDS[RibbonColors.BLUE] = new BackgroundAtlasNames(RibbonColors.BLUE);
          BACKGROUNDS[_loc5_] = new BackgroundAtlasNames(_loc5_);
          BACKGROUNDS[_loc6_] = new BackgroundAtlasNames(_loc6_);
          DAMAGE_SOURCE_MAP[DAMAGE_SOURCE_TYPES.LIGHT_TANK] = new DamageSourceSetting(BATTLEATLAS.WHITE_ICON_LIGHT_TANK16X16);
@@ -276,6 +278,7 @@ package net.wg.gui.components.ribbon.data
             TEXT_SETTINGS[RibbonColors.ORANGE] = new RibbonTextSettings(RibbonColors.ORANGE);
             TEXT_SETTINGS[RibbonColors.YELLOW] = new RibbonTextSettings(RibbonColors.YELLOW);
             TEXT_SETTINGS[RibbonColors.PURPLE] = new RibbonTextSettings(RibbonColors.PURPLE);
+            TEXT_SETTINGS[RibbonColors.BLUE] = new RibbonTextSettings(RibbonColors.BLUE);
             TEXT_SETTINGS[RibbonColors.PERK] = new RibbonTextSettings(RibbonColors.PERK);
             TEXT_SETTINGS[RibbonColors.WEATHER_ZONE] = new RibbonTextSettings(RibbonColors.WEATHER_ZONE);
             PADDINGS_X[WITH_NAME_WITH_TANKNAME_PADDINGS] = new PaddingSettings(-156,10,0,7,26);

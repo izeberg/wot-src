@@ -57,7 +57,7 @@ def getVehCrewInfo(vehIntCD, itemsCache=None):
         for roleIdx, tman in hangarVehicle.crew:
             if tman:
                 levelsByIndexes[roleIdx] = int(tman.roleLevel)
-                nativeVehiclesByIndexes[roleIdx] = itemsCache.items.getItemByCD(tman.vehicleNativeDescr.type.compactDescr)
+                nativeVehiclesByIndexes[roleIdx] = itemsCache.items.getItemByCD(tman.vehicleNativeVehType.compactDescr)
 
     return (
      levelsByIndexes, nativeVehiclesByIndexes)

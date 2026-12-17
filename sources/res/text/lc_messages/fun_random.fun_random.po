@@ -710,6 +710,262 @@ msgstr "Техника режима «Сияние неона»"
 msgid "modes/fall_tanks/userName"
 msgstr "Сияние неона"
 
+msgid "modes/hot_n_cold/banner/progression/finish"
+msgstr "Все этапы пройдены"
+
+msgid "modes/hot_n_cold/banner/progression/resettable"
+msgstr "Обновлённая прогрессия"
+
+msgid "modes/hot_n_cold/capsUserName"
+msgstr "ХОЛОДНО-ГОРЯЧО"
+
+msgid "modes/hot_n_cold/detailedUserName"
+msgstr "«%(subModeName)s»"
+
+msgid "modes/hot_n_cold/entryPoint/inProgress/description"
+msgstr "Становится жарко!"
+
+msgid "modes/hot_n_cold/entryPoint/intro/description"
+msgstr "Задайте жару!"
+
+msgid "modes/hot_n_cold/entryPoint/tooltip/description"
+msgstr ""
+"Задайте жару на технике X уровня в рамках специального и ограниченного по "
+"времени игрового режима. Будьте начеку... до первого попадания. А затем "
+"прорывайтесь сквозь оборону противника, пока запал не пропал."
+
+msgid "modes/hot_n_cold/entryPoint/tooltip/performance/highRisk/description"
+msgstr ""
+"Производительности вашего компьютера недостаточно для данного режима. Будут "
+"наблюдаться проблемы с графикой и перемещением техники, возможно также "
+"аварийное закрытие клиента игры."
+
+msgid "modes/hot_n_cold/entryPoint/tooltip/performance/highRisk/header"
+msgstr "Низкая производительность"
+
+msgid "modes/hot_n_cold/entryPoint/tooltip/performance/mediumRisk/description"
+msgstr ""
+"Режим требователен к компьютеру. Карта может долго загружаться, возможны "
+"проблемы с графикой и перемещением техники в бою. В случае недостаточной "
+"производительности попробуйте понизить настройки графики."
+
+msgid "modes/hot_n_cold/entryPoint/tooltip/performance/mediumRisk/header"
+msgstr "Возможно снижение производительности"
+
+msgid "modes/hot_n_cold/lootbox/fep_epic"
+msgstr "Случайная эпическая награда"
+
+msgid "modes/hot_n_cold/lootbox/fep_legendary"
+msgstr "Случайная легендарная награда"
+
+msgid "modes/hot_n_cold/lootbox/fep_ordinary"
+msgstr "Случайная обычная награда"
+
+msgid "modes/hot_n_cold/lootbox/fep_rare"
+msgstr "Случайная редкая награда"
+
+msgid "modes/hot_n_cold/lootbox/fep_unusual"
+msgstr "Случайная необычная награда"
+
+msgid "modes/hot_n_cold/metaProgressionTooltip/header/active"
+msgstr ""
+"Задача подрежима «Холодно-горячо». Этап: "
+"%(done)s{par_Open}/%(total)s{par_Close}"
+
+msgid "modes/hot_n_cold/metaProgressionTooltip/reward/tip"
+msgstr "Прогресс выполнения засчитывается в любом подрежиме «Аркады»."
+
+msgid "modes/hot_n_cold/metaProgressionTooltip/subheader"
+msgstr "Задача подрежима «Холодно-горячо»"
+
+msgid "modes/hot_n_cold/modeSubSelector/progression/info"
+msgstr "Прогресс выполнения засчитывается в любом подрежиме «Аркады»."
+
+msgid "modes/hot_n_cold/modeSubSelector/progression/timer"
+msgstr "до новой задачи подрежима «Холодно-горячо»"
+
+msgid "modes/hot_n_cold/mode_selector/battleCondition"
+msgstr "15x15"
+
+msgid "modes/hot_n_cold/mode_selector/description"
+msgstr "Экспериментальные бои по нестандартным правилам."
+
+msgid "modes/hot_n_cold/mode_selector/levelCondition"
+msgstr "{parSecondary_open}I{parSecondary_close}&nbsp;%(levels)s уровни"
+
+msgid "modes/hot_n_cold/mode_selector/performance/highRisk/description"
+msgstr ""
+"Производительности вашего компьютера недостаточно для данного режима. Будут "
+"наблюдаться проблемы с графикой и перемещением техники, возможно также "
+"аварийное закрытие клиента игры."
+
+msgid "modes/hot_n_cold/mode_selector/performance/highRisk/header"
+msgstr "Низкая производительность"
+
+msgid "modes/hot_n_cold/mode_selector/performance/highRisk/headerIcon"
+msgstr "%(icon) Низкая производительность"
+
+msgid "modes/hot_n_cold/mode_selector/performance/mediumRisk/description"
+msgstr ""
+"Режим требователен к компьютеру. Карта может долго загружаться, возможны "
+"проблемы с графикой и перемещением техники в бою. В случае недостаточной "
+"производительности, попробуйте понизить настройки графики."
+
+msgid "modes/hot_n_cold/mode_selector/performance/mediumRisk/header"
+msgstr "Возможно снижение производительности"
+
+msgid "modes/hot_n_cold/mode_selector/performance/mediumRisk/headerIcon"
+msgstr "%(icon) Возможно снижение производительности"
+
+msgid "modes/hot_n_cold/mode_selector/progression/resettable"
+msgstr "До новой задачи подрежима «Холодно-горячо»"
+
+msgid "modes/hot_n_cold/notification/finishSubModes/withProgression"
+msgstr "Подрежим «%(subModeName)s» завершён: прогрессия сброшена."
+
+msgid "modes/hot_n_cold/notification/finishSubModes/withoutProgression"
+msgstr "Подрежим «%(subModeName)s» завершён."
+
+msgid "modes/hot_n_cold/notification/newSubModes/withProgression"
+msgstr "Доступны новые награды и подрежим «%(subModeName)s»."
+
+msgid "modes/hot_n_cold/notification/newSubModes/withoutProgression"
+msgstr "Доступен новый подрежим — «%(subModeName)s»."
+
+msgid "modes/hot_n_cold/notification/switchOffSubModes"
+msgstr "Подрежим «%(subModeName)s» недоступен: ведутся технические работы."
+
+msgid "modes/hot_n_cold/notification/switchOnSubModes"
+msgstr "Подрежим «%(subModeName)s» снова доступен."
+
+msgid "modes/hot_n_cold/progression/cardsFan/listOfRandomRewards"
+msgstr "Список наград"
+
+msgid "modes/hot_n_cold/progression/complete/congratulations"
+msgstr "Поздравляем!"
+
+msgid "modes/hot_n_cold/progression/complete/title"
+msgstr "Вы завершили прогрессию"
+
+msgid "modes/hot_n_cold/progression/infinite/congratulations"
+msgstr "Поздравляем!"
+
+msgid "modes/hot_n_cold/progression/infinite/infinityStep"
+msgstr "Повторяемый этап"
+
+msgid "modes/hot_n_cold/progression/infinite/mainProgressionFinished"
+msgstr "Вы завершили основную прогрессию"
+
+msgid "modes/hot_n_cold/progression/questsList/quest/infinityStageProgress"
+msgstr "Получите столько наград, сколько сможете:"
+
+msgid "modes/hot_n_cold/progression/questsList/totalPointsEarned"
+msgstr "Заработано очков: {{progressionSteps}}"
+
+msgid ""
+"modes/hot_n_cold/progression/questsList/totalPointsEarnedStandAloneTitle"
+msgstr "Заработано очков:"
+
+msgid "modes/hot_n_cold/progression/title"
+msgstr "БОЕВЫЕ ЗАДАЧИ ПОДРЕЖИМА «ХОЛОДНО-ГОРЯЧО»"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/completed"
+msgstr "Выполнено:"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/infinityProgress"
+msgstr "Повторяемая"
+
+msgid ""
+"modes/hot_n_cold/progressionQuests/quest/progressChangeLabel/forCompletion"
+msgstr "За выполнение:"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/progressChangeLabel/forLoss"
+msgstr "За поражение:"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/progressChangeLabel/forWin"
+msgstr "За победу:"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/progressChangeLabel/points"
+msgstr "Очки:"
+
+msgid ""
+"modes/hot_n_cold/progressionQuests/quest/progressChangeLabel/pointsEarned"
+msgstr "Получено:"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/progressChangeLabel/template"
+msgstr "{{reason}} {{value}}"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/progressTitle"
+msgstr "{{completed}} {{currentPoints}} {{delimeter}} {{totalPoints}}"
+
+msgid "modes/hot_n_cold/progressionQuests/questSlot/allCompleted"
+msgstr "Все доступные на данный момент задачи выполнены."
+
+msgid "modes/hot_n_cold/progressionQuests/questSlot/resettable"
+msgstr "Задачи появятся после начала прогрессии"
+
+msgid "modes/hot_n_cold/progressionQuests/tooltip/allCompleted"
+msgstr ""
+"Вы выполнили все доступные на данный момент задачи. Новые появятся в "
+"следующем цикле."
+
+msgid "modes/hot_n_cold/progressionQuests/tooltip/expiresCurrent"
+msgstr "Доступна {{timeLeft}}"
+
+msgid "modes/hot_n_cold/progressionQuests/tooltip/expiresInfinite"
+msgstr "Доступна {{timeLeft}}"
+
+msgid "modes/hot_n_cold/progressionQuests/tooltip/newMissions"
+msgstr "Новые задачи станут доступны через {{timeLeft}}"
+
+msgid "modes/hot_n_cold/progressionQuests/tooltip/noQuestsTitle"
+msgstr "{{eventName}}: статус"
+
+msgid "modes/hot_n_cold/progressionQuests/tooltip/questTitle"
+msgstr "{{eventName}}: задача"
+
+msgid "modes/hot_n_cold/rewardsView/header"
+msgstr "ПОЛУЧЕНА ЛЕГЕНДАРНАЯ НАГРАДА"
+
+msgid "modes/hot_n_cold/scheduler/notification/available"
+msgstr "Бои подрежима «%(subModeName)s» снова доступны."
+
+msgid "modes/hot_n_cold/scheduler/notification/available/title"
+msgstr "Режим прекращения огня"
+
+msgid "modes/hot_n_cold/scheduler/notification/modeEnded"
+msgstr "Бои подрежима «%(subModeName)s» завершены."
+
+msgid "modes/hot_n_cold/scheduler/notification/modeEnded/title"
+msgstr "Режим прекращения огня"
+
+msgid "modes/hot_n_cold/scheduler/notification/primeTime"
+msgstr ""
+"Бои события «%(subModeName)s» недоступны до окончания режима прекращения "
+"огня."
+
+msgid "modes/hot_n_cold/scheduler/notification/primeTime/title"
+msgstr "Режим прекращения огня"
+
+msgid "modes/hot_n_cold/tierList/description"
+msgstr ""
+"Каждая случайная награда — это один предмет из списка ниже, который вы "
+"можете получить с определённой вероятностью."
+
+msgid "modes/hot_n_cold/tierList/title"
+msgstr "Что внутри?"
+
+msgid "modes/hot_n_cold/tooltip/filter/body"
+msgstr ""
+"Включить/отключить отображение подходящей техники для подрежима «Холодно-"
+"горячо»."
+
+msgid "modes/hot_n_cold/tooltip/filter/header"
+msgstr "Техника подрежима «Холодно-горячо»"
+
+msgid "modes/hot_n_cold/userName"
+msgstr "ХОЛОДНО-ГОРЯЧО"
+
 msgid "modes/undefined/banner/progression/finish"
 msgstr "Все этапы пройдены"
 
@@ -1011,6 +1267,9 @@ msgstr ""
 
 msgid "notification/progressionStageComplete"
 msgstr "Выполнена задача «%(modeName)s», этап %(stage)s. Получена награда:"
+
+msgid "notification/progressionStageComplete/infinite"
+msgstr "Вы прошли повторяемый этап режима «%(modeName)s». Получена награда:"
 
 msgid "notification/subModesSeparator"
 msgstr ", "
@@ -1370,6 +1629,99 @@ msgstr "Сияние неона"
 
 msgid "sub_modes/fall_tanks/userName/quoted"
 msgstr "«Сияние неона»"
+
+msgid "sub_modes/hot_n_cold/capsUserName"
+msgstr "ХОЛОДНО-ГОРЯЧО"
+
+msgid "sub_modes/hot_n_cold/detailsHelp/page1/description"
+msgstr ""
+"Каждая машина начинает бой в холодном состоянии. При получении урона она "
+"переходит в горячее состояние, что временно повышает её мобильность и "
+"огневую мощь. Дальнейшее получение урона повышает уровень нагрева (максимум "
+"до 4) и сбрасывает таймер. Спустя некоторое время машина возвращается в "
+"холодное состоянии. Урон от падения не активирует горячее состояние, не "
+"повышает уровень нагрева и не сбрасывает таймер. Когда в вашей команде "
+"остаётся 4 машины, они переходят в режим жары и больше не могут вернуться в "
+"холодное состояние до конца боя."
+
+msgid "sub_modes/hot_n_cold/detailsHelp/page1/title"
+msgstr "Поддайте жару!"
+
+msgid "sub_modes/hot_n_cold/detailsHelpHint/description"
+msgstr ", чтобы узнать подробности режима!"
+
+msgid "sub_modes/hot_n_cold/detailsHelpHint/press"
+msgstr "Нажмите"
+
+msgid "sub_modes/hot_n_cold/detailsHelpTitle"
+msgstr "ХОЛОДНО-ГОРЯЧО"
+
+msgid "sub_modes/hot_n_cold/subModeCard/battleCondition"
+msgstr "15x15"
+
+msgid "sub_modes/hot_n_cold/subModeCard/description"
+msgstr "Получайте урон, разогревайтесь и наращивайте мощь."
+
+msgid "sub_modes/hot_n_cold/subModeCard/levelCondition"
+msgstr "{parSecondary_open}I{parSecondary_close}&nbsp;%(levels)s уровни"
+
+msgid "sub_modes/hot_n_cold/subModeCard/performance/highRisk/description"
+msgstr ""
+"Производительности вашего компьютера недостаточно для данного режима. Будут "
+"наблюдаться проблемы с графикой и перемещением техники, возможно также "
+"аварийное закрытие клиента игры."
+
+msgid "sub_modes/hot_n_cold/subModeCard/performance/highRisk/header"
+msgstr "Низкая производительность"
+
+msgid "sub_modes/hot_n_cold/subModeCard/performance/highRisk/headerIcon"
+msgstr "%(icon) Низкая производительность"
+
+msgid "sub_modes/hot_n_cold/subModeCard/performance/mediumRisk/description"
+msgstr ""
+"Режим требователен к компьютеру. Карта может долго загружаться, возможны "
+"проблемы с графикой и перемещением техники в бою. В случае недостаточной "
+"производительности, попробуйте понизить настройки графики."
+
+msgid "sub_modes/hot_n_cold/subModeCard/performance/mediumRisk/header"
+msgstr "Возможно снижение производительности"
+
+msgid "sub_modes/hot_n_cold/subModeCard/performance/mediumRisk/headerIcon"
+msgstr "%(icon) Возможно снижение производительности"
+
+msgid "sub_modes/hot_n_cold/subModeCard/title"
+msgstr "ХОЛОДНО-ГОРЯЧО"
+
+msgid "sub_modes/hot_n_cold/tips/tip1/description"
+msgstr ""
+"В начале боя ваша машина находится в холодном состоянии. Получение урона "
+"переводит её в горячее состояние, временно улучшая мобильность и огневую "
+"мощь."
+
+msgid "sub_modes/hot_n_cold/tips/tip1/title"
+msgstr "Изо льда да в полымя"
+
+msgid "sub_modes/hot_n_cold/tips/tip2/description"
+msgstr ""
+"Дальнейшее получение урона повышает уровень нагрева до 4 и обновляет таймер."
+" Когда время истекает, машина возвращается в холодное состояние."
+
+msgid "sub_modes/hot_n_cold/tips/tip2/title"
+msgstr "Четыре уровня нагрева"
+
+msgid "sub_modes/hot_n_cold/tips/tip3/description"
+msgstr ""
+"Урон от падения не активирует горячее состояние, не повышает его уровень и "
+"не обновляет таймер."
+
+msgid "sub_modes/hot_n_cold/tips/tip3/title"
+msgstr "Урон от падения не учитывается"
+
+msgid "sub_modes/hot_n_cold/userName"
+msgstr "ХОЛОДНО-ГОРЯЧО"
+
+msgid "sub_modes/hot_n_cold/userName/quoted"
+msgstr "«Холодно-горячо»"
 
 msgid "sub_modes/undefined/capsUserName"
 msgstr "UNKNOWN SUB MODE NAME"

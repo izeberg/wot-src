@@ -35,10 +35,12 @@ class SimulationMovementTracker(CallbackDelayer):
     def create(self):
         self.start()
 
+    def clear(self):
+        g_playerEvents.onArenaPeriodChange -= self.__onArenaPeriodChange
+
     def destroy(self):
         self.__isStartRequested = False
         self.stop()
-        g_playerEvents.onArenaPeriodChange -= self.__onArenaPeriodChange
         CallbackDelayer.destroy(self)
 
     def start(self):

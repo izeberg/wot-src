@@ -8,6 +8,7 @@ from gui.Scaleform.daapi.view.battle.shared.markers2d.plugins import AreaMarkerP
 from gui.Scaleform.daapi.view.battle.shared.markers2d.markers import AreaMarker
 from shared_utils import findFirst
 from last_stand.gui.scaleform.daapi.view.battle.markers2d.vehicle_plugins import LSVehicleMarkerPlugin
+from last_stand.gui.scaleform.daapi.view.battle.markers2d.vehicle_plugins import LSSettingsPlugin
 from last_stand.gui.scaleform.daapi.view.battle.markers2d.equipment_plugins import LSEquipmentsMarkerPlugin
 
 class LSAreaMarker(AreaMarker):
@@ -117,7 +118,8 @@ class LSMarkersManager(MarkersManager):
         setup = super(LSMarkersManager, self)._setupPlugins(arenaVisitor)
         setup.update({'area_markers': LSAreaMarkerPlugin, 
            'vehicles': LSVehicleMarkerPlugin, 
-           'equipments': LSEquipmentsMarkerPlugin})
+           'equipments': LSEquipmentsMarkerPlugin, 
+           'settings': LSSettingsPlugin})
         return setup
 
     def _updateMarkerStickyState(self, isSticky):

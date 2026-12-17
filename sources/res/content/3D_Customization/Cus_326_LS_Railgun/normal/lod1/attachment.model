@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>content/3D_Customization/Cus_326_LS_Railgun/normal/lod1/attachment</nodefullVisual>
+	<parent>content/3D_Customization/Cus_326_LS_Railgun/normal/lod2/attachment</parent>
+	<visibilityBox>
+		<min>-0.282386 -0.070000 -0.361073</min>
+		<max>0.282309 0.571109 0.914763</max>
+	</visibilityBox>
+	<extent>64.000000</extent>
+	<tank>true</tank>
+</root>

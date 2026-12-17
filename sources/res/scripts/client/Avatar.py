@@ -2181,7 +2181,9 @@ class PlayerAvatar(BigWorld.Entity, ClientChat, CombatEquipmentManager, AvatarOb
             return observedMatrix
         else:
             if Math.Matrix(self.__ownVehicleMProv).translation == Math.Matrix().translation:
-                LOG_WARNING('Invalid vehicle matrix')
+                ownVehicle = BigWorld.entity(self.playerVehicleID) if self.playerVehicleID else None
+                if ownVehicle is not None and ownVehicle.isStarted:
+                    LOG_WARNING('Invalid vehicle matrix')
                 if default is not None:
                     self.__ownVehicleMProv.target = default
             return self.__ownVehicleMProv
@@ -2400,7 +2402,8 @@ class PlayerAvatar(BigWorld.Entity, ClientChat, CombatEquipmentManager, AvatarOb
        'gun_reload': 'cantShootGunReloading', 
        'gun_locked': 'cantShootGunLocked', 
        'gun_overheated': 'cantShootGunOverheated', 
-       'low_charge_shot_blocking': 'lowChargeShotBlocking'}
+       'low_charge_shot_blocking': 'lowChargeShotBlocking', 
+       'self_hp_recovery_blocking': 'selfHPRecoveryBlocking'}
 
     def __createFakeCameraMatrix(self):
         BigWorld.camera(BigWorld.FreeCamera())
@@ -3103,6 +3106,27 @@ class PlayerAvatar(BigWorld.Entity, ClientChat, CombatEquipmentManager, AvatarOb
 
     def hotReloadCGF(self):
         self.base.setDevelopmentFeature(0, 'hot_reload', 0, '')
+
+    def teleportTowardsPointOnTerrain(self, targetPosition):
+        if not constants.HAS_DEV_RESOURCES:
+            return
+        else:
+            direction = targetPosition - self.position
+            jumpDistance = direction.length
+            if almostZero(jumpDistance):
+                return
+            direction.normalise()
+            yaw = 0.5 * math.pi - math.atan2(direction[2], direction[0])
+            MIN_TELEPORT_DISTANCE = 10.0
+            if jumpDistance > MIN_TELEPORT_DISTANCE:
+                reverseDirection = self.position - targetPosition
+                ratio = MIN_TELEPORT_DISTANCE / jumpDistance
+                reverseDirection *= ratio
+                destPos = targetPosition + reverseDirection
+                self.base.setDevelopmentFeature(0, 'teleportOnTerrain', 0, pickle.dumps(((destPos[0], destPos[1], destPos[2]), yaw, True, True)))
+            if self.inputHandler is not None:
+                self.inputHandler.setArcadeCameraYawAngle(yaw)
+            return
 
 
 def preload(alist):

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/italy/It45_Triarius/normal/lod2/Gun_02</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/italy/It45_Triarius/normal/lod3/Gun_02</parent>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-0.322676 -0.471998 -2.183980</min>
+		<max>0.322940 0.455397 5.171366</max>
+	</visibilityBox>
+</root>

@@ -1,6 +1,7 @@
 from __future__ import absolute_import
 from comp7.gui.impl.lobby.page.comp7_fight_start import Comp7FightStartPresenter
 from comp7.gui.impl.lobby.page.comp7_prebattle_presenter import Comp7PrebattlePresenter
+from comp7.gui.impl.lobby.tooltips.prime_time_schedule_tooltip import PrimeTimeScheduleTooltip
 from gui.impl.gen import R
 from gui.impl.lobby.common.presenters.vehicles_info_presenter import VehiclesInfoPresenter
 from gui.impl.lobby.page.header_state_presenter import HeaderStatePresenter
@@ -12,6 +13,11 @@ from gui.impl.lobby.page.user_account_presenter import UserAccountPresenter
 from gui.impl.lobby.page.wallet_presenter import WalletPresenter, GoldProvider, CreditsProvider, CrystalProvider, FreeXpProvider
 
 class Comp7LobbyHeader(LobbyHeader):
+
+    def createToolTipContent(self, event, contentID):
+        if contentID == R.views.comp7.mono.lobby.tooltips.prime_time_schedule_tooltip():
+            return PrimeTimeScheduleTooltip()
+        return super(Comp7LobbyHeader, self).createToolTipContent(event, contentID)
 
     def _getChildComponents(self):
         header = R.aliases.lobby_header.default

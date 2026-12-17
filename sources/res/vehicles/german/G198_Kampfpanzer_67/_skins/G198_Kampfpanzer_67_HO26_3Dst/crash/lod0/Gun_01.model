@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-1.051246 -0.396449 -1.424406</min>
+		<max>1.056158 0.409784 6.633668</max>
+	</visibilityBox>
+	<parent>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/crash/lod1/Gun_01</parent>
+	<extent>32.000000</extent>
+	<nodefullVisual>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/crash/lod0/Gun_01</nodefullVisual>
+</root>

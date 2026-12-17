@@ -1,4 +1,5 @@
-from base_crew_view import BaseCrewSoundView
+from __future__ import absolute_import
+from gui.impl.lobby.crew.base_crew_view import BaseCrewSoundView
 from gui.game_control import restore_contoller
 from gui.impl.backport.backport_tooltip import createBackportTooltipContent
 from gui.impl.dialogs import dialogs

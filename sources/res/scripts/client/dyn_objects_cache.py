@@ -5,7 +5,6 @@ from future.utils import viewvalues, viewitems
 import BigWorld, CGF, resource_helper
 from constants import ARENA_GUI_TYPE
 from gui.shared.system_factory import registerDynObjCache, collectDynObjCache
-from gui.shared.utils.graphics import isRendererPipelineDeferred
 from items.components.component_constants import ZERO_FLOAT
 from shared_utils import first
 from skeletons.dynamic_objects_cache import IBattleDynamicObjectsCache
@@ -91,8 +90,7 @@ def _parseEffectSubsection(dataSection, sectionKey):
     if dataSection is not None:
         effectSection = dataSection[sectionKey]
         if effectSection is not None:
-            effPathPropName = 'path' if isRendererPipelineDeferred() else 'path_fwd'
-            return _createScenarioEffect(effectSection, effPathPropName)
+            return _createScenarioEffect(effectSection, 'path')
     return
 
 
@@ -431,8 +429,7 @@ class _SpawnPointsConfig(object):
     @staticmethod
     def __readColors(section):
         colors = {}
-        renderKey = 'deferred' if isRendererPipelineDeferred() else 'forward'
-        for ownageType, colorsConfig in section[renderKey].items():
+        for ownageType, colorsConfig in section['deferred'].items():
             colors[ownageType] = {'confirmed': int(colorsConfig.readString('confirmed'), 16), 'notConfirmed': int(colorsConfig.readString('notConfirmed'), 16)}
 
         return colors

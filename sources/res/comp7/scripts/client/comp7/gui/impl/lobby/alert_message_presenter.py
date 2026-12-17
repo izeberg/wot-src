@@ -1,7 +1,8 @@
 from __future__ import absolute_import
 import typing
 from CurrentVehicle import g_currentVehicle
-from comp7.gui.impl.gen.view_models.views.lobby.alert_message_model import AlertMessageModel, State
+from comp7.gui.impl.gen.view_models.views.lobby.alert_message_model import AlertMessageModel
+from comp7.gui.impl.gen.view_models.views.lobby.base_event_state_model import State
 from comp7.gui.shared import event_dispatcher as comp7_events
 from frameworks.wulf.view.array import fillIntsArray
 from gui.impl import backport

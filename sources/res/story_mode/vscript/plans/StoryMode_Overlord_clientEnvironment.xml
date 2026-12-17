@@ -11,7 +11,6 @@
 			<block>
 				<class>SetEnvironment</class>
 				<id>SetEnvironment_5</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>name</name>
@@ -22,19 +21,14 @@
 			<block>
 				<class>If</class>
 				<id>If_72</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>StartScript</class>
 				<id>StartScript_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>SetEnvironment</class>
 				<id>SetEnvironment_6</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>name</name>
@@ -45,13 +39,10 @@
 			<block>
 				<class>If</class>
 				<id>If_73</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>SetEnvironment</class>
 				<id>SetEnvironment_7</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>name</name>
@@ -62,25 +53,18 @@
 			<block>
 				<class>If</class>
 				<id>If_74</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>ClientArena</class>
 				<id>ClientArena_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetStoryModeDifficulty</class>
 				<id>GetStoryModeDifficulty_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>CompareString</class>
 				<id>CompareString_3</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>b</name>
@@ -95,7 +79,6 @@
 			<block>
 				<class>SetEnvironment</class>
 				<id>SetEnvironment_8</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>name</name>
@@ -104,27 +87,13 @@
 				</slots>
 			</block>
 			<block>
-				<class>GetGameSetting</class>
-				<id>GetGameSetting_2</id>
-				<params>
-					<param>
-						int
-						<name>Game Setting Type</name>
-						<type>StringT</type>
-					</param>
-				</params>
-				<slots>
-					<slot>
-						<name>settingName</name>
-						<const>\RENDER_PIPELINE\</const>
-					</slot>
-				</slots>
-			</block>
-			<block>
 				<class>CompareIntegers</class>
 				<id>CompareIntegers_23</id>
-				<params/>
 				<slots>
+					<slot>
+						<name>a</name>
+						<const>\0\</const>
+					</slot>
 					<slot>
 						<name>b</name>
 						<const>\1\</const>
@@ -204,12 +173,6 @@
 				<input>in</input>
 				<to>SetEnvironment_8</to>
 				<output>false</output>
-			</connection>
-			<connection>
-				<from>GetGameSetting_2</from>
-				<input>a</input>
-				<to>CompareIntegers_23</to>
-				<output>value</output>
 			</connection>
 		</connections>
 		<macros/>

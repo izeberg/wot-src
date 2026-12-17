@@ -743,122 +743,6 @@
 			</block>
 			<block>
 				<class>SendLocalEvent</class>
-				<id>SendLocalEvent_6</id>
-				<buddy>ListenLocalEvent_4</buddy>
-				<params>
-					<param>
-						ListenLocalEvent_4
-						<name>Event Name</name>
-						<type>StringT</type>
-					</param>
-				</params>
-			</block>
-			<block>
-				<class>Macro</class>
-				<id>Macro_1</id>
-				<params>
-					<param>
-						CustomizationVehicleEvents
-						<name>Macro Name</name>
-						<type>StringT</type>
-					</param>
-				</params>
-			</block>
-			<block>
-				<class>SendLocalEvent</class>
-				<id>SendLocalEvent_8</id>
-				<buddy>ListenLocalEvent_5</buddy>
-				<params>
-					<param>
-						ListenLocalEvent_5
-						<name>Event Name</name>
-						<type>StringT</type>
-					</param>
-				</params>
-			</block>
-			<block>
-				<class>SendLocalEvent</class>
-				<id>SendLocalEvent_5</id>
-				<buddy>ListenLocalEvent_3</buddy>
-				<params>
-					<param>
-						ListenLocalEvent_3
-						<name>Event Name</name>
-						<type>StringT</type>
-					</param>
-				</params>
-			</block>
-			<block>
-				<class>GetVariable</class>
-				<id>GetVariable_9</id>
-				<buddy>Variable_6</buddy>
-				<params>
-					<param>
-						VehicleT
-						<name>Variable Type</name>
-						<type>TypeT</type>
-					</param>
-				</params>
-			</block>
-			<block>
-				<class>SendLocalEvent</class>
-				<id>SendLocalEvent_10</id>
-				<buddy>ListenLocalEvent_7</buddy>
-				<params>
-					<param>
-						ListenLocalEvent_7
-						<name>Event Name</name>
-						<type>StringT</type>
-					</param>
-				</params>
-			</block>
-			<block>
-				<class>OnVehicleCollided</class>
-				<id>OnVehicleCollided_1</id>
-			</block>
-			<block>
-				<class>If</class>
-				<id>If_11</id>
-			</block>
-			<block>
-				<class>CompareFloats</class>
-				<id>CompareFloats_4</id>
-				<slots>
-					<slot>
-						<name>b</name>
-						<const>\5.000000\</const>
-					</slot>
-				</slots>
-			</block>
-			<block>
-				<class>And</class>
-				<id>And_1</id>
-				<params>
-					<param>
-						2
-						<name>Input Count</name>
-						<type>IntT</type>
-					</param>
-				</params>
-			</block>
-			<block>
-				<class>CompareVehicles</class>
-				<id>CompareVehicles_5</id>
-			</block>
-			<block>
-				<class>GetVariable</class>
-				<id>GetVariable_34</id>
-				<buddy>Variable_6</buddy>
-				<params>
-					<param>
-						VehicleT
-						<name>Variable Type</name>
-						<type>TypeT</type>
-					</param>
-				</params>
-			</block>
-			<block>
-				<class>SendLocalEvent</class>
 				<id>SendLocalEvent_11</id>
 				<buddy>ListenLocalEvent_8</buddy>
 				<params>
@@ -921,6 +805,146 @@
 			<block>
 				<class>GetVariable</class>
 				<id>GetVariable_35</id>
+				<buddy>Variable_6</buddy>
+				<params>
+					<param>
+						VehicleT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>SendLocalEvent</class>
+				<id>SendLocalEvent_6</id>
+				<buddy>ListenLocalEvent_4</buddy>
+				<params>
+					<param>
+						ListenLocalEvent_4
+						<name>Event Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>SendLocalEvent</class>
+				<id>SendLocalEvent_8</id>
+				<buddy>ListenLocalEvent_5</buddy>
+				<params>
+					<param>
+						ListenLocalEvent_5
+						<name>Event Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>SendLocalEvent</class>
+				<id>SendLocalEvent_5</id>
+				<buddy>ListenLocalEvent_3</buddy>
+				<params>
+					<param>
+						ListenLocalEvent_3
+						<name>Event Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>Macro</class>
+				<id>Macro_1</id>
+				<params>
+					<param>
+						CustomizationVehicleEvents
+						<name>Macro Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>GetVariable</class>
+				<id>GetVariable_9</id>
+				<buddy>Variable_6</buddy>
+				<params>
+					<param>
+						VehicleT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>SendLocalEvent</class>
+				<id>SendLocalEvent_13</id>
+				<buddy>ListenLocalEvent_1</buddy>
+				<params>
+					<param>
+						ListenLocalEvent_1
+						<name>Event Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>SendLocalEvent</class>
+				<id>SendLocalEvent_14</id>
+				<buddy>ListenLocalEvent_10</buddy>
+				<params>
+					<param>
+						ListenLocalEvent_10
+						<name>Event Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>SendLocalEvent</class>
+				<id>SendLocalEvent_10</id>
+				<buddy>ListenLocalEvent_7</buddy>
+				<params>
+					<param>
+						ListenLocalEvent_7
+						<name>Event Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>OnVehicleCollided</class>
+				<id>OnVehicleCollided_1</id>
+			</block>
+			<block>
+				<class>If</class>
+				<id>If_11</id>
+			</block>
+			<block>
+				<class>CompareFloats</class>
+				<id>CompareFloats_4</id>
+				<slots>
+					<slot>
+						<name>b</name>
+						<const>\5.000000\</const>
+					</slot>
+				</slots>
+			</block>
+			<block>
+				<class>And</class>
+				<id>And_1</id>
+				<params>
+					<param>
+						2
+						<name>Input Count</name>
+						<type>IntT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>CompareVehicles</class>
+				<id>CompareVehicles_5</id>
+			</block>
+			<block>
+				<class>GetVariable</class>
+				<id>GetVariable_34</id>
 				<buddy>Variable_6</buddy>
 				<params>
 					<param>
@@ -1281,6 +1305,139 @@
 				</params>
 			</block>
 			<block>
+				<class>GetComponentProperty</class>
+				<id>GetComponentProperty_1</id>
+				<params>
+					<param>
+						Transform.world_pos
+						<name>Component Type</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>PlaySound</class>
+				<id>PlaySound_2</id>
+			</block>
+			<block>
+				<class>Create3DSound</class>
+				<id>Create3DSound_1</id>
+				<slots>
+					<slot>
+						<name>soundName</name>
+						<const>\Cus_113_Historical_M129_shots\</const>
+					</slot>
+					<slot>
+						<name>soundObjectName</name>
+						<const>\Cus_113_Historical_M129_shots\</const>
+					</slot>
+				</slots>
+			</block>
+			<block>
+				<class>ListenLocalEvent</class>
+				<id>ListenLocalEvent_10</id>
+				<params>
+					<param>
+						shot_and_vfx_force_stop
+						<name>Event Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>SetVariable</class>
+				<id>SetVariable_15</id>
+				<buddy>Variable_10</buddy>
+				<params>
+					<param>
+						BoolT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+				<slots>
+					<slot>
+						<name>value</name>
+						<const>\false\</const>
+					</slot>
+				</slots>
+			</block>
+			<block>
+				<class>DeactivateGameObject</class>
+				<id>DeactivateGameObject_3</id>
+			</block>
+			<block>
+				<class>SetVariable</class>
+				<id>SetVariable_17</id>
+				<buddy>Variable_9</buddy>
+				<params>
+					<param>
+						IntT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+				<slots>
+					<slot>
+						<name>value</name>
+						<const>\100\</const>
+					</slot>
+				</slots>
+			</block>
+			<block>
+				<class>SetVariable</class>
+				<id>SetVariable_16</id>
+				<buddy>Variable_21</buddy>
+				<params>
+					<param>
+						BoolT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+				<slots>
+					<slot>
+						<name>value</name>
+						<const>\true\</const>
+					</slot>
+				</slots>
+			</block>
+			<block>
+				<class>ComponentMethod</class>
+				<id>ComponentMethod_15</id>
+				<params>
+					<param>
+						Animator.stopLayerByName
+						<name>Component Type</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>GetVariable</class>
+				<id>GetVariable_60</id>
+				<buddy>VariableReadOnly_3</buddy>
+				<params>
+					<param>
+						StringT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>GetVariable</class>
+				<id>GetVariable_61</id>
+				<buddy>Variable_7</buddy>
+				<params>
+					<param>
+						GameObjectT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
 				<class>ListenLocalEvent</class>
 				<id>ListenLocalEvent_6</id>
 				<params>
@@ -1441,40 +1598,6 @@
 				</params>
 			</block>
 			<block>
-				<class>PlaySound</class>
-				<id>PlaySound_2</id>
-			</block>
-			<block>
-				<class>Create3DSound</class>
-				<id>Create3DSound_1</id>
-				<slots>
-					<slot>
-						<name>soundName</name>
-						<const>\Cus_113_Historical_M129_shots\</const>
-					</slot>
-					<slot>
-						<name>soundObjectName</name>
-						<const>\Cus_113_Historical_M129_shots\</const>
-					</slot>
-				</slots>
-			</block>
-			<block>
-				<class>GetVariable</class>
-				<id>GetVariable_57</id>
-				<buddy>Variable_6</buddy>
-				<params>
-					<param>
-						VehicleT
-						<name>Variable Type</name>
-						<type>TypeT</type>
-					</param>
-				</params>
-			</block>
-			<block>
-				<class>GetVehicleTransform</class>
-				<id>GetVehicleTransform_1</id>
-			</block>
-			<block>
 				<class>ListenLocalEvent</class>
 				<id>ListenLocalEvent_9</id>
 				<params>
@@ -1484,6 +1607,24 @@
 						<type>StringT</type>
 					</param>
 				</params>
+			</block>
+			<block>
+				<class>SetVariable</class>
+				<id>SetVariable_3</id>
+				<buddy>Variable_9</buddy>
+				<params>
+					<param>
+						IntT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+				<slots>
+					<slot>
+						<name>value</name>
+						<const>\0\</const>
+					</slot>
+				</slots>
 			</block>
 			<block>
 				<class>Delay</class>
@@ -1521,24 +1662,6 @@
 			<block>
 				<class>If</class>
 				<id>If_29</id>
-			</block>
-			<block>
-				<class>SetVariable</class>
-				<id>SetVariable_3</id>
-				<buddy>Variable_9</buddy>
-				<params>
-					<param>
-						IntT
-						<name>Variable Type</name>
-						<type>TypeT</type>
-					</param>
-				</params>
-				<slots>
-					<slot>
-						<name>value</name>
-						<const>\0\</const>
-					</slot>
-				</slots>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -1836,78 +1959,6 @@
 				<output>value</output>
 			</connection>
 			<connection>
-				<from>Macro_1</from>
-				<input>input</input>
-				<to>SendLocalEvent_6</to>
-				<output>onHitDamage</output>
-			</connection>
-			<connection>
-				<from>GetVariable_9</from>
-				<input>vehicle</input>
-				<to>Macro_1</to>
-				<output>value</output>
-			</connection>
-			<connection>
-				<from>Macro_1</from>
-				<input>input</input>
-				<to>SendLocalEvent_8</to>
-				<output>onHitNoDamage</output>
-			</connection>
-			<connection>
-				<from>Macro_1</from>
-				<input>input</input>
-				<to>SendLocalEvent_5</to>
-				<output>onOwnShot</output>
-			</connection>
-			<connection>
-				<from>If_11</from>
-				<input>input</input>
-				<to>SendLocalEvent_10</to>
-				<output>true</output>
-			</connection>
-			<connection>
-				<from>OnVehicleCollided_1</from>
-				<input>input</input>
-				<to>If_11</to>
-				<output>out</output>
-			</connection>
-			<connection>
-				<from>And_1</from>
-				<input>value</input>
-				<to>If_11</to>
-				<output>res</output>
-			</connection>
-			<connection>
-				<from>OnVehicleCollided_1</from>
-				<input>a</input>
-				<to>CompareFloats_4</to>
-				<output>velocity</output>
-			</connection>
-			<connection>
-				<from>CompareFloats_4</from>
-				<input>i1</input>
-				<to>And_1</to>
-				<output>greater</output>
-			</connection>
-			<connection>
-				<from>CompareVehicles_5</from>
-				<input>i2</input>
-				<to>And_1</to>
-				<output>res</output>
-			</connection>
-			<connection>
-				<from>OnVehicleCollided_1</from>
-				<input>a</input>
-				<to>CompareVehicles_5</to>
-				<output>vehicle</output>
-			</connection>
-			<connection>
-				<from>GetVariable_34</from>
-				<input>b</input>
-				<to>CompareVehicles_5</to>
-				<output>value</output>
-			</connection>
-			<connection>
 				<from>If_1</from>
 				<input>input</input>
 				<to>SendLocalEvent_11</to>
@@ -1995,6 +2046,90 @@
 				<from>GetVariable_35</from>
 				<input>b</input>
 				<to>CompareVehicles_3</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>Macro_1</from>
+				<input>input</input>
+				<to>SendLocalEvent_6</to>
+				<output>onHitDamage</output>
+			</connection>
+			<connection>
+				<from>Macro_1</from>
+				<input>input</input>
+				<to>SendLocalEvent_8</to>
+				<output>onHitNoDamage</output>
+			</connection>
+			<connection>
+				<from>Macro_1</from>
+				<input>input</input>
+				<to>SendLocalEvent_5</to>
+				<output>onOwnShot</output>
+			</connection>
+			<connection>
+				<from>GetVariable_9</from>
+				<input>vehicle</input>
+				<to>Macro_1</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>Macro_1</from>
+				<input>input</input>
+				<to>SendLocalEvent_13</to>
+				<output>PrebattleHighlightStart</output>
+			</connection>
+			<connection>
+				<from>Macro_1</from>
+				<input>input</input>
+				<to>SendLocalEvent_14</to>
+				<output>PrebattleHighlightEnd</output>
+			</connection>
+			<connection>
+				<from>If_11</from>
+				<input>input</input>
+				<to>SendLocalEvent_10</to>
+				<output>true</output>
+			</connection>
+			<connection>
+				<from>OnVehicleCollided_1</from>
+				<input>input</input>
+				<to>If_11</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>And_1</from>
+				<input>value</input>
+				<to>If_11</to>
+				<output>res</output>
+			</connection>
+			<connection>
+				<from>OnVehicleCollided_1</from>
+				<input>a</input>
+				<to>CompareFloats_4</to>
+				<output>velocity</output>
+			</connection>
+			<connection>
+				<from>CompareFloats_4</from>
+				<input>i1</input>
+				<to>And_1</to>
+				<output>greater</output>
+			</connection>
+			<connection>
+				<from>CompareVehicles_5</from>
+				<input>i2</input>
+				<to>And_1</to>
+				<output>res</output>
+			</connection>
+			<connection>
+				<from>OnVehicleCollided_1</from>
+				<input>a</input>
+				<to>CompareVehicles_5</to>
+				<output>vehicle</output>
+			</connection>
+			<connection>
+				<from>GetVariable_34</from>
+				<input>b</input>
+				<to>CompareVehicles_5</to>
 				<output>value</output>
 			</connection>
 			<connection>
@@ -2166,6 +2301,84 @@
 				<output>exec</output>
 			</connection>
 			<connection>
+				<from>ActivateGameObject_2</from>
+				<input>in</input>
+				<to>GetComponentProperty_1</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>ContextGetSelf_1</from>
+				<input>gameObject</input>
+				<to>GetComponentProperty_1</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>GetComponentProperty_1</from>
+				<input>in</input>
+				<to>PlaySound_2</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>Create3DSound_1</from>
+				<input>soundToPlay</input>
+				<to>PlaySound_2</to>
+				<output>sound</output>
+			</connection>
+			<connection>
+				<from>GetComponentProperty_1</from>
+				<input>position</input>
+				<to>Create3DSound_1</to>
+				<output>world_pos</output>
+			</connection>
+			<connection>
+				<from>ComponentMethod_15</from>
+				<input>input</input>
+				<to>SetVariable_15</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>SetVariable_15</from>
+				<input>in</input>
+				<to>DeactivateGameObject_3</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>GetVariable_61</from>
+				<input>gameObject</input>
+				<to>DeactivateGameObject_3</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>DeactivateGameObject_3</from>
+				<input>input</input>
+				<to>SetVariable_17</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>SetVariable_17</from>
+				<input>input</input>
+				<to>SetVariable_16</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>ListenLocalEvent_10</from>
+				<input>in</input>
+				<to>ComponentMethod_15</to>
+				<output>exec</output>
+			</connection>
+			<connection>
+				<from>ContextGetSelf_1</from>
+				<input>gameObject</input>
+				<to>ComponentMethod_15</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>GetVariable_60</from>
+				<input>arg#0</input>
+				<to>ComponentMethod_15</to>
+				<output>value</output>
+			</connection>
+			<connection>
 				<from>Delay_8</from>
 				<input>input</input>
 				<to>SetVariable_9</to>
@@ -2250,34 +2463,16 @@
 				<output>value</output>
 			</connection>
 			<connection>
-				<from>ActivateGameObject_2</from>
-				<input>in</input>
-				<to>PlaySound_2</to>
-				<output>out</output>
-			</connection>
-			<connection>
-				<from>Create3DSound_1</from>
-				<input>soundToPlay</input>
-				<to>PlaySound_2</to>
-				<output>sound</output>
-			</connection>
-			<connection>
-				<from>GetVehicleTransform_1</from>
-				<input>position</input>
-				<to>Create3DSound_1</to>
-				<output>position</output>
-			</connection>
-			<connection>
-				<from>GetVariable_57</from>
-				<input>vehicle</input>
-				<to>GetVehicleTransform_1</to>
-				<output>value</output>
-			</connection>
-			<connection>
 				<from>ListenLocalEvent_9</from>
 				<input>input</input>
-				<to>Delay_6</to>
+				<to>SetVariable_3</to>
 				<output>exec</output>
+			</connection>
+			<connection>
+				<from>SetVariable_3</from>
+				<input>input</input>
+				<to>Delay_6</to>
+				<output>out</output>
 			</connection>
 			<connection>
 				<from>GetVariable_29</from>
@@ -2298,13 +2493,13 @@
 				<output>value</output>
 			</connection>
 			<connection>
-				<from>SetVariable_3</from>
+				<from>SetVariable_4</from>
 				<input>input</input>
 				<to>If_29</to>
 				<output>out</output>
 			</connection>
 			<connection>
-				<from>SetVariable_4</from>
+				<from>Delay_6</from>
 				<input>input</input>
 				<to>If_29</to>
 				<output>out</output>
@@ -2316,10 +2511,10 @@
 				<output>res</output>
 			</connection>
 			<connection>
-				<from>Delay_6</from>
+				<from>GetComponentProperty_1</from>
 				<input>input</input>
-				<to>SetVariable_3</to>
-				<output>out</output>
+				<to>Delay_5</to>
+				<output>failure</output>
 			</connection>
 			<connection>
 				<from>PlaySound_2</from>

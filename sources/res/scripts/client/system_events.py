@@ -1,7 +1,7 @@
 from __future__ import absolute_import
-from events_container import EventsContainer
+from events_containers.common.containers import ClientEventsContainer
 
-class SystemEvents(EventsContainer):
+class SystemEvents(ClientEventsContainer):
 
     def __init__(self):
         super(SystemEvents, self).__init__()

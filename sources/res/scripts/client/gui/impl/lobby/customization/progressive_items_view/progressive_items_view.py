@@ -1,4 +1,7 @@
-import logging, BigWorld
+from __future__ import absolute_import
+import logging
+from future.utils import viewvalues
+import BigWorld
 from adisp import adisp_process
 from CurrentVehicle import g_currentVehicle
 from frameworks.wulf import ViewFlags, ViewSettings
@@ -25,7 +28,6 @@ from skeletons.gui.lobby_context import ILobbyContext
 from skeletons.gui.shared import IItemsCache
 from skeletons.account_helpers.settings_core import ISettingsCore
 from web.web_client_api import webApiCollection, ui as ui_web_api, sound as sound_web_api
-from gui.shared.utils.graphics import isRendererPipelineDeferred
 from items.components.c11n_constants import CustomizationType
 _logger = logging.getLogger(__name__)
 _PREVIEW_ICON_SIZE = (512, 512)
@@ -82,7 +84,7 @@ class ProgressiveItemsView(ViewImpl):
             model.setTankLevel(int2roman(self._vehicle.level))
             model.setTankType(self._vehicle.typeBigIconResource())
             self.__setItems(model)
-            model.setIsRendererPipelineDeferred(isRendererPipelineDeferred())
+            model.setIsRendererPipelineDeferred(True)
             model.setItemToScroll(0 if itemIntCD is None else itemIntCD)
         return
 
@@ -153,7 +155,7 @@ class ProgressiveItemsView(ViewImpl):
     def _getPossibleItemsForVehicle(self):
         customizationCache = vehicles.g_cache.customization20()
         vehicleType = self._vehicle.descriptor.type
-        sortedItems = sorted(customizationCache.customizationWithProgression.itervalues(), key=lambda i: i.id)
+        sortedItems = sorted(viewvalues(customizationCache.customizationWithProgression), key=lambda i: i.id)
         return [ item.compactDescr for item in sortedItems if (item.filter is None or item.filter.matchVehicleType(vehicleType)) and item.itemType == CustomizationType.PROJECTION_DECAL
                ]
 
@@ -172,7 +174,7 @@ class ProgressiveItemsView(ViewImpl):
             model.progressiveItems.addViewModel(itemModel)
 
     def __setEachLevelInfo(self, model, item):
-        for level in xrange(1, model.getMaxLevel() + 1):
+        for level in range(1, model.getMaxLevel() + 1):
             levelInfo = ItemLevelInfoModel()
             levelInfo.setLevel(level)
             levelInfo.setLevelText(getProgressionItemStatusText(level))

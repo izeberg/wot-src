@@ -3,8 +3,8 @@ from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.battle_results.currency_records_item_model import CurrencyRecordsItemModel
 from gui.impl.gen.view_models.views.lobby.battle_results.currency_value_model import ValueModifiers
 from gui.battle_results.presenters.packers.economics.currency_packers import CurrencyRecord
-from gui.battle_results.presenters.packers.economics.value_extractors import getBaseAccountEarnedValue, getPremiumAccountEarnedValue, getBaseAccountValue, getPremiumAccountValue, getIncreasingBaseAccountFactor, getIncreasingPremiumAccountFactor, getPremiumAccountWotPlusBonusValue, getBaseAccountWotPlusBonusValue, getPremiumAccountEventValue, getBaseAccountEventValue, getBaseAccountTotalXPValue, getPremiumAccountTotalXPValue, getBaseAccountWotPlusCurrentBonusValue, getPremiumAccountWotPlusCurrentBonusValue
-from gui.battle_results.pbs_helpers.economics import hasHighScope, isFreeXpAvailable, isWotPlusBonusEnabled
+from gui.battle_results.presenters.packers.economics.value_extractors import getBaseAccountEarnedValue, getPremiumAccountEarnedValue, getBaseAccountValue, getPremiumAccountValue, getIncreasingBaseAccountFactor, getIncreasingPremiumAccountFactor, getPremiumAccountWotPlusBonusValue, getBaseAccountWotPlusBonusValue, getPremiumAccountEventValue, getBaseAccountEventValue, getBaseAccountTotalXPValue, getPremiumAccountTotalXPValue, getBaseAccountWotPlusCurrentBonusValue, getPremiumAccountWotPlusCurrentBonusValue, getFreeXpPiggyBank
+from gui.battle_results.pbs_helpers.economics import hasHighScope, isFreeXpAvailable, isPiggyBankFreeXpAvailable, isWotPlusBonusEnabled
 from gui.battle_results.settings import CurrenciesConstants
 _STR_PATH = R.strings.battle_results.details.calculations
 ORIGINAL_FREE_XP = CurrencyRecord(recordNames=('originalFreeXP', 'appliedPremiumXPFactor100'), subtractRecords=('achievementFreeXP', ), baseAccountValueExtractor=getBaseAccountEarnedValue, premiumAccountValueExtractor=getPremiumAccountEarnedValue, detailsValuesExtractors=(
@@ -32,5 +32,9 @@ WOT_PLUS_BONUS_FREE_XP = CurrencyRecord(recordNames=('wotPlusFreeXP', 'wotPlusFr
 WOT_PLUS_PRO_BOOST_BONUS_FREE_XP = CurrencyRecord(recordNames=('wotPlusProBoostFreeXP',
                                                                'wotPlusProBoostFreeXPFactor100'), subtractRecords=(), baseAccountValueExtractor=getBaseAccountValue, premiumAccountValueExtractor=getPremiumAccountValue, detailsValuesExtractors=(), capsToBeChecked={
  _CAPS.WOT_PLUS_PRO_BOOST}, paramName=CurrencyRecordsItemModel.WOT_PLUS_PRO_BOOST_FREE_XP, label=_STR_PATH.wotPlusProBoost, modifiers=(), showZeroValue=False, currencyType=CurrenciesConstants.FREE_XP)
+FREE_XP_PIGGY_BANK = CurrencyRecord(recordNames=('freeXPBankGain', ), subtractRecords=(), baseAccountValueExtractor=getFreeXpPiggyBank, premiumAccountValueExtractor=getFreeXpPiggyBank, detailsValuesExtractors=(
+ isPiggyBankFreeXpAvailable,), capsToBeChecked={
+ _CAPS.PIGGY_BANK_FREE_XP}, paramName=CurrencyRecordsItemModel.FREE_XP_PIGGY_BANK, label=_STR_PATH.piggyBankInfo, modifiers=(
+ ValueModifiers.ADD,), showZeroValue=False, currencyType=CurrenciesConstants.FREE_XP)
 TOTAL_FREE_XP = CurrencyRecord(recordNames=('freeXP', ), subtractRecords=(), baseAccountValueExtractor=getBaseAccountTotalXPValue, premiumAccountValueExtractor=getPremiumAccountTotalXPValue, detailsValuesExtractors=(
  isFreeXpAvailable,), capsToBeChecked=None, paramName=CurrencyRecordsItemModel.TOTAL_FREE_XP, label=_STR_PATH.title.total, modifiers=(), showZeroValue=True, currencyType=CurrenciesConstants.FREE_XP)

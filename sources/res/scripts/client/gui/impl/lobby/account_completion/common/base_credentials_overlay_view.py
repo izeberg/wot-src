@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from constants import EMAIL_CONFIRMATION_QUEST_ID
 from gui.impl.backport.backport_tooltip import createBackportTooltipContent
 from gui.impl.gen import R

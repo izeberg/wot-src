@@ -1329,6 +1329,18 @@ package
       
       public static const TANK_PARAMS_TIMETOOVERHEAT:String = "#menu:tank_params/timeToOverheat";
       
+      public static const TANK_PARAMS_SELFHPRECOVERYABILITYUSESPERBATTLE:String = "#menu:tank_params/selfHPRecoveryAbilityUsesPerBattle";
+      
+      public static const TANK_PARAMS_SELFHPRECOVERYPOINTRESTORE:String = "#menu:tank_params/selfHPRecoveryPointRestore";
+      
+      public static const TANK_PARAMS_SELFHPRECOVERYUPTIME:String = "#menu:tank_params/selfHPRecoveryUptime";
+      
+      public static const TANK_PARAMS_SELFHPRECOVERYCOOLDOWN:String = "#menu:tank_params/selfHPRecoveryCooldown";
+      
+      public static const TANK_PARAMS_SELFHPRECOVERYGUNTRAVERSESPEED:String = "#menu:tank_params/selfHPRecoveryGunTraverseSpeed";
+      
+      public static const TANK_PARAMS_SELFHPRECOVERYGUNLOADINGTIME:String = "#menu:tank_params/selfHPRecoveryGunLoadingTime";
+      
       public static const TANK_PARAMS_PROPELLANTPRELIMITDAMAGEBONUS:String = "#menu:tank_params/propellantPreLimitDamageBonus";
       
       public static const TANK_PARAMS_PROPELLANTPOSTLIMITDAMAGESPIKE:String = "#menu:tank_params/propellantPostLimitDamageSpike";
@@ -1481,6 +1493,28 @@ package
       
       public static const TANK_PARAMS_BUSTLEFEEDMAXSPEED:String = "#menu:tank_params/bustleFeedMaxSpeed";
       
+      public static const TANK_PARAMS_MENACINGGAZEAVERAGEDAMAGE:String = "#menu:tank_params/menacingGazeAverageDamage";
+      
+      public static const TANK_PARAMS_MENACINGGAZEDISPERSION:String = "#menu:tank_params/menacingGazeDispersion";
+      
+      public static const TANK_PARAMS_MENACINGGAZEAVERAGEDAMAGEPERLEVEL:String = "#menu:tank_params/menacingGazeAverageDamagePerLevel";
+      
+      public static const TANK_PARAMS_MENACINGGAZEDISPERSIONPERLEVEL:String = "#menu:tank_params/menacingGazeDispersionPerLevel";
+      
+      public static const TANK_PARAMS_MENACINGGAZEMAXIMUMLEVEL:String = "#menu:tank_params/menacingGazeMaximumLevel";
+      
+      public static const TANK_PARAMS_MENACINGGAZELEVELPERHIT:String = "#menu:tank_params/menacingGazeLevelPerHit";
+      
+      public static const TANK_PARAMS_MENACINGGAZEABILITYDURATION:String = "#menu:tank_params/menacingGazeAbilityDuration";
+      
+      public static const TANK_PARAMS_MENACINGGAZEABILITYCOOLDOWN:String = "#menu:tank_params/menacingGazeAbilityCooldown";
+      
+      public static const TANK_PARAMS_MENACINGGAZELEVELOBTAINTIME:String = "#menu:tank_params/menacingGazeLevelObtainTime";
+      
+      public static const TANK_PARAMS_MENACINGGAZELEVELDECREASETIME:String = "#menu:tank_params/menacingGazeLevelDecreaseTime";
+      
+      public static const TANK_PARAMS_MENACINGGAZELEVELDECREASEDELAY:String = "#menu:tank_params/menacingGazeLevelDecreaseDelay";
+      
       public static const TANK_PARAMS_SIGHTPOINTERDEPLOYTIME:String = "#menu:tank_params/sightPointerDeployTime";
       
       public static const TANK_PARAMS_SIGHTPOINTERRELOADTIME:String = "#menu:tank_params/sightPointerReloadTime";
@@ -1504,6 +1538,38 @@ package
       public static const TANK_PARAMS_COMBATTHROTTLEDURATION:String = "#menu:tank_params/combatThrottleDuration";
       
       public static const TANK_PARAMS_COMBATTHROTTLECOOLDOWN:String = "#menu:tank_params/combatThrottleCooldown";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGINITIALCHARGE:String = "#menu:tank_params/mobilityRammingInitialCharge";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGTIMETOFULLCHARGE:String = "#menu:tank_params/mobilityRammingTimeToFullCharge";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGCHARGEPERHIT:String = "#menu:tank_params/mobilityRammingChargePerHit";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGCHARGEPERPENETRATION:String = "#menu:tank_params/mobilityRammingChargePerPenetration";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGDURATION:String = "#menu:tank_params/mobilityRammingDuration";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGTOPSPEED:String = "#menu:tank_params/mobilityRammingTopSpeed";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGREVERSESPEED:String = "#menu:tank_params/mobilityRammingReverseSpeed";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGENGINEPOWER:String = "#menu:tank_params/mobilityRammingEnginePower";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGTRAVERSESPEED:String = "#menu:tank_params/mobilityRammingTraverseSpeed";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGDAMAGEABSORPTION:String = "#menu:tank_params/mobilityRammingDamageAbsorption";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGEFFECTDURATION:String = "#menu:tank_params/mobilityRammingEffectDuration";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGEFFECTTOPSPEED:String = "#menu:tank_params/mobilityRammingEffectTopSpeed";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGEFFECTREVERSESPEED:String = "#menu:tank_params/mobilityRammingEffectReverseSpeed";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGEFFECTENGINEPOWER:String = "#menu:tank_params/mobilityRammingEffectEnginePower";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGEFFECTTRAVERSESPEED:String = "#menu:tank_params/mobilityRammingEffectTraverseSpeed";
+      
+      public static const TANK_PARAMS_MOBILITYRAMMINGEFFECTGUNRELOAD:String = "#menu:tank_params/mobilityRammingEffectGunReload";
       
       public static const EXTRAPARAMS_HEADER:String = "#menu:extraParams/header";
       
@@ -1970,14 +2036,6 @@ package
       public static const HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7QUALIFICATIONCALCULATION_HEADER:String = "#menu:headerButtons/fightBtn/tooltip/comp7QualificationCalculation/header";
       
       public static const HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7QUALIFICATIONCALCULATION_BODY:String = "#menu:headerButtons/fightBtn/tooltip/comp7QualificationCalculation/body";
-      
-      public static const HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7NOTSET_HEADER:String = "#menu:headerButtons/fightBtn/tooltip/comp7NotSet/header";
-      
-      public static const HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7NOTSET_BODY:String = "#menu:headerButtons/fightBtn/tooltip/comp7NotSet/body";
-      
-      public static const HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7DISABLED_HEADER:String = "#menu:headerButtons/fightBtn/tooltip/comp7Disabled/header";
-      
-      public static const HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7DISABLED_BODY:String = "#menu:headerButtons/fightBtn/tooltip/comp7Disabled/body";
       
       public static const HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7OFFLINE_HEADER:String = "#menu:headerButtons/fightBtn/tooltip/comp7Offline/header";
       
@@ -4713,7 +4771,7 @@ package
       
       public static const CRYSTALS_INFO_TAB_EARN_LEVEL_DESCRIPTIONCONTENT_LEVEL10AND11:String = "#menu:crystals/info/tab/earn/level/descriptionContent/level10And11";
       
-      public static const CRYSTALS_INFO_TAB_EARN_LEVEL_DESCRIPTIONCONTENT_LEVEL9:String = "#menu:crystals/info/tab/earn/level/descriptionContent/level9";
+      public static const CRYSTALS_INFO_TAB_EARN_LEVEL_DESCRIPTIONCONTENT_LEVEL9AND10:String = "#menu:crystals/info/tab/earn/level/descriptionContent/level9And10";
       
       public static const CRYSTALS_INFO_TAB_EARN_LEVEL_MOD_0:String = "#menu:crystals/info/tab/earn/level/mod/0";
       
@@ -4857,7 +4915,11 @@ package
       
       public static const CRYSTALS_INFO_TAB_GET_DESCRIPTION:String = "#menu:crystals/info/tab/get/description";
       
-      public static const CRYSTALS_INFO_TAB_GET_RANDOM:String = "#menu:crystals/info/tab/get/random";
+      public static const CRYSTALS_INFO_TAB_GET_DESCRIPTIONCONTENT_RANDOMBATTLES:String = "#menu:crystals/info/tab/get/descriptionContent/randomBattles";
+      
+      public static const CRYSTALS_INFO_TAB_GET_LEVELS:String = "#menu:crystals/info/tab/get/levels";
+      
+      public static const CRYSTALS_INFO_TAB_GET_VEHICLES:String = "#menu:crystals/info/tab/get/vehicles";
       
       public static const CRYSTALS_INFO_TAB_GET_CARD_CONDITION:String = "#menu:crystals/info/tab/get/card/condition";
       

@@ -3,18 +3,22 @@ import BattleReplay, GUI, Math
 from future.utils import viewvalues
 from chat_commands_consts import INVALID_TARGET_ID, MarkerType, ReplyState, BATTLE_CHAT_COMMAND_NAMES
 from constants import IS_DEVELOPMENT
+from helpers import dependency
+from skeletons.gui.battle_session import IBattleSessionProvider
 from gui.Scaleform.daapi.view.battle.classic.minimap import ClassicTeleportPlugin
 from gui.battle_control import avatar_getter
 from gui.Scaleform.daapi.view.battle.epic.minimap import CenteredPersonalEntriesPlugin, MINIMAP_SCALE_TYPES, makeMousePositionToEpicWorldPosition
+from gui.Scaleform.daapi.view.battle.classic.minimap import GlobalSettingsPlugin
 from gui.Scaleform.daapi.view.battle.shared.minimap.common import BaseAreaMarkerEntriesPlugin, SimplePlugin
 from gui.Scaleform.daapi.view.battle.shared.minimap import settings
 from gui.Scaleform.daapi.view.battle.shared.minimap.entries import MinimapEntry
 from gui.Scaleform.daapi.view.battle.shared.minimap.plugins import ArenaVehiclesPlugin, AreaStaticMarkerPlugin, MinimapPingPlugin, EquipmentsPlugin, _BASE_PING_RANGE, _LOCATION_PING_RANGE
-from last_stand.gui.ls_vehicle_role_helper import getVehicleRole
+from last_stand_common.ls_utils.ls_vehicle_role_helper import getVehicleRole
 from last_stand.gui.scaleform.daapi.view.meta.LSMinimapMeta import LSMinimapMeta
 from last_stand.gui.shared.utils import findMarkerEntity
 from last_stand.gui.ls_gui_constants import BATTLE_CTRL_ID
 from last_stand_common.last_stand_constants import LSMarkerComponentNames, LS_ROLE_PREFIX
+from last_stand.skeletons.ls_controller import ILSController
 from shared_utils import findFirst, nextTick
 from LSArenaPhasesComponent import LSArenaPhasesComponent
 from StaticDeathZoneVisual import StaticDeathZoneVisual
@@ -286,6 +290,23 @@ class LSTeleportPlugin(ClassicTeleportPlugin):
         return makeMousePositionToEpicWorldPosition(x, y, self._parentObj.getVisualBounds())
 
 
+class LSSettingsPlugin(GlobalSettingsPlugin):
+    __sessionProvider = dependency.descriptor(IBattleSessionProvider)
+    __lsCtrl = dependency.descriptor(ILSController)
+
+    def _toogleVisible(self):
+        if self._isVehicleSwitchingEnabled():
+            prebattleCtrl = self.__sessionProvider.dynamic.prebattleSetup
+            if prebattleCtrl is not None:
+                if not prebattleCtrl.isSelectionConfirmed():
+                    return
+        super(LSSettingsPlugin, self)._toogleVisible()
+        return
+
+    def _isVehicleSwitchingEnabled(self):
+        return self.__lsCtrl.getModeSettings().isPrebattleVehicleSwitchEnabled
+
+
 class LSMinimapComponent(LSMinimapMeta):
     _MINIMAP_1M_IN_PX = 0.21
     _DEFAULT_ARENA_SIZE = 1000.0
@@ -343,6 +364,7 @@ class LSMinimapComponent(LSMinimapMeta):
         setup['vehicles'] = LSMinimapVehiclesPlugin
         setup['area'] = LSAreaStaticMarkerPlugin
         setup['equipments'] = LSEquipmentsPlugin
+        setup['settings'] = LSSettingsPlugin
         if IS_DEVELOPMENT:
             setup['teleport'] = LSTeleportPlugin
         if not BattleReplay.g_replayCtrl.isPlaying:

@@ -79,7 +79,7 @@
 					<materialKind>0</materialKind>
 					<property>
 						g_detailUVTiling
-						<Vector4>3.506850 3.506850 0.000000 0.000000</Vector4>
+						<Vector4>7.000000 3.506850 0.000000 0.000000</Vector4>
 					</property>
 					<property>
 						g_detailPowerGloss
@@ -111,10 +111,6 @@
 						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
 					</property>
 					<property>
-						g_useDetailMetallic
-						<Bool>true</Bool>
-					</property>
-					<property>
 						metallicGlossMap
 						<Texture>vehicles/german/G191_StuG_IIIF_CFE_A/_skins/G191_StuG_IIIF_A_3Dst/StuG_IIIF_CFE_A_3Dst_guns_GMM.dds</Texture>
 					</property>
@@ -129,6 +125,31 @@
 					<property>
 						excludeMaskAndAOMap
 						<Texture>vehicles/german/G191_StuG_IIIF_CFE_A/_skins/G191_StuG_IIIF_A_3Dst/StuG_IIIF_CFE_A_3Dst_guns_AO.dds</Texture>
+					</property>
+					<property>
+						g_detailParams
+						<matrix>
+							<element>50269184</element>
+							<element>1020082760</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+						</matrix>
+					</property>
+					<property>
+						g_glossMax
+						<Float>0.900000</Float>
 					</property>
 				</material>
 				<groupOrigin>-0.000876 -0.027882 -1.181525</groupOrigin>

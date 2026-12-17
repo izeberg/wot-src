@@ -5,8 +5,10 @@ from gui.battle_control.controllers import battle_field_ctrl, debug_ctrl, team_b
 from gui.battle_control.controllers.battle_hints import controller as battle_hints_ctrl
 from gui.battle_control.controllers.repositories import ControllersRepositoryByBonuses, SharedControllersRepository
 from gui.battle_control.controllers.sound_ctrls.common import ShotsResultSoundController
+from gui.battle_control.controllers.prebattle_setup_ctrl import PrebattleSetupController
 from last_stand.gui.battle_control.controllers import appearance_cache_ctrl
 from last_stand.gui.battle_control.controllers import battle_gui_controller
+from last_stand.gui.battle_control.controllers import ls_role_passives_ctrl
 from last_stand.gui.battle_control.controllers import voip_ctrl
 from last_stand.gui.battle_control.controllers.chat_cmd_ctrl import LSChatCommandsController
 from helpers import dependency
@@ -36,9 +38,11 @@ class LastStandControllerRepository(ControllersRepositoryByBonuses):
         repository.addViewController(battle_hints_ctrl.BattleHintsController(), setup)
         repository.addArenaController(appearance_cache_ctrl.LSAppearanceCacheController(setup), setup)
         repository.addArenaController(battle_gui_controller.LSBattleGUIController(), setup)
+        repository.addArenaViewController(PrebattleSetupController(setup), setup)
         settings = cls._lsCtrl.getModeSettings()
         isTeamChannelAvailable = settings.createVivoxTeamChannels if settings is not None else False
         repository.addArenaController(voip_ctrl.LSVOIPController(isTeamChannelAvailable), setup)
         repository.addController(personal_death_zones_gui_ctrl.PersonalDeathZonesGUIController())
         repository.addController(ShotsResultSoundController())
+        repository.addController(ls_role_passives_ctrl.LSRolePassivesBattleController())
         return repository

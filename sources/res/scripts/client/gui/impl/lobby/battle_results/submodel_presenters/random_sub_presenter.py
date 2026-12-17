@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.battle_results.presenters.battle_results_sub_presenter import BattleResultsSubPresenter
 from gui.impl.gen.view_models.views.lobby.battle_results.random.random_battle_results_view_model import RandomBattleResultsViewModel

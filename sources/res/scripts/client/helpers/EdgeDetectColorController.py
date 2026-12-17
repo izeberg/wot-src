@@ -8,7 +8,7 @@ _DEFAULT_OVERLAY_COLOR = Math.Vector4(1, 1, 1, 1)
 _OVERLAY_SOLID_KEYS = ('overlay', 'destructible')
 _OVERLAY_PATTERN_KEYS = ('overlayForeground', 'overlay', 'destructibleForeground',
                          'destructible')
-_OVERLAY_TARGET_INDEXES = {'enemy': 1, 'friend': 2}
+_OVERLAY_TARGET_INDEXES = {'enemy': 1, 'friend': 2, 'custom': 4}
 g_instance = None
 
 class EdgeDetectColorController(object):
@@ -37,13 +37,14 @@ class EdgeDetectColorController(object):
         out['enemy'] = section.readVector4(cName + 'enemy', common.get('enemy', Math.Vector4(1, 0, 0, 0.5)))
         out['friend'] = section.readVector4(cName + 'friend', common.get('friend', Math.Vector4(0, 1, 0, 0.5)))
         out['flag'] = section.readVector4(cName + 'flag', common.get('flag', Math.Vector4(1, 1, 1, 1)))
+        out['custom'] = section.readVector4(cName + 'custom', common.get('custom', Math.Vector4(1, 1, 1, 1)))
         out['hangar'] = section.readVector4(cName + 'hangar', common.get('hangar', Math.Vector4(1, 1, 0, 1)))
         self.__readOverlayColors(out, common, cType, 'overlaySolidColors', _OVERLAY_SOLID_KEYS, section)
         self.__readOverlayColors(out, common, cType, 'overlayPatternColors', _OVERLAY_PATTERN_KEYS, section)
 
     def __readOverlayColors(self, out, common, cType, overlayType, keys, section):
         targets = [
-         'enemy', 'friend']
+         'enemy', 'friend', 'custom']
         common, out[overlayType] = common.get(overlayType) or {}, {}
         for target in targets:
             commonTarget, out[overlayType][target] = common.get(target) or {}, {}
@@ -65,7 +66,7 @@ class EdgeDetectColorController(object):
         colors = self.__colors[cType]
         colorsSet = (
          colors['hangar'] if isHangar else colors['self'],
-         colors['enemy'], colors['friend'], colors['flag'])
+         colors['enemy'], colors['friend'], colors['flag'], colors['custom'])
         i = 0
         for c in colorsSet:
             BigWorld.wgSetEdgeDetectEdgeColor(i, c)

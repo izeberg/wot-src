@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.impl.lobby.dialogs.auxiliary.confirmed_item import ConfirmedItem
 from gui.impl.lobby.dialogs.auxiliary.confirmed_item_to_upgrade import ConfirmedItemToUpgrade
@@ -16,11 +17,11 @@ class ConfirmedItemsPacker(object):
         else:
             return set(item.itemTypeName for item in items)
 
-    def packItems(self, items, filterFunc=None, sortFunction=None):
+    def packItems(self, items, filterFunc=None, sortKeyFunction=None):
         itemClass = self._getItemClass()
-        if callable(sortFunction):
+        if callable(sortKeyFunction):
             return sorted([ itemClass.createFromGUIItem(i, self._ctx) for i in items if filterFunc is not None and not filterFunc(i) or filterFunc is None
-                          ], cmp=sortFunction)
+                          ], key=sortKeyFunction)
         else:
             return [ itemClass.createFromGUIItem(i, self._ctx) for i in items if filterFunc is not None and not filterFunc(i) or filterFunc is None
                    ]

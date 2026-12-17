@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import SoundGroups, WWISE
 from CurrentVehicle import g_currentVehicle
 from account_helpers.AccountSettings import NATION_CHANGE_VIEWED, AccountSettings
@@ -50,9 +51,9 @@ class NationChangeScreen(ViewImpl):
         vehicle = self.__itemsCache.items.getItemByCD(ctx.get('vehicleCD', None))
         if vehicle.activeInNationGroup:
             self.__currentVehicle = vehicle
-            self.__targetVehicle = self.__itemsCache.items.getItemByCD(iterVehTypeCDsInNationGroup(vehicle.intCD).next())
+            self.__targetVehicle = self.__itemsCache.items.getItemByCD(next(iterVehTypeCDsInNationGroup(vehicle.intCD)))
         else:
-            self.__currentVehicle = self.__itemsCache.items.getItemByCD(iterVehTypeCDsInNationGroup(vehicle.intCD).next())
+            self.__currentVehicle = self.__itemsCache.items.getItemByCD(next(iterVehTypeCDsInNationGroup(vehicle.intCD)))
             self.__targetVehicle = vehicle
         self.__icons = R.images.gui.maps.icons
         return

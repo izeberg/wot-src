@@ -343,7 +343,7 @@ class VehicleParams(ParameterBase):
     def reloadTime(self):
         if _DO_TTC_LOG:
             LOG_DEBUG('TTC of reloadTime:')
-        if self.__hasAutoReload() or self.__hasDualGun() or self.__hasTwinGun() or isOverheatedUnlimitedGun(self._itemDescr.gun):
+        if self.__hasAutoReload() or self.__hasDualGun() or self.__hasTwinGun() or isUnlimitedClipGun(self._itemDescr.gun):
             return None
         return min(self.__calcReloadTime())
 
@@ -351,7 +351,7 @@ class VehicleParams(ParameterBase):
     def reloadTimeSituational(self):
         if _DO_TTC_LOG:
             LOG_DEBUG('TTC of reloadTimeSituational:')
-        if self.__hasAutoReload() or self.__hasDualGun() or self.__hasTwinGun() or isOverheatedUnlimitedGun(self._itemDescr.gun):
+        if self.__hasAutoReload() or self.__hasDualGun() or self.__hasTwinGun() or isUnlimitedClipGun(self._itemDescr.gun):
             return None
         return min(self.__calcReloadTime(isSituational=True))
 

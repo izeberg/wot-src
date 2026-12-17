@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from typing import TYPE_CHECKING
 from gui.impl.gen.view_models.views.lobby.lootbox_system.box_info_model import BoxInfoModel
 from gui.lootbox_system.base.utils import getIsAnimationActive, setIsAnimationActive

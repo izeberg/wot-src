@@ -5,6 +5,9 @@ CONDITION_TEXT_RES = R.strings.challenges.condition
 DEFAULT_CONDITION_TEXT_RES = R.strings.challenges.condition.unknown
 DEFAULT_CONDITION_TITLE_TEXT_RES = R.strings.challenges.condition.unknown.title
 ACHIEVEMENT_TEXT_RES = R.strings.achievements
+MODIFIER_CONDITION_TEXT_RES = R.strings.challenges.condition.modifier
+CHALLENGES_MODIFIER_CONDITIONS = ('isAlive', )
+MARK_OF_MASTERY_RESULT_KEY = 'markOfMastery'
 
 class TextResKey(str, Enum):
     EVENT_COUNT = 'eventCount'
@@ -21,6 +24,9 @@ class TextResKey(str, Enum):
     COMPARE_WITH_MAX_HEALTH = 'compareWithMaxHealth'
     CLASSES_DIVERSITY = 'classesDiversity'
     CLASSES = 'classes'
+    WHILE_MOVING_AT_SPEED = 'whileMovingAtSpeed'
+    ENEMY_IMMOBILIZED = 'enemyImmobilized'
+    WHILE_STILL = 'whileStill'
 
 
 class TemplateParam(str, Enum):
@@ -29,6 +35,11 @@ class TemplateParam(str, Enum):
     TIME_LIMIT = 'timeLimit'
     CLASS_COUNT = 'classCount'
     VEHICLE_CLASS = 'vehicleClass'
+    RANK = 'rank'
+    ACHIEVEMENT = 'achievement'
+    CONDITION = 'condition'
+    SPEED = 'speed'
+    MASTERY_CLASS = 'masteryClass'
 
 
 class ConditionIcon(str, Enum):
@@ -43,6 +54,9 @@ class ConditionIcon(str, Enum):
     HIT = 'hit'
     ACHIEVEMENT = 'achievement'
     MODULE_CRIT = 'module_crit'
+    EXPERIENCE = 'experience'
+    ASSIST = 'assist'
+    MASTER = 'master'
 
 
 CHALLENGES_BATTLE_RESULT_ICONS = {'damageBlockedByArmor': ConditionIcon.DAMAGE_BLOCK, 
@@ -52,4 +66,8 @@ CHALLENGES_BATTLE_RESULT_ICONS = {'damageBlockedByArmor': ConditionIcon.DAMAGE_B
    'critsCount': ConditionIcon.MODULE_CRIT, 
    'spottedBeforeWeBecameSpotted': ConditionIcon.DISCOVER, 
    'percentFromTotalTeamDamage': ConditionIcon.HURT_VEHICLES, 
-   'piercingEnemyHits': ConditionIcon.HIT}
+   'piercingEnemyHits': ConditionIcon.HIT, 
+   'originalXP': ConditionIcon.EXPERIENCE, 
+   MARK_OF_MASTERY_RESULT_KEY: ConditionIcon.MASTER}
+CHALLENGES_AGGREGATED_KEY_PREFIXES = ('damageAssisted', 'killsAssisted')
+CHALLENGES_AGGREGATED_RESULT_ICONS = {('killsAssistedRadioTrack', ): ConditionIcon.ASSIST}

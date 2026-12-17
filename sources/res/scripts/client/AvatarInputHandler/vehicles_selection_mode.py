@@ -234,10 +234,13 @@ class VehiclesSelectionControlMode(IControlMode):
 
     def handleKeyEvent(self, isDown, key, mods, event=None):
         prbCtrl = self.__guiSessionProvider.dynamic.prebattleSetup
-        if (prbCtrl is None or prbCtrl.isSelectionConfirmed()) and keys_handlers.processAmmoSelection(key):
+        if (prbCtrl is None or prbCtrl.isSelectionConfirmed()) and self.processAmmoSelection(key):
             return True
         else:
             return
+
+    def processAmmoSelection(self, key):
+        return keys_handlers.processAmmoSelection(key)
 
     def handleMouseEvent(self, dx, dy, dz):
         if self.__lockedState:

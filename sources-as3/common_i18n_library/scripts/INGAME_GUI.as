@@ -89,6 +89,8 @@ package
       
       public static const PLAYER_ERRORS_CANT_SHOOT_LOW_CHARGE_SHOT_BLOCKING:String = "#ingame_gui:player_errors/cant_shoot/low_charge_shot_blocking";
       
+      public static const PLAYER_ERRORS_CANT_SHOOT_SELF_HP_RECOVERY_BLOCKING:String = "#ingame_gui:player_errors/cant_shoot/self_hp_recovery_blocking";
+      
       public static const PLAYER_ERRORS_CANT_SWITCH_ENGINE_DESTROYED:String = "#ingame_gui:player_errors/cant_switch/engine_destroyed";
       
       public static const PLAYER_ERRORS_CANT_SWITCH_GUN_DESTROYED:String = "#ingame_gui:player_errors/cant_switch/gun_destroyed";
@@ -506,6 +508,8 @@ package
       public static const SHELLS_KINDS_PARAMS_HEADER_BUSTLEFEED:String = "#ingame_gui:shells_kinds/params/header/bustleFeed";
       
       public static const SHELLS_KINDS_PARAMS_HEADER_LOWCHARGESHOT:String = "#ingame_gui:shells_kinds/params/header/lowChargeShot";
+      
+      public static const SHELLS_KINDS_PARAMS_HEADER_MENACINGGAZE:String = "#ingame_gui:shells_kinds/params/header/menacingGaze";
       
       public static const SHELLS_KINDS_PARAMS_HEADER_SHELLCALIBRATION:String = "#ingame_gui:shells_kinds/params/header/shellCalibration";
       
@@ -1347,6 +1351,8 @@ package
       
       public static const EFFICIENCYRIBBONS_HEALTHADDED:String = "#ingame_gui:efficiencyRibbons/healthAdded";
       
+      public static const EFFICIENCYRIBBONS_HEALTHSELFRECOVERED:String = "#ingame_gui:efficiencyRibbons/healthSelfRecovered";
+      
       public static const EFFICIENCYRIBBONS_DAMAGEBYBATTLESHIP:String = "#ingame_gui:efficiencyRibbons/damageByBattleship";
       
       public static const EFFICIENCYRIBBONS_DAMAGEBYDESTROYER:String = "#ingame_gui:efficiencyRibbons/damageByDestroyer";
@@ -1497,6 +1503,12 @@ package
       
       public static const PLAYER_MESSAGES_DESTRUCTIBLE_DESTROYED_ENEMY:String = "#ingame_gui:player_messages/DESTRUCTIBLE_DESTROYED_ENEMY";
       
+      public static const HEALTHSELFRECOVERED_HINT_PRESS:String = "#ingame_gui:healthSelfRecovered/hint/press";
+      
+      public static const HEALTHSELFRECOVERED_HINT_DESCRIPTION:String = "#ingame_gui:healthSelfRecovered/hint/description";
+      
+      public static const HEALTHSELFRECOVERED_HINT_NOBINDING:String = "#ingame_gui:healthSelfRecovered/hint/noBinding";
+      
       public static const SIEGEMODE_HINT_PRESS:String = "#ingame_gui:siegeMode/hint/press";
       
       public static const SIEGEMODE_HINT_FORMODE_0:String = "#ingame_gui:siegeMode/hint/forMode/0";
@@ -1529,6 +1541,8 @@ package
       
       public static const SIEGEMODE_HINT_BUSTLEFEED:String = "#ingame_gui:siegeMode/hint/bustleFeed";
       
+      public static const SIEGEMODE_HINT_MENACINGGAZE:String = "#ingame_gui:siegeMode/hint/menacingGaze";
+      
       public static const EFFICIENCYRIBBONS_ENEMYSECTORCAPTURED:String = "#ingame_gui:efficiencyRibbons/enemySectorCaptured";
       
       public static const EFFICIENCYRIBBONS_DESTRUCTIBLEDAMAGED:String = "#ingame_gui:efficiencyRibbons/destructibleDamaged";
@@ -1558,6 +1572,8 @@ package
       public static const TRAJECTORYVIEW_HINT_ALTERNATEMODELEFT:String = "#ingame_gui:trajectoryView/hint/alternateModeLeft";
       
       public static const TRAJECTORYVIEW_HINT_ALTERNATEMODERIGHT:String = "#ingame_gui:trajectoryView/hint/alternateModeRight";
+      
+      public static const MOBILITYRAMMINGMARK_INDICATOR:String = "#ingame_gui:mobilityRammingMark/indicator";
       
       public static const STUN_INDICATOR:String = "#ingame_gui:stun/indicator";
       
@@ -1994,16 +2010,6 @@ package
       public static const QUICKREPLY_HINT_TOTHANK:String = "#ingame_gui:quickReply/hint/toThank";
       
       public static const QUICKREPLY_HINT_TOCOMMEND:String = "#ingame_gui:quickReply/hint/toCommend";
-      
-      public static const REWARDWINDOW_PIGGYBANK_WINHEADERTEXT:String = "#ingame_gui:rewardWindow/piggyBank/winHeaderText";
-      
-      public static const REWARDWINDOW_PIGGYBANK_HEADERTEXT:String = "#ingame_gui:rewardWindow/piggyBank/headerText";
-      
-      public static const REWARDWINDOW_PIGGYBANK_SUBHEADERTEXT:String = "#ingame_gui:rewardWindow/piggyBank/subHeaderText";
-      
-      public static const REWARDWINDOW_PIGGYBANK_DESCTEXT:String = "#ingame_gui:rewardWindow/piggyBank/descText";
-      
-      public static const REWARDWINDOW_PIGGYBANK_BTNLABEL:String = "#ingame_gui:rewardWindow/piggyBank/btnLabel";
       
       public static const REWARDWINDOW_COMMANDER_MARINA_HEADERTEXT:String = "#ingame_gui:rewardWindow/commander_marina/headerText";
       

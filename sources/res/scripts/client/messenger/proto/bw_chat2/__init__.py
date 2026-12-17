@@ -137,6 +137,7 @@ class BWProtoPlugin(IProtoPlugin):
         if self.__users:
             self.__users.clear()
             self.__users = None
+        self.__isConnected = False
         return
 
     def onActionReceived(self, actionID, reqID, args):

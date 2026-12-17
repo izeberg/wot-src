@@ -305,6 +305,16 @@ class GunInfoAssembler(Assembler):
         return not typeDescriptor.gun.prefabBased
 
 
+class CompositionRootInfoAssembler(Assembler):
+
+    def checkSlotMarker(self, slotMarker):
+        return slotMarker.slotName == GenericComponents.COMPOSITION_ROOT_SLOT_NAME
+
+    def assemble(self, gameObject, slotMarker, queue):
+        if not queue.hasComponent(gameObject, VariableStorageComponent):
+            queue.createComponent(gameObject, VariableStorageComponent)
+
+
 class CompositionReadinessNotifier(Assembler):
 
     def checkSlotMarker(self, slotMarker):
@@ -328,6 +338,7 @@ class VehicleAssemblySystem(CGF.System):
      _AssemblerData(ClientWorld.BATTLE | ClientWorld.EDITOR, MultiGunRecoilAssembler),
      _AssemblerData(ClientWorld.AllWorlds, DecalsAssembler),
      _AssemblerData(ClientWorld.BATTLE | ClientWorld.EDITOR, GunInfoAssembler),
+     _AssemblerData(ClientWorld.BATTLE | ClientWorld.EDITOR, CompositionRootInfoAssembler),
      _AssemblerData(ClientWorld.BATTLE | ClientWorld.EDITOR, SwingingAnimationManager),
      _AssemblerData(ClientWorld.AllWorlds, CompositionReadinessNotifier))
     _assemblerReactions = tuple(accessReact for assemblerData in _assemblers for accessReact in assemblerData.assembler.AccessReactions)

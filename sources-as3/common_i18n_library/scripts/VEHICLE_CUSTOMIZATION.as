@@ -4593,9 +4593,15 @@ package
       
       public static const CAMOUFLAGE_BP2026_OCTOBER_3_LABEL:String = "#vehicle_customization:camouflage/bp2026_october_3/label";
       
+      public static const CAMOUFLAGE_ADVENT_CALENDAR_2026_1_LABEL:String = "#vehicle_customization:camouflage/advent_calendar_2026_1/label";
+      
+      public static const CAMOUFLAGE_ADVENT_CALENDAR_2026_2_LABEL:String = "#vehicle_customization:camouflage/advent_calendar_2026_2/label";
+      
       public static const CAMOUFLAGE_WCI2026_PROGRESSIVE_ST1_LABEL:String = "#vehicle_customization:camouflage/wci2026_progressive_st1/label";
       
       public static const CAMOUFLAGE_WCI2026_PROGRESSIVE_ST1_DESCRIPTION:String = "#vehicle_customization:camouflage/wci2026_progressive_st1/description";
+      
+      public static const CAMOUFLAGE_GIFT_NY_27_LABEL:String = "#vehicle_customization:camouflage/gift_ny_27/label";
       
       public static const CAMOUFLAGE_WCI2026_PROGRESSIVE_ST2_LABEL:String = "#vehicle_customization:camouflage/wci2026_progressive_st2/label";
       
@@ -4604,6 +4610,8 @@ package
       public static const CAMOUFLAGE_WCI2026_PROGRESSIVE_ST3_LABEL:String = "#vehicle_customization:camouflage/wci2026_progressive_st3/label";
       
       public static const CAMOUFLAGE_WCI2026_PROGRESSIVE_ST3_DESCRIPTION:String = "#vehicle_customization:camouflage/wci2026_progressive_st3/description";
+      
+      public static const CAMOUFLAGE_WELL_DESERVED_AWARD_2026_LABEL:String = "#vehicle_customization:camouflage/well_deserved_award_2026/label";
       
       public static const CAMOUFLAGE_MANEUVERS_2026_1_LABEL:String = "#vehicle_customization:camouflage/maneuvers_2026_1/label";
       
@@ -4621,9 +4629,35 @@ package
       
       public static const CAMOUFLAGE_BP2026_NOVEMBER_3_LABEL:String = "#vehicle_customization:camouflage/bp2026_november_3/label";
       
+      public static const CAMOUFLAGE_LIVEOPS_SUNKENTREASURE_LABEL:String = "#vehicle_customization:camouflage/liveops_sunkentreasure/label";
+      
+      public static const CAMOUFLAGE_BP2026_DECEMBER_1_LABEL:String = "#vehicle_customization:camouflage/bp2026_december_1/label";
+      
+      public static const CAMOUFLAGE_BP2026_DECEMBER_2_LABEL:String = "#vehicle_customization:camouflage/bp2026_december_2/label";
+      
       public static const CAMOUFLAGE_OLS_2027_1_SILVER_LABEL:String = "#vehicle_customization:camouflage/ols_2027_1_silver/label";
       
       public static const CAMOUFLAGE_OLS_2027_1_GOLD_LABEL:String = "#vehicle_customization:camouflage/ols_2027_1_gold/label";
+      
+      public static const CAMOUFLAGE_LS26_3_LABEL:String = "#vehicle_customization:camouflage/ls26_3/label";
+      
+      public static const CAMOUFLAGE_PUB_CN360_LUNAR_NY_2027_LABEL:String = "#vehicle_customization:camouflage/pub_cn360_lunar_ny_2027/label";
+      
+      public static const CAMOUFLAGE_NY_BOXES_2026_1_LABEL:String = "#vehicle_customization:camouflage/ny_boxes_2026_1/label";
+      
+      public static const CAMOUFLAGE_NY_BOXES_2026_2_LABEL:String = "#vehicle_customization:camouflage/ny_boxes_2026_2/label";
+      
+      public static const CAMOUFLAGE_NY_BOXES_2026_3_LABEL:String = "#vehicle_customization:camouflage/ny_boxes_2026_3/label";
+      
+      public static const CAMOUFLAGE_NY_BOXES_2026_4_LABEL:String = "#vehicle_customization:camouflage/ny_boxes_2026_4/label";
+      
+      public static const CAMOUFLAGE_NY_BOXES_2026_5_LABEL:String = "#vehicle_customization:camouflage/ny_boxes_2026_5/label";
+      
+      public static const CAMOUFLAGE_NY_BOXES_2026_6_LABEL:String = "#vehicle_customization:camouflage/ny_boxes_2026_6/label";
+      
+      public static const CAMOUFLAGE_NY_BOXES_2026_7_LABEL:String = "#vehicle_customization:camouflage/ny_boxes_2026_7/label";
+      
+      public static const CAMOUFLAGE_R148_OBJECT_430_U_HO26_3DST_LABEL:String = "#vehicle_customization:camouflage/R148_Object_430_U_HO26_3Dst/label";
       
       public static const EMBLEM:String = "#vehicle_customization:emblem";
       
@@ -6544,6 +6578,8 @@ package
       public static const EMBLEM_SPECIAL_STICKER_887:String = "#vehicle_customization:emblem/special/sticker_887";
       
       public static const EMBLEM_SPECIAL_STICKER_888:String = "#vehicle_customization:emblem/special/sticker_888";
+      
+      public static const EMBLEM_SPECIAL_STICKER_893:String = "#vehicle_customization:emblem/special/sticker_893";
       
       public static const EMBLEM_SPECIAL_STICKER_894:String = "#vehicle_customization:emblem/special/sticker_894";
       
@@ -8895,6 +8931,28 @@ package
       
       public static const INSCRIPTION_SPECIAL_SPECIAL_890:String = "#vehicle_customization:inscription/special/special_890";
       
+      public static const INSCRIPTION_SPECIAL_SPECIAL_891:String = "#vehicle_customization:inscription/special/special_891";
+      
+      public static const INSCRIPTION_SPECIAL_SPECIAL_892:String = "#vehicle_customization:inscription/special/special_892";
+      
+      public static const INSCRIPTION_SPECIAL_SPECIAL_893:String = "#vehicle_customization:inscription/special/special_893";
+      
+      public static const INSCRIPTION_SPECIAL_SPECIAL_894:String = "#vehicle_customization:inscription/special/special_894";
+      
+      public static const INSCRIPTION_SPECIAL_SPECIAL_895:String = "#vehicle_customization:inscription/special/special_895";
+      
+      public static const INSCRIPTION_SPECIAL_SPECIAL_896:String = "#vehicle_customization:inscription/special/special_896";
+      
+      public static const INSCRIPTION_SPECIAL_SPECIAL_897:String = "#vehicle_customization:inscription/special/special_897";
+      
+      public static const INSCRIPTION_SPECIAL_SPECIAL_898:String = "#vehicle_customization:inscription/special/special_898";
+      
+      public static const INSCRIPTION_SPECIAL_SPECIAL_899:String = "#vehicle_customization:inscription/special/special_899";
+      
+      public static const INSCRIPTION_SPECIAL_SPECIAL_900:String = "#vehicle_customization:inscription/special/special_900";
+      
+      public static const INSCRIPTION_SPECIAL_SPECIAL_901:String = "#vehicle_customization:inscription/special/special_901";
+      
       public static const INSCRIPTION_SPECIAL_SPECIAL_906:String = "#vehicle_customization:inscription/special/special_906";
       
       public static const INSCRIPTION_SPECIAL_SPECIAL_907:String = "#vehicle_customization:inscription/special/special_907";
@@ -9125,7 +9183,9 @@ package
       
       public static const CUSTOMIZATION_TOOLTIP_CHARACTERISTICS_PROGRESSIONREWIND:String = "#vehicle_customization:customization/tooltip/characteristics/progressionRewind";
       
-      public static const CUSTOMIZATION_TOOLTIP_CHARACTERISTICS_SERIALNUMBER:String = "#vehicle_customization:customization/tooltip/characteristics/serialNumber";
+      public static const CUSTOMIZATION_TOOLTIP_CHARACTERISTICS_STYLESERIALNUMBER:String = "#vehicle_customization:customization/tooltip/characteristics/styleSerialNumber";
+      
+      public static const CUSTOMIZATION_TOOLTIP_CHARACTERISTICS_ATTACHMENTSERIALNUMBER:String = "#vehicle_customization:customization/tooltip/characteristics/attachmentSerialNumber";
       
       public static const CUSTOMIZATION_TOOLTIP_CHARACTERISTICS_QUESTPROGRESSION:String = "#vehicle_customization:customization/tooltip/characteristics/questProgression";
       
@@ -13173,6 +13233,10 @@ package
       
       public static const SPECIAL_STYLE_R148_OBJECT_430_U_BP8_3DST_DESC_LONG:String = "#vehicle_customization:special_style/R148_Object_430_U_BP8_3DSt_desc/long";
       
+      public static const SPECIAL_STYLE_R148_OBJECT_430_U_HO26_3DST:String = "#vehicle_customization:special_style/R148_Object_430_U_HO26_3Dst";
+      
+      public static const SPECIAL_STYLE_R148_OBJECT_430_U_HO26_3DST_DESC_LONG:String = "#vehicle_customization:special_style/R148_Object_430_U_HO26_3Dst_desc/long";
+      
       public static const SPECIAL_STYLE_J16_ST_B1_BP8_3DST:String = "#vehicle_customization:special_style/J16_ST_B1_BP8_3DSt";
       
       public static const SPECIAL_STYLE_J16_ST_B1_BP8_3DST_DESC_LONG:String = "#vehicle_customization:special_style/J16_ST_B1_BP8_3DSt_desc/long";
@@ -16037,6 +16101,12 @@ package
       
       public static const SPECIAL_STYLE_LIVEOPS_DIRECTSALES_DESC_LONG:String = "#vehicle_customization:special_style/liveops_directsales_desc/long";
       
+      public static const SPECIAL_STYLE_F106_PANHARD_EBR_75_MLE1954_360_AAA_3DST:String = "#vehicle_customization:special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst";
+      
+      public static const SPECIAL_STYLE_F106_PANHARD_EBR_75_MLE1954_360_AAA_3DST_DESC:String = "#vehicle_customization:special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc";
+      
+      public static const SPECIAL_STYLE_F106_PANHARD_EBR_75_MLE1954_360_AAA_3DST_DESC_LONG:String = "#vehicle_customization:special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc/long";
+      
       public static const SPECIAL_STYLE_LIVEOPS_HIST_CAMO:String = "#vehicle_customization:special_style/liveops_hist_camo";
       
       public static const SPECIAL_STYLE_LIVEOPS_HIST_CAMO_DESC:String = "#vehicle_customization:special_style/liveops_hist_camo_desc";
@@ -16391,11 +16461,19 @@ package
       
       public static const SPECIAL_STYLE_GB130_FV225_COLLECTOR_DMC_3DST_DESC_LONG:String = "#vehicle_customization:special_style/GB130_FV225_Collector_DMC_3Dst_desc/long";
       
+      public static const SPECIAL_STYLE_G198_KAMPFPANZER_67_HO26_3DST:String = "#vehicle_customization:special_style/G198_Kampfpanzer_67_HO26_3Dst";
+      
+      public static const SPECIAL_STYLE_G198_KAMPFPANZER_67_HO26_3DST_DESC_LONG:String = "#vehicle_customization:special_style/G198_Kampfpanzer_67_HO26_3Dst_desc/long";
+      
       public static const SPECIAL_STYLE_GERMAN_TANKS_EVENT:String = "#vehicle_customization:special_style/german_tanks_event";
       
       public static const SPECIAL_STYLE_GERMAN_TANKS_EVENT_DESC:String = "#vehicle_customization:special_style/german_tanks_event_desc";
       
       public static const SPECIAL_STYLE_GERMAN_TANKS_EVENT_DESC_LONG:String = "#vehicle_customization:special_style/german_tanks_event_desc/long";
+      
+      public static const SPECIAL_STYLE_J40_TYPE_71_HO26_3DST:String = "#vehicle_customization:special_style/J40_Type_71_HO26_3Dst";
+      
+      public static const SPECIAL_STYLE_J40_TYPE_71_HO26_3DST_DESC_LONG:String = "#vehicle_customization:special_style/J40_Type_71_HO26_3Dst_desc/long";
       
       public static const SPECIAL_STYLE_OLS_2026_1:String = "#vehicle_customization:special_style/ols_2026_1";
       
@@ -16419,15 +16497,49 @@ package
       
       public static const SPECIAL_STYLE_BP2026_OCTOBER_3_DESC_LONG:String = "#vehicle_customization:special_style/bp2026_october_3_desc/long";
       
+      public static const SPECIAL_STYLE_ADVENT_CALENDAR_2026_1:String = "#vehicle_customization:special_style/advent_calendar_2026_1";
+      
+      public static const SPECIAL_STYLE_ADVENT_CALENDAR_2026_1_DESC:String = "#vehicle_customization:special_style/advent_calendar_2026_1_desc";
+      
+      public static const SPECIAL_STYLE_ADVENT_CALENDAR_2026_1_DESC_LONG:String = "#vehicle_customization:special_style/advent_calendar_2026_1_desc/long";
+      
+      public static const SPECIAL_STYLE_ADVENT_CALENDAR_2026_2:String = "#vehicle_customization:special_style/advent_calendar_2026_2";
+      
+      public static const SPECIAL_STYLE_ADVENT_CALENDAR_2026_2_DESC:String = "#vehicle_customization:special_style/advent_calendar_2026_2_desc";
+      
+      public static const SPECIAL_STYLE_ADVENT_CALENDAR_2026_2_DESC_LONG:String = "#vehicle_customization:special_style/advent_calendar_2026_2_desc/long";
+      
       public static const SPECIAL_STYLE_R236_OBJECT_265_II_HW26_3DST:String = "#vehicle_customization:special_style/R236_Object_265_II_HW26_3Dst";
       
       public static const SPECIAL_STYLE_R236_OBJECT_265_II_HW26_3DST_DESC_LONG:String = "#vehicle_customization:special_style/R236_Object_265_II_HW26_3Dst_desc/long";
+      
+      public static const SPECIAL_STYLE_F64_AMX_50FOSH_B_HO26_3DST:String = "#vehicle_customization:special_style/F64_AMX_50Fosh_B_HO26_3Dst";
+      
+      public static const SPECIAL_STYLE_F64_AMX_50FOSH_155_HO26_3DST:String = "#vehicle_customization:special_style/F64_AMX_50Fosh_155_HO26_3Dst";
+      
+      public static const SPECIAL_STYLE_F64_AMX_50FOSH_HO26_3DST_DESC_LONG:String = "#vehicle_customization:special_style/F64_AMX_50Fosh_HO26_3Dst_desc/long";
+      
+      public static const SPECIAL_STYLE_GB120_CONCEPT_NO_5_HO26_3DST:String = "#vehicle_customization:special_style/GB120_Concept_No_5_HO26_3Dst";
+      
+      public static const SPECIAL_STYLE_GB120_CONCEPT_NO_5_HO26_3DST_DESC_LONG:String = "#vehicle_customization:special_style/GB120_Concept_No_5_HO26_3Dst_desc/long";
       
       public static const SPECIAL_STYLE_WCI2026_PROGRESSIVE:String = "#vehicle_customization:special_style/wci2026_progressive";
       
       public static const SPECIAL_STYLE_WCI2026_PROGRESSIVE_DESC:String = "#vehicle_customization:special_style/wci2026_progressive_desc";
       
       public static const SPECIAL_STYLE_WCI2026_PROGRESSIVE_DESC_LONG:String = "#vehicle_customization:special_style/wci2026_progressive_desc/long";
+      
+      public static const SPECIAL_STYLE_WELL_DESERVED_AWARD_2026:String = "#vehicle_customization:special_style/well_deserved_award_2026";
+      
+      public static const SPECIAL_STYLE_WELL_DESERVED_AWARD_2026_DESC:String = "#vehicle_customization:special_style/well_deserved_award_2026_desc";
+      
+      public static const SPECIAL_STYLE_WELL_DESERVED_AWARD_2026_DESC_LONG:String = "#vehicle_customization:special_style/well_deserved_award_2026_desc/long";
+      
+      public static const SPECIAL_STYLE_GIFT_NY_27:String = "#vehicle_customization:special_style/gift_ny_27";
+      
+      public static const SPECIAL_STYLE_GIFT_NY_27_DESC:String = "#vehicle_customization:special_style/gift_ny_27_desc";
+      
+      public static const SPECIAL_STYLE_GIFT_NY_27_DESC_LONG:String = "#vehicle_customization:special_style/gift_ny_27_desc/long";
       
       public static const SPECIAL_STYLE_MANEUVERS_2026_1:String = "#vehicle_customization:special_style/maneuvers_2026_1";
       
@@ -16489,6 +16601,60 @@ package
       
       public static const SPECIAL_STYLE_TANKMAS_2026_DESC_LONG:String = "#vehicle_customization:special_style/tankmas_2026_desc/long";
       
+      public static const SPECIAL_STYLE_NY_BOXES_2026_1:String = "#vehicle_customization:special_style/ny_boxes_2026_1";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_1_DESC:String = "#vehicle_customization:special_style/ny_boxes_2026_1_desc";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_1_DESC_LONG:String = "#vehicle_customization:special_style/ny_boxes_2026_1_desc/long";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_2:String = "#vehicle_customization:special_style/ny_boxes_2026_2";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_2_DESC:String = "#vehicle_customization:special_style/ny_boxes_2026_2_desc";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_2_DESC_LONG:String = "#vehicle_customization:special_style/ny_boxes_2026_2_desc/long";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_3:String = "#vehicle_customization:special_style/ny_boxes_2026_3";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_3_DESC:String = "#vehicle_customization:special_style/ny_boxes_2026_3_desc";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_3_DESC_LONG:String = "#vehicle_customization:special_style/ny_boxes_2026_3_desc/long";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_4:String = "#vehicle_customization:special_style/ny_boxes_2026_4";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_4_DESC:String = "#vehicle_customization:special_style/ny_boxes_2026_4_desc";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_4_DESC_LONG:String = "#vehicle_customization:special_style/ny_boxes_2026_4_desc/long";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_5:String = "#vehicle_customization:special_style/ny_boxes_2026_5";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_5_DESC:String = "#vehicle_customization:special_style/ny_boxes_2026_5_desc";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_5_DESC_LONG:String = "#vehicle_customization:special_style/ny_boxes_2026_5_desc/long";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_6:String = "#vehicle_customization:special_style/ny_boxes_2026_6";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_6_DESC:String = "#vehicle_customization:special_style/ny_boxes_2026_6_desc";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_6_DESC_LONG:String = "#vehicle_customization:special_style/ny_boxes_2026_6_desc/long";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_7:String = "#vehicle_customization:special_style/ny_boxes_2026_7";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_7_DESC:String = "#vehicle_customization:special_style/ny_boxes_2026_7_desc";
+      
+      public static const SPECIAL_STYLE_NY_BOXES_2026_7_DESC_LONG:String = "#vehicle_customization:special_style/ny_boxes_2026_7_desc/long";
+      
+      public static const SPECIAL_STYLE_BP2026_DECEMBER_1:String = "#vehicle_customization:special_style/bp2026_december_1";
+      
+      public static const SPECIAL_STYLE_BP2026_DECEMBER_1_DESC:String = "#vehicle_customization:special_style/bp2026_december_1_desc";
+      
+      public static const SPECIAL_STYLE_BP2026_DECEMBER_1_DESC_LONG:String = "#vehicle_customization:special_style/bp2026_december_1_desc/long";
+      
+      public static const SPECIAL_STYLE_BP2026_DECEMBER_2:String = "#vehicle_customization:special_style/bp2026_december_2";
+      
+      public static const SPECIAL_STYLE_BP2026_DECEMBER_2_DESC:String = "#vehicle_customization:special_style/bp2026_december_2_desc";
+      
+      public static const SPECIAL_STYLE_BP2026_DECEMBER_2_DESC_LONG:String = "#vehicle_customization:special_style/bp2026_december_2_desc/long";
+      
       public static const CAMOUFLAGE_ALL_YOUR_COWS_CN_LABEL:String = "#vehicle_customization:camouflage/all_your_cows_cn/label";
       
       public static const CAMOUFLAGE_ALL_YOUR_COWS_CN_DESCRIPTION:String = "#vehicle_customization:camouflage/all_your_cows_cn/description";
@@ -16512,6 +16678,12 @@ package
       public static const CAMOUFLAGE_ALOHA_SHIRT_CN_DESCRIPTION:String = "#vehicle_customization:camouflage/aloha_shirt_cn/description";
       
       public static const SPECIAL_STYLE_ALOHA_SHIRT_CN:String = "#vehicle_customization:special_style/aloha_shirt_cn";
+      
+      public static const SPECIAL_STYLE_LS26_3:String = "#vehicle_customization:special_style/ls26_3";
+      
+      public static const SPECIAL_STYLE_LS26_3_DESC:String = "#vehicle_customization:special_style/ls26_3_desc";
+      
+      public static const SPECIAL_STYLE_LS26_3_DESC_LONG:String = "#vehicle_customization:special_style/ls26_3_desc/long";
       
       public static const REPAINT_ALOHA_SHIRT_CN:String = "#vehicle_customization:repaint/aloha_shirt_cn";
       
@@ -16687,9 +16859,25 @@ package
       
       public static const REPAINT_CATCHING_WAVES_CN:String = "#vehicle_customization:repaint/catching_waves_cn";
       
+      public static const SPECIAL_STYLE_LIVEOPS_SUNKENTREASURE:String = "#vehicle_customization:special_style/liveops_sunkentreasure";
+      
+      public static const SPECIAL_STYLE_LIVEOPS_SUNKENTREASURE_DESC:String = "#vehicle_customization:special_style/liveops_sunkentreasure_desc";
+      
+      public static const SPECIAL_STYLE_LIVEOPS_SUNKENTREASURE_DESC_LONG:String = "#vehicle_customization:special_style/liveops_sunkentreasure_desc/long";
+      
       public static const SPECIAL_STYLE_OLS_2027_1:String = "#vehicle_customization:special_style/ols_2027_1";
       
       public static const SPECIAL_STYLE_OLS_2027_1_DESC:String = "#vehicle_customization:special_style/ols_2027_1_desc";
+      
+      public static const SPECIAL_STYLE_ONSLAUGHT_2026_EMBER:String = "#vehicle_customization:special_style/onslaught_2026_ember";
+      
+      public static const SPECIAL_STYLE_ONSLAUGHT_2026_EMBER_DESC_LONG:String = "#vehicle_customization:special_style/onslaught_2026_ember_desc/long";
+      
+      public static const SPECIAL_STYLE_PUB_CN360_LUNAR_NY_2027:String = "#vehicle_customization:special_style/pub_cn360_lunar_ny_2027";
+      
+      public static const SPECIAL_STYLE_PUB_CN360_LUNAR_NY_2027_DESC:String = "#vehicle_customization:special_style/pub_cn360_lunar_ny_2027_desc";
+      
+      public static const SPECIAL_STYLE_PUB_CN360_LUNAR_NY_2027_DESC_LONG:String = "#vehicle_customization:special_style/pub_cn360_lunar_ny_2027_desc/long";
       
       public static const CUSTOMIZATION_POPOVER_STYLE_SUMMER:String = "#vehicle_customization:customization/popover/style/summer";
       
@@ -20103,6 +20291,14 @@ package
       
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1114:String = "#vehicle_customization:projection_decals/special/projection_decal_1114";
       
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1115:String = "#vehicle_customization:projection_decals/special/projection_decal_1115";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1116:String = "#vehicle_customization:projection_decals/special/projection_decal_1116";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1117:String = "#vehicle_customization:projection_decals/special/projection_decal_1117";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1118:String = "#vehicle_customization:projection_decals/special/projection_decal_1118";
+      
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1135:String = "#vehicle_customization:projection_decals/special/projection_decal_1135";
       
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1119:String = "#vehicle_customization:projection_decals/special/projection_decal_1119";
@@ -20131,6 +20327,8 @@ package
       
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1133:String = "#vehicle_customization:projection_decals/special/projection_decal_1133";
       
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1134:String = "#vehicle_customization:projection_decals/special/projection_decal_1134";
+      
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1161:String = "#vehicle_customization:projection_decals/special/projection_decal_1161";
       
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1162:String = "#vehicle_customization:projection_decals/special/projection_decal_1162";
@@ -20144,6 +20342,20 @@ package
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1166:String = "#vehicle_customization:projection_decals/special/projection_decal_1166";
       
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1166_DESCRIPTION:String = "#vehicle_customization:projection_decals/special/projection_decal_1166/description";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1143:String = "#vehicle_customization:projection_decals/special/projection_decal_1143";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1144:String = "#vehicle_customization:projection_decals/special/projection_decal_1144";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1145:String = "#vehicle_customization:projection_decals/special/projection_decal_1145";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1146:String = "#vehicle_customization:projection_decals/special/projection_decal_1146";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1147:String = "#vehicle_customization:projection_decals/special/projection_decal_1147";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1148:String = "#vehicle_customization:projection_decals/special/projection_decal_1148";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1149:String = "#vehicle_customization:projection_decals/special/projection_decal_1149";
       
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1167:String = "#vehicle_customization:projection_decals/special/projection_decal_1167";
       
@@ -20160,6 +20372,12 @@ package
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1173:String = "#vehicle_customization:projection_decals/special/projection_decal_1173";
       
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1174:String = "#vehicle_customization:projection_decals/special/projection_decal_1174";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1153:String = "#vehicle_customization:projection_decals/special/projection_decal_1153";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1154:String = "#vehicle_customization:projection_decals/special/projection_decal_1154";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1155:String = "#vehicle_customization:projection_decals/special/projection_decal_1155";
       
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1175:String = "#vehicle_customization:projection_decals/special/projection_decal_1175";
       
@@ -20238,6 +20456,12 @@ package
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1212:String = "#vehicle_customization:projection_decals/special/projection_decal_1212";
       
       public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1213:String = "#vehicle_customization:projection_decals/special/projection_decal_1213";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1227:String = "#vehicle_customization:projection_decals/special/projection_decal_1227";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1228:String = "#vehicle_customization:projection_decals/special/projection_decal_1228";
+      
+      public static const PROJECTION_DECALS_SPECIAL_PROJECTION_DECAL_1233:String = "#vehicle_customization:projection_decals/special/projection_decal_1233";
       
       public static const ATTACHMENT_GENERAL:String = "#vehicle_customization:attachment/general";
       
@@ -20419,6 +20643,18 @@ package
       
       public static const ATTACHMENT_FIELD_SALVAGE_CUS_289_HW_SPIDERSPOTLIGHT:String = "#vehicle_customization:attachment/Field_Salvage/Cus_289_HW_SpiderSpotlight";
       
+      public static const ATTACHMENT_FIELD_LABORATORY:String = "#vehicle_customization:attachment/field_laboratory";
+      
+      public static const ATTACHMENT_FIELD_LABORATORY_CUS_324_LS_MONITORS:String = "#vehicle_customization:attachment/field_laboratory/Cus_324_LS_Monitors";
+      
+      public static const ATTACHMENT_FIELD_LABORATORY_CUS_325_LS_LABFLASK:String = "#vehicle_customization:attachment/field_laboratory/Cus_325_LS_LabFlask";
+      
+      public static const ATTACHMENT_FIELD_LABORATORY_CUS_326_LS_RAILGUN:String = "#vehicle_customization:attachment/field_laboratory/Cus_326_LS_Railgun";
+      
+      public static const ATTACHMENT_FIELD_LABORATORY_CUS_327_LS_OBELISKSUITCASE:String = "#vehicle_customization:attachment/field_laboratory/Cus_327_LS_ObeliskSuitcase";
+      
+      public static const ATTACHMENT_FIELD_LABORATORY_CUS_328_LS_RESPIRATORSET:String = "#vehicle_customization:attachment/field_laboratory/Cus_328_LS_RespiratorSet";
+      
       public static const ATTACHMENT_TACTICAL_SUPPLIES:String = "#vehicle_customization:attachment/tactical_supplies";
       
       public static const ATTACHMENT_TACTICAL_SUPPLIES_CUS_78_NATIONSA_LAMP:String = "#vehicle_customization:attachment/tactical_supplies/Cus_78_NationsA_Lamp";
@@ -20434,6 +20670,8 @@ package
       public static const ATTACHMENT_GUNSLOT:String = "#vehicle_customization:attachment/gunslot";
       
       public static const ATTACHMENT_GUNSLOT_SHORTDESCRIPTIONSPECIAL:String = "#vehicle_customization:attachment/gunslot/shortDescriptionSpecial";
+      
+      public static const ATTACHMENT_ASSEMBLYSHOP_SHORTDESCRIPTIONSPECIAL:String = "#vehicle_customization:attachment/assemblyShop/shortDescriptionSpecial";
       
       public static const ATTACHMENT_GUNSLOT_F135_GUNSLEEVE_WOODPECKER:String = "#vehicle_customization:attachment/gunslot/F135_gunsleeve_woodpecker";
       
@@ -20487,6 +20725,12 @@ package
       
       public static const ATTACHMENT_GUNSLOT_CH71_GUNSLEEVE_INESCAPABLE:String = "#vehicle_customization:attachment/gunslot/Ch71_gunsleeve_inescapable";
       
+      public static const ATTACHMENT_GUNSLOT_CZ47_GUNSLEEVE_LOCKEDON:String = "#vehicle_customization:attachment/gunslot/Cz47_gunsleeve_lockedon";
+      
+      public static const ATTACHMENT_GUNSLOT_R245_GUNSLEEVE_SURVIVOR:String = "#vehicle_customization:attachment/gunslot/R245_gunsleeve_survivor";
+      
+      public static const ATTACHMENT_GUNSLOT_G203_GUNSLEEVE_WRATHOFTHEGODS:String = "#vehicle_customization:attachment/gunslot/G203_gunsleeve_wrathofthegods";
+      
       public static const PROJECTION_DECALS_HOLIDAY_PROJECTION_DECAL_654:String = "#vehicle_customization:projection_decals/holiday/projection_decal_654";
       
       public static const PROJECTION_DECALS_HOLIDAY_PROJECTION_DECAL_658:String = "#vehicle_customization:projection_decals/holiday/projection_decal_658";
@@ -20500,6 +20744,8 @@ package
       public static const PROJECTION_DECALS_HOLIDAY_PROJECTION_DECAL_662:String = "#vehicle_customization:projection_decals/holiday/projection_decal_662";
       
       public static const PROJECTION_DECALS_HOLIDAY_PROJECTION_DECAL_663:String = "#vehicle_customization:projection_decals/holiday/projection_decal_663";
+      
+      public static const PROJECTION_DECALS_HOLIDAY_PROJECTION_DECAL_664:String = "#vehicle_customization:projection_decals/holiday/projection_decal_664";
       
       public static const ATTACHMENT_SPY_SERIES:String = "#vehicle_customization:attachment/spy_series";
       
@@ -20740,6 +20986,18 @@ package
       public static const ATTACHMENT_ZERO_LEGACY_CUS_202_LS_EMP_COMPRESSOR:String = "#vehicle_customization:attachment/Zero_Legacy/Cus_202_LS_EMP_Compressor";
       
       public static const ATTACHMENT_ZERO_LEGACY_CUS_203_LS_EMP_GUNLAMP:String = "#vehicle_customization:attachment/Zero_Legacy/Cus_203_LS_EMP_GunLamp";
+      
+      public static const ATTACHMENT_CARNIVAL_CURIOUS:String = "#vehicle_customization:attachment/Carnival_Curious";
+      
+      public static const ATTACHMENT_CARNIVAL_CURIOUS_CUS_204_JACK_IN_THE_BOX:String = "#vehicle_customization:attachment/Carnival_Curious/Cus_204_Jack_in_the_box";
+      
+      public static const ATTACHMENT_CARNIVAL_CURIOUS_CUS_205_CIRCUS_CANNON:String = "#vehicle_customization:attachment/Carnival_Curious/Cus_205_Circus_cannon";
+      
+      public static const ATTACHMENT_CARNIVAL_CURIOUS_CUS_206_BUMPER_CAR:String = "#vehicle_customization:attachment/Carnival_Curious/Cus_206_Bumper_car";
+      
+      public static const ATTACHMENT_CARNIVAL_CURIOUS_CUS_207_CAROUSEL_HORSE:String = "#vehicle_customization:attachment/Carnival_Curious/Cus_207_Carousel_horse";
+      
+      public static const ATTACHMENT_CARNIVAL_CURIOUS_CUS_208_SHOOTING_GALLERY:String = "#vehicle_customization:attachment/Carnival_Curious/Cus_208_Shooting_gallery";
       
       public static const SPECIAL_STYLE_HIGH_VOLTAGE_EQUIPMENT:String = "#vehicle_customization:special_style/High_Voltage_Equipment";
       
@@ -22465,6 +22723,88 @@ package
       
       public static const QUESTPROGRESS_CUST_PROGRESS_1328_13:String = "#vehicle_customization:questProgress/cust_progress_1328_13";
       
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_COMP7_6_2_RANKS_65_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/comp7_6_2_ranks_65/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_COMP7_6_2_RANKS_55_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/comp7_6_2_ranks_55/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_COMP7_6_2_RANKS_45_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/comp7_6_2_ranks_45/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_COMP7_6_2_RANKS_35_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/comp7_6_2_ranks_35/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_COMP7_6_2_RANKS_21_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/comp7_6_2_ranks_21/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_COMP7_6_2_RANKS_11_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/comp7_6_2_ranks_11/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_FLAMING_TWINS_1464_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/flaming_twins_1464/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_EARLY_BIRD_1464_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/early_bird_1464/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_ONE_MAN_ARMY_1464_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/one_man_army_1464/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_GIMME_MORE_1464_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/gimme_more_1464/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_PRESTIGE_7V7_1464_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/prestige_7v7_1464/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_SCORCHED_EARTH_1464_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/scorched_earth_1464/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_QUICKSILVER_1464_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/quicksilver_1464/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_CRUSHING_DAMAGE_1464_1_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/crushing_damage_1464_1/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_CRUSHING_DAMAGE_1464_2_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/crushing_damage_1464_2/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_CRUSHING_DAMAGE_1464_3_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/crushing_damage_1464_3/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_DEMONSTRATION_PERFORMANCE_1464_1_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/demonstration_performance_1464_1/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_DEMONSTRATION_PERFORMANCE_1464_2_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/demonstration_performance_1464_2/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_DEMONSTRATION_PERFORMANCE_1464_3_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/demonstration_performance_1464_3/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_GOING_TO_CIRCLE_1464_1_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/going_to_circle_1464_1/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_GOING_TO_CIRCLE_1464_2_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/going_to_circle_1464_2/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_GOING_TO_CIRCLE_1464_3_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/going_to_circle_1464_3/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_TACTICAL_ADVANTAGE_1464_1_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/tactical_advantage_1464_1/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_TACTICAL_ADVANTAGE_1464_2_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/tactical_advantage_1464_2/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_TACTICAL_ADVANTAGE_1464_3_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/tactical_advantage_1464_3/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_DESTROYED_VEHICLES_1464_1_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/destroyed_vehicles_1464_1/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_DESTROYED_VEHICLES_1464_2_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/destroyed_vehicles_1464_2/condition";
+      
+      public static const CUSTOMIZATION_TOOLTIP_QUESTS_DESTROYED_VEHICLES_1464_3_CONDITION:String = "#vehicle_customization:customization/tooltip/quests/destroyed_vehicles_1464_3/condition";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_1:String = "#vehicle_customization:questProgress/cust_progress_1464_1";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_2:String = "#vehicle_customization:questProgress/cust_progress_1464_2";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_3:String = "#vehicle_customization:questProgress/cust_progress_1464_3";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_4:String = "#vehicle_customization:questProgress/cust_progress_1464_4";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_5:String = "#vehicle_customization:questProgress/cust_progress_1464_5";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_6:String = "#vehicle_customization:questProgress/cust_progress_1464_6";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_7:String = "#vehicle_customization:questProgress/cust_progress_1464_7";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_8:String = "#vehicle_customization:questProgress/cust_progress_1464_8";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_9:String = "#vehicle_customization:questProgress/cust_progress_1464_9";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_10:String = "#vehicle_customization:questProgress/cust_progress_1464_10";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_11:String = "#vehicle_customization:questProgress/cust_progress_1464_11";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_12:String = "#vehicle_customization:questProgress/cust_progress_1464_12";
+      
+      public static const QUESTPROGRESS_CUST_PROGRESS_1464_13:String = "#vehicle_customization:questProgress/cust_progress_1464_13";
+      
       public static const ATTACHMENT_SEARCH_AND_DESTROY:String = "#vehicle_customization:attachment/Search_and_Destroy";
       
       public static const ATTACHMENT_SEARCH_AND_DESTROY_CUS_254_BP21_R_MACHINEGUN:String = "#vehicle_customization:attachment/Search_and_Destroy/Cus_254_BP21_R_Machinegun";
@@ -22560,6 +22900,118 @@ package
       public static const ATTACHMENT_TRANSMISSION_TECH_CUS_317_SATELLITE_TRACKER:String = "#vehicle_customization:attachment/Transmission_Tech/Cus_317_Satellite_Tracker";
       
       public static const ATTACHMENT_TRANSMISSION_TECH_CUS_318_ENCRYPTION_STATION:String = "#vehicle_customization:attachment/Transmission_Tech/Cus_318_Encryption_Station";
+      
+      public static const ATTACHMENT_NEWS_CREW:String = "#vehicle_customization:attachment/News_Crew";
+      
+      public static const ATTACHMENT_NEWS_CREW_CUS_319_TVNEWS_SATELLITE:String = "#vehicle_customization:attachment/News_Crew/Cus_319_TVNews_Satellite";
+      
+      public static const ATTACHMENT_NEWS_CREW_CUS_320_TVNEWS_CAMERA:String = "#vehicle_customization:attachment/News_Crew/Cus_320_TVNews_Camera";
+      
+      public static const ATTACHMENT_NEWS_CREW_CUS_320_TVNEWS_CAMERA_DESCRIPTION:String = "#vehicle_customization:attachment/News_Crew/Cus_320_TVNews_Camera/description";
+      
+      public static const ATTACHMENT_NEWS_CREW_CUS_323_TVNEWS_EQUIPMENT3:String = "#vehicle_customization:attachment/News_Crew/Cus_323_TVNews_Equipment3";
+      
+      public static const ATTACHMENT_NEWS_CREW_CUS_321_TVNEWS_EQUIPMENT1:String = "#vehicle_customization:attachment/News_Crew/Cus_321_TVNews_Equipment1";
+      
+      public static const ATTACHMENT_NEWS_CREW_CUS_322_TVNEWS_EQUIPMENT2:String = "#vehicle_customization:attachment/News_Crew/Cus_322_TVNews_Equipment2";
+      
+      public static const ATTACHMENT_NOSTALGIA_OVERLOAD:String = "#vehicle_customization:attachment/Nostalgia_Overload";
+      
+      public static const ATTACHMENT_NOSTALGIA_OVERLOAD_CUS_299_RETRO_TV:String = "#vehicle_customization:attachment/Nostalgia_Overload/Cus_299_Retro_TV";
+      
+      public static const ATTACHMENT_NOSTALGIA_OVERLOAD_CUS_299_RETRO_TV_DESCRIPTION:String = "#vehicle_customization:attachment/Nostalgia_Overload/Cus_299_Retro_TV/description";
+      
+      public static const ATTACHMENT_NOSTALGIA_OVERLOAD_CUS_300_RETRO_CONSOLE:String = "#vehicle_customization:attachment/Nostalgia_Overload/Cus_300_Retro_Console";
+      
+      public static const ATTACHMENT_NOSTALGIA_OVERLOAD_CUS_301_RETRO_LAN:String = "#vehicle_customization:attachment/Nostalgia_Overload/Cus_301_Retro_LAN";
+      
+      public static const ATTACHMENT_NOSTALGIA_OVERLOAD_CUS_302_RETRO_SHELF:String = "#vehicle_customization:attachment/Nostalgia_Overload/Cus_302_Retro_Shelf";
+      
+      public static const ATTACHMENT_NOSTALGIA_OVERLOAD_CUS_303_RETRO_PARTY:String = "#vehicle_customization:attachment/Nostalgia_Overload/Cus_303_Retro_Party";
+      
+      public static const ATTACHMENT_SANTA_ROCKS:String = "#vehicle_customization:attachment/Santa_Rocks";
+      
+      public static const ATTACHMENT_SANTA_ROCKS_CUS_329_SANTAROCKS_HUSKY:String = "#vehicle_customization:attachment/Santa_Rocks/Cus_329_SantaRocks_Husky";
+      
+      public static const ATTACHMENT_SANTA_ROCKS_CUS_330_SANTAROCKS_XMASTREE:String = "#vehicle_customization:attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree";
+      
+      public static const ATTACHMENT_SANTA_ROCKS_CUS_330_SANTAROCKS_XMASTREE_DESCRIPTION:String = "#vehicle_customization:attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description";
+      
+      public static const ATTACHMENT_SANTA_ROCKS_CUS_331_SANTAROCKS_XMASBOXES:String = "#vehicle_customization:attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes";
+      
+      public static const ATTACHMENT_SANTA_ROCKS_CUS_332_SANTAROCKS_SNOWMAN:String = "#vehicle_customization:attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman";
+      
+      public static const ATTACHMENT_SANTA_ROCKS_CUS_333_SANTAROCKS_CANDY:String = "#vehicle_customization:attachment/Santa_Rocks/Cus_333_SantaRocks_Candy";
+      
+      public static const ATTACHMENT_SPACE_EXPLORER:String = "#vehicle_customization:attachment/Space_Explorer";
+      
+      public static const ATTACHMENT_SPACE_EXPLORER_CUS_271_SPACE_CREWSTUFF:String = "#vehicle_customization:attachment/Space_Explorer/Cus_271_Space_CrewStuff";
+      
+      public static const ATTACHMENT_SPACE_EXPLORER_CUS_271_SPACE_CREWSTUFF_DESCRIPTION:String = "#vehicle_customization:attachment/Space_Explorer/Cus_271_Space_CrewStuff/description";
+      
+      public static const ATTACHMENT_SPACE_EXPLORER_CUS_270_SPACE_ANTENNA:String = "#vehicle_customization:attachment/Space_Explorer/Cus_270_Space_Antenna";
+      
+      public static const ATTACHMENT_SPACE_EXPLORER_CUS_269_SPACE_CAMERA:String = "#vehicle_customization:attachment/Space_Explorer/Cus_269_Space_Camera";
+      
+      public static const ATTACHMENT_SPACE_EXPLORER_CUS_272_SPACE_ENGINE:String = "#vehicle_customization:attachment/Space_Explorer/Cus_272_Space_Engine";
+      
+      public static const ATTACHMENT_SPACE_EXPLORER_CUS_273_SPACE_SEISMOMETER:String = "#vehicle_customization:attachment/Space_Explorer/Cus_273_Space_Seismometer";
+      
+      public static const ATTACHMENT_FROZEN_FRONTIER:String = "#vehicle_customization:attachment/Frozen_Frontier";
+      
+      public static const ATTACHMENT_FROZEN_FRONTIER_CUS_275_POLAR_ANEMOMETER:String = "#vehicle_customization:attachment/Frozen_Frontier/Cus_275_Polar_Anemometer";
+      
+      public static const ATTACHMENT_FROZEN_FRONTIER_CUS_275_POLAR_ANEMOMETER_DESCRIPTION:String = "#vehicle_customization:attachment/Frozen_Frontier/Cus_275_Polar_Anemometer/description";
+      
+      public static const ATTACHMENT_FROZEN_FRONTIER_CUS_274_POLAR_LIGHTS:String = "#vehicle_customization:attachment/Frozen_Frontier/Cus_274_Polar_Lights";
+      
+      public static const ATTACHMENT_FROZEN_FRONTIER_CUS_276_POLAR_SLEDGE:String = "#vehicle_customization:attachment/Frozen_Frontier/Cus_276_Polar_Sledge";
+      
+      public static const ATTACHMENT_FROZEN_FRONTIER_CUS_277_POLAR_DRILL:String = "#vehicle_customization:attachment/Frozen_Frontier/Cus_277_Polar_Drill";
+      
+      public static const ATTACHMENT_FROZEN_FRONTIER_CUS_278_POLAR_EQUIPMENT:String = "#vehicle_customization:attachment/Frozen_Frontier/Cus_278_Polar_Equipment";
+      
+      public static const ATTACHMENT_WAR_OFFICE_ORDNANCE:String = "#vehicle_customization:attachment/War_Office_Ordnance";
+      
+      public static const ATTACHMENT_WAR_OFFICE_ORDNANCE_CUS_166_ARMIESGB_MACHINEGUN:String = "#vehicle_customization:attachment/War_Office_Ordnance/Cus_166_ArmiesGB_Machinegun";
+      
+      public static const ATTACHMENT_WAR_OFFICE_ORDNANCE_CUS_166_ARMIESGB_MACHINEGUN_DESCRIPTION:String = "#vehicle_customization:attachment/War_Office_Ordnance/Cus_166_ArmiesGB_Machinegun/description";
+      
+      public static const ATTACHMENT_WAR_OFFICE_ORDNANCE_CUS_165_ARMIESGB_ANTENNA:String = "#vehicle_customization:attachment/War_Office_Ordnance/Cus_165_ArmiesGB_Antenna";
+      
+      public static const ATTACHMENT_WAR_OFFICE_ORDNANCE_CUS_167_ARMIESGB_MORTARKIT:String = "#vehicle_customization:attachment/War_Office_Ordnance/Cus_167_ArmiesGB_MortarKit";
+      
+      public static const ATTACHMENT_WAR_OFFICE_ORDNANCE_CUS_168_ARMIESGB_COMANDOSTUFF:String = "#vehicle_customization:attachment/War_Office_Ordnance/Cus_168_ArmiesGB_ComandoStuff";
+      
+      public static const ATTACHMENT_WAR_OFFICE_ORDNANCE_CUS_169_ARMIESGB_ANTITANKKIT:String = "#vehicle_customization:attachment/War_Office_Ordnance/Cus_169_ArmiesGB_AntitankKit";
+      
+      public static const ATTACHMENT_ROLLING_KITCKEN:String = "#vehicle_customization:attachment/rolling_kitcken";
+      
+      public static const ATTACHMENT_ROLLING_KITCKEN_CUS_294_TAKEOUT_NEON:String = "#vehicle_customization:attachment/rolling_kitcken/Cus_294_Takeout_Neon";
+      
+      public static const ATTACHMENT_ROLLING_KITCKEN_CUS_295_TAKEOUT_HOTPOT:String = "#vehicle_customization:attachment/rolling_kitcken/Cus_295_Takeout_HotPot";
+      
+      public static const ATTACHMENT_ROLLING_KITCKEN_CUS_297_TAKEOUT_BAOZI:String = "#vehicle_customization:attachment/rolling_kitcken/Cus_297_Takeout_Baozi";
+      
+      public static const ATTACHMENT_ROLLING_KITCKEN_CUS_298_TAKEOUT_NIGHTMARKET:String = "#vehicle_customization:attachment/rolling_kitcken/Cus_298_Takeout_NightMarket";
+      
+      public static const ATTACHMENT_ROLLING_KITCKEN_CUS_296_TAKEOUT_POPCORN:String = "#vehicle_customization:attachment/rolling_kitcken/Cus_296_Takeout_Popcorn";
+      
+      public static const ATTACHMENT_ROLLING_KITCKEN_CUS_296_TAKEOUT_POPCORN_DESCRIPTION:String = "#vehicle_customization:attachment/rolling_kitcken/Cus_296_Takeout_Popcorn/description";
+      
+      public static const ATTACHMENT_THE_COLDSTONE_FILES:String = "#vehicle_customization:attachment/The_Coldstone_Files";
+      
+      public static const ATTACHMENT_THE_COLDSTONE_FILES_CUS_339_HO_CAMERA:String = "#vehicle_customization:attachment/The_Coldstone_Files/Cus_339_HO_Camera";
+      
+      public static const ATTACHMENT_THE_COLDSTONE_FILES_CUS_339_HO_CAMERA_DESCRIPTION:String = "#vehicle_customization:attachment/The_Coldstone_Files/Cus_339_HO_Camera/description";
+      
+      public static const ATTACHMENT_THE_COLDSTONE_FILES_CUS_340_HO_MICROPHONE:String = "#vehicle_customization:attachment/The_Coldstone_Files/Cus_340_HO_Microphone";
+      
+      public static const ATTACHMENT_THE_COLDSTONE_FILES_CUS_341_HO_DETECTIVEOFFICE:String = "#vehicle_customization:attachment/The_Coldstone_Files/Cus_341_HO_DetectiveOffice";
+      
+      public static const ATTACHMENT_THE_COLDSTONE_FILES_CUS_342_HO_DETECTIVEEQUIPMENT:String = "#vehicle_customization:attachment/The_Coldstone_Files/Cus_342_HO_DetectiveEquipment";
+      
+      public static const ATTACHMENT_THE_COLDSTONE_FILES_CUS_343_HO_INVESTIGATIONKIT:String = "#vehicle_customization:attachment/The_Coldstone_Files/Cus_343_HO_InvestigationKit";
        
       
       public function VEHICLE_CUSTOMIZATION()

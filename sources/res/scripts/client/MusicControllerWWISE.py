@@ -65,17 +65,23 @@ def create():
     return
 
 
-def init(arenaName):
-    global g_musicController
-    if g_musicController is None:
-        g_musicController = MusicController()
-    g_musicController.init(arenaName)
+def loadSpace(spaceName):
+    if g_musicController is not None:
+        g_musicController.loadSpace(spaceName)
+    return
+
+
+def unloadSpace():
+    if g_musicController is not None:
+        g_musicController.unloadSpace()
     return
 
 
 def destroy():
+    global g_musicController
     if g_musicController is not None:
         g_musicController.destroy()
+        g_musicController = None
     return
 
 
@@ -185,23 +191,25 @@ class MusicController(object):
            AMBIENT_EVENT_NONE: None}
         self._skipArenaChanges = False
         self.__vehicleKilled = False
-        self.init()
-        return
-
-    def init(self, path=None):
         self.__isOnArena = False
         self.__isPremiumAccount = False
-        if path is not None:
-            self.__loadCustomSounds(path)
         self.__loadConfig()
         g_playerEvents.onEventNotificationsChanged += self.__onEventNotificationsChanged
         return
 
-    def destroy(self):
-        g_playerEvents.onEventNotificationsChanged -= self.__onEventNotificationsChanged
+    def loadSpace(self, spaceName):
+        self.__isOnArena = False
+        self.__isPremiumAccount = False
+        if spaceName is not None:
+            self.__loadCustomSounds(spaceName)
+        self.__loadConfig()
+        return
+
+    def unloadSpace(self):
         self.__eraseOverridden(_CLIENT_OVERRIDDEN)
 
-    def __del__(self):
+    def destroy(self):
+        g_playerEvents.onEventNotificationsChanged -= self.__onEventNotificationsChanged
         self.stop()
         self.__soundEvents.clear()
 

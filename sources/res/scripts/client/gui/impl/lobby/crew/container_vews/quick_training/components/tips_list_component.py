@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, SoundGroups
 from gui.impl.gen.view_models.views.lobby.crew.common.info_tip_model import TipType
 from gui.impl.lobby.container_views.base.components import ComponentBase

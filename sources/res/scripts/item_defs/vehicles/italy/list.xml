@@ -341,7 +341,7 @@
 		</price>
 		<notInShop>true</notInShop>
 		<cannotBeBought>true</cannotBeBought>
-		<tags>AT-SPG role_ATSPG_assault HD heavyAT-SPG improvedVentilation_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals private secret cannot_be_sold comp7 special</tags>
+		<tags>AT-SPG role_ATSPG_assault HD heavyAT-SPG improvedVentilation_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals private secret cannot_be_sold comp7 special lockCrew lockCrewSkills lockOptionalDevices</tags>
 		<level>10</level>
 	</It23_CC_3_7x7>
 	<It36_Progetto_C45_mod_71_M>
@@ -412,11 +412,11 @@
 		<shortDescriptionSpecial>#italy_vehicles:It38_Donnola_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#italy_vehicles:It38_Donnola_long_special</longDescriptionSpecial>
 		<price>
-			100
+			8825
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>lightTank role_LT_universal HD scout improvedVentilation_class3_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_light_user earn_crystals secret testTank regular_battles</tags>
+		<tags>lightTank role_LT_universal HD scout improvedVentilation_class3_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_light_user earn_crystals</tags>
 		<level>9</level>
 	</It38_Donnola>
 	<It40_Predatore>
@@ -457,11 +457,26 @@
 		<shortDescriptionSpecial>#italy_vehicles:It41_Cerbero_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#italy_vehicles:It41_Cerbero_long_special</longDescriptionSpecial>
 		<price>
+			11050
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>AT-SPG role_ATSPG_assault HD heavyAT-SPG improvedVentilation_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals</tags>
+		<level>9</level>
+	</It41_Cerbero>
+	<It45_Triarius>
+		<id>258</id>
+		<userString>#italy_vehicles:It45_Triarius</userString>
+		<shortUserString>#italy_vehicles:It45_Triarius_short</shortUserString>
+		<shortDescriptionSpecial>#italy_vehicles:It45_Triarius_short_special</shortDescriptionSpecial>
+		<longDescriptionSpecial>#italy_vehicles:It45_Triarius_long_special</longDescriptionSpecial>
+		<description>#italy_vehicles:It45_Triarius_descr</description>
+		<price>
 			100
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>AT-SPG role_ATSPG_assault HD heavyAT-SPG improvedVentilation_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals secret testTank regular_battles</tags>
+		<tags>heavyTank role_HT_support HD improvedVentilation_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_medium_user earn_crystals secret testTank regular_battles</tags>
 		<level>9</level>
-	</It41_Cerbero>
+	</It45_Triarius>
 </root>

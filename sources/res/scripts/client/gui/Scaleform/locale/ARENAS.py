@@ -184,6 +184,14 @@ class ARENAS(object):
     C_128_LAST_FRONTIER_V_COMP7_NB_DESCRIPTION = '#arenas:128_last_frontier_v_comp7_nb/description'
     C_212_EPIC_RANDOM_VALLEY_NAME = '#arenas:212_epic_random_valley/name'
     C_212_EPIC_RANDOM_VALLEY_DESCRIPTION = '#arenas:212_epic_random_valley/description'
+    C_38_MANNERHEIM_LINE_HC_NAME = '#arenas:38_mannerheim_line_hc/name'
+    C_38_MANNERHEIM_LINE_HC_DESCRIPTION = '#arenas:38_mannerheim_line_hc/description'
+    C_115_SWEDEN_HC_NAME = '#arenas:115_sweden_hc/name'
+    C_115_SWEDEN_HC_DESCRIPTION = '#arenas:115_sweden_hc/description'
+    C_13_ERLENBERG_HC_NAME = '#arenas:13_erlenberg_hc/name'
+    C_13_ERLENBERG_HC_DESCRIPTION = '#arenas:13_erlenberg_hc/description'
+    C_05_PROHOROVKA_COMP7_NB_NAME = '#arenas:05_prohorovka_comp7_nb/name'
+    C_05_PROHOROVKA_COMP7_NB_DESCRIPTION = '#arenas:05_prohorovka_comp7_nb/description'
     ALL_ENUM = (
      TYPE_CTF_NAME,
      TYPE_CTF_DESCRIPTION,
@@ -367,7 +375,15 @@ class ARENAS(object):
      C_128_LAST_FRONTIER_V_COMP7_NB_NAME,
      C_128_LAST_FRONTIER_V_COMP7_NB_DESCRIPTION,
      C_212_EPIC_RANDOM_VALLEY_NAME,
-     C_212_EPIC_RANDOM_VALLEY_DESCRIPTION)
+     C_212_EPIC_RANDOM_VALLEY_DESCRIPTION,
+     C_38_MANNERHEIM_LINE_HC_NAME,
+     C_38_MANNERHEIM_LINE_HC_DESCRIPTION,
+     C_115_SWEDEN_HC_NAME,
+     C_115_SWEDEN_HC_DESCRIPTION,
+     C_13_ERLENBERG_HC_NAME,
+     C_13_ERLENBERG_HC_DESCRIPTION,
+     C_05_PROHOROVKA_COMP7_NB_NAME,
+     C_05_PROHOROVKA_COMP7_NB_DESCRIPTION)
 
     @classmethod
     def all(cls, key0):

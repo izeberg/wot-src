@@ -18,15 +18,15 @@ from skeletons.gui.game_control import IBattleRoyaleController, IRankedBattlesCo
 if typing.TYPE_CHECKING:
     from typing import Optional
 _logger = logging.getLogger(__name__)
-_RANDOM_TIPS_PATTERN = '^(tip\\d+)'
+_RANDOM_TIPS_PATTERN = '^(tip\\d+$)'
 _EPIC_BATTLE_TIPS_PATTERN = '^(epicTip\\d+)'
 _EPIC_RANDOM_TIPS_PATTERN = '^(epicRandom\\d+)'
 _RANKED_BATTLES_TIPS_PATTERN = '^(ranked\\d+)'
 _BATTLE_ROYALE_TIPS_PATTERN = '^(battleRoyale\\d+$)'
 _ST_PATRICK_PATTERN = '^(stPatrick\\d+$)'
 _WINBACK_TIPS_PATTERN = '^(winback\\d+$)'
-_MAPBOX_TIPS_PATTERN = '^(mapbox\\d+)'
-_DEV_MAPS_PATTERN = '^(devMaps\\d+)'
+_MAPBOX_TIPS_PATTERN = '^(mapbox\\d+$)'
+_DEV_MAPS_PATTERN = '^(devMaps\\d+$)'
 
 class _BattleLoadingTipPriority(object):
     GENERIC = 1

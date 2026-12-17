@@ -56,6 +56,16 @@ package net.wg.gui.battle.components.poi.components
          }
       }
       
+      override public function updateProgress(param1:Number) : void
+      {
+         if(param1 == 0)
+         {
+            this.showEmptyFrame();
+            return;
+         }
+         super.updateProgress(param1);
+      }
+      
       public function setColorBlindMode(param1:Boolean) : void
       {
          colorblindMode = param1;
@@ -85,6 +95,13 @@ package net.wg.gui.battle.components.poi.components
       protected function get defaultEmptyFrame() : int
       {
          return EMPTY_LAST_FRAME;
+      }
+      
+      private function showEmptyFrame() : void
+      {
+         resetProgress();
+         currentProgressFrame = this.defaultEmptyFrame;
+         progressCircle.gotoAndStop(curFrame);
       }
       
       private function onColorSchemasUpdatedHandler(param1:ColorSchemeEvent) : void

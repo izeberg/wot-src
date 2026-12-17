@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from account_helpers.AccountSettings import Winback
 from constants import WINBACK_BATTLE_TOKEN_DRAW_REASON
 from frameworks.wulf import ViewFlags, ViewSettings

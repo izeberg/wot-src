@@ -1,16 +1,12 @@
 from __future__ import absolute_import
-from future.utils import viewvalues
 from frameworks.wulf import ViewFlags, ViewSettings
 from gui.Scaleform.daapi.view.meta.VehiclePreviewBottomPanelWellMeta import VehiclePreviewBottomPanelWellMeta
-from gui.impl.auxiliary.vehicle_helper import fillVehicleInfo
 from gui.impl.gen import R
 from gui.impl.pub import ViewImpl
 from helpers import dependency
-from resource_well.gui.feature.constants import PurchaseMode
-from resource_well.gui.feature.resource_well_helpers import convertPurchaseToEventMode
+from resource_well.gui.feature.resource_well_helpers import fillWellPanelModel, getResourcesLoadingRewardID
 from resource_well.gui.impl.gen.view_models.views.lobby.well_panel_model import WellPanelModel
 from resource_well.gui.shared.event_dispatcher import showResourcesLoadingWindow
-from shared_utils import findFirst
 from skeletons.gui.resource_well import IResourceWellController
 
 class VehiclePreviewBottomPanel(VehiclePreviewBottomPanelWellMeta):
@@ -58,41 +54,11 @@ class _BottomPanelView(ViewImpl):
           self.__resourceWell.onNumberRequesterUpdated, self.__onNumberRequesterUpdated))
 
     def __showResourcesLoading(self):
-        if self.__resourceWell.getPurchaseMode() is PurchaseMode.SEQUENTIAL_PRODUCT:
-            if self.__resourceWell.isParentRewardAvailable(self.__rewardID):
-                rewardID = self.__resourceWell.config.getRewardConfig(self.__rewardID).availableAfter
-            elif self.__resourceWell.isRewardAvailable(self.__rewardID):
-                rewardID = self.__rewardID
-            else:
-                otherReward = findFirst(lambda item: item[0] != self.__rewardID, self.__resourceWell.config.getSortedRewardsByOrder())
-                rewardID = otherReward[0] if otherReward is not None else 'None'
-        else:
-            rewardID = self.__rewardID
-        showResourcesLoadingWindow(rewardID)
-        return
+        showResourcesLoadingWindow(getResourcesLoadingRewardID(self.__rewardID))
 
     def __updateModel(self):
-        mode = self.__resourceWell.getPurchaseMode()
-        isVisible = self.__resourceWell.isActive() and not self.__resourceWell.isForbiddenAccount()
-        if mode == PurchaseMode.SEQUENTIAL_PRODUCT:
-            isVisible &= not self.__resourceWell.isRewardsOver()
-        else:
-            isVisible &= self.__resourceWell.isRewardAvailable(self.__rewardID)
-        if mode == PurchaseMode.TWO_PARALLEL_PRODUCTS:
-            currentRewardID = self.__resourceWell.getCurrentRewardID()
-            isVisible &= not currentRewardID or currentRewardID == self.__rewardID
         with self.viewModel.transaction() as (model):
-            if self.__vehicle is not None:
-                fillVehicleInfo(model.vehicleInfo, self.__vehicle)
-            model.setIsVisible(isVisible)
-            model.setEventMode(convertPurchaseToEventMode(mode))
-            for rewardConfig in viewvalues(self.__resourceWell.config.rewards):
-                if rewardConfig.isSerial:
-                    model.setTopRewardsCount(rewardConfig.limit)
-                else:
-                    model.setRegularRewardsCount(rewardConfig.limit)
-
-        return
+            fillWellPanelModel(model, self.__rewardID, self.__vehicle)
 
     def __onNumberRequesterUpdated(self):
         self.__updateModel()

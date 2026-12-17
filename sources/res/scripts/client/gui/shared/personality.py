@@ -119,10 +119,10 @@ def onAccountShowGUI(ctx):
 
 def onAccountBecomeNonPlayer():
     g_clanCache.clear()
-    g_currentVehicle.destroy()
+    g_currentVehicle.fini()
     ServicesLocator.itemsCache.clear()
     ServicesLocator.goodiesCache.clear()
-    g_currentPreviewVehicle.destroy()
+    g_currentPreviewVehicle.fini()
     ServicesLocator.hangarSpace.destroy()
     g_prbLoader.onAccountBecomeNonPlayer()
     ServicesLocator.gameState.onAccountBecomeNonPlayer()

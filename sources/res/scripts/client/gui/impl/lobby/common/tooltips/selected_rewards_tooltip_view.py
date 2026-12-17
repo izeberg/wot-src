@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import iteritems
 from frameworks.wulf import ViewSettings
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.common.tooltips.selected_rewards_tooltip_category_model import SelectedRewardsTooltipCategoryModel
@@ -24,12 +26,12 @@ class SelectedRewardsTooltipView(ViewImpl):
             tx.setTotalSelected(self.__count)
             categories = tx.getCategories()
             categories.clear()
-            for tabName, tabContent in self.__cart.iteritems():
+            for tabName, tabContent in iteritems(self.__cart):
                 newCategory = SelectedRewardsTooltipCategoryModel()
                 newCategory.setType(tabName)
                 rewards = newCategory.getRewards()
                 rewards.clear()
-                for rewardName, rewardList in tabContent.iteritems():
+                for rewardName, rewardList in iteritems(tabContent):
                     newReward = SelectedRewardsTooltipRewardModel()
                     newReward.setType(rewardName)
                     newReward.setCount(len(rewardList) * rewardList[0]['packSize'])

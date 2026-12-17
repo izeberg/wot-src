@@ -75,7 +75,7 @@ def _isComp7ArenaFilter(arena, settings, comp7Controller=None):
     if not comp7Controller.isTrainingEnabled() or settings.isDevBattle:
         return False
     comp7Config = comp7Controller.getModeSettings()
-    return arena.geometryID in comp7Config.maps
+    return arena.geometryID in comp7Config.trainingMaps
 
 
 def _shouldComp7PlayerStateBeValidated(propertyName):

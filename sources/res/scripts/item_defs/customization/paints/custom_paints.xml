@@ -12298,6 +12298,36 @@
 			<userString>#vehicle_customization:special_style/bp2026_november_3</userString>
 			<tags>hiddenInUI</tags>
 		</paint>
+		<paint>
+			<id>717</id>
+			<texture>gui/maps/vehicles/repaints/custom_color_30.png</texture>
+			<color>52 57 58 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/bp2026_december_1</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>718</id>
+			<texture>gui/maps/vehicles/repaints/custom_color_29.png</texture>
+			<color>191 191 191 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/bp2026_december_2</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
 	</itemGroup>
 	<itemGroup>
 		<name>LS 26.1</name>
@@ -13071,6 +13101,51 @@
 		</paint>
 	</itemGroup>
 	<itemGroup>
+		<name>Advent Calendar 2026</name>
+		<userString>#vehicle_customization:repaint/color_group_04</userString>
+		<season>ALL</season>
+		<historical>1</historical>
+		<priceGroup>paints 20g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<vehicles>china:Ch01_Type59_Gold germany:G114_Rheinmetall_Skorpian germany:G119_Panzer58_BF usa:A13_T34_hvy_BF ussr:R61_Object252_BF</vehicles>
+			</exclude>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<paint>
+			<id>691</id>
+			<texture>gui/maps/vehicles/repaints/japan_base_color.png</texture>
+			<color>27 43 30 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/advent_calendar_2026_1</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>692</id>
+			<texture>gui/maps/vehicles/repaints/custom_color_17.png</texture>
+			<color>181 172 152 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/advent_calendar_2026_2</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+	</itemGroup>
+	<itemGroup>
 		<name>WCI 2026</name>
 		<userString>#vehicle_customization:repaint/color_group_04</userString>
 		<season>ALL</season>
@@ -13266,6 +13341,66 @@
 		</paint>
 	</itemGroup>
 	<itemGroup>
+		<name>Advent Calendar 2026</name>
+		<userString>#vehicle_customization:repaint/color_group_04</userString>
+		<season>ALL</season>
+		<historical>1</historical>
+		<priceGroup>paints 20g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<vehicles>china:Ch01_Type59_Gold germany:G114_Rheinmetall_Skorpian germany:G119_Panzer58_BF usa:A13_T34_hvy_BF ussr:R61_Object252_BF</vehicles>
+			</exclude>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<paint>
+			<id>693</id>
+			<texture>gui/maps/vehicles/repaints/japan_base_color.png</texture>
+			<color>74 102 83 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/gift_ny_27</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+	</itemGroup>
+	<itemGroup>
+		<name>Well Deserved Award 2026</name>
+		<userString>#vehicle_customization:repaint/color_group_04</userString>
+		<season>ALL</season>
+		<historical>1</historical>
+		<priceGroup>paints 20g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<vehicles>china:Ch01_Type59_Gold germany:G114_Rheinmetall_Skorpian germany:G119_Panzer58_BF usa:A13_T34_hvy_BF ussr:R61_Object252_BF</vehicles>
+			</exclude>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<paint>
+			<id>707</id>
+			<color>38 38 38 255</color>
+			<gloss>
+				0.63
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.235
+				<!--BW_String-->
+			</metallic>
+			<texture>gui/maps/vehicles/repaints/custom_color_31.png</texture>
+			<userString>#vehicle_customization:special_style/well_deserved_award_2026</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+	</itemGroup>
+	<itemGroup>
 		<name>12 Days of Tankmas 2026</name>
 		<userString>#vehicle_customization:repaint/color_group_04</userString>
 		<season>ALL</season>
@@ -13294,6 +13429,42 @@
 			<userString>#vehicle_customization:special_style/tankmas_2026</userString>
 			<tags>hiddenInUI</tags>
 		</paint>
+	</itemGroup>
+	<itemGroup>
+		<name>LS 26.3</name>
+		<userString>#vehicle_customization:repaint/color_group_04</userString>
+		<season>ALL</season>
+		<historical>2</historical>
+		<priceGroup>paints 20g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<vehicles>china:Ch01_Type59_Gold germany:G114_Rheinmetall_Skorpian germany:G119_Panzer58_BF usa:A13_T34_hvy_BF ussr:R61_Object252_BF</vehicles>
+			</exclude>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<paint>
+			<id>709</id>
+			<texture>gui/maps/vehicles/repaints/custom_color_28.png</texture>
+			<color>17 17 33 255</color>
+			<gloss>
+				0.525
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.3
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ls26_3</userString>
+			<tags>styleOnly hiddenInUI</tags>
+		</paint>
+		<usages>
+			<item>
+				<componentType>ALL</componentType>
+				<cost>1</cost>
+			</item>
+		</usages>
 	</itemGroup>
 	<itemGroup>
 		<name>Fortrush 2026</name>
@@ -13602,6 +13773,42 @@
 		</usages>
 	</itemGroup>
 	<itemGroup>
+		<name>Liveops Sunken Treasure</name>
+		<userString>#vehicle_customization:repaint/color_group_04</userString>
+		<season>ALL</season>
+		<historical>1</historical>
+		<priceGroup>paints 20g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<vehicles>china:Ch01_Type59_Gold germany:G114_Rheinmetall_Skorpian germany:G119_Panzer58_BF usa:A13_T34_hvy_BF ussr:R61_Object252_BF</vehicles>
+			</exclude>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<paint>
+			<id>710</id>
+			<texture>gui/maps/vehicles/repaints/poland_color_03.png</texture>
+			<color>74 56 54 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.095
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/liveops_sunkentreasure</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<usages>
+			<item>
+				<componentType>ALL</componentType>
+				<cost>1</cost>
+			</item>
+		</usages>
+	</itemGroup>
+	<itemGroup>
 		<name>CN Historical</name>
 		<userString>#vehicle_customization:repaint/color_group_04</userString>
 		<season>ALL</season>
@@ -13645,5 +13852,146 @@
 			<userString>#vehicle_customization:repaint/prime_festivity_cn</userString>
 			<tags>hiddenInUI</tags>
 		</paint>
+	</itemGroup>
+	<itemGroup>
+		<name>NY boxes 2026</name>
+		<userString>#vehicle_customization:repaint/color_group_04</userString>
+		<season>ALL</season>
+		<historical>1</historical>
+		<priceGroup>paints 20g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<vehicles>china:Ch01_Type59_Gold germany:G114_Rheinmetall_Skorpian germany:G119_Panzer58_BF usa:A13_T34_hvy_BF ussr:R61_Object252_BF</vehicles>
+			</exclude>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<paint>
+			<id>711</id>
+			<texture>gui/maps/vehicles/repaints/sweden_color_05.png</texture>
+			<color>145 65 7 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ny_boxes_2026_1</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>712</id>
+			<texture>gui/maps/vehicles/repaints/france_color_02.png</texture>
+			<color>140 140 140 255</color>
+			<gloss>
+				0.72
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.618
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ny_boxes_2026_3</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>713</id>
+			<texture>gui/maps/vehicles/repaints/czech_color_04.png</texture>
+			<color>33 33 35 255</color>
+			<gloss>
+				0.4
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.235
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ny_boxes_2026_4</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>714</id>
+			<texture>gui/maps/vehicles/repaints/czech_base_color.png</texture>
+			<color>89 81 74 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ny_boxes_2026_5</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>715</id>
+			<texture>gui/maps/vehicles/repaints/custom_color_29.png</texture>
+			<color>191 191 191 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ny_boxes_2026_6</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<paint>
+			<id>716</id>
+			<texture>gui/maps/vehicles/repaints/custom_color_22.png</texture>
+			<color>20 20 38 255</color>
+			<gloss>
+				0.509
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/ny_boxes_2026_7</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<usages>
+			<item>
+				<componentType>ALL</componentType>
+				<cost>1</cost>
+			</item>
+		</usages>
+	</itemGroup>
+	<itemGroup>
+		<userString>#vehicle_customization:repaint/color_group_04</userString>
+		<season>ALL</season>
+		<historical>1</historical>
+		<priceGroup>paints 20g notInShop</priceGroup>
+		<vehicleFilter>
+			<exclude>
+				<vehicles>china:Ch01_Type59_Gold germany:G114_Rheinmetall_Skorpian germany:G119_Panzer58_BF usa:A13_T34_hvy_BF ussr:R61_Object252_BF</vehicles>
+			</exclude>
+			<exclude>
+				<tags>excluded_from_customization</tags>
+			</exclude>
+		</vehicleFilter>
+		<paint>
+			<id>744</id>
+			<texture>gui/maps/vehicles/repaints/primer_marmot_01.png</texture>
+			<color>117 70 70 255</color>
+			<gloss>
+				0.4
+				<!--BW_String-->
+			</gloss>
+			<metallic>
+				0.23
+				<!--BW_String-->
+			</metallic>
+			<userString>#vehicle_customization:special_style/pub_cn360_lunar_ny_2027</userString>
+			<tags>hiddenInUI</tags>
+		</paint>
+		<name>pub cn360_lunar ny 2027</name>
 	</itemGroup>
 </root>

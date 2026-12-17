@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<ids>
+		<_12150LTG_111_Ch37_WZ111G_FT_LS_PLAYER>6000</_12150LTG_111_Ch37_WZ111G_FT_LS_PLAYER>
+	</ids>
+	<shared>
+		<_12150LTG_111_Ch37_WZ111G_FT_LS_PLAYER>
+			<userString>#china_vehicles:_12150LTG_111</userString>
+			<tags>diesel</tags>
+			<level>9</level>
+			<price>83000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>700</power>
+			<weight>750</weight>
+			<maxHealth>360</maxHealth>
+			<maxRegenHealth>180</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<fireStartingChance>
+				0.12
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>333</rpm_min>
+			<rpm_max>2200</rpm_max>
+		</_12150LTG_111_Ch37_WZ111G_FT_LS_PLAYER>
+	</shared>
+</root>

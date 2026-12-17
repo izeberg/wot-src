@@ -12,13 +12,13 @@ from messenger.proto.xmpp.xmpp_constants import XMPP_ITEM_TYPE
 from messenger.proto.xmpp.xmpp_items import RosterItem, ContactItem
 from soft_exception import SoftException
 
-def _syncRosterItem(storage, jid, name, groups, sub=None, clanInfo=None):
+def _syncRosterItem(storage, jid, name, groups, sub=None, clanInfo=None, itemTypes=XMPP_ITEM_TYPE.ROSTER_LIST):
     dbID = jid.getDatabaseID()
     user = storage.getUser(dbID, PROTO_TYPE.XMPP)
     if user is not None:
         if user.isCurrentPlayer():
             return
-        if user.getItemType() in XMPP_ITEM_TYPE.ROSTER_ITEMS:
+        if user.getItemType() in itemTypes:
             user.update(name=name, groups=groups, sub=sub, trusted=True, clanInfo=clanInfo)
         else:
             user.update(name=name, clanInfo=clanInfo, item=RosterItem(jid, groups, sub=sub, resources=user.getItem().getResources()))
@@ -52,7 +52,7 @@ class RosterResultTask(SeqTask):
     def sync(self, seq):
         storage = self.usersStorage
         for jid, name, groups, sub, clanInfo in seq:
-            _syncRosterItem(storage, jid, name, groups, sub, clanInfo)
+            _syncRosterItem(storage, jid, name, groups, sub, clanInfo, XMPP_ITEM_TYPE.ROSTER_ITEMS)
 
         storage.removeTags({USER_TAG.CACHED}, ItemsFindCriteria(XMPP_ITEM_TYPE.ROSTER_ITEMS))
 

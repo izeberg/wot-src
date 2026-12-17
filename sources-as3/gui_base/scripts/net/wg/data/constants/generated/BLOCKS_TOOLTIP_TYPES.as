@@ -119,6 +119,8 @@ package net.wg.data.constants.generated
       
       public static const TOOLTIP_BUILD_BLOCK_GRAY_LINKAGE:String = "TooltipBuildUpBlockGrayBgUI";
       
+      public static const TOOLTIP_BUILD_BLOCK_GOLD_LINKAGE:String = "TooltipBuildUpBlockGoldBgUI";
+      
       public static const TOOLTIP_EPIC_PROGRESS_BLOCK_LINKAGE:String = "EpicProgressBlockUI";
       
       public static const TOOLTIP_QUEST_REWARD_ITEM_BLOCK_LINKAGE:String = "QuestRewardItemBlockUI";

@@ -129,7 +129,7 @@
 		<isTracer>true</isTracer>
 		<effects>largeHighExplosive</effects>
 		<damage>
-			<armor>770</armor>
+			<armor>670</armor>
 			<devices>191</devices>
 		</damage>
 		<armorSpalls>
@@ -157,13 +157,82 @@
 		<isTracer>true</isTracer>
 		<effects>hugeArmorPiercing</effects>
 		<damage>
-			<armor>600</armor>
+			<armor>750</armor>
 			<devices>244</devices>
 		</damage>
 		<normalizationAngle>5</normalizationAngle>
 		<ricochetAngle>70</ricochetAngle>
 		<notInShop>True</notInShop>
 	</_183mm_AP_Mk1_LS_BOT>
+	<_183mm_HESH_Mk_1_GB83_FV4005_LS_BOT>
+		<id>6033</id>
+		<userString>#last_stand.gb_vehicles.extend:_183mm_HESH_Mk_1_GB83_FV4005_LS_BOT</userString>
+		<icon>he_modern_premium</icon>
+		<price>8000</price>
+		<notInShop>true</notInShop>
+		<improved>true</improved>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>
+			182.9
+			<!--BW_String-->
+		</caliber>
+		<explosionRadius>
+			5.05
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>hugeHighExplosive</effects>
+		<damage>
+			<armor>1750</armor>
+			<devices>247</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				5.05
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>675</armor>
+				<devices>125</devices>
+			</damage>
+		</armorSpalls>
+	</_183mm_HESH_Mk_1_GB83_FV4005_LS_BOT>
+	<_183mm_HE_Mk_1_GB83_FV4005_LS_BOT>
+		<id>6034</id>
+		<userString>#last_stand.gb_vehicles.extend:_183mm_HE_Mk_1_GB83_FV4005_LS_BOT</userString>
+		<icon>he_modern</icon>
+		<price>1900</price>
+		<notInShop>true</notInShop>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>
+			182.9
+			<!--BW_String-->
+		</caliber>
+		<explosionRadius>
+			5.05
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>hugeHighExplosive</effects>
+		<damage>
+			<armor>1750</armor>
+			<devices>247</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				5.05
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>675</armor>
+				<devices>125</devices>
+			</damage>
+		</armorSpalls>
+	</_183mm_HE_Mk_1_GB83_FV4005_LS_BOT>
 	<_105mm_APCR_L7_LS_PLAYER>
 		<id>6006</id>
 		<userString>#last_stand.gb_vehicles.extend:_105mm_APCR_L7_LS_PLAYER</userString>
@@ -311,7 +380,7 @@
 		</armorSpalls>
 	</_90mm_HE_T342K_LS_BOT>
 	<_55pdr_APCBC_EASY_LS_BOT>
-		<id>6009</id>
+		<id>6079</id>
 		<userString>#gb_vehicles:_55pdr_APCBC</userString>
 		<icon>ap</icon>
 		<price>710</price>
@@ -328,7 +397,7 @@
 		<ricochetAngle>70</ricochetAngle>
 	</_55pdr_APCBC_EASY_LS_BOT>
 	<_55pdr_APDS_EASY_LS_BOT>
-		<id>6010</id>
+		<id>6080</id>
 		<userString>#gb_vehicles:_55pdr_APDS</userString>
 		<icon>ap_cr_premium</icon>
 		<price>4800</price>
@@ -346,7 +415,7 @@
 		<ricochetAngle>70</ricochetAngle>
 	</_55pdr_APDS_EASY_LS_BOT>
 	<_55pdr_HE_EASY_LS_BOT>
-		<id>6011</id>
+		<id>6081</id>
 		<userString>#gb_vehicles:_55pdr_HE</userString>
 		<icon>he_modern</icon>
 		<price>420</price>
@@ -377,7 +446,7 @@
 		</armorSpalls>
 	</_55pdr_HE_EASY_LS_BOT>
 	<_55pdr_APCBC_MEDIUM_LS_BOT>
-		<id>6012</id>
+		<id>6082</id>
 		<userString>#gb_vehicles:_55pdr_APCBC</userString>
 		<icon>ap</icon>
 		<price>710</price>
@@ -394,7 +463,7 @@
 		<ricochetAngle>70</ricochetAngle>
 	</_55pdr_APCBC_MEDIUM_LS_BOT>
 	<_55pdr_APDS_MEDIUM_LS_BOT>
-		<id>6013</id>
+		<id>6083</id>
 		<userString>#gb_vehicles:_55pdr_APDS</userString>
 		<icon>ap_cr_premium</icon>
 		<price>4800</price>
@@ -412,7 +481,7 @@
 		<ricochetAngle>70</ricochetAngle>
 	</_55pdr_APDS_MEDIUM_LS_BOT>
 	<_55pdr_HE_MEDIUM_LS_BOT>
-		<id>6014</id>
+		<id>6084</id>
 		<userString>#gb_vehicles:_55pdr_HE</userString>
 		<icon>he_modern</icon>
 		<price>420</price>
@@ -443,7 +512,7 @@
 		</armorSpalls>
 	</_55pdr_HE_MEDIUM_LS_BOT>
 	<_55pdr_APCBC_HARD_LS_BOT>
-		<id>6015</id>
+		<id>6085</id>
 		<userString>#gb_vehicles:_55pdr_APCBC</userString>
 		<icon>ap</icon>
 		<price>710</price>
@@ -460,7 +529,7 @@
 		<ricochetAngle>70</ricochetAngle>
 	</_55pdr_APCBC_HARD_LS_BOT>
 	<_55pdr_APDS_HARD_LS_BOT>
-		<id>6016</id>
+		<id>6086</id>
 		<userString>#gb_vehicles:_55pdr_APDS</userString>
 		<icon>ap_cr_premium</icon>
 		<price>4800</price>
@@ -478,7 +547,7 @@
 		<ricochetAngle>70</ricochetAngle>
 	</_55pdr_APDS_HARD_LS_BOT>
 	<_55pdr_HE_HARD_LS_BOT>
-		<id>6017</id>
+		<id>6087</id>
 		<userString>#gb_vehicles:_55pdr_HE</userString>
 		<icon>he_modern</icon>
 		<price>420</price>
@@ -508,4 +577,589 @@
 			</damage>
 		</armorSpalls>
 	</_55pdr_HE_HARD_LS_BOT>
+	<_183mm_AP_Mk1_GB48_FV215b_183_LS_BOT>
+		<id>6009</id>
+		<userString>#gb_vehicles:_183mm_AP_Mk1</userString>
+		<icon>ap</icon>
+		<price>2250</price>
+		<notInShop>true</notInShop>
+		<kind>ARMOR_PIERCING</kind>
+		<caliber>
+			182.9
+			<!--BW_String-->
+		</caliber>
+		<isTracer>true</isTracer>
+		<effects>hugeArmorPiercing</effects>
+		<damage>
+			<armor>1150</armor>
+			<devices>244</devices>
+		</damage>
+		<normalizationAngle>5</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_183mm_AP_Mk1_GB48_FV215b_183_LS_BOT>
+	<_183mm_HESH_GB48_FV215b_183_LS_BOT>
+		<id>6010</id>
+		<userString>#gb_vehicles:_183mm_HESH</userString>
+		<icon>he_modern_premium</icon>
+		<price>8000</price>
+		<notInShop>true</notInShop>
+		<improved>true</improved>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>
+			182.9
+			<!--BW_String-->
+		</caliber>
+		<explosionRadius>
+			5.05
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>hugeHighExplosive</effects>
+		<damage>
+			<armor>1750</armor>
+			<devices>244</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				5.05
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>875</armor>
+				<devices>120</devices>
+			</damage>
+		</armorSpalls>
+	</_183mm_HESH_GB48_FV215b_183_LS_BOT>
+	<_183mm_HE_Mk1_GB48_FV215b_183_LS_BOT>
+		<id>6011</id>
+		<userString>#gb_vehicles:_183mm_HE_Mk1</userString>
+		<icon>he_modern</icon>
+		<price>1900</price>
+		<notInShop>true</notInShop>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>
+			182.9
+			<!--BW_String-->
+		</caliber>
+		<explosionRadius>
+			5.05
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>hugeHighExplosive</effects>
+		<damage>
+			<armor>1750</armor>
+			<devices>244</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				5.05
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>875</armor>
+				<devices>120</devices>
+			</damage>
+		</armorSpalls>
+	</_183mm_HE_Mk1_GB48_FV215b_183_LS_BOT>
+	<_105mm_APDS_L_28_5321_GB86_Centurion_Action_X_LS_BOT>
+		<id>6012</id>
+		<userString>#gb_vehicles:_105mm_APDS_L_28_5321</userString>
+		<icon>ap_cr</icon>
+		<price>1200</price>
+		<notInShop>true</notInShop>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>105</caliber>
+		<isTracer>true</isTracer>
+		<effects>mainAPCR</effects>
+		<damage>
+			<armor>350</armor>
+			<devices>150</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_105mm_APDS_L_28_5321_GB86_Centurion_Action_X_LS_BOT>
+	<_105mm_HEAT_L7_GB86_Centurion_Action_X_LS_BOT>
+		<id>6013</id>
+		<userString>#gb_vehicles:_105mm_HEAT_L7</userString>
+		<icon>hc_premium</icon>
+		<price>4800</price>
+		<notInShop>true</notInShop>
+		<improved>true</improved>
+		<kind>HOLLOW_CHARGE</kind>
+		<caliber>105</caliber>
+		<isTracer>true</isTracer>
+		<effects>mainHollowCharge</effects>
+		<damage>
+			<armor>350</armor>
+			<devices>150</devices>
+		</damage>
+		<ricochetAngle>85</ricochetAngle>
+		<piercingPowerLossFactorByDistance>
+			0.05
+			<!--BW_String-->
+		</piercingPowerLossFactorByDistance>
+	</_105mm_HEAT_L7_GB86_Centurion_Action_X_LS_BOT>
+	<_105mm_HESH_L_35_5321_GB86_Centurion_Action_X_LS_BOT>
+		<id>6014</id>
+		<userString>#gb_vehicles:_105mm_HESH_L_35_5321</userString>
+		<icon>he_modern</icon>
+		<price>950</price>
+		<notInShop>true</notInShop>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>105</caliber>
+		<explosionRadius>
+			1.91
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>mainHighExplosive</effects>
+		<damage>
+			<armor>480</armor>
+			<devices>150</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				1.91
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>240</armor>
+				<devices>75</devices>
+			</damage>
+		</armorSpalls>
+	</_105mm_HESH_L_35_5321_GB86_Centurion_Action_X_LS_BOT>
+	<_5inch_APDS_Mk_1_GB97_Chimera_LS_BOT>
+		<id>6015</id>
+		<userString>#gb_vehicles:_5inch_APDS_Mk_1</userString>
+		<icon>ap_cr_premium</icon>
+		<price>4800</price>
+		<notInShop>true</notInShop>
+		<improved>true</improved>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>127</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeAPCR</effects>
+		<damage>
+			<armor>380</armor>
+			<devices>178</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_5inch_APDS_Mk_1_GB97_Chimera_LS_BOT>
+	<_5inch_AP_Mk_1_GB97_Chimera_LS_BOT>
+		<id>6016</id>
+		<userString>#gb_vehicles:_5inch_AP_Mk_1</userString>
+		<icon>ap</icon>
+		<price>755</price>
+		<notInShop>true</notInShop>
+		<kind>ARMOR_PIERCING</kind>
+		<caliber>127</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeArmorPiercing</effects>
+		<damage>
+			<armor>380</armor>
+			<devices>178</devices>
+		</damage>
+		<normalizationAngle>5</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_5inch_AP_Mk_1_GB97_Chimera_LS_BOT>
+	<_5inch_HESH_Mk_1_GB97_Chimera_LS_BOT>
+		<id>6017</id>
+		<userString>#gb_vehicles:_5inch_HESH_Mk_1</userString>
+		<icon>he_modern</icon>
+		<price>705</price>
+		<notInShop>true</notInShop>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>127</caliber>
+		<explosionRadius>
+			2.67
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>largeHighExplosive</effects>
+		<damage>
+			<armor>530</armor>
+			<devices>178</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				2.67
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>265</armor>
+				<devices>90</devices>
+			</damage>
+		</armorSpalls>
+	</_5inch_HESH_Mk_1_GB97_Chimera_LS_BOT>
+	<_105mm_APC_EX20_GB100_Manticore_LS_BOT>
+		<id>6018</id>
+		<userString>#gb_vehicles:_105mm_APC_EX20</userString>
+		<icon>ap_cr_premium</icon>
+		<price>4800</price>
+		<notInShop>true</notInShop>
+		<improved>true</improved>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>105</caliber>
+		<isTracer>true</isTracer>
+		<effects>mainAPCR</effects>
+		<damage>
+			<armor>390</armor>
+			<devices>150</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_105mm_APC_EX20_GB100_Manticore_LS_BOT>
+	<_105mm_AP_EX20_GB100_Manticore_LS_BOT>
+		<id>6019</id>
+		<userString>#gb_vehicles::_105mm_AP_EX20</userString>
+		<icon>ap</icon>
+		<price>950</price>
+		<notInShop>true</notInShop>
+		<kind>ARMOR_PIERCING</kind>
+		<caliber>105</caliber>
+		<isTracer>true</isTracer>
+		<effects>mainArmorPiercing</effects>
+		<damage>
+			<armor>390</armor>
+			<devices>150</devices>
+		</damage>
+		<normalizationAngle>5</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_105mm_AP_EX20_GB100_Manticore_LS_BOT>
+	<_105mm_HE_EX20_GB100_Manticore_LS_BOT>
+		<id>6020</id>
+		<userString>#gb_vehicles::_105mm_HE_EX20</userString>
+		<icon>he_modern</icon>
+		<price>630</price>
+		<notInShop>true</notInShop>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>105</caliber>
+		<explosionRadius>
+			1.91
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>mainHighExplosive</effects>
+		<damage>
+			<armor>480</armor>
+			<devices>150</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				1.91
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>240</armor>
+				<devices>75</devices>
+			</damage>
+		</armorSpalls>
+	</_105mm_HE_EX20_GB100_Manticore_LS_BOT>
+	<_47inch_HE_GB106_Cobra_LS_BOT>
+		<id>6021</id>
+		<userString>#gb_vehicles::_47inch_HE</userString>
+		<icon>he_modern</icon>
+		<price>1200</price>
+		<notInShop>true</notInShop>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>120</caliber>
+		<explosionRadius>
+			2.42
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>largeHighExplosive</effects>
+		<damage>
+			<armor>515</armor>
+			<devices>165</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				2.42
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>260</armor>
+				<devices>85</devices>
+			</damage>
+		</armorSpalls>
+	</_47inch_HE_GB106_Cobra_LS_BOT>
+	<_47inch_HESH_MkIIA_GB106_Cobra_LS_BOT>
+		<id>6022</id>
+		<userString>#gb_vehicles:_47inch_HESH_MkIIA</userString>
+		<icon>he_modern_premium</icon>
+		<price>4400</price>
+		<notInShop>true</notInShop>
+		<improved>true</improved>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>120</caliber>
+		<explosionRadius>
+			2.42
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>largeHighExplosive</effects>
+		<damage>
+			<armor>490</armor>
+			<devices>165</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				2.42
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>260</armor>
+				<devices>85</devices>
+			</damage>
+		</armorSpalls>
+	</_47inch_HESH_MkIIA_GB106_Cobra_LS_BOT>
+	<_47inch_QF_GB106_Cobra_LS_BOT>
+		<id>6023</id>
+		<userString>#gb_vehicles:_47inch_QF</userString>
+		<icon>hc</icon>
+		<price>1060</price>
+		<notInShop>true</notInShop>
+		<kind>HOLLOW_CHARGE</kind>
+		<caliber>120</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeHollowCharge</effects>
+		<damage>
+			<armor>360</armor>
+			<devices>165</devices>
+		</damage>
+		<ricochetAngle>85</ricochetAngle>
+		<piercingPowerLossFactorByDistance>
+			0.05
+			<!--BW_String-->
+		</piercingPowerLossFactorByDistance>
+	</_47inch_QF_GB106_Cobra_LS_BOT>
+	<_120mm_AP_Mk_1_GB115_Gonsalo_LS_BOT>
+		<id>6024</id>
+		<userString>#gb_vehicles:_120mm_AP_Mk_1</userString>
+		<icon>ap</icon>
+		<price>895</price>
+		<notInShop>true</notInShop>
+		<kind>ARMOR_PIERCING</kind>
+		<caliber>120</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeArmorPiercing</effects>
+		<damage>
+			<armor>400</armor>
+			<devices>203</devices>
+		</damage>
+		<normalizationAngle>5</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_120mm_AP_Mk_1_GB115_Gonsalo_LS_BOT>
+	<_120mm_HESH_L15_GB115_Gonsalo_LS_BOT>
+		<id>6025</id>
+		<userString>#gb_vehicles:_120mm_HESH_L15</userString>
+		<icon>he_modern_premium</icon>
+		<price>5200</price>
+		<notInShop>true</notInShop>
+		<improved>true</improved>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>120</caliber>
+		<explosionRadius>
+			2.67
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>largeHighExplosive</effects>
+		<damage>
+			<armor>530</armor>
+			<devices>203</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				2.67
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>420</armor>
+				<devices>100</devices>
+			</damage>
+		</armorSpalls>
+	</_120mm_HESH_L15_GB115_Gonsalo_LS_BOT>
+	<_120mm_HE_L15_GB115_Gonsalo_LS_BOT>
+		<id>6026</id>
+		<userString>#gb_vehicles:_120mm_HE_L15</userString>
+		<icon>he_modern</icon>
+		<price>640</price>
+		<notInShop>true</notInShop>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>120</caliber>
+		<explosionRadius>
+			2.67
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>largeHighExplosive</effects>
+		<damage>
+			<armor>530</armor>
+			<devices>203</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				2.67
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>420</armor>
+				<devices>100</devices>
+			</damage>
+		</armorSpalls>
+	</_120mm_HE_L15_GB115_Gonsalo_LS_BOT>
+	<_110mm_MV_AP_GB120_Concept_No_5_LS_BOT>
+		<id>6027</id>
+		<userString>#gb_vehicles:_110mm_MV_AP</userString>
+		<icon>ap</icon>
+		<price>1120</price>
+		<notInShop>true</notInShop>
+		<kind>ARMOR_PIERCING</kind>
+		<caliber>110</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeArmorPiercing</effects>
+		<damage>
+			<armor>460</armor>
+			<devices>150</devices>
+		</damage>
+		<normalizationAngle>5</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_110mm_MV_AP_GB120_Concept_No_5_LS_BOT>
+	<_110mm_MV_APDS_GB120_Concept_No_5_LS_BOT>
+		<id>6028</id>
+		<userString>#gb_vehicles:_110mm_MV_APDS</userString>
+		<icon>ap_cr_premium</icon>
+		<price>4800</price>
+		<notInShop>true</notInShop>
+		<improved>true</improved>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>110</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeAPCR</effects>
+		<damage>
+			<armor>460</armor>
+			<devices>150</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_110mm_MV_APDS_GB120_Concept_No_5_LS_BOT>
+	<_110mm_MV_HE_GB120_Concept_No_5_LS_BOT>
+		<id>6029</id>
+		<userString>#gb_vehicles:_110mm_MV_HE</userString>
+		<icon>he_modern</icon>
+		<price>850</price>
+		<notInShop>true</notInShop>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>110</caliber>
+		<explosionRadius>
+			2.08
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>largeHighExplosive</effects>
+		<damage>
+			<armor>540</armor>
+			<devices>150</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				2.08
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>270</armor>
+				<devices>75</devices>
+			</damage>
+		</armorSpalls>
+	</_110mm_MV_HE_GB120_Concept_No_5_LS_BOT>
+	<_120mm_APDS_L1_214_GB12_Conqueror_LS_PLAYER>
+		<id>6030</id>
+		<userString>#gb_vehicles:_120mm_APDS_L1_214</userString>
+		<icon>ap_cr_premium</icon>
+		<price>4400</price>
+		<notInShop>true</notInShop>
+		<improved>true</improved>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>120</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeAPCR</effects>
+		<damage>
+			<armor>400</armor>
+			<devices>165</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_120mm_APDS_L1_214_GB12_Conqueror_LS_PLAYER>
+	<_120mm_AP_L1_214_GB12_Conqueror_LS_PLAYER>
+		<id>6031</id>
+		<userString>#gb_vehicles:_120mm_AP_L1_214</userString>
+		<icon>ap</icon>
+		<price>1060</price>
+		<notInShop>true</notInShop>
+		<kind>ARMOR_PIERCING</kind>
+		<caliber>120</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeArmorPiercing</effects>
+		<damage>
+			<armor>400</armor>
+			<devices>165</devices>
+		</damage>
+		<normalizationAngle>5</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_120mm_AP_L1_214_GB12_Conqueror_LS_PLAYER>
+	<_120mm_HESH_L1_214_GB12_Conqueror_LS_PLAYER>
+		<id>6032</id>
+		<userString>#gb_vehicles:_120mm_HESH_L1_214</userString>
+		<icon>he_modern</icon>
+		<price>1200</price>
+		<notInShop>true</notInShop>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>120</caliber>
+		<explosionRadius>
+			2.42
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>largeHighExplosive</effects>
+		<damage>
+			<armor>515</armor>
+			<devices>165</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				2.42
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>260</armor>
+				<devices>85</devices>
+			</damage>
+		</armorSpalls>
+	</_120mm_HESH_L1_214_GB12_Conqueror_LS_PLAYER>
 </root>

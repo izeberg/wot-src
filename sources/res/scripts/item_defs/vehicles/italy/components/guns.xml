@@ -53,6 +53,7 @@
 		<Cannone_da_127_OTO_Melara_veloce>52</Cannone_da_127_OTO_Melara_veloce>
 		<_105mm_OTO_Melara_105_mod_57>53</_105mm_OTO_Melara_105_mod_57>
 		<Cannone_da_105_55_Sperimentale>55</Cannone_da_105_55_Sperimentale>
+		<_130mm_Cannone_da_130_45_Triarius>57</_130mm_Cannone_da_130_45_Triarius>
 		<Cannone_da_90_42_ter>2000</Cannone_da_90_42_ter>
 		<Cannone_da_90_53_ter>2001</Cannone_da_90_53_ter>
 		<Cannone_da_37_40_3000>2002</Cannone_da_37_40_3000>
@@ -1067,7 +1068,7 @@
 						<!--BW_String-->
 					</gravity>
 					<maxDistance>720</maxDistance>
-					<piercingPower>218 194</piercingPower>
+					<piercingPower>223 195</piercingPower>
 				</_60mm_Type_300_APFSDS_T_Donnola>
 				<_60mm_Type_310_HEAT_FS_Donnola>
 					<defaultPortion>
@@ -1093,7 +1094,7 @@
 						<!--BW_String-->
 					</gravity>
 					<maxDistance>720</maxDistance>
-					<piercingPower>30 30</piercingPower>
+					<piercingPower>60 60</piercingPower>
 				</_60mm_Type_301_HE_T_Donnola>
 			</shots>
 		</_60mm_OTO_HVGS_Donnola>
@@ -5956,6 +5957,125 @@
 				</_127mm_a_e_127_51>
 			</shots>
 		</_127mm_Cannone_Da_127_51>
+		<_130mm_Cannone_da_130_45_Triarius>
+			<userString>#italy_vehicles:_130mm_Cannone_da_130_45_Triarius</userString>
+			<tags/>
+			<level>9</level>
+			<price>200000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.48
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.24
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_largeext</effects>
+			<reloadEffect>autoloader_reload115_152</reloadEffect>
+			<pitchLimits>
+				<minPitch>0 -15 1 -15</minPitch>
+				<maxPitch>
+					0 10 0.30556 10 0.38889 5 0.61111 5 0.69444 10 1 10
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>
+				35.0
+				<!--BW_String-->
+			</rotationSpeed>
+			<reloadTime>17</reloadTime>
+			<maxAmmo>60</maxAmmo>
+			<aimingTime>
+				2.5
+				<!--BW_String-->
+			</aimingTime>
+			<weight>1500</weight>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>100</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<invisibilityFactorAtShot>
+				0.153
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.35
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.12
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					4.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<clip>
+				<count>4</count>
+				<rate>20</rate>
+			</clip>
+			<autoreload>
+				<reloadTime>11 13 15 17</reloadTime>
+				<boostFraction>
+					0.5
+					<!--BW_String-->
+				</boostFraction>
+				<boostStartTime>1</boostStartTime>
+				<boostResidueTime>2</boostResidueTime>
+			</autoreload>
+			<shots>
+				<_130mm_AP_Mark_46B>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>980</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>248 230</piercingPower>
+				</_130mm_AP_Mark_46B>
+				<_130mm_HEAT_Mark_71B>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>950</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>315 315</piercingPower>
+				</_130mm_HEAT_Mark_71B>
+				<_130mm_HE_Mark_80B>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>980</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>65 65</piercingPower>
+				</_130mm_HE_Mark_80B>
+			</shots>
+		</_130mm_Cannone_da_130_45_Triarius>
 		<_130mm_Cannone_da_130_45>
 			<userString>#italy_vehicles:_130mm_Cannone_da_130_45</userString>
 			<tags/>

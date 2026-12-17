@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing
 from account_helpers.settings_core.ServerSettingsManager import UI_STORAGE_KEYS
 import wg_async

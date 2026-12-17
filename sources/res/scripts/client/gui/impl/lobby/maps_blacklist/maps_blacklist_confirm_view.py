@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing
 from gui.impl import backport
 from gui.impl.dialogs.dialog_template import DialogTemplateView

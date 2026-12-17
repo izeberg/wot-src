@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, SoundGroups
 from frameworks.wulf import ViewFlags, ViewSettings
 from gui.impl.auxiliary.crew_books_helper import crewBooksViewedCache
@@ -96,14 +97,14 @@ class QuickTrainingView(ContainerBase, BaseCrewWidgetView):
         return (
          QuickTrainingCrewWidget, QuickTrainingCrewWidget.LAYOUT_DYN_ACCESSOR())
 
-    def _onTankmanSlotClick(self, tankmanID, slotIdx):
-        self.interactionCtrl.onChangeTankman(tankmanID, slotIdx)
+    def _onTankmanSlotClick(self, tankmanInvID, slotIdx):
+        self.interactionCtrl.onChangeTankman(tankmanInvID, slotIdx)
 
     def _onEmptySlotClick(self, tankmanID, slotIdx):
         self.interactionCtrl.onEmptyWidgetSlotClick(tankmanID, slotIdx)
 
-    def _onTankmanSlotAutoSelect(self, tankmanID, slotIdx):
-        self.interactionCtrl.onChangeTankman(tankmanID, slotIdx)
+    def _onTankmanSlotAutoSelect(self, tankmanInvID, slotIdx):
+        self.interactionCtrl.onChangeTankman(tankmanInvID, slotIdx)
 
     def _onInventoryChange(self, invDiff):
         self.interactionCtrl.onInventoryUpdate(invDiff)

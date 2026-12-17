@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing, Event
 from CurrentVehicle import g_currentVehicle
 from gui.impl.lobby.hangar.base.hangar_interfaces import IVehicleFilter

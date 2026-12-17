@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, BigWorld
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.impl.backport.backport_tooltip import createAndLoadBackportTooltipWindow
@@ -105,13 +106,15 @@ class TankmanInfoComponent(ComponentBase):
 
     def createToolTipContent(self, event, contentID):
         if contentID == R.views.lobby.crew.tooltips.PremiumVehicleTooltip():
-            return PremiumVehicleTooltip(vehicleCD=self.context.tankman.vehicleNativeDescr.type.compactDescr)
-        if contentID == R.views.lobby.crew.tooltips.SpecializationWotPlusTooltip():
-            return SpecializationWotPlusTooltip(vehicleCD=self.context.tankman.vehicleNativeDescr.type.compactDescr)
-        if contentID == R.views.lobby.common.tooltips.ExtendedTextTooltip():
-            text = event.getArgument('text', '')
-            stringifyKwargs = event.getArgument('stringifyKwargs', '')
-            return ExtendedTextTooltip(text, stringifyKwargs)
+            return PremiumVehicleTooltip(vehicleCD=self.context.tankman.vehicleNativeVehType.compactDescr)
+        else:
+            if contentID == R.views.lobby.crew.tooltips.SpecializationWotPlusTooltip():
+                return SpecializationWotPlusTooltip(vehicleCD=self.context.tankman.vehicleNativeVehType.compactDescr)
+            if contentID == R.views.lobby.common.tooltips.ExtendedTextTooltip():
+                text = event.getArgument('text', '')
+                stringifyKwargs = event.getArgument('stringifyKwargs', '')
+                return ExtendedTextTooltip(text, stringifyKwargs)
+            return
 
     def _onRetrain(self):
         self.events.onRetrainClick()

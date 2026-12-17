@@ -11,7 +11,6 @@
 	<xmlns:japan>japan</xmlns:japan>
 	<xmlns:sweden>sweden</xmlns:sweden>
 	<xmlns:italy>italy</xmlns:italy>
-	<armorColor>15 36 36 0</armorColor>
 	<inscriptions>
 		<france>
 			<userString>#vehicle_customization:inscription/historical</userString>
@@ -22,20 +21,6 @@
 			<inscriptions/>
 		</france>
 	</inscriptions>
-	<insigniaOnGun>
-		<insignia>
-			<id>1</id>
-			<texName>gui/maps/vehicles/decals/insignia/gun_italian_1.dds</texName>
-		</insignia>
-		<insignia>
-			<id>2</id>
-			<texName>gui/maps/vehicles/decals/insignia/gun_italian_2.dds</texName>
-		</insignia>
-		<insignia>
-			<id>3</id>
-			<texName>gui/maps/vehicles/decals/insignia/gun_italian_3.dds</texName>
-		</insignia>
-	</insigniaOnGun>
 	<camouflageGroups>
 		<winter>
 			<userString>#vehicle_customization:camouflage/winter</userString>

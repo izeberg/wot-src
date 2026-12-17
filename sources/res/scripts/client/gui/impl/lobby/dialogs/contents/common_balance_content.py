@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging
 from itertools import chain
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS

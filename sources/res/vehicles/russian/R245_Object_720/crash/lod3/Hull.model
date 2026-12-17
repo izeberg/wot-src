@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/russian/R245_Object_720/crash/lod3/Hull</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/russian/R245_Object_720/crash/lod4/Hull</parent>
+	<extent>192.000000</extent>
+	<visibilityBox>
+		<min>-1.730754 -0.900794 -3.465155</min>
+		<max>1.742544 0.629894 3.268617</max>
+	</visibilityBox>
+</root>

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.lobby.crew.widget.crew_widget_cm_handlers import CrewContextMenuHandler, CREW
 from helpers import dependency
 from skeletons.gui.shared import IItemsCache

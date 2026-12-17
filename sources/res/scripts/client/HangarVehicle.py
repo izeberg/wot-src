@@ -2,6 +2,7 @@ from __future__ import absolute_import
 from gui.hangar_cameras.hangar_camera_common import CameraMovementStates, CameraDistanceModes
 from ClientSelectableCameraVehicle import ClientSelectableCameraVehicle
 from ClientSelectableCameraObject import ClientSelectableCameraObject
+from ClientSelectableObject import ClientSelectableObject
 from helpers import dependency
 from skeletons.gui.shared.utils import IHangarSpace
 from gui.shared import g_eventBus, EVENT_BUS_SCOPE, events
@@ -34,7 +35,7 @@ class HangarVehicle(ClientSelectableCameraVehicle):
         super(HangarVehicle, self).onLeaveWorld()
 
     def onMouseClick(self):
-        super(HangarVehicle, self).onMouseClick()
+        ClientSelectableObject.onMouseClick(self)
         ClientSelectableCameraObject.switchCamera()
 
     def __onSpaceCreated(self):

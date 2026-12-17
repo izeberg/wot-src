@@ -58,6 +58,7 @@ package net.wg.gui.battle.views.decorativeCrosshair
       override protected function onDispose() : void
       {
          App.utils.scheduler.cancelTask(this.updateAnimation);
+         _currentAnimStacksLeft = 0;
          this.cleanTween();
          this._stacks = null;
          this.stack1 = null;
@@ -94,19 +95,23 @@ package net.wg.gui.battle.views.decorativeCrosshair
       
       public function as_setGunStackProgress(param1:int, param2:Number) : void
       {
-         var _loc5_:int = 0;
+         var _loc5_:Boolean = false;
          var _loc6_:int = 0;
+         var _loc7_:int = 0;
+         var _loc8_:int = 0;
          var _loc3_:Number = FRAME_PER_STEP * (Math.max(param1 - 1,0) + param2);
          var _loc4_:Number = Math.abs(_loc3_ - this._currentFrame);
          if(this._prevActiveStacks != param1)
          {
+            _loc5_ = _currentAnimStackIncrease;
             _currentAnimStackIncrease = param1 > this._prevActiveStacks;
-            _loc5_ = !!_currentAnimStackIncrease ? int(this._prevActiveStacks) : int(param1);
-            _loc6_ = !!_currentAnimStackIncrease ? int(param1) : int(this._prevActiveStacks);
-            _currentAnimStacksLeft = _loc6_ - _loc5_;
+            _loc6_ = _loc5_ == _currentAnimStackIncrease ? int(_currentAnimStacksLeft) : int(0);
+            _loc7_ = !!_currentAnimStackIncrease ? int(this._prevActiveStacks) : int(param1);
+            _loc8_ = !!_currentAnimStackIncrease ? int(param1) : int(this._prevActiveStacks);
+            _currentAnimStacksLeft = _loc8_ - _loc7_ + _loc6_;
             this._prevActiveStacks = param1;
             App.utils.scheduler.cancelTask(this.updateAnimation);
-            App.utils.scheduler.scheduleRepeatableTask(this.updateAnimation,!!_currentAnimStackIncrease ? Number(200) : Number(50),_loc6_ - _loc5_);
+            App.utils.scheduler.scheduleRepeatableTask(this.updateAnimation,!!_currentAnimStackIncrease ? Number(200) : Number(50),_currentAnimStacksLeft);
          }
          if(_loc4_ < MIN_DIFF_TO_ANIMATE)
          {

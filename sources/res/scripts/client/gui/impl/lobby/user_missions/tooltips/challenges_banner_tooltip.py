@@ -37,22 +37,36 @@ class ChallengesBannerTooltip(ViewImpl):
 
     def __fillInfo(self):
         with self.viewModel as (model):
-            activeChallenge = self.__challenges.getChallenge(self.__challenges.activeChallengeID)
-            model.setTime(self.__getTimer(activeChallenge))
-            model.setChallengeName('' if activeChallenge is None else activeChallenge.name)
-            if activeChallenge is not None:
-                progress = self.__challenges.getChallengeProgress(activeChallenge.challengeID)
-                missions = progress['quests']
-                remainingAttempts = progress['attempts']
-                model.setTotalMissions(len(activeChallenge.questsIDs))
-                model.setCompletedMissions(missions - 1)
-                model.setRemainingAttempts(remainingAttempts if remainingAttempts else activeChallenge.attempts)
-                questID = activeChallenge.questsIDs[(missions - 1)]
-                quest = self.__eventsCache.getHiddenQuests(lambda q: q.getID() == questID, makeRelations=False).get(questID)
-                if quest is not None:
-                    packer = ChallengeMissionUIDataPacker(quest)
-                    packer.pack(model.mission)
+            challenge = self.__challenges.getHangarChallenge()
+            if challenge is None:
+                model.setChallengeID(0)
+                model.setIsActive(False)
+                model.setChallengeName('')
+                model.setTime(self.__getTimer(None))
+            else:
+                self.__fillChallenge(model, challenge)
         return
+
+    def __fillChallenge(self, model, challenge):
+        isActive = challenge.challengeID == self.__challenges.activeChallengeID
+        model.setChallengeID(challenge.challengeID)
+        model.setIsActive(isActive)
+        model.setChallengeName(challenge.name)
+        model.setTime(self.__getTimer(challenge if isActive else None))
+        if not isActive:
+            return
+        else:
+            progress = self.__challenges.getChallengeProgress(challenge.challengeID)
+            missions = progress['quests']
+            remainingAttempts = progress['attempts']
+            model.setTotalMissions(len(challenge.questsIDs))
+            model.setCompletedMissions(missions - 1)
+            model.setRemainingAttempts(remainingAttempts if remainingAttempts else challenge.attempts)
+            questID = challenge.questsIDs[(missions - 1)]
+            quest = self.__eventsCache.getHiddenQuests(lambda q: q.getID() == questID, makeRelations=False).get(questID)
+            if quest is not None:
+                ChallengeMissionUIDataPacker(quest).pack(model.mission)
+            return
 
     def __getTimer(self, challenge):
         availableChallenges = self.__challenges.challengesAvailableForCompletions() or self.__challenges.availableChallenges()

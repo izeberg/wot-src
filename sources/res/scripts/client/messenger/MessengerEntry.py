@@ -51,7 +51,7 @@ class MessengerEntry(object):
         self.__protoPlugins.clear()
         self.__gui.clear()
         self.__playerHelper.clear()
-        self.__storage.clear()
+        self.__storage.fini()
         g_settings.fini()
         g_playerEvents.onAccountShowGUI -= self.__pe_onAccountShowGUI
         g_playerEvents.onGuiCacheSyncCompleted -= self.__pe_onGuiCacheSyncCompleted
@@ -118,7 +118,7 @@ class MessengerEntry(object):
         self.__protoPlugins.disconnect()
         self.__gui.switch(MESSENGER_SCOPE.LOGIN)
         self.__playerHelper.onDisconnected()
-        self.__storage.clear()
+        self.__storage.fini()
         g_settings.resetUserPreferences()
 
 

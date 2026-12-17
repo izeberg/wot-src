@@ -1,4 +1,7 @@
-import typing, Event
+from __future__ import absolute_import
+import typing
+from past.builtins import unicode
+import Event
 from frameworks.wulf import ViewFlags, ViewSettings, WindowLayer, ViewStatus
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.crew.filter_panel_widget_model import FilterPanelWidgetModel, FilterPanelType
@@ -101,7 +104,7 @@ class FilterPanelWidget(ViewImpl):
             self.__popoverView = content
             self.__popoverView.onTooltipCreated += self.onPopoverTooltipCreated
             return window
-        super(FilterPanelWidget, self).createPopOver(event)
+        return super(FilterPanelWidget, self).createPopOver(event)
 
     def _getEvents(self):
         return (

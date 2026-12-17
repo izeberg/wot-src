@@ -29,7 +29,8 @@ from skeletons.gui.shared import IItemsCache
 if typing.TYPE_CHECKING:
     from gui.shared.gui_items.Vehicle import Vehicle
 SOUND_NAME = 'comp_7_whatsnew_appear'
-RENTAL_VEHICLES_CDS = [22097, 68625, 71457]
+RENTAL_VEHICLES_CDS = [58161, 54913, 52641]
+NEW_AVAILABLE_VEHICLES_CDS = [9329, 6225]
 
 class WhatsNewView(ViewImpl, IGlobalListener):
     __slots__ = ()
@@ -122,6 +123,7 @@ class WhatsNewView(ViewImpl, IGlobalListener):
     def __onEventsSyncCompleted(self):
         with self.viewModel.transaction() as (vm):
             self.__setRentalVehicles(vm)
+            self.__setNewAvailableVehicles(vm)
 
     def __onPollServerTime(self):
         self.__updateData()
@@ -130,6 +132,7 @@ class WhatsNewView(ViewImpl, IGlobalListener):
         with self.viewModel.transaction() as (vm):
             comp7_core_model_helpers.setScheduleInfo(vm.scheduleInfo, self.__comp7Controller, self._calendarDayTooltipID, SeasonState, YearState, SeasonName)
             self.__setRentalVehicles(vm)
+            self.__setNewAvailableVehicles(vm)
 
     def __setRentalVehicles(self, viewModel):
         rentalVehiclesList = viewModel.getRentalVehicles()
@@ -141,6 +144,17 @@ class WhatsNewView(ViewImpl, IGlobalListener):
             rentalVehiclesList.addViewModel(rentalVehicleModel)
 
         rentalVehiclesList.invalidate()
+
+    def __setNewAvailableVehicles(self, viewModel):
+        newAvailableVehiclesList = viewModel.getNewAvailableVehicles()
+        newAvailableVehiclesList.clear()
+        for vehicleCD in NEW_AVAILABLE_VEHICLES_CDS:
+            newAvailableVehicleItem = self.__itemsCache.items.getItemByCD(vehicleCD)
+            newAvailableVehicleModel = VehicleModel()
+            fillVehicleModel(newAvailableVehicleModel, newAvailableVehicleItem)
+            newAvailableVehiclesList.addViewModel(newAvailableVehicleModel)
+
+        newAvailableVehiclesList.invalidate()
 
     def __onClose(self):
         self.destroyWindow()

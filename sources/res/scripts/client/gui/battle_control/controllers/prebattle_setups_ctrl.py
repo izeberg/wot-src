@@ -1,7 +1,7 @@
 from __future__ import absolute_import
 import logging, typing
 from future.utils import viewitems
-import BigWorld
+import BigWorld, Event
 from account_helpers.settings_core.settings_constants import GAME
 from battle_modifiers_common import EXT_DATA_MODIFIERS_KEY
 from constants import ARENA_PERIOD, VEHICLE_SIEGE_STATE
@@ -80,7 +80,7 @@ class PrebattleSetupsController(MethodsRules, IPrebattleSetupsController):
     __sessionProvider = dependency.descriptor(IBattleSessionProvider)
     __settingsCore = dependency.descriptor(ISettingsCore)
     __slots__ = ('__state', '__playerVehicleID', '__vehicle', '__invData', '__extData',
-                 '__hasValidCaps', '__cooldown', '__arenaLoaded')
+                 '__hasValidCaps', '__cooldown', '__arenaLoaded', 'onSetupsViewVisibilityChanged')
 
     def __init__(self):
         super(PrebattleSetupsController, self).__init__()
@@ -92,6 +92,7 @@ class PrebattleSetupsController(MethodsRules, IPrebattleSetupsController):
         self.__hasValidCaps = False
         self.__cooldown = BattleCooldownManager()
         self.__arenaLoaded = False
+        self.onSetupsViewVisibilityChanged = Event.Event()
         return
 
     def getControllerID(self):
@@ -123,6 +124,7 @@ class PrebattleSetupsController(MethodsRules, IPrebattleSetupsController):
         self.__hasValidCaps = False
         self.__arenaLoaded = False
         self.__cooldown.reset(_SWITCH_SETUPS_ACTION)
+        self.onSetupsViewVisibilityChanged.clear()
         return
 
     def isArenaLoaded(self):
@@ -133,6 +135,9 @@ class PrebattleSetupsController(MethodsRules, IPrebattleSetupsController):
 
     def isSelectionEnded(self):
         return bool(self.__state & (_States.SELECTION_ENDED | _States.SELECTION_STOPPED))
+
+    def isSetupsViewShown(self):
+        return bool(self.__state & (_States.SELECTION_STARTED | _States.SELECTION_AWAIT_HIDING))
 
     @MethodsRules.delayable()
     def setPlayerVehicle(self, vehicleID, vehDescr):
@@ -376,6 +381,7 @@ class PrebattleSetupsController(MethodsRules, IPrebattleSetupsController):
             self.stopSelection()
 
     def __updateState(self, addMask):
+        wasViewShown = self.isSetupsViewShown()
         if addMask == _States.SELECTION_STARTED:
             for component in self._viewComponents:
                 component.showSetupsView(self.__vehicle, self.__arenaLoaded)
@@ -395,6 +401,9 @@ class PrebattleSetupsController(MethodsRules, IPrebattleSetupsController):
                 component.hideSetupsView()
 
         self.__state |= addMask
+        isViewShown = self.isSetupsViewShown()
+        if isViewShown != wasViewShown:
+            self.onSetupsViewVisibilityChanged(isViewShown)
         _logger.debug('[PrebattleSetupsController] addMask %s modifiedState %s', addMask, self.__state)
 
     def __updateSetupIndexes(self):

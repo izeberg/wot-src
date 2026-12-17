@@ -1376,6 +1376,7 @@
 		<viewType>background</viewType>
 		<purpose>BASE</purpose>
 		<glossaryName>COMP7_6_1_IRON</glossaryName>
+		<isSecret>true</isSecret>
 	</component>
 	<component>
 		<componentId>681</componentId>
@@ -1383,6 +1384,7 @@
 		<viewType>background</viewType>
 		<purpose>BASE</purpose>
 		<glossaryName>COMP7_6_1_BRONZE</glossaryName>
+		<isSecret>true</isSecret>
 	</component>
 	<component>
 		<componentId>682</componentId>
@@ -1390,6 +1392,7 @@
 		<viewType>background</viewType>
 		<purpose>BASE</purpose>
 		<glossaryName>COMP7_6_1_SILVER</glossaryName>
+		<isSecret>true</isSecret>
 	</component>
 	<component>
 		<componentId>683</componentId>
@@ -1397,6 +1400,7 @@
 		<viewType>background</viewType>
 		<purpose>BASE</purpose>
 		<glossaryName>COMP7_6_1_GOLD</glossaryName>
+		<isSecret>true</isSecret>
 	</component>
 	<component>
 		<componentId>684</componentId>
@@ -1404,6 +1408,7 @@
 		<viewType>background</viewType>
 		<purpose>BASE</purpose>
 		<glossaryName>COMP7_6_1_CHAMPION</glossaryName>
+		<isSecret>true</isSecret>
 	</component>
 	<component>
 		<componentId>685</componentId>
@@ -1411,6 +1416,49 @@
 		<viewType>background</viewType>
 		<purpose>BASE</purpose>
 		<glossaryName>COMP7_6_1_LEGEND</glossaryName>
+		<isSecret>true</isSecret>
+	</component>
+	<component>
+		<componentId>686</componentId>
+		<resourceRoot>#dogtags:component/background/base/686</resourceRoot>
+		<viewType>background</viewType>
+		<purpose>BASE</purpose>
+		<glossaryName>COMP7_6_2_IRON</glossaryName>
+	</component>
+	<component>
+		<componentId>687</componentId>
+		<resourceRoot>#dogtags:component/background/base/687</resourceRoot>
+		<viewType>background</viewType>
+		<purpose>BASE</purpose>
+		<glossaryName>COMP7_6_2_BRONZE</glossaryName>
+	</component>
+	<component>
+		<componentId>688</componentId>
+		<resourceRoot>#dogtags:component/background/base/688</resourceRoot>
+		<viewType>background</viewType>
+		<purpose>BASE</purpose>
+		<glossaryName>COMP7_6_2_SILVER</glossaryName>
+	</component>
+	<component>
+		<componentId>689</componentId>
+		<resourceRoot>#dogtags:component/background/base/689</resourceRoot>
+		<viewType>background</viewType>
+		<purpose>BASE</purpose>
+		<glossaryName>COMP7_6_2_GOLD</glossaryName>
+	</component>
+	<component>
+		<componentId>690</componentId>
+		<resourceRoot>#dogtags:component/background/base/690</resourceRoot>
+		<viewType>background</viewType>
+		<purpose>BASE</purpose>
+		<glossaryName>COMP7_6_2_CHAMPION</glossaryName>
+	</component>
+	<component>
+		<componentId>691</componentId>
+		<resourceRoot>#dogtags:component/background/base/691</resourceRoot>
+		<viewType>background</viewType>
+		<purpose>BASE</purpose>
+		<glossaryName>COMP7_6_2_LEGEND</glossaryName>
 	</component>
 	<component>
 		<componentId>700</componentId>

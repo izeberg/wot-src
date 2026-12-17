@@ -351,6 +351,9 @@ class BattleMessengerView(BattleMessengerMeta, IBattleChannelView, IContactsAndP
 
     def _dispose(self):
         self.__receivers = []
+        if BattleReplay.g_replayCtrl.isPlaying:
+            self.as_changeReceiverS(0)
+            self.as_setReceiversS([])
         self._ignoreActionCooldown.stop()
         self._ignoreActionCooldown = None
         self.fireEvent(ChannelManagementEvent(0, ChannelManagementEvent.UNREGISTER_BATTLE), scope=EVENT_BUS_SCOPE.BATTLE)

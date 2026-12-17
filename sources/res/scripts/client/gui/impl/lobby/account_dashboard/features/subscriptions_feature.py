@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from constants import PLAYER_SUBSCRIPTIONS_CONFIG
 from gui.impl.gen.view_models.views.lobby.account_dashboard.subscriptions_entry_point_model import SubscriptionsEntryPointModel
 from gui.impl.lobby.account_dashboard.features.base import FeatureItem

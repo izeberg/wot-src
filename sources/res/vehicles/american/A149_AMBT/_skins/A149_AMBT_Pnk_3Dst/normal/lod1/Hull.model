@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/american/A149_AMBT/_skins/A149_AMBT_Pnk_3Dst/normal/lod1/Hull</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/american/A149_AMBT/_skins/A149_AMBT_Pnk_3Dst/normal/lod2/Hull</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-1.725099 -0.580264 -3.707126</min>
+		<max>1.742910 0.739611 3.352048</max>
+	</visibilityBox>
+</root>

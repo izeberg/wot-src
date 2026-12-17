@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.pub import ViewImpl
 from gui.hangar_cameras.hangar_camera_common import CameraRelatedEvents
 from gui.shared import g_eventBus, EVENT_BUS_SCOPE, events
@@ -16,6 +17,7 @@ class MapsTrainingBaseView(ViewImpl):
         settings.args = args
         settings.kwargs = kwargs
         super(MapsTrainingBaseView, self).__init__(settings)
+        self._backgroundAlpha = self._BACKGROUND_ALPHA
 
     @property
     def viewModel(self):
@@ -24,7 +26,7 @@ class MapsTrainingBaseView(ViewImpl):
     def _initialize(self, *args, **kwargs):
         super(MapsTrainingBaseView, self)._initialize(*args, **kwargs)
         app = self.appLoader.getApp()
-        app.setBackgroundAlpha(self._BACKGROUND_ALPHA)
+        app.setBackgroundAlpha(self._backgroundAlpha)
 
     def _onLoading(self, *args, **kwargs):
         super(MapsTrainingBaseView, self)._onLoading(*args, **kwargs)

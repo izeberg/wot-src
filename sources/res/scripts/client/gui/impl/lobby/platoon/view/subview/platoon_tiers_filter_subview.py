@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging
 from account_helpers.settings_core.settings_constants import GAME
 from constants import MIN_VEHICLE_LEVEL, MAX_VEHICLE_LEVEL

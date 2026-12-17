@@ -484,7 +484,10 @@ class OpenBundleTmanTemplateBonusUIPacker(SimpleBonusUIPacker):
     @classmethod
     def __getBonusImageName(cls, recruitInfo):
         baseName = ('tank{}man').format('wo' if recruitInfo.isFemale() else '')
-        return baseName
+        groupName = recruitInfo.getGroupName()
+        if not groupName:
+            return baseName
+        return ('{}_{}').format(baseName, groupName)
 
     @classmethod
     def _getToolTip(cls, bonus):

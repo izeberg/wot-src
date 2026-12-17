@@ -32,6 +32,7 @@ class MechanicsEnum(Enum):
     RECHARGEABLE_NITRO = 'rechargeableNitro'
     CHARGE_SHOT = 'chargeShot'
     OVERHEAT_STACKS = 'overheatStacks'
+    REPLACEABLE_STACKS = 'replaceableStacks'
     SIGHT_POINTER = 'sightPointer'
     STANCE_DANCE = 'stanceDance'
     AUTORELOADER_SURGE = 'autoreloaderSurge'
@@ -42,10 +43,13 @@ class MechanicsEnum(Enum):
     STAGED_JET_BOOSTERS = 'stagedJetBoosters'
     PROPELLANT_GUN = 'propellantAfterburnerGun'
     WHEELED_DASH = 'wheeledDash'
+    MOBILITY_RAMMING = 'mobilityRamming'
     AUXILIARY_ROCKET_LAUNCHER = 'auxiliaryRocketLauncher'
     SHELL_PARAMS_SWITCHER = 'shellParamsSwitcher'
     BUSTLE_FEED = 'bustleFeed'
     COMBAT_THROTTLE = 'combatThrottle'
+    MENACING_GAZE = 'menacingGaze'
+    SELF_HP_RECOVERY = 'selfHPRecovery'
 
 
 class MechanicsRank(Enum):

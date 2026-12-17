@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewSettings
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.winback.tooltips.selectable_reward_tooltip_model import SelectableRewardTooltipModel

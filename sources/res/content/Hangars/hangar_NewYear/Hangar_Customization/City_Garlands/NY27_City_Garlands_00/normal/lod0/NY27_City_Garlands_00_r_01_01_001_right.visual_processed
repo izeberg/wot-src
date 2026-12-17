@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/custom/emissive_playground.fx</fx>
+					<materialKind>110</materialKind>
+					<collisionFlags>255</collisionFlags>
+					<property>
+						doubleSided
+						<Bool>true</Bool>
+					</property>
+					<property>
+						emissionMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/City_Garlands/NY27_City_Garlands_00/NY27_City_Garlands_00_AM.dds</Texture>
+					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
+					<property>
+						pattern
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/City_Garlands/NY27_City_Garlands_00/NY27_City_Garlands_00_CM.dds</Texture>
+					</property>
+					<property>
+						phaseMap
+						<Texture>content/Hangars/hangar_NewYear/Hangar_Customization/City_Garlands/NY27_City_Garlands_00/NY27_City_Garlands_00_CM.dds</Texture>
+					</property>
+					<property>
+						speed
+						<Float>0.000000</Float>
+					</property>
+					<property>
+						usePhaseMap
+						<Bool>true</Bool>
+					</property>
+					<property>
+						waveLen
+						<Float>0.000000</Float>
+					</property>
+					<property>
+						g_deferredMult
+						<Float>1.500000</Float>
+					</property>
+					<property>
+						animationMode
+						<Int>1</Int>
+					</property>
+				</material>
+				<groupOrigin>0.000015 6.745608 -0.000005</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-2.875596 0.000000 -7.019258</min>
+		<max>2.875625 13.491217 7.019248</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>16520</geometrySize>
+</root>

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from AccountCommands import RES_SUCCESS
 from frameworks.wulf import WindowFlags
@@ -29,7 +30,7 @@ class RankedSelectableRewardView(SelectableRewardBase):
         self.__points = 0
         completedYearQuest = self.__rankedController.getCompletedYearQuest()
         if completedYearQuest is not None:
-            self.__points = next(completedYearQuest.iterkeys(), 0)
+            self.__points = next(iter(completedYearQuest), 0)
         return
 
     @property

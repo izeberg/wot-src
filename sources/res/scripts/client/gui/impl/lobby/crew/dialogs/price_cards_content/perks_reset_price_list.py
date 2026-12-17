@@ -1,5 +1,7 @@
+from __future__ import absolute_import
 import typing
-from frameworks.wulf import ViewSettings, Array
+from future.utils import viewitems
+from frameworks.wulf import ViewSettings
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.goodies import IGoodiesCache
 from gui.impl.auxiliary.tankman_operations import packSkillReset
@@ -19,6 +21,7 @@ from gui.impl.lobby.crew.crew_helpers.tankman_helpers import getPerksResetGraceP
 if typing.TYPE_CHECKING:
     from gui.shared.utils.requesters import ShopRequester
     from gui.impl.gen.view_models.views.lobby.crew.dialogs.price_card_model import PriceCardModel
+    from frameworks.wulf import Array
 
 class PerksResetPriceList(BasePriceList):
     __slots__ = ('_tankman', '_selectedOptionIndex', '_recertificationOptionIdx')
@@ -112,7 +115,7 @@ class PerksResetPriceList(BasePriceList):
         if isFreeReset:
             self._selectedCardIndex = next((idx for idx, cost in dropSkillsCost.items() if cost and cost['gold'] > 0), None)
             self._selectedOptionIndex = self._selectedCardIndex
-        for key, cost in dropSkillsCost.iteritems():
+        for key, cost in viewitems(dropSkillsCost):
             if not needRecertificationForm and cost.get('recertificationForm') > 0:
                 continue
             defCost = defaultDropSkillsCost.get(key, {})

@@ -2,7 +2,7 @@ from __future__ import absolute_import
 from gui.battle_control.controllers.hit_direction_ctrl.ctrl import HitDirectionController
 from gui.battle_control.controllers.hit_direction_ctrl.hit_data import HitData
 from gui.battle_control.controllers.hit_direction_ctrl.base import HitType
-from last_stand.gui.ls_vehicle_role_helper import getVehicleRole
+from last_stand_common.ls_utils.ls_vehicle_role_helper import getVehicleRole
 from last_stand_common.last_stand_constants import LS_ROLE_PREFIX
 
 class LSHitDirectionController(HitDirectionController):

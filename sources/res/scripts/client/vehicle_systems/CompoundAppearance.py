@@ -193,6 +193,11 @@ class CompoundAppearance(CommonTankAppearance):
             arena.onPeriodChange += self.__arenaPeriodChanged
             arena.onVehicleUpdated += self.__vehicleUpdated
             player.inputHandler.onCameraChanged += self._onCameraChanged
+            if BattleReplay.isPlaying():
+                if self.vehicleTraces:
+                    self.vehicleTraces.setPaused(BattleReplay.g_replayCtrl.isTimeWarpInProgress)
+                BattleReplay.g_replayEvents.onTimeWarpStart += self.__onReplayTimeWarpStarted
+                BattleReplay.g_replayEvents.onTimeWarpFinish += self.__onReplayTimeWarpFinished
             if self.detailedEngineState:
                 self.__engineStartScheduled = engine_state.checkEngineStart(self.detailedEngineState, arena.period)
             if self.isObserver:
@@ -224,6 +229,8 @@ class CompoundAppearance(CommonTankAppearance):
             BigWorld.player().arena.onVehicleUpdated -= self.__vehicleUpdated
             BigWorld.player().arena.onPeriodChange -= self.__arenaPeriodChanged
             BigWorld.player().inputHandler.onCameraChanged -= self._onCameraChanged
+        BattleReplay.g_replayEvents.onTimeWarpStart -= self.__onReplayTimeWarpStarted
+        BattleReplay.g_replayEvents.onTimeWarpFinish -= self.__onReplayTimeWarpFinished
         self._vehicle.filter = self.__originalFilter
         self.filter.reset()
         self.__originalFilter = None
@@ -285,6 +292,7 @@ class CompoundAppearance(CommonTankAppearance):
         queue.removeComponent(self._gameObject, Vehicular.VehicleAudition)
         if self.detailedEngineState:
             self.detailedEngineState.onEngineStart = None
+            self.detailedEngineState.onEnginePause = None
         self.__turbochargerSoundPlaying = False
         return
 
@@ -896,6 +904,14 @@ class CompoundAppearance(CommonTankAppearance):
         if self._vehicle is not None and self._vehicle.id == vehicleId and self.__engineStarted:
             self.__setTurbochargerSound(self._vehicle.getOptionalDevices())
         return
+
+    def __onReplayTimeWarpStarted(self):
+        if self.vehicleTraces:
+            self.vehicleTraces.setPaused(True)
+
+    def __onReplayTimeWarpFinished(self):
+        if self.vehicleTraces:
+            self.vehicleTraces.setPaused(False)
 
     def __setTurbochargerSound(self, optDevices):
         isEnabled = findFirst(lambda d: d is not None and d.groupName == 'turbocharger', optDevices) is not None

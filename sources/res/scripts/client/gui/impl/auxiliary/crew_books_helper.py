@@ -29,6 +29,14 @@ def crewBooksViewedCache():
     return _g_crewBooksViewedCache
 
 
+def destroyCrewBooksViewedCache():
+    global _g_crewBooksViewedCache
+    if _g_crewBooksViewedCache is not None:
+        _g_crewBooksViewedCache.destroy()
+        _g_crewBooksViewedCache = None
+    return
+
+
 class _CrewBooksViewedCache(object):
 
     class STATE(Enum):

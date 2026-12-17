@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, BigWorld
 from frameworks.wulf import ViewSettings, ViewFlags
 from gui.impl import backport

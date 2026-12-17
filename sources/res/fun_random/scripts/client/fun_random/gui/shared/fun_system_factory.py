@@ -7,6 +7,7 @@ class FunFactoryConstants(object):
     BATTLE_RESULTS_SUB_PRESENTER = 2
     BATTLE_RESULTS_SOUND_ENV = 3
     MODE_ASSETS_PACK_CONFIG_PATH = 4
+    MODIFIERS_DOMAIN_TOOLTIP = 5
 
 
 __collectFunRandomEM = CollectEventsManager()
@@ -74,3 +75,16 @@ def registerModeAssetsPackConfigPath(assetsPointer, path):
 def collectModeAssetsPackConfigPath(assetsPointer):
     return __collectFunRandomEM.handleEvent((
      FunFactoryConstants.MODE_ASSETS_PACK_CONFIG_PATH, assetsPointer), ctx={}).get('modeAssetsPackConfigPath', '')
+
+
+def registerModifiersDomainTooltip(subModeImpl, tooltipFactory):
+
+    def onCollect(ctx):
+        ctx['modifiersDomainTooltip'] = tooltipFactory
+
+    __collectFunRandomEM.addListener((FunFactoryConstants.MODIFIERS_DOMAIN_TOOLTIP, subModeImpl), onCollect)
+
+
+def collectModifiersDomainTooltip(subModeImpl):
+    return __collectFunRandomEM.handleEvent((
+     FunFactoryConstants.MODIFIERS_DOMAIN_TOOLTIP, subModeImpl), ctx={}).get('modifiersDomainTooltip')

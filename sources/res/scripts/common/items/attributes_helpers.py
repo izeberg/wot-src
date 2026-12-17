@@ -107,10 +107,10 @@ ALLOWED_DYNAMIC_ATTRS = {
  'multShotDispersionFactor',
  'gun/shotDispersionFactors/afterShot',
  'hull_aiming/pitch/wheelsCorrectionSpeedFactor',
- 'inConeVision/visionFactor',
- 'inConeVision/demaskFoliageFactor',
- 'inConeVision/demaskMovingFactor',
- 'inConeVision/circularVisionRadiusFactor'}
+ 'inSectorVision/visionFactor',
+ 'inSectorVision/demaskFoliageFactor',
+ 'inSectorVision/demaskMovingFactor',
+ 'inSectorVision/circularVisionRadiusFactor'}
 AUTOSHOOT_DYNAMIC_ATTRS = {
  'shotIntervalMultFactor',
  'shotDispersionPerShotFactor',

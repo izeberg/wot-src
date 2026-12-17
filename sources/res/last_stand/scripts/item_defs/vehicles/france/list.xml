@@ -70,4 +70,61 @@
 		<tags>lightTank lsrole_catcher role_LT_scout HD wheeledVehicle scout improvedVentilation_class3_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_light_user event_battles secret cannot_be_sold private lockOutfit lockCrew</tags>
 		<level>8</level>
 	</F110_Lynx_6x6_LS_BOT>
+	<F72_AMX_30_LS_BOT>
+		<id>6201</id>
+		<userString>#last_stand.france_vehicles.extend:F72_AMX_30_LS_BOT</userString>
+		<shortUserString>#last_stand.france_vehicles.extend:F72_AMX_30_LS_BOT_short</shortUserString>
+		<description>#last_stand.france_vehicles.extend:F72_AMX_30_LS_BOT_descr</description>
+		<price>6100000</price>
+		<notInShop>true</notInShop>
+		<tags>mediumTank lsrole_sentry role_MT_sniper HD collectorVehicle mediumTank1 improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user earn_crystals event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>10</level>
+	</F72_AMX_30_LS_BOT>
+	<F88_AMX_13_105_LS_BOT>
+		<id>6202</id>
+		<userString>#last_stand.france_vehicles.extend:F88_AMX_13_105_LS_BOT</userString>
+		<shortUserString>#last_stand.france_vehicles.extend:F88_AMX_13_105_LS_BOT_short</shortUserString>
+		<description>#last_stand.france_vehicles.extend:F88_AMX_13_105_LS_BOT_descr</description>
+		<price>6100000</price>
+		<notInShop>true</notInShop>
+		<tags>lightTank role_LT_universal HD scout improvedVentilation_class3_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_light_user earn_crystals event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>10</level>
+	</F88_AMX_13_105_LS_BOT>
+	<F100_Panhard_EBR_90_LS_BOT>
+		<id>6203</id>
+		<userString>#last_stand.france_vehicles.extend:F100_Panhard_EBR_90_LS_BOT</userString>
+		<shortUserString>#last_stand.france_vehicles.extend:F100_Panhard_EBR_90_LS_BOT_short</shortUserString>
+		<description>#last_stand.france_vehicles.extend:F100_Panhard_EBR_90_LS_BOT_descr</description>
+		<price>3400000</price>
+		<notInShop>true</notInShop>
+		<tags>lightTank lsrole_catcher role_LT_scout HD wheeledVehicle magneticAutoAim speedometer siegeMode scout improvedVentilation_class3_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_light_user MM_LT_wheeled event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>9</level>
+	</F100_Panhard_EBR_90_LS_BOT>
+	<F122_VCS_6x6_TS90_LS_BOT>
+		<id>6204</id>
+		<userString>#last_stand.france_vehicles.extend:F122_VCS_6x6_TS90_LS_BOT</userString>
+		<shortUserString>#last_stand.france_vehicles.extend:F122_VCS_6x6_TS90_LS_BOT_short</shortUserString>
+		<description>#last_stand.france_vehicles.extend:F122_VCS_6x6_TS90_LS_BOT_descr</description>
+		<shortDescriptionSpecial>#last_stand.france_vehicles.extend:F122_VCS_6x6_TS90_LS_BOT_short_special</shortDescriptionSpecial>
+		<price>
+			8800
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>lightTank lsrole_catcher role_LT_universal HD wheeledVehicle magneticAutoAim speedometer scout improvedVentilation_class3_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_light_user earn_crystals event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>9</level>
+	</F122_VCS_6x6_TS90_LS_BOT>
+	<F141_Durendal_LS_BOT>
+		<id>6205</id>
+		<userString>#last_stand.france_vehicles.extend:F141_Durendal_LS_BOT</userString>
+		<shortUserString>#last_stand.france_vehicles.extend:F141_Durendal_LS_BOT_short</shortUserString>
+		<description>#last_stand.france_vehicles.extend:F141_Durendal_LS_BOT_descr</description>
+		<price>
+			22500
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>mediumTank lsrole_sentry role_MT_support HD special mediumTank2 improvedVentilation_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user earn_crystals event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>10</level>
+	</F141_Durendal_LS_BOT>
 </root>

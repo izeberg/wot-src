@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from BWUtil import AsyncReturn
 from PlayerEvents import g_playerEvents

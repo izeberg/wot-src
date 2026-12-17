@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import typing
+from future.utils import viewitems
 from gui.impl.lobby.crew.container_vews.common.base_personal_case_context import BasePersonalCaseContext
 from gui.impl.lobby.crew.crew_helpers.skill_helpers import getTmanNewSkillCount
 from gui.shared.gui_items.Tankman import SKILL_EFFICIENCY_UNTRAINED
@@ -33,7 +35,7 @@ class PersonalFileViewContext(BasePersonalCaseContext):
 
     @property
     def hasDropSkillDiscount(self):
-        for currency, dropCost in self.itemsCache.items.shop.dropSkillsCost.iteritems():
+        for currency, dropCost in viewitems(self.itemsCache.items.shop.dropSkillsCost):
             defaultDropCost = self.itemsCache.items.shop.defaults.dropSkillsCost[currency]
             if dropCost != defaultDropCost:
                 return True

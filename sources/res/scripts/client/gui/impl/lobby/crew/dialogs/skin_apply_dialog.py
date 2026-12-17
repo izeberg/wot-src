@@ -1,4 +1,5 @@
-from base_crew_dialog_template_view import BaseCrewDialogTemplateView
+from __future__ import absolute_import
+from gui.impl.lobby.crew.dialogs.base_crew_dialog_template_view import BaseCrewDialogTemplateView
 from gui.impl.dialogs.dialog_template_button import CancelButton, ConfirmButton
 from gui.impl.dialogs.sub_views.icon.icon_set import IconSet
 from gui.impl.dialogs.sub_views.title.simple_text_title import SimpleTextTitle

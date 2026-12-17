@@ -31,6 +31,8 @@ package net.wg.data.constants.generated
       
       public static const STUN:String = "stun";
       
+      public static const MOBILITY_RAMMING_MARK:String = "mobilityRammingMark";
+      
       public static const CAPTURE_BLOCK:String = "captureLock";
       
       public static const SMOKE:String = "smoke";

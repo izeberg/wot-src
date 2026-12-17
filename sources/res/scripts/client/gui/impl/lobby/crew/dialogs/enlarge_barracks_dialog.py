@@ -1,5 +1,6 @@
+from __future__ import absolute_import
 import BigWorld
-from base_crew_dialog_template_view import BaseCrewDialogTemplateView
+from gui.impl.lobby.crew.dialogs.base_crew_dialog_template_view import BaseCrewDialogTemplateView
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.impl.backport.backport_tooltip import createBackportTooltipContent
 from gui.impl.dialogs.dialog_template_button import CancelButton, ConfirmButton
@@ -113,7 +114,7 @@ class EnlargeBarracksDialog(BaseCrewDialogTemplateView):
 
     @args2params(int)
     def __onBunksCountChange(self, selectedCount):
-        self.__countPacksBerths = selectedCount / self.__berthsInPack
+        self.__countPacksBerths = selectedCount // self.__berthsInPack
         self.__pricePacksBerths = self.__berthPrice * self.__countPacksBerths
         with self.viewModel.transaction() as (vm):
             vm.currency.setValue(self.__pricePacksBerths.gold)

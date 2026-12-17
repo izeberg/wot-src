@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.dialogs.dialog_template import DialogTemplateView
 from gui.impl.lobby.crew.crew_sounds import CREW_SOUND_OVERLAY_SPACE
 

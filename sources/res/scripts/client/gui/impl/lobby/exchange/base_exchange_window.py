@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from exchange.personal_discounts_helper import getDiscountsRequiredForExchange
 from gui import SystemMessages

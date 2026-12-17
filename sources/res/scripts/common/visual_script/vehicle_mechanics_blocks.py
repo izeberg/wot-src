@@ -1,6 +1,6 @@
 from __future__ import absolute_import
 import typing
-from constants import BUSTLE_FEED_STATE, CONCENTRATION_MODE_STATE, OVERHEAT_GAIN_STATE, POWER_MODE_STATE, RECHARGEABLE_NITRO_STATE, SECONDARY_GUN_STATE, VEHICLE_SIEGE_STATE, TARGET_DESIGNATOR_STATE, STATIONARY_RELOAD_STATE, GUN_LOCK_REASONS, OVERHEAT_GUN_STATE, TEMPERATURE_GUN_STATE, HEATING_ZONES_GUN_STATE, PHASED_MECHANIC_STATE, AcceleratorStatus, PROPELLANT_GUN_STATE, LowChargeShotReloadingState, WheeledDashDirection, SHELL_PARAMS_SWITCHER_STATE, AUTORELOADER_SURGE_STATE, SIGHT_POINTER_STATE
+from constants import BUSTLE_FEED_STATE, CONCENTRATION_MODE_STATE, OVERHEAT_GAIN_STATE, POWER_MODE_STATE, RECHARGEABLE_NITRO_STATE, SECONDARY_GUN_STATE, VEHICLE_SIEGE_STATE, TARGET_DESIGNATOR_STATE, STATIONARY_RELOAD_STATE, GUN_LOCK_REASONS, OVERHEAT_GUN_STATE, TEMPERATURE_GUN_STATE, HEATING_ZONES_GUN_STATE, PHASED_MECHANIC_STATE, AcceleratorStatus, PROPELLANT_GUN_STATE, LowChargeShotReloadingState, WheeledDashDirection, SHELL_PARAMS_SWITCHER_STATE, AUTORELOADER_SURGE_STATE, SIGHT_POINTER_STATE, MENACING_GAZE_MARK_STATE, SELF_HP_RECOVERY_INTERRUPT_REASON
 from visual_script.misc import ASPECT
 from visual_script.type import VScriptEnum
 from visual_script.vehicle_blocks import VehicleMeta
@@ -327,3 +327,33 @@ class SightPointerStateEnum(VScriptEnum):
     @classmethod
     def vs_aspects(cls):
         return [ASPECT.CLIENT, ASPECT.SERVER]
+
+
+class MenacingGazeMarkStateEnum(VScriptEnum):
+
+    @classmethod
+    def slotType(cls):
+        return 'EMenacingGazeMarkState'
+
+    @classmethod
+    def vs_enum(cls):
+        return MENACING_GAZE_MARK_STATE
+
+    @classmethod
+    def vs_aspects(cls):
+        return [ASPECT.CLIENT]
+
+
+class SelfHPRecoveryInterruptReasonEnum(VScriptEnum):
+
+    @classmethod
+    def slotType(cls):
+        return 'ESelfHPRecoveryInterruptReason'
+
+    @classmethod
+    def vs_enum(cls):
+        return SELF_HP_RECOVERY_INTERRUPT_REASON
+
+    @classmethod
+    def vs_aspects(cls):
+        return [ASPECT.CLIENT]

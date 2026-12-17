@@ -957,6 +957,25 @@ msgstr "Pawlack Tank"
 msgid "A143_M_V_Y"
 msgstr "M-V-Y"
 
+msgid "A143_M_V_Y_7x7"
+msgstr "M-V-Y 7x7"
+
+msgid "A143_M_V_Y_7x7_descr"
+msgstr ""
+"В июне 1953 г. компания H.L. Yoh Company Inc. представила семь эскизных "
+"проектов перспективного танка. Один из них назывался M-V-Y. Он предполагал "
+"создание машины с необычной компоновкой боевого отделения: командир и "
+"наводчик размещались в очень узкой качающейся башне, а заряжающий находился "
+"в корпусе. Подача боеприпасов осуществлялась из корпуса через узкую "
+"горловину в основании башни. В ходовой части планировалось использовать "
+"горизонтальные амортизаторы и аварийную внутреннюю гусеницу, которая "
+"позволяла вывести машину с поля боя в случае повреждения основной гусеничной"
+" ленты. Вооружение танка состояло из пушки и пяти пулемётов. В металле "
+"проект реализован не был."
+
+msgid "A143_M_V_Y_7x7_short"
+msgstr "M-V-Y 7x7"
+
 msgid "A143_M_V_Y_descr"
 msgstr ""
 "В июне 1953 г. компания H.L. Yoh Company Inc. представила семь эскизных "
@@ -1143,6 +1162,27 @@ msgstr "Мощная автоматическая пушка, хорошая п�
 
 msgid "A149_AMBT"
 msgstr "AMBT"
+
+msgid "A149_AMBT_CFE_A"
+msgstr "Бунтарь"
+
+msgid "A149_AMBT_CFE_A_descr"
+msgstr ""
+"«Да, до всей этой заварушки я играл в группе. В каком-то смысле и сейчас играю — просто сменил гитару на здоровенную пушку. Грохоту много, но в этом-то и весь кайф, а? На поле боя куда жёстче, чем в любом слэме, в котором мне доводилось бывать, тут и спорить нечего. Но я всё равно выкроил время между стычками, чтобы разукрасить броню. Пара баллончиков краски, горсть заклёпок — и готово. Круто же смотрится, правда? Командир, конечно, ворчит. Ну ещё бы. Да только мне-то какое дело? Ладно, хватит трепаться.\n"
+"ПОШУМИМ!»"
+
+msgid "A149_AMBT_CFE_A_long_special"
+msgstr ""
+"Американский средний танк VIII уровня с системой дозарядки. Машина сочетает "
+"высокую подвижность с достаточным уровнем защиты и огневой мощи. Благодаря "
+"своей универсальности она может действовать как классический средний танк "
+"или выполнять роль огневой поддержки для группы союзников."
+
+msgid "A149_AMBT_CFE_A_short"
+msgstr "Бунтарь"
+
+msgid "A149_AMBT_CFE_A_short_special"
+msgstr "Система дозарядки, универсальность"
 
 msgid "A149_AMBT_descr"
 msgstr ""
@@ -2865,6 +2905,9 @@ msgstr "AN/GRC-3 RMT"
 msgid "AN-VRC-7"
 msgstr "AN/VRC-7"
 
+msgid "AN-VRC-7_CFE_A"
+msgstr "AN/VRC-7"
+
 msgid "AN-VRC-7_SH"
 msgstr "AN/VRC-7A"
 
@@ -2926,6 +2969,9 @@ msgid "AN_VRC-3"
 msgstr "AN/VRC-3"
 
 msgid "AN_VRC-3_7x7_0"
+msgstr "AN/VRC-3"
+
+msgid "AN_VRC-3_7x7_1"
 msgstr "AN/VRC-3"
 
 msgid "AN_VRC-3_Rush_Ep1"
@@ -3244,6 +3290,9 @@ msgstr "Pawlack Tank B"
 msgid "Chassis_A143_M_V_Y"
 msgstr "M-V-Y"
 
+msgid "Chassis_A143_M_V_Y_7x7"
+msgstr "M-V-Y"
+
 msgid "Chassis_A144_M_VI_Y"
 msgstr "M-VI-Y A"
 
@@ -3273,6 +3322,9 @@ msgstr "T3"
 
 msgid "Chassis_A149_AMBT"
 msgstr "AMBT"
+
+msgid "Chassis_A149_AMBT_CFE_A"
+msgstr "Бунтарь"
 
 msgid "Chassis_A14_T30"
 msgstr "T30"
@@ -3869,6 +3921,14 @@ msgid "Continental_AOSI_1195_5_Y_VI_RC_short"
 msgstr ""
 "Continental\n"
 "AOSI-1195-5 Y VI RC"
+
+msgid "Continental_AOSI_1195_5_Y_V_7x7"
+msgstr "Continental AOSI-1195-5 Y V"
+
+msgid "Continental_AOSI_1195_5_Y_V_7x7_short"
+msgstr ""
+"Continental\n"
+"AOSI-1195-5 Y V"
 
 msgid "Continental_AOSI_1195_5_Y_V_short"
 msgstr ""
@@ -4819,6 +4879,9 @@ msgstr "MTLS-1G14"
 msgid "MTU_MB_838_CaM_500"
 msgstr "MTU MB 838 CaM 500"
 
+msgid "MTU_MB_838_CaM_500_CFE_A"
+msgstr "MTU MB 838 CaM 500"
+
 msgid "Maybach_HL_230P45"
 msgstr "Maybach HL 230 P45"
 
@@ -5474,6 +5537,9 @@ msgstr "Pawlack A"
 msgid "Turret_1_A143_M_V_Y"
 msgstr "M-V-Y JJ"
 
+msgid "Turret_1_A143_M_V_Y_7x7"
+msgstr "M-V-Y JJ"
+
 msgid "Turret_1_A144_M_VI_Y"
 msgstr "M-VI-Y A"
 
@@ -5497,6 +5563,9 @@ msgstr "T3"
 
 msgid "Turret_1_A149_AMBT"
 msgstr "AMBT"
+
+msgid "Turret_1_A149_AMBT_CFE_A"
+msgstr "Бунтарь"
 
 msgid "Turret_1_A14_T30"
 msgstr "T30"
@@ -6174,6 +6243,9 @@ msgstr "105 mm T141E5 AT"
 msgid "_105mm_APCR_M392A2"
 msgstr "APCR M392A2"
 
+msgid "_105mm_APCR_M392A2_CFE_A"
+msgstr "APCR M392A2"
+
 msgid "_105mm_APCR_M4_SH"
 msgstr "APCR M4"
 
@@ -6181,6 +6253,9 @@ msgid "_105mm_APCR_M68M2"
 msgstr "APDS-T M392"
 
 msgid "_105mm_APCR_M735"
+msgstr "APDS M735P"
+
+msgid "_105mm_APCR_M735_CFE_A"
 msgstr "APDS M735P"
 
 msgid "_105mm_APCR_T140E3"
@@ -6315,6 +6390,9 @@ msgstr "105 mm Gun M68"
 msgid "_105mm_Gun_M68_2"
 msgstr "105 mm Gun M68P"
 
+msgid "_105mm_Gun_M68_2_CFE_A"
+msgstr "105 mm Gun M68P"
+
 msgid "_105mm_Gun_M68_SH"
 msgstr "105 mm Gun M68"
 
@@ -6328,6 +6406,9 @@ msgid "_105mm_Gun_T140E5"
 msgstr "105mm Gun T140E5"
 
 msgid "_105mm_Gun_T141"
+msgstr "105 mm Gun T141"
+
+msgid "_105mm_Gun_T141_7x7"
 msgstr "105 mm Gun T141"
 
 msgid "_105mm_Gun_T254_Y_III"
@@ -6384,6 +6465,9 @@ msgstr "HEAT-T T298E1"
 msgid "_105mm_HEAT_T_T298E2"
 msgstr "HEAT-T T298E2"
 
+msgid "_105mm_HEAT_T_T298E2_7x7"
+msgstr "HEAT-T T298E2"
+
 msgid "_105mm_HEAT_T_T384E3"
 msgstr "HEAT-T T384E3"
 
@@ -6409,6 +6493,9 @@ msgid "_105mm_HE_M11A2E8"
 msgstr "M11A2E8"
 
 msgid "_105mm_HE_M11A2E_M_V_Y"
+msgstr "HE M11A2E (M-V-Y)"
+
+msgid "_105mm_HE_M11A2E_M_V_Y_7x7"
 msgstr "HE M11A2E (M-V-Y)"
 
 msgid "_105mm_HE_M11_28P"
@@ -6444,6 +6531,9 @@ msgstr "HE M1 (M4A1)"
 msgid "_105mm_HE_M39A1"
 msgstr "HE M393A1"
 
+msgid "_105mm_HE_M39A1_CFE_A"
+msgstr "HE M393A1"
+
 msgid "_105mm_HE_M39A2"
 msgstr "HE M393A2"
 
@@ -6454,6 +6544,9 @@ msgid "_105mm_HE_T140E2"
 msgstr "HE T140E2"
 
 msgid "_105mm_HVAPDS_T_T279E2"
+msgstr "HVAPDS-T T279E2"
+
+msgid "_105mm_HVAPDS_T_T279E2_7x7"
 msgstr "HVAPDS-T T279E2"
 
 msgid "_105mm_HVAP_M277_SH"

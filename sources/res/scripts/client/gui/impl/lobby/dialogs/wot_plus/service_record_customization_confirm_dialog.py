@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl import backport
 from gui.impl.dialogs.dialog_template_button import MonoButtonTemplate
 from gui.impl.gen import R
@@ -28,7 +29,7 @@ class ServiceRecordCustomizationConfirmDialog(BaseDialog):
         if act == MonoDialogTemplateViewModel.ACTION_CANCEL:
             self._setResult(DialogButtons.CANCEL)
             return
-        if act == MonoDialogTemplateViewModel.ACTION_CLOSE or act == MonoDialogTemplateViewModel.ACTION_ESCAPE:
+        if act in (MonoDialogTemplateViewModel.ACTION_CLOSE, MonoDialogTemplateViewModel.ACTION_ESCAPE):
             self._setResult('')
             return
         super(ServiceRecordCustomizationConfirmDialog, self)._onAction(event)

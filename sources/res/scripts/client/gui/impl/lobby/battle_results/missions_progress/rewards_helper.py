@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.Scaleform.daapi.view.lobby.server_events.token_converter_helper import getBonusDataFromOneOfBonuses, convertTokensInBonusData
 from gui.server_events.bonuses import TokensBonus
 from gui.shared.missions.packers.events import packQuestBonusModelAndTooltipData

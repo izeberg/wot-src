@@ -77,6 +77,7 @@ class FullEventStatsView(ViewImpl):
         arena = avatar_getter.getArena()
         if arena:
             model.setDifficultyLevel(ARENA_BONUS_TYPE_TO_LEVEL.get(arena.bonusType, 1))
+            model.setArenaGeometryName(arena.arenaType.geometryName)
         locTitle = R.strings.last_stand_battle.eventStats.activeWave()
         model.setMissionTitle(backport.text(locTitle, num=self.activePhase))
         model.setMissionTask(backport.text(R.strings.last_stand_battle.eventStats.mission()))

@@ -68,6 +68,12 @@ package net.wg.data.constants.generated
       public static const CONFIRMED_STATE:int = 31;
       
       public static const TARGET_DESIGNATOR_SPOTTED_MARKER:int = 32;
+      
+      public static const MENACING_GAZE_MARKER:int = 33;
+      
+      public static const MOBILITY_RAMMING_MARK_STATE:int = 34;
+      
+      public static const SELF_HP_RECOVERY_STATE:int = 35;
        
       
       public function BATTLE_MARKER_STATES()

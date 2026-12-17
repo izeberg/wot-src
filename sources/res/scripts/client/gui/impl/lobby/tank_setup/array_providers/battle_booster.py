@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import viewvalues
 from CurrentVehicle import g_currentVehicle
 from gui.impl.gen.view_models.constants.item_highlight_types import ItemHighlightTypes
 from gui.impl.gen.view_models.views.lobby.tank_setup.sub_views.base_slot_model import BaseSlotModel
@@ -57,7 +59,7 @@ class BaseBattleBoosterProvider(VehicleBaseArrayProvider):
 
     def _getInstaledBoosterSet(self):
         invVehicles = self._itemsCache.items.getVehicles(REQ_CRITERIA.INVENTORY)
-        installedSet = set(booster for veh in invVehicles.itervalues() for booster in veh.battleBoosters.installed.getIntCDs())
+        installedSet = set(booster for veh in viewvalues(invVehicles) for booster in veh.battleBoosters.installed.getIntCDs())
         return installedSet
 
 

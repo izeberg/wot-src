@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/std_effects/PBS_tank.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						camoEmissionParams
+						<Vector4>9.200000 1.000000 0.000000 1.000000</Vector4>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>particles/content_deferred/GFX_models/hot_n_cold/hnc_attachment/hnc_attachment_Glow_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>particles/content_deferred/GFX_models/hot_n_cold/hnc_attachment/hnc_attachment_Glow_AO.dds</Texture>
+					</property>
+					<property>
+						g_detailUVTiling
+						<Vector4>1.753000 1.753000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_emissionTint
+						<Vector3>0.996078 0.027451 0.027451</Vector3>
+					</property>
+					<property>
+						g_heatColorGradient
+						<Texture>particles/content_deferred/GFX_models/GFX_textures/Gradients/heatmech_blue_orange_01_HCG.dds</Texture>
+					</property>
+					<property>
+						g_heatMap
+						<Texture>particles/content_deferred/GFX_models/hot_n_cold/hnc_attachment/hnc_attachment_HM.dds</Texture>
+					</property>
+					<property>
+						g_useOverheatMechanic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicDetailMap
+						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>particles/content_deferred/GFX_models/hot_n_cold/hnc_attachment/hnc_attachment_Glow_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>particles/content_deferred/GFX_models/hot_n_cold/hnc_attachment/hnc_attachment_Glow_ANM.dds</Texture>
+					</property>
+					<property>
+						g_defaultDetail
+						<Bool>false</Bool>
+					</property>
+					<property>
+						g_useDetail
+						<Bool>false</Bool>
+					</property>
+				</material>
+				<groupOrigin>-0.263333 0.258889 0.044925</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				1
+				<material>
+					<identifier>s_nd1</identifier>
+					<fx>shaders/std_effects/PBS_tank.fx</fx>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						alphaReference
+						<Int>128</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						camoEmissionParams
+						<Vector4>9.200000 1.000000 0.000000 1.000000</Vector4>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>particles/content_deferred/GFX_models/hot_n_cold/hnc_attachment/hnc_attachment_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>particles/content_deferred/GFX_models/hot_n_cold/hnc_attachment/hnc_attachment_AO.dds</Texture>
+					</property>
+					<property>
+						g_detailUVTiling
+						<Vector4>1.753000 1.753000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_heatColorGradient
+						<Texture>particles/content_deferred/GFX_models/GFX_textures/Gradients/heatmech_blue_orange_01_HCG.dds</Texture>
+					</property>
+					<property>
+						g_heatMap
+						<Texture>particles/content_deferred/GFX_models/hot_n_cold/hnc_attachment/hnc_attachment_HM.dds</Texture>
+					</property>
+					<property>
+						g_useDetailMetallic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicDetailMap
+						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>particles/content_deferred/GFX_models/hot_n_cold/hnc_attachment/hnc_attachment_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>particles/content_deferred/GFX_models/hot_n_cold/hnc_attachment/hnc_attachment_ANM.dds</Texture>
+					</property>
+					<property>
+						g_metallicDetailInfluence
+						<Float>0.500000</Float>
+					</property>
+				</material>
+				<groupOrigin>-0.183987 0.261546 0.016547</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-0.546840 -0.000033 -0.719606</min>
+		<max>0.178866 0.523125 0.752700</max>
+	</boundingBox>
+	<customBsp>true</customBsp>
+	<geometrySize>330348</geometrySize>
+</root>

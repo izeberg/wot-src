@@ -18,6 +18,7 @@ class PointsOfInterestController(IPointsOfInterestController):
         self.onPoiEquipmentUsed = Event.Event(self.__eManager)
         self.onPoiCaptured = Event.Event(self.__eManager)
         self.onPoiInvaderDestroyed = Event.Event(self.__eManager)
+        self.onCapturedPointsChanged = Event.Event(self.__eManager)
         self.__vehPoiRegistry = {}
 
     def startControl(self):

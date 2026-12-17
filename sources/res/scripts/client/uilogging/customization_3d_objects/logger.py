@@ -60,8 +60,13 @@ class CustomizationMainViewLogger(CustomizationMetricsLogger):
     def onAnchorClick(self, slotId, parentScreen=None):
         if slotId.slotType != GUI_ITEM_TYPE.ATTACHMENT:
             return
-        slot = g_currentVehicle.item.getAnchorBySlotId(slotId.slotType, slotId.areaId, slotId.regionIdx)
-        self.onClick(item=ATTACHMENT_TYPE_MAPPING[slot.applyType], parentScreen=parentScreen)
+        else:
+            slot = g_currentVehicle.item.getAnchorBySlotId(slotId.slotType, slotId.areaId, slotId.regionIdx)
+            item = ATTACHMENT_TYPE_MAPPING.get(slot.applyType) if slot is not None else None
+            if item is None:
+                return
+            self.onClick(item=item, parentScreen=parentScreen)
+            return
 
 
 class CustomizationPropertySheetLogger(CustomizationMetricsLogger):

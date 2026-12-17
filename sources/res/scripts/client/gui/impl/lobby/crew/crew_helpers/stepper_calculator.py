@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from math import ceil
 from helpers import dependency
 from items.tankmen import MAX_SKILL_LEVEL
@@ -108,7 +109,7 @@ class FreeXpStepperCalculator(object):
 
     def __convertToFreeXp(self, value):
         value -= self._currentTankman.descriptor.totalXP() + self._aquiringPersonalXpAmount
-        targetFreeXp = max(value, 1) / self._exchangeRate
+        targetFreeXp = max(value, 1) // self._exchangeRate
         if value % self._exchangeRate != 0:
             targetFreeXp += 1
         return max(targetFreeXp, 1)

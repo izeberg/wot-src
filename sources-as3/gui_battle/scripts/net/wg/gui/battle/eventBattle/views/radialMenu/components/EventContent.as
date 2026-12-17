@@ -44,16 +44,16 @@ package net.wg.gui.battle.eventBattle.views.radialMenu.components
          this.chatContainer = null;
       }
       
-      public function setTitle(param1:String) : void
+      public function isDisposed() : Boolean
       {
-         if(this._isChat)
-         {
-            this.chatContainer.setTitleText(param1,this._radialState);
-         }
-         else
-         {
-            this.commandContainer.setTitleText(param1,this._radialState);
-         }
+         return this._disposed;
+      }
+      
+      public function setChatState(param1:Boolean) : void
+      {
+         this.commandContainer.visible = !param1;
+         this.chatContainer.visible = param1;
+         this._isChat = param1;
       }
       
       public function setKey(param1:String) : void
@@ -64,13 +64,6 @@ package net.wg.gui.battle.eventBattle.views.radialMenu.components
       public function setRadialState(param1:String) : void
       {
          this._radialState = param1;
-      }
-      
-      public function setChatState(param1:Boolean) : void
-      {
-         this.commandContainer.visible = !param1;
-         this.chatContainer.visible = param1;
-         this._isChat = param1;
       }
       
       public function setRotation(param1:Number) : void
@@ -95,9 +88,16 @@ package net.wg.gui.battle.eventBattle.views.radialMenu.components
          this.chatContainer.y = MESSAGE_OFFSET * Math.abs(Math.sin(_loc2_)) >> 0;
       }
       
-      public function isDisposed() : Boolean
+      public function setTitle(param1:String) : void
       {
-         return this._disposed;
+         if(this._isChat)
+         {
+            this.chatContainer.setTitleText(param1,this._radialState);
+         }
+         else
+         {
+            this.commandContainer.setTitleText(param1,this._radialState);
+         }
       }
    }
 }

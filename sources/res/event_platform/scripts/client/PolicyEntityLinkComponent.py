@@ -1,0 +1,8 @@
+from __future__ import absolute_import
+from cgf_client_common.entity_dyn_components import ReplicableDynamicScriptComponent
+from cgf_script.registration import registerReplicableComponent
+from event_platform_common.rule_gating.PolicyEntityLinkComponentDescriptor import PolicyEntityLinkComponentDescriptor
+
+@registerReplicableComponent
+class PolicyEntityLinkComponent(ReplicableDynamicScriptComponent, PolicyEntityLinkComponentDescriptor):
+    pass

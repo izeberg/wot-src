@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging
 from collections import defaultdict, OrderedDict
 from copy import deepcopy
@@ -27,7 +28,7 @@ from skeletons.gui.game_control import IWinbackController
 from skeletons.gui.goodies import IGoodiesCache
 from skeletons.gui.shared import IItemsCache
 if typing.TYPE_CHECKING:
-    from typing import Any, Callable, Dict, List, Optional
+    from typing import Any, Dict, List, Optional
     from frameworks.wulf.view.array import Array
     from gui.impl.backport import TooltipData
     from gui.shared.gui_items.Vehicle import Vehicle
@@ -312,7 +313,7 @@ class WinbackDiscountBonusUIPacker(WinbackVehiclesBonusUIPacker):
         model.setNewExp(newXPPrice)
 
 
-def packWinbackBonusModelAndTooltipData(bonuses, packer, model, tooltipData=None, sort=None):
+def packWinbackBonusModelAndTooltipData(bonuses, packer, model, tooltipData=None):
     bonusIndexTotal = 0
     bonusTooltipList = []
     if tooltipData is not None:
@@ -320,8 +321,6 @@ def packWinbackBonusModelAndTooltipData(bonuses, packer, model, tooltipData=None
     for bonus in bonuses:
         if bonus.isShowInGUI():
             bonusList = packer.pack(bonus)
-            if sort is not None and callable(sort):
-                bonusList = sorted(bonusList, cmp=sort(bonus.getName()))
             if bonusList and tooltipData is not None:
                 bonusTooltipList = packer.getToolTip(bonus)
             for bonusIndex, item in enumerate(bonusList):

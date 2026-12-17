@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+		<node>
+			<identifier>Cus_271_Space_CrewStuff_01_anim</identifier>
+			<transform>
+				<row0>1.000000 0.000000 0.000000</row0>
+				<row1>0.000000 1.000000 0.000000</row1>
+				<row2>0.000000 0.000000 1.000000</row2>
+				<row3>0.000000 0.000000 0.000000</row3>
+			</transform>
+			<node>
+				<identifier>cap</identifier>
+				<transform>
+					<row0>0.999996 0.000000 -0.002872</row0>
+					<row1>0.000001 1.000000 0.000367</row1>
+					<row2>0.002872 -0.000367 0.999996</row2>
+					<row3>-0.030231 0.081748 -0.759315</row3>
+				</transform>
+				<node>
+					<identifier>belts</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 1.000000</row2>
+						<row3>0.000000 0.298169 0.019633</row3>
+					</transform>
+					<node>
+						<identifier>hangers</identifier>
+						<transform>
+							<row0>0.999993 -0.000000 -0.003788</row0>
+							<row1>0.000002 1.000000 0.000608</row1>
+							<row2>0.003788 -0.000608 0.999993</row2>
+							<row3>-0.030228 0.014198 0.000000</row3>
+						</transform>
+						<node>
+							<identifier>hangers_BlendBone</identifier>
+							<transform>
+								<row0>0.999978 0.000005 0.006660</row0>
+								<row1>0.000001 1.000000 -0.000975</row1>
+								<row2>0.006660 -0.000975 -0.999977</row2>
+								<row3>0.055476 -0.393387 0.740250</row3>
+							</transform>
+						</node>
+					</node>
+					<node>
+						<identifier>belts_BlendBone</identifier>
+						<transform>
+							<row0>0.999996 0.000001 0.002872</row0>
+							<row1>0.000000 1.000000 -0.000367</row1>
+							<row2>0.002872 -0.000367 -0.999996</row2>
+							<row3>0.028051 -0.379639 0.739795</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>cap_BlendBone</identifier>
+					<transform>
+						<row0>0.999996 0.000001 0.002872</row0>
+						<row1>0.000000 1.000000 -0.000367</row1>
+						<row2>0.002872 -0.000367 -0.999996</row2>
+						<row3>0.028051 -0.081469 0.759428</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>lod0</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.000000 0.000000 0.000000</row3>
+				</transform>
+				<node>
+					<identifier>s0</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 1.000000</row2>
+						<row3>0.000000 0.000000 0.000000</row3>
+					</transform>
+				</node>
+			</node>
+		</node>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>cap_BlendBone</node>
+		<geometry>
+			<vertices>s1Shape.vertices</vertices>
+			<primitive>s1Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_tank_skinned.fx</fx>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						diffuseMap
+						<Texture>content/3D_Customization/Cus_271_Space_CrewStuff/Cus_271_Space_CrewStuff_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>content/3D_Customization/Cus_271_Space_CrewStuff/Cus_271_Space_CrewStuff_AO.dds</Texture>
+					</property>
+					<property>
+						g_defaultDetail
+						<Bool>false</Bool>
+					</property>
+					<property>
+						g_detailMetallicCutoff
+						<Float>0.270000</Float>
+					</property>
+					<property>
+						g_detailParams
+						<matrix>
+							<element>594755584</element>
+							<element>1074735796</element>
+							<element>579616768</element>
+							<element>1174732800</element>
+							<element>406858752</element>
+							<element>1014038528</element>
+							<element>452932608</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>582951936</element>
+							<element>1154956944</element>
+							<element>112439295</element>
+							<element>1006632960</element>
+						</matrix>
+					</property>
+					<property>
+						g_detailUVTiling
+						<Vector4>3.500000 3.500000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_dirtLevel
+						<Float>0.650000</Float>
+					</property>
+					<property>
+						g_dissolveEdgeColor
+						<Vector4>0.156863 0.047059 0.000000 1.000000</Vector4>
+					</property>
+					<property>
+						g_glossMax
+						<Float>0.203321</Float>
+					</property>
+					<property>
+						g_glossMin
+						<Float>0.000000</Float>
+					</property>
+					<property>
+						g_metallicDetailInfluence
+						<Float>0.150000</Float>
+					</property>
+					<property>
+						g_useDetailMetallic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicDetailMap
+						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/3D_Customization/Cus_271_Space_CrewStuff/Cus_271_Space_CrewStuff_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/3D_Customization/Cus_271_Space_CrewStuff/Cus_271_Space_CrewStuff_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>-0.004192 0.229511 0.655405</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>s0</node>
+		<geometry>
+			<vertices>s0Shape.vertices</vertices>
+			<primitive>s0Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0</identifier>
+					<fx>shaders/std_effects/PBS_tank.fx</fx>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						diffuseMap
+						<Texture>content/3D_Customization/Cus_271_Space_CrewStuff/Cus_271_Space_CrewStuff_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>content/3D_Customization/Cus_271_Space_CrewStuff/Cus_271_Space_CrewStuff_AO.dds</Texture>
+					</property>
+					<property>
+						g_defaultDetail
+						<Bool>false</Bool>
+					</property>
+					<property>
+						g_detailMetallicCutoff
+						<Float>0.270000</Float>
+					</property>
+					<property>
+						g_detailParams
+						<matrix>
+							<element>594755584</element>
+							<element>1074735796</element>
+							<element>579616768</element>
+							<element>1174732800</element>
+							<element>406858752</element>
+							<element>1014038528</element>
+							<element>452932608</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>582951936</element>
+							<element>1154956944</element>
+							<element>112439295</element>
+							<element>1006632960</element>
+						</matrix>
+					</property>
+					<property>
+						g_detailUVTiling
+						<Vector4>3.500000 3.500000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_dirtLevel
+						<Float>0.650000</Float>
+					</property>
+					<property>
+						g_glossMax
+						<Float>0.203321</Float>
+					</property>
+					<property>
+						g_glossMin
+						<Float>0.000000</Float>
+					</property>
+					<property>
+						g_metallicDetailInfluence
+						<Float>0.150000</Float>
+					</property>
+					<property>
+						g_useDetailMetallic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicDetailMap
+						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/3D_Customization/Cus_271_Space_CrewStuff/Cus_271_Space_CrewStuff_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/3D_Customization/Cus_271_Space_CrewStuff/Cus_271_Space_CrewStuff_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>-0.248452 0.274566 -0.013307</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<constraints/>
+	<boundingBox>
+		<min>-0.596289 -0.006230 -1.073178</min>
+		<max>0.111682 0.552341 1.073278</max>
+	</boundingBox>
+	<geometrySize>125040</geometrySize>
+</root>

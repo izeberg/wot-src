@@ -1,4 +1,4 @@
-from abc import ABCMeta, abstractmethod
+from __future__ import absolute_import
 import typing, Event
 from frameworks.wulf import WindowLayer
 from gui import GUI_SETTINGS
@@ -38,7 +38,6 @@ def getInfoPageKey(modeName):
 
 
 class ModeSelectorItem(object):
-    __metaclass__ = ABCMeta
     __slots__ = ('_viewModel', '_initialized', '_priority', '_preferredColumn')
     _VIEW_MODEL = None
     _CARD_VISUAL_TYPE = ModeSelectorCardTypes.DEFAULT
@@ -60,7 +59,6 @@ class ModeSelectorItem(object):
         return self._viewModel
 
     @property
-    @abstractmethod
     def modeName(self):
         raise NotImplementedError
 

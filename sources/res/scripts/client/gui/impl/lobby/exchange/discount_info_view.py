@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.gen.view_models.views.lobby.exchange.exchange_rate_discount_model import DiscountType, ShowFormat
 from gui.impl.common.components_presenter import BaseSubModelViewWithToolTips
 from gui.impl.wrappers.function_helpers import replaceNoneKwargsModel
@@ -38,7 +39,8 @@ class ExchangeDiscountView(BaseSubModelViewWithToolTips):
     def __setDiscountInfo(self, model):
         discount = self._getDiscountInfo()
         if discount is None:
-            return model.setIsDiscountAvailable(False)
+            model.setIsDiscountAvailable(False)
+            return
         else:
             discountType = DiscountType(discount.discountType.value)
             model.setIsDiscountAvailable(True)

@@ -15,6 +15,8 @@ from helpers.CallbackDelayer import CallbackDelayer
 from skeletons.gui.battle_session import IBattleSessionProvider
 if typing.TYPE_CHECKING:
     from gui.battle_control.battle_constants import DestroyTimerViewState, DeathZoneTimerViewState
+    from TargetDesignatorTargetController import TargetDesignatorTargetController
+    from MobilityRammingMark import MobilityRammingMarkInfo
 
 class LocalizationProvider(object):
 
@@ -447,6 +449,60 @@ class StunSN(TimerSN):
 
     def _getTitle(self, value):
         return backport.text(R.strings.ingame_gui.stun.indicator())
+
+
+class MobilityRammingSN(TimerSN):
+
+    def start(self):
+        super(MobilityRammingSN, self).start()
+        self._subscribeOnVehControlling()
+
+    def getItemID(self):
+        return VEHICLE_VIEW_STATE.MOBILITY_RAMMING_MARK
+
+    def getViewTypeID(self):
+        return BATTLE_NOTIFICATIONS_TIMER_TYPES.MOBILITY_RAMMING_MARK
+
+    def _update(self, value):
+        if value.duration > 0.0:
+            self._updateTimeParams(value.totalTime, value.endTime)
+            self._isVisible = True
+            self._sendUpdate()
+        else:
+            self._setVisible(False)
+
+    def _getTitle(self, value):
+        return backport.text(R.strings.ingame_gui.mobilityRammingMark.indicator())
+
+
+class TargetDesignatorSpottedMarkerSN(TimerSN):
+
+    def start(self):
+        super(TargetDesignatorSpottedMarkerSN, self).start()
+        self._subscribeOnVehControlling()
+
+    def getItemID(self):
+        return VEHICLE_VIEW_STATE.TARGET_DESIGNATOR
+
+    def getViewTypeID(self):
+        return BATTLE_NOTIFICATIONS_TIMER_TYPES.TARGET_DESIGNATOR_SPOTTED_MARKER
+
+    def _update(self, value):
+        marker = value.spottedMarker
+        if marker is None:
+            self._setVisible(False)
+            return
+        else:
+            startTime = marker.startTime
+            endTime = marker.endTime
+            totalTime = endTime - startTime
+            self._updateTimeParams(totalTime, endTime)
+            self._isVisible = True
+            self._sendUpdate()
+            return
+
+    def _getTitle(self, value):
+        return backport.text(R.strings.ingame_gui.spotted.indicator())
 
 
 class _SmokeBase(LocalizationProvider, TimerSN):

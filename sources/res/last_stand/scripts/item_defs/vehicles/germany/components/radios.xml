@@ -15,6 +15,10 @@
 		<_10WSc_LS_BOT_v3>6006</_10WSc_LS_BOT_v3>
 		<Radio_G00_K_bomber_Boss_LS25_bot>6007</Radio_G00_K_bomber_Boss_LS25_bot>
 		<Fu_8_G187_Taschenratte_LS_BOT>6008</Fu_8_G187_Taschenratte_LS_BOT>
+		<SEM25_G91_Pro_Ag_A_LS_BOT>6009</SEM25_G91_Pro_Ag_A_LS_BOT>
+		<_10WSc_G134_PzKpfw_VII_LS_BOT>6010</_10WSc_G134_PzKpfw_VII_LS_BOT>
+		<FuG12A_G143_E75_TS_LS_BOT>6011</FuG12A_G143_E75_TS_LS_BOT>
+		<FuG12_G55_E-75_LS_PLAYER>6004</FuG12_G55_E-75_LS_PLAYER>
 	</ids>
 	<shared>
 		<FuG12_LS_BOT>
@@ -212,5 +216,59 @@
 			<maxRegenHealth>125</maxRegenHealth>
 			<repairCost>4</repairCost>
 		</Fu_8_G187_Taschenratte_LS_BOT>
+		<SEM25_G91_Pro_Ag_A_LS_BOT>
+			<userString>#germany_vehicles:SEM25</userString>
+			<tags/>
+			<level>10</level>
+			<price>55000</price>
+			<notInShop>true</notInShop>
+			<weight>50</weight>
+			<distance>700</distance>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>108</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</SEM25_G91_Pro_Ag_A_LS_BOT>
+		<_10WSc_G134_PzKpfw_VII_LS_BOT>
+			<userString>#germany_vehicles:_10WSc</userString>
+			<tags/>
+			<level>10</level>
+			<notInShop>true</notInShop>
+			<price>51600</price>
+			<weight>160</weight>
+			<distance>700</distance>
+			<maxHealth>250</maxHealth>
+			<maxRegenHealth>75</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</_10WSc_G134_PzKpfw_VII_LS_BOT>
+		<FuG12A_G143_E75_TS_LS_BOT>
+			<userString>#germany_vehicles:FuG12A</userString>
+			<tags/>
+			<level>9</level>
+			<price>7200</price>
+			<notInShop>true</notInShop>
+			<weight>150</weight>
+			<distance>700</distance>
+			<maxHealth>150</maxHealth>
+			<maxRegenHealth>75</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</FuG12A_G143_E75_TS_LS_BOT>
+		<FuG12_G55_E-75_LS_PLAYER>
+			<userString>#germany_vehicles:FuG12</userString>
+			<tags/>
+			<level>9</level>
+			<price>43200</price>
+			<notInShop>true</notInShop>
+			<weight>150</weight>
+			<distance>710</distance>
+			<maxHealth>150</maxHealth>
+			<maxRegenHealth>75</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</FuG12_G55_E-75_LS_PLAYER>
 	</shared>
 </root>

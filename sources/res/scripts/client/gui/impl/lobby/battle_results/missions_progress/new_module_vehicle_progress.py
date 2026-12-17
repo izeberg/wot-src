@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from CurrentVehicle import g_currentPreviewVehicle
 from gui.Scaleform.daapi.view.lobby.techtree.data import ResearchItemsData
 from gui.battle_results.pbs_helpers.common import getBattleResults
@@ -129,7 +130,7 @@ class NewModuleVehicleProgressPresenter(ViewComponent[ModuleVehicleProgressModel
     @args2params(int)
     def __onNavigate(self, vehicleCD):
         if not vehicleCD:
-            vehicleCD = self.__progress.keys()[0]
+            vehicleCD = next(iter(self.__progress))
         event_dispatcher.showVehicleHubModules(vehicleCD)
 
     def __createUnlockModule(self, item, unlockProps):

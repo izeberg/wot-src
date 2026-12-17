@@ -23,7 +23,7 @@ msgstr ""
 "сдерживайте наступление. Вас ждут уникальные награды и многое другое!"
 
 msgid "bannerTooltip/header"
-msgstr "Последний рубеж: Северные земли"
+msgstr "Последний рубеж: Резонанс"
 
 msgid "bannerTooltip/performanceRisk/text/highRisk"
 msgstr ""
@@ -46,7 +46,7 @@ msgstr "Возможно снижение производительности"
 msgid "battlePass/playGame"
 msgstr ""
 "Зарабатывайте очки в режиме «Последний рубеж», продвигаясь по прогрессии "
-"события (на технике VIII уровня)."
+"события (на технике IX уровня)."
 
 msgid "battleResult/interaction/friend/friend"
 msgstr "Вы уже друзья."
@@ -224,6 +224,20 @@ msgstr "Событие доступно {{timer}}"
 msgid "rewardPath/tooltip/title"
 msgstr "Прогрессия"
 
+msgid "rolePassives/passive/role"
+msgstr "Роль:{{icon}}{{role}}"
+
+msgid "rolePassives/passive/value"
+msgstr "Как это работает:"
+
+msgid "rolePassives/role/body"
+msgstr ""
+"У каждой машины в режиме «Последний рубеж» есть пассивная способность, "
+"соответствующая её роли. Эта способность действует с начала боя."
+
+msgid "rolePassives/role/header"
+msgstr "Особенности ролей в режиме «Последний рубеж»:"
+
 msgid "shopWidget/body"
 msgstr ""
 "Нажмите, чтобы перейти в особый раздел Магазина, в котором представлены "
@@ -247,8 +261,7 @@ msgstr "Нанесённый урон"
 msgid "teamList/keys/body"
 msgstr ""
 "Сортировать по количеству заработанных данных. Отображаемое число не "
-"учитывает дополнительные данные, полученные за выполнение ежедневных задач "
-"или с помощью ежедневных бонусов для техники."
+"учитывает дополнительные данные, полученные за выполнение ежедневных задач."
 
 msgid "teamList/keys/header"
 msgstr "Данные"

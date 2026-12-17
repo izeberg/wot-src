@@ -11,7 +11,9 @@ from gui.server_events.cond_formatters import FormattableField
 from gui.server_events.cond_formatters import prebattle, postbattle, vehicle
 from gui.server_events.cond_formatters.bonus import BattlesCountFormatter
 from gui.server_events.cond_formatters.bonus import MissionsBonusConditionsFormatter
+from gui.server_events.cond_formatters.challenges.constants import CHALLENGES_MODIFIER_CONDITIONS
 from gui.server_events.cond_formatters.challenges.postbattle import ChallengePostBattleConditionsFormatter
+from gui.server_events.conditions import CLASS_TYPE
 from gui.server_events.formatters import PreFormattedCondition
 from gui.shared.formatters.plain_text import PlainTextFormatter
 from personal_missions_constants import CONDITION_ICON
@@ -240,6 +242,51 @@ class ChallengePostBattleConditionPacker(PostBattleConditionPacker):
     def __init__(self):
         super(ChallengePostBattleConditionPacker, self).__init__()
         self.postBattleCondFormatter = ChallengePostBattleConditionsFormatter()
+
+    def _packConditions(self, conditions, event):
+        if conditions.classType == CLASS_TYPE.CONDITION_GROUP:
+            operation = conditions.getName()
+            condition, modifierCondition = self._splitModifierCondition(conditions.items, operation)
+            if condition is not None:
+                ctx = {'event': event}
+                return ([self._traversModifiedCondition(ctx, condition, modifierCondition)], operation)
+        return super(ChallengePostBattleConditionPacker, self)._packConditions(conditions, event)
+
+    def _traversConditionGroup(self, ctx, operation):
+        condition, modifierCondition = self._splitModifierCondition(ctx['data'], operation)
+        if condition is not None:
+            return self._traversModifiedCondition(ctx, condition, modifierCondition)
+        else:
+            return super(ChallengePostBattleConditionPacker, self)._traversConditionGroup(ctx, operation)
+
+    def _convertConditionIntoPreFormattedCondition(self, ctx):
+        modifierCondition = ctx.get('modifier')
+        if modifierCondition is None:
+            return super(ChallengePostBattleConditionPacker, self)._convertConditionIntoPreFormattedCondition(ctx)
+        else:
+            condition = ctx['data']
+            formatter = self.postBattleCondFormatter.getConditionFormatter(condition.getName())
+            return formatter.format(condition, ctx['event'], modifierCondition)
+
+    def _traversModifiedCondition(self, ctx, condition, modifierCondition):
+        return self._travers(dict(ctx, data=condition, modifier=modifierCondition))
+
+    def _splitModifierCondition(self, conditions, operation):
+        if operation != CONDITION_GROUP_AND or len(conditions) != 2:
+            return (None, None)
+        condition, modifierCondition = conditions
+        if self._isModifierCondition(condition):
+            condition, modifierCondition = modifierCondition, condition
+        if not self._isModifierCondition(modifierCondition) or not self._isModifiableCondition(condition):
+            return (None, None)
+        return (condition, modifierCondition)
+
+    def _isModifiableCondition(self, condition):
+        return condition.classType == CLASS_TYPE.CONDITION and not self._isModifierCondition(condition)
+
+    @staticmethod
+    def _isModifierCondition(condition):
+        return condition.classType == CLASS_TYPE.CONDITION and condition.getName() in CHALLENGES_MODIFIER_CONDITIONS
 
 
 def getDefaultBonusCondPacker():

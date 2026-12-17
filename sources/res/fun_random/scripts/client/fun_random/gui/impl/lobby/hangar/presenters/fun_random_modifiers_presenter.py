@@ -2,7 +2,7 @@ from __future__ import absolute_import
 from battle_modifiers.gui.impl.lobby.hangar.presenters.modifiers_presenter import ModifiersPresenter
 from fun_random.gui.feature.util.fun_mixins import FunSubModesWatcher
 from fun_random.gui.feature.util.fun_wrappers import hasDesiredSubMode
-from fun_random.gui.impl.lobby.tooltips.fun_random_domain_tooltip_view import FunRandomDomainTooltipView
+from fun_random.gui.impl.lobby.tooltips.fun_random_domain_tooltip_view import createFunDomainTooltip
 from gui.impl.gen import R
 
 class FunRandomModifiersPresenter(ModifiersPresenter, FunSubModesWatcher):
@@ -12,9 +12,9 @@ class FunRandomModifiersPresenter(ModifiersPresenter, FunSubModesWatcher):
         return self.getDesiredSubMode().getModifiersDataProvider()
 
     def createToolTipContent(self, event, contentID):
-        if contentID == R.views.battle_modifiers.lobby.tooltips.ModifiersDomainTooltipView():
+        if contentID == R.views.battle_modifiers.mono.lobby.tooltips.modifiers_domain_tooltip():
             modifiersDomain = event.getArgument('modifiersDomain')
-            return FunRandomDomainTooltipView(modifiersDomain)
+            return createFunDomainTooltip(modifiersDomain, self.getDesiredSubMode())
         return super(FunRandomModifiersPresenter, self).createToolTipContent(event, contentID)
 
     def _onLoading(self, *args, **kwargs):

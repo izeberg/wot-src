@@ -14,7 +14,7 @@ from comp7.gui.impl.gen.view_models.views.lobby.schedule_info_model import Sched
 class RootViewModel(ViewModel):
     __slots__ = ('onClose', )
 
-    def __init__(self, properties=11, commands=1):
+    def __init__(self, properties=12, commands=1):
         super(RootViewModel, self).__init__(properties=properties, commands=commands)
 
     @property
@@ -103,6 +103,12 @@ class RootViewModel(ViewModel):
     def setPageViewId(self, value):
         self._setNumber(10, value.value)
 
+    def getIsSeasonEnd(self):
+        return self._getBool(11)
+
+    def setIsSeasonEnd(self, value):
+        self._setBool(11, value)
+
     def _initialize(self):
         super(RootViewModel, self)._initialize()
         self._addViewModelProperty('sidebar', SidebarModel())
@@ -116,4 +122,5 @@ class RootViewModel(ViewModel):
         self._addViewModelProperty('yearlyStatisticsModel', YearlyStatisticsModel())
         self._addViewModelProperty('claimRewardsModel', ClaimRewardsModel())
         self._addNumberProperty('pageViewId')
+        self._addBoolProperty('isSeasonEnd', False)
         self.onClose = self._addCommand('onClose')

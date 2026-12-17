@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from account_helpers.AccountSettings import AccountSettings, MODE_SELECTOR_BATTLE_PASS_SHOWN
 from constants import ARENA_BONUS_TYPE

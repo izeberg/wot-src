@@ -195,6 +195,10 @@ package net.wg.gui.components.crosshairPanel
       {
       }
       
+      public function set altZoomPositionId(param1:int) : void
+      {
+      }
+      
       public function get autoloaderBoostParams() : BoostIndicatorStateParamsVO
       {
          return null;

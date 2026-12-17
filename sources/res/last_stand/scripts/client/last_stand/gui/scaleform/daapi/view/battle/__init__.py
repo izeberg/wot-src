@@ -18,7 +18,6 @@ def getContextMenuHandlers():
 
 def getViewSettings():
     from last_stand.gui.scaleform.daapi.view.battle.page import LastStandBattlePage
-    from gui.Scaleform.daapi.view.battle.shared import frag_correlation_bar
     from gui.Scaleform.daapi.view.battle.classic import team_bases_panel
     from gui.Scaleform.daapi.view.battle.classic import battle_end_warning_panel
     from gui.Scaleform.daapi.view.battle.shared import quest_progress_top_view
@@ -42,15 +41,16 @@ def getViewSettings():
     from last_stand.gui.scaleform.daapi.view.battle import battle_timers
     from last_stand.gui.scaleform.daapi.view.battle import stats_exchange
     from last_stand.gui.scaleform.daapi.view.battle.hint_panel.component import LSBattleHintPanel
+    from last_stand.gui.scaleform.daapi.view.battle.carousel_widget import CarouselWidget
     from gui.Scaleform.daapi.view.battle.shared import situation_indicators
     from last_stand.gui.scaleform.daapi.view.battle.obelisk_indicator import LSObeliskIndicator
+    from last_stand.gui.scaleform.daapi.view.battle.role_passive_panel import LSRolePassivePanel
     return (
      ViewSettings(VIEW_ALIAS.LAST_STAND_BATTLE_PAGE, LastStandBattlePage, getSwfExtensionUrl('last_stand', 'LastStandBattlePage.swf'), WindowLayer.VIEW, None, ScopeTemplates.DEFAULT_SCOPE),
      ViewSettings(BATTLE_VIEW_ALIASES.VEHICLE_MESSAGES, ls_messages.LSVehicleMessages, None, WindowLayer.UNDEFINED, None, None, ScopeTemplates.DEFAULT_SCOPE),
      ComponentSettings(BATTLE_VIEW_ALIASES.BATTLE_DAMAGE_LOG_PANEL, damage_log_panel.LSDamageLogPanel, ScopeTemplates.DEFAULT_SCOPE),
      ComponentSettings(BATTLE_VIEW_ALIASES.BATTLE_STATISTIC_DATA_CONTROLLER, stats_exchange.LSStatisticsDataController, ScopeTemplates.DEFAULT_SCOPE),
      ComponentSettings(BATTLE_VIEW_ALIASES.TEAM_BASES_PANEL, team_bases_panel.TeamBasesPanel, ScopeTemplates.DEFAULT_SCOPE),
-     ComponentSettings(BATTLE_VIEW_ALIASES.FRAG_CORRELATION_BAR, frag_correlation_bar.FragCorrelationBar, ScopeTemplates.DEFAULT_SCOPE),
      ComponentSettings(LS_BATTLE_VIEW_ALIASES.LS_PLAYERS_PANEL, LSPlayersPanel, ScopeTemplates.DEFAULT_SCOPE),
      ComponentSettings(BATTLE_VIEW_ALIASES.MINIMAP, LSMinimapComponent, ScopeTemplates.DEFAULT_SCOPE),
      ComponentSettings(BATTLE_VIEW_ALIASES.DAMAGE_PANEL, damage_panel.LSDamagePanel, ScopeTemplates.DEFAULT_SCOPE),
@@ -76,7 +76,9 @@ def getViewSettings():
      ComponentSettings(LS_BATTLE_VIEW_ALIASES.PROGRESS_BAR_BATTLE_HINT, battle_hint.DefenceProgressBarBattleHint, ScopeTemplates.DEFAULT_SCOPE),
      ComponentSettings(LS_BATTLE_VIEW_ALIASES.CONVOY_BATTLE_HINT, battle_hint.ConvoyProgressBarBattleHint, ScopeTemplates.DEFAULT_SCOPE),
      ComponentSettings(BATTLE_VIEW_ALIASES.SITUATION_INDICATORS, situation_indicators.SituationIndicators, ScopeTemplates.DEFAULT_SCOPE),
-     ComponentSettings(LS_BATTLE_VIEW_ALIASES.OBELISK, LSObeliskIndicator, ScopeTemplates.DEFAULT_SCOPE))
+     ComponentSettings(LS_BATTLE_VIEW_ALIASES.OBELISK, LSObeliskIndicator, ScopeTemplates.DEFAULT_SCOPE),
+     ComponentSettings(LS_BATTLE_VIEW_ALIASES.ROLE_PASSIVE_PANEL, LSRolePassivePanel, ScopeTemplates.DEFAULT_SCOPE),
+     ComponentSettings(LS_BATTLE_VIEW_ALIASES.CAROUSEL_WIDGET, CarouselWidget, ScopeTemplates.DEFAULT_SCOPE))
 
 
 def getBusinessHandlers():

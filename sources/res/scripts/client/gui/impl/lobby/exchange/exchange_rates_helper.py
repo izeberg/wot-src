@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from account_helpers import AccountSettings
 from account_helpers.AccountSettings import EXCHANGE_GOLD_RATE_DISCOUNT_ANIMATION_SHOWED, EXCHANGE_XP_RATE_DISCOUNT_ANIMATION_SHOWED
@@ -192,8 +193,7 @@ def fillAllDiscountsModel(allDiscountsModel, allLimitedDiscounts, selectedPrice,
         allDiscountsModel.addViewModel(discountModel)
         if selectedResource - discountAmount <= 0:
             break
-        else:
-            selectedResource -= discountAmount
+        selectedResource -= discountAmount
 
     return allDiscountsModel
 

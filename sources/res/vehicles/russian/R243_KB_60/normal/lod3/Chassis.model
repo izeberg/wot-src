@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-1.698541 -0.003542 -3.015214</min>
+		<max>1.698541 1.120660 3.178488</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/russian/R243_KB_60/normal/lod3/Chassis</nodefullVisual>
+	<parent>vehicles/russian/R243_KB_60/normal/lod4/Chassis</parent>
+	<extent>192.000000</extent>
+</root>

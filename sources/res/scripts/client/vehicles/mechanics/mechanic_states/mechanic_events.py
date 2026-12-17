@@ -11,7 +11,7 @@ class MechanicStatesEvents(ClientEventsContainer, IMechanicStatesEventsLogic):
     def __init__(self, component, tickInterval):
         super(MechanicStatesEvents, self).__init__()
         self.__componentRef = weakref.ref(component)
-        self.__mechanicState = None
+        self._mechanicState = None
         self.onStatePrepared = self._createLateEvent(self.__lateStatePrepared)
         self.onStateObservation = self._createLateEvent(self.__lateStateObservation)
         self.onStateTransition = self._createEvent()
@@ -19,7 +19,8 @@ class MechanicStatesEvents(ClientEventsContainer, IMechanicStatesEventsLogic):
         return
 
     def destroy(self):
-        self.__componentRef = self.__mechanicState = None
+        self.__componentRef = None
+        self._mechanicState = None
         super(MechanicStatesEvents, self).destroy()
         return
 
@@ -29,17 +30,17 @@ class MechanicStatesEvents(ClientEventsContainer, IMechanicStatesEventsLogic):
         super(MechanicStatesEvents, self).lateSubscribe(listener)
 
     def processStatePrepared(self):
-        if self.__mechanicState is not None:
+        if self._mechanicState is not None:
             return
         else:
-            self.__mechanicState = self._getComponent().getMechanicState()
-            self.onStatePrepared(self.__mechanicState)
+            self._mechanicState = self._getComponent().getMechanicState()
+            self.onStatePrepared(self._mechanicState)
             return
 
     def updateMechanicState(self, state):
-        if self._isStateTransition(self.__mechanicState, state):
-            self.onStateTransition(self.__mechanicState, state)
-        self.__mechanicState = state
+        if self._isStateTransition(self._mechanicState, state):
+            self.onStateTransition(self._mechanicState, state)
+        self._mechanicState = state
         self.onStateObservation(state)
 
     def _isStateTransition(self, prevState, newState):
@@ -55,18 +56,18 @@ class MechanicStatesEvents(ClientEventsContainer, IMechanicStatesEventsLogic):
         return MechanicStatesEventsDebugger(self, self._getComponent())
 
     def __lateStatePrepared(self, handler):
-        if self.__mechanicState is not None:
-            handler(self.__mechanicState)
+        if self._mechanicState is not None:
+            handler(self._mechanicState)
         return
 
     def __lateStateObservation(self, handler):
-        if self.__mechanicState is not None:
-            handler(self.__mechanicState)
+        if self._mechanicState is not None:
+            handler(self._mechanicState)
         return
 
     def __tickState(self):
-        if self.__mechanicState is not None:
-            self.onStateTick(self.__mechanicState)
+        if self._mechanicState is not None:
+            self.onStateTick(self._mechanicState)
         return
 
 

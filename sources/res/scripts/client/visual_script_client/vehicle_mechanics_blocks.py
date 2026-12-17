@@ -1,32 +1,36 @@
 from __future__ import absolute_import
-import logging, typing, BigWorld
-from constants import AUTORELOADER_SURGE_RESTRICTION, BUSTLE_FEED_SWITCH_ACCESS, OVERHEAT_GAIN_STATE, SIGHT_POINTER_COMMON_CONSTANTS, TARGET_DESIGNATOR_STATE
+import functools, logging, typing, BigWorld
+from constants import AUTORELOADER_SURGE_RESTRICTION, BUSTLE_FEED_SWITCH_ACCESS, MOBILITY_RAMMING_ENERGY_SOURCE, OVERHEAT_GAIN_STATE, SIGHT_POINTER_COMMON_CONSTANTS, TARGET_DESIGNATOR_STATE
 from events_handler import eventHandler
 from items.vehicle_mechanics_types import VehicleMechanicKeys
+from vehicles.mechanics.generic_mechanics.mobility_ramming import IMobilityRammingListenerLogic
 from vehicles.mechanics.generic_mechanics.wheeled_dash import IWheeledDashListenerLogic
 from vehicles.mechanics.mechanic_commands import IMechanicCommandsListenerLogic
-from vehicles.mechanics.mechanic_constants import VEHICLE_MECHANIC_USED_COMMANDS
+from vehicles.mechanics.mechanic_constants import VEHICLE_MECHANIC_USED_COMMANDS, VehicleMechanicCommand
 from visual_script.block import Block
 from visual_script.dependency import dependencyImporter
 from visual_script.misc import ASPECT
 from visual_script.slot_types import SLOT_TYPE
-from visual_script.vehicle_mechanics_blocks import AcceleratorStatusEnum, BustleFeedStateEnum, ConcentrationModeStateEnum, HeatingZonesGunEnum, LowChargeShotStateEnum, OverheatGainStateEnum, OverheatGunEnum, PhasedMechanicStateEnum, PowerModeStateEnum, PropellantGunEnum, RechargeableNitroStateEnum, SecondaryGunStateEnum, SightPointerStateEnum, StationaryReloadEnum, StationaryReloadLockEnum, TargetDesignatorStateEnum, TemperatureGunEnum, VehicleMechanicsMeta, VehicleSiegeStateEnum, WheeledDashDirectionEnum, ShellParamsSwitcherGunEnum, AutoreloaderSurgeStateEnum
-from visual_script_client.vehicle_mechanics_common import VehicleMechanicEventsBlock, VehicleMechanicLifeCycleEventsBlock, VehicleMechanicStateEventsBlock, VehicleSelectableMechanicEventsBlock
+from visual_script.vehicle_mechanics_blocks import AcceleratorStatusEnum, AutoreloaderSurgeStateEnum, BustleFeedStateEnum, ConcentrationModeStateEnum, HeatingZonesGunEnum, LowChargeShotStateEnum, MenacingGazeMarkStateEnum, OverheatGainStateEnum, OverheatGunEnum, PhasedMechanicStateEnum, PowerModeStateEnum, PropellantGunEnum, RechargeableNitroStateEnum, SecondaryGunStateEnum, ShellParamsSwitcherGunEnum, SightPointerStateEnum, StationaryReloadEnum, StationaryReloadLockEnum, TargetDesignatorStateEnum, TemperatureGunEnum, VehicleMechanicsMeta, VehicleSiegeStateEnum, WheeledDashDirectionEnum, SelfHPRecoveryInterruptReasonEnum
+from visual_script_client.vehicle_mechanics_common import VehicleMechanicEventsBlock, VehicleMechanicLifeCycleEventsBlock, VehicleMechanicMiscEventsBlock, VehicleMechanicStateEventsBlock, VehicleSelectableMechanicEventsBlock
 cgf_helpers, = dependencyImporter('cgf_common.cgf_helpers')
 if typing.TYPE_CHECKING:
     from typing import Any, List
-    from items.vehicle_mechanics_types import VehicleMechanicKey
     from AccuracyStacksController import AccuracyStacksState
+    from AutoreloaderSurgeController import AutoreloaderSurgeState
     from BattleFuryController import BattleFuryState
     from ChargeShotComponent import ChargeShotState
     from ConcentrationModeComponent import ConcentrationModeState
-    from vehicles.mechanics.generic_mechanics.bustle_feed import BustleFeedState
     from items.components.shared_components import ChargeShotParams
+    from items.vehicle_mechanics_types import VehicleMechanicKey
     from LowChargeShotController import LowChargeShotMechanicState
+    from MobilityRammingController import MobilityRammingState
     from OverheatStacksController import OverheatStacksState
     from PillboxSiegeComponent import PillboxSiegeModeState
     from PowerModeController import PowerModeState
     from RechargeableNitroController import RechargeableNitroState
+    from ReplaceableStacksController import ReplaceableStacksState
+    from ShellCalibrationController import ShellCalibrationModeState
     from SightPointerComponent import SightPointerState
     from StagedJetBoostersController import StagedJetBoostersState
     from StanceDanceController import StanceDanceState
@@ -34,15 +38,15 @@ if typing.TYPE_CHECKING:
     from SupportWeaponComponent import SupportWeaponState
     from TargetDesignatorController import TargetDesignatorState
     from TemperatureGunController import TemperatureGunMechanicState
+    from vehicles.mechanics.generic_mechanics.bustle_feed import BustleFeedState
+    from vehicles.mechanics.generic_mechanics.spec_boost_mode import SpecBoostModeMechanicState
+    from vehicles.mechanics.gun_mechanics.auxiliary_rocket_launcher import AuxiliaryRocketLauncherState
     from vehicles.mechanics.gun_mechanics.propellant_gun import IPropellantGunMechanicState
     from vehicles.mechanics.gun_mechanics.temperature.heating_zones_gun import IHeatingZonesGunMechanicState
     from vehicles.mechanics.gun_mechanics.temperature.overheat_gun import IOverheatGunComponentParams, IOverheatGunMechanicState
-    from vehicles.mechanics.mechanic_constants import VehicleMechanicCommand
+    from visual_script.block import DataOutputSlot
     from WheeledDashController import WheeledDashState
-    from vehicles.mechanics.gun_mechanics.auxiliary_rocket_launcher import AuxiliaryRocketLauncherState
-    from vehicles.mechanics.generic_mechanics.spec_boost_mode import SpecBoostModeMechanicState
-    from ShellCalibrationController import ShellCalibrationModeState
-    from AutoreloaderSurgeController import AutoreloaderSurgeState
+    from MenacingGazeController import MenacingGazeState
 _logger = logging.getLogger(__name__)
 
 class ServerTime(Block):
@@ -971,3 +975,181 @@ class OnCombatThrottleState(VehicleMechanicStateEventsBlock):
     def _onStateTransition(self, prevState, newState):
         self._prevState.setValue(prevState.state)
         self._state.setValue(newState.state)
+
+
+class OnMenacingGazeState(VehicleMechanicStateEventsBlock):
+
+    def __init__(self, *args, **kwargs):
+        super(OnMenacingGazeState, self).__init__(*args, **kwargs)
+        self._prevState = self._makeDataOutputSlot('prevState', PhasedMechanicStateEnum.slotType(), None)
+        self._state = self._makeDataOutputSlot('state', PhasedMechanicStateEnum.slotType(), None)
+        self._prevIsReady = self._makeDataOutputSlot('prevIsReady', SLOT_TYPE.BOOL, None)
+        self._isReady = self._makeDataOutputSlot('isReady', SLOT_TYPE.BOOL, None)
+        self._prevMarkState = self._makeDataOutputSlot('prevMarkState', MenacingGazeMarkStateEnum.slotType(), None)
+        self._markState = self._makeDataOutputSlot('markState', MenacingGazeMarkStateEnum.slotType(), None)
+        self._prevIsFocused = self._makeDataOutputSlot('prevIsFocused', SLOT_TYPE.BOOL, None)
+        self._isFocused = self._makeDataOutputSlot('isFocused', SLOT_TYPE.BOOL, None)
+        self._prevStage = self._makeDataOutputSlot('prevStage', SLOT_TYPE.INT, None)
+        self._stage = self._makeDataOutputSlot('stage', SLOT_TYPE.INT, None)
+        self._prevMarkTargetID = self._makeDataOutputSlot('prevMarkTargetID', SLOT_TYPE.INT, None)
+        self._markTargetID = self._makeDataOutputSlot('markTargetID', SLOT_TYPE.INT, None)
+        return
+
+    @classmethod
+    def _getVehicleMechanicKey(cls, initParams):
+        return VehicleMechanicKeys.MENACING_GAZE
+
+    def _onStatePrepared(self, state):
+        self.__forwardStateToVSE(state, state)
+
+    def _onStateObservation(self, state):
+        self.__forwardStateToVSE(state, state)
+
+    def _onStateTransition(self, prevState, newState):
+        self.__forwardStateToVSE(prevState, newState)
+
+    def __forwardStateToVSE(self, prevState, state):
+        self._prevState.setValue(prevState.state)
+        self._prevIsReady.setValue(prevState.isReady)
+        self._prevMarkState.setValue(prevState.mark.stateID)
+        self._prevIsFocused.setValue(prevState.mark.isFocused)
+        self._prevStage.setValue(prevState.mark.stage)
+        self._prevMarkTargetID.setValue(prevState.mark.targetID)
+        self._state.setValue(state.state)
+        self._isReady.setValue(state.isReady)
+        self._markState.setValue(state.mark.stateID)
+        self._isFocused.setValue(state.mark.isFocused)
+        self._stage.setValue(state.mark.stage)
+        self._markTargetID.setValue(state.mark.targetID)
+
+
+class OnMobilityRammingState(VehicleMechanicStateEventsBlock):
+
+    def __init__(self, *args, **kwargs):
+        super(OnMobilityRammingState, self).__init__(*args, **kwargs)
+        self._onActivated = self._makeEventOutputSlot('onActivated')
+        self._onDeactivated = self._makeEventOutputSlot('onDeactivated')
+        self._isActive = self._makeDataOutputSlot('isActive', SLOT_TYPE.BOOL, None)
+        self._isActive.setValue(False)
+        self._isDisabled = self._makeDataOutputSlot('isDisabled', SLOT_TYPE.BOOL, None)
+        self._isDisabled.setValue(False)
+        self._energy = self._makeDataOutputSlot('energy', SLOT_TYPE.FLOAT, None)
+        self._energy.setValue(0.0)
+        self._energySource = self._makeDataOutputSlot('energySource', SLOT_TYPE.INT, None)
+        self._energySource.setValue(MOBILITY_RAMMING_ENERGY_SOURCE.PASSIVE)
+        return
+
+    @classmethod
+    def _getVehicleMechanicKey(cls, initParams):
+        return VehicleMechanicKeys.MOBILITY_RAMMING
+
+    def _onStatePrepared(self, state):
+        self.__updateOutputs(state)
+        if state.isActive:
+            self._onActivated.call()
+
+    def _onStateObservation(self, state):
+        self.__updateOutputs(state)
+
+    def _onStateTransition(self, prevState, newState):
+        self.__updateOutputs(newState)
+        if newState.isActive == prevState.isActive:
+            return
+        if newState.isActive:
+            self._onActivated.call()
+        else:
+            self._onDeactivated.call()
+
+    def __updateOutputs(self, state):
+        self._isActive.setValue(state.isActive)
+        self._isDisabled.setValue(state.isDisabled)
+        self._energy.setValue(state.energy)
+        self._energySource.setValue(state.energySource)
+
+
+class OnMobilityRammingRam(VehicleMechanicMiscEventsBlock, IMobilityRammingListenerLogic):
+    _EVENTS_NAME = 'ram'
+
+    def __init__(self, *args, **kwargs):
+        super(OnMobilityRammingRam, self).__init__(*args, **kwargs)
+        self._onRammed = self._makeEventOutputSlot('onRammed')
+        self._ramPoint = self._makeDataOutputSlot('ramPoint', SLOT_TYPE.VECTOR3, None)
+        return
+
+    @classmethod
+    def _getVehicleMechanicKey(cls, initParams):
+        return VehicleMechanicKeys.MOBILITY_RAMMING
+
+    @eventHandler
+    def onRammed(self, ramPoint):
+        self._ramPoint.setValue(ramPoint)
+        self._onRammed.call()
+
+
+class OnReplaceableStacksState(VehicleMechanicStateEventsBlock):
+
+    def __init__(self, *args, **kwargs):
+        super(OnReplaceableStacksState, self).__init__(*args, **kwargs)
+        self._state = None
+        self.__proxiedAttributeSlots = {}
+        self.__makeDataOutputSlots()
+        self._onStacksCapHit = self._makeEventOutputSlot('onStacksCapHit')
+        return
+
+    def onFinishScript(self):
+        self._state = None
+        return
+
+    @classmethod
+    def _getVehicleMechanicKey(cls, initParams):
+        return VehicleMechanicKeys.REPLACEABLE_STACKS
+
+    def _onStatePrepared(self, state):
+        self._state = state
+
+    def _onStateObservation(self, state):
+        self._state = state
+
+    def _onStateTransition(self, prevState, newState):
+        self._state = newState
+
+    @eventHandler
+    def onStacksCapHit(self, state):
+        self._state = state
+        self._onStacksCapHit.call()
+
+    def __updateProxiedAttributeSlot(self, name, _):
+        self.__proxiedAttributeSlots[name].setValue(getattr(self._state, name))
+
+    def __makeDataOutputSlots(self):
+        for attrName, slotType in (
+         (
+          'damageStacks', SLOT_TYPE.INT),
+         (
+          'penetrationStacks', SLOT_TYPE.INT),
+         (
+          'maxStacks', SLOT_TYPE.INT)):
+            self.__proxiedAttributeSlots[attrName] = self._makeDataOutputSlot(attrName, slotType, functools.partial(self.__updateProxiedAttributeSlot, attrName))
+
+
+class OnSelfHPRecoveryState(VehicleMechanicStateEventsBlock):
+
+    def __init__(self, *args, **kwargs):
+        super(OnSelfHPRecoveryState, self).__init__(*args, **kwargs)
+        self._state = self._makeDataOutputSlot('state', PhasedMechanicStateEnum.slotType(), None)
+        self._interruptReason = self._makeDataOutputSlot('interruptReason', SelfHPRecoveryInterruptReasonEnum.slotType(), None)
+        return
+
+    @classmethod
+    def _getVehicleMechanicKey(cls, initParams):
+        return VehicleMechanicKeys.SELF_HP_RECOVERY
+
+    def _onStatePrepared(self, state):
+        self.__setState(state)
+
+    def _onStateTransition(self, prevState, newState):
+        self.__setState(newState)
+
+    def __setState(self, state):
+        self._state.setValue(state.state)
+        self._interruptReason.setValue(state.interruptReason)

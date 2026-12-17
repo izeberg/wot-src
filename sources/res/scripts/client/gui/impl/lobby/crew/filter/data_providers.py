@@ -1,5 +1,7 @@
+from __future__ import absolute_import
 import operator, random
 from collections import OrderedDict, namedtuple
+from future.utils import lfilter, viewvalues
 from typing import Optional
 import nations
 from Event import Event
@@ -196,29 +198,29 @@ class CompoundDataProvider(object):
         return len(self.__dataProviders)
 
     def reinit(self, *args, **kwargs):
-        for dataProvider in self.__dataProviders.itervalues():
+        for dataProvider in viewvalues(self.__dataProviders):
             dataProvider.reinit(*args, **kwargs)
 
     def update(self):
         self.__updatingCount += len(self)
-        for dataProvider in self.__dataProviders.itervalues():
+        for dataProvider in viewvalues(self.__dataProviders):
             dataProvider.update()
 
     def subscribe(self):
-        for dataProvider in self.__dataProviders.itervalues():
+        for dataProvider in viewvalues(self.__dataProviders):
             dataProvider.onDataChanged += self._onProviderDataChanged
 
     def unsubscribe(self):
-        for dataProvider in self.__dataProviders.itervalues():
+        for dataProvider in viewvalues(self.__dataProviders):
             dataProvider.onDataChanged -= self._onProviderDataChanged
 
     @property
     def itemsCount(self):
-        return sum(provider.itemsCount for provider in self.__dataProviders.itervalues())
+        return sum(provider.itemsCount for provider in viewvalues(self.__dataProviders))
 
     @property
     def initialItemsCount(self):
-        return sum(provider.initialItemsCount for provider in self.__dataProviders.itervalues())
+        return sum(provider.initialItemsCount for provider in viewvalues(self.__dataProviders))
 
     def _onProviderDataChanged(self):
         self.__updatingCount -= 1
@@ -253,9 +255,9 @@ class VehiclesDataProvider(FilterableItemsDataProvider):
         self.__vehicle = vehicle
         super(VehiclesDataProvider, self).reinit()
 
-    def updateRoot(self, vehicle):
-        self.__vehicle = vehicle
-        super(VehiclesDataProvider, self).updateRoot(vehicle)
+    def updateRoot(self, item):
+        self.__vehicle = item
+        super(VehiclesDataProvider, self).updateRoot(item)
 
     def _getFiltersList(self):
         return [
@@ -336,7 +338,7 @@ class JunkTankmenDataProvider(_TankmenSortCriteriaMixin, FilterableItemsDataProv
 
     def _itemsGetter(self, criteria, initial=False):
         items = self.itemsCache.items.getInventoryTankmenRO().values()
-        return filter(criteria, items)
+        return lfilter(criteria, items)
 
     def _getFiltersList(self):
         return [
@@ -408,7 +410,7 @@ class TankmenDataProvider(_TankmenSortCriteriaMixin, FilterableItemsDataProvider
         else:
             criteria = REQ_CRITERIA.NONE
             if GRADE_PREMIUM in grades:
-                criteria ^= REQ_CRITERIA.CUSTOM(lambda item: item.vehicleNativeDescr.type.isPremium)
+                criteria ^= REQ_CRITERIA.CUSTOM(lambda item: item.vehicleNativeVehType.isPremium)
             if GRADE_ELITE in grades:
                 criteria ^= REQ_CRITERIA.CUSTOM(lambda item: getattr(item.getVehicle(), 'isElite', False) and not getattr(item.getVehicle(), 'isPremium', False))
             if GRADE_PRIMARY in grades:
@@ -469,8 +471,7 @@ class TankmenDataProvider(_TankmenSortCriteriaMixin, FilterableItemsDataProvider
             items += self._getInventoryTankmen()
         if 'dismissed' in tankmenKinds:
             items += self._getDismissedTankmen()
-        items = filter(criteria, items)
-        return items
+        return lfilter(criteria, items)
 
     def _getInventoryTankmen(self):
         if self.__inventoryTankmen is None:
@@ -482,10 +483,6 @@ class TankmenDataProvider(_TankmenSortCriteriaMixin, FilterableItemsDataProvider
             dismissedTankmen = self.itemsCache.items.getDismissedTankmen().values()
             self.__dismissedTankmen = sorted(dismissedTankmen, key=operator.attrgetter('dismissedAt'), reverse=True)
         return self.__dismissedTankmen
-
-    def __applyFilters(self, items):
-        criteria = self._getFilterCriteria()
-        return filter(criteria, items)
 
 
 class RecruitsDataProvider(FilterableItemsDataProvider):
@@ -553,7 +550,7 @@ class RecruitsDataProvider(FilterableItemsDataProvider):
         items = []
         if 'recruit' in tankmenKinds:
             items += recruit_helper.getAllRecruitsInfo(sortByExpireTime=True)
-        return filter(criteria, items)
+        return lfilter(criteria, items)
 
 
 class TankmenChangeDataProvider(_BonusSkillsMixin, TankmenDataProvider):
@@ -625,7 +622,7 @@ class TankmenChangeDataProvider(_BonusSkillsMixin, TankmenDataProvider):
 
     def _getSortKeyCriteria(self):
         criteria = REQ_CRITERIA.CUSTOM(lambda item: self.__rolesOrder[item.role])
-        criteria |= REQ_CRITERIA.CUSTOM(lambda item: -int(item.vehicleNativeDescr.type.compactDescr == self.__vehicle.intCD))
+        criteria |= REQ_CRITERIA.CUSTOM(lambda item: -int(item.vehicleNativeVehType.compactDescr == self.__vehicle.intCD))
         criteria |= REQ_CRITERIA.CUSTOM(lambda item: -item.descriptor.getTotalSkillsProgressPercent(withFree=True))
         criteria |= REQ_CRITERIA.CUSTOM(lambda item: item.fullUserName)
         return criteria
@@ -650,7 +647,7 @@ class TankmenChangeDataProvider(_BonusSkillsMixin, TankmenDataProvider):
             items += self._getDismissedTankmen()
         elif 'tankman' in tankmenKinds:
             items += self._getInventoryTankmen()
-        items = filter(criteria, items)
+        items = lfilter(criteria, items)
         if self.__tankman and self.__tankman in items:
             items.remove(self.__tankman)
         return items
@@ -715,7 +712,7 @@ class RecruitsChangeDataProvider(_BonusSkillsMixin, RecruitsDataProvider):
         items = []
         if 'recruit' in tankmenKinds:
             items += recruit_helper.getAllRecruitsInfo(sortByExpireTime=True)
-        return filter(criteria, items)
+        return lfilter(criteria, items)
 
 
 class CrewSkinsDataProvider(FilterableItemsDataProvider):
@@ -820,7 +817,7 @@ class DocumentsDataProvider(FilterableItemsDataProvider):
         lastnames = getDocGroupValues(self.tankman, config, operator.attrgetter('lastNamesList'), config.getLastName)
         random.seed(self.__seed)
         items = [ self.Document(icon, random.choice(firstnames), random.choice(lastnames)) for icon in icons ]
-        return filter(criteria, items)
+        return lfilter(criteria, items)
 
 
 class MentorDataProvider(TankmenDataProvider):
@@ -848,8 +845,7 @@ class MentorDataProvider(TankmenDataProvider):
 
     def _itemsGetter(self, criteria, initial=False):
         items = self._getInventoryTankmen()
-        items = filter(criteria, items)
-        return items
+        return lfilter(criteria, items)
 
     def _getSortKeyCriteria(self):
         criteria = REQ_CRITERIA.CUSTOM(lambda item: -item.descriptor.totalXP())

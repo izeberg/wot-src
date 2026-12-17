@@ -1,4 +1,4 @@
-
+from __future__ import absolute_import
 
 class _EasyTankEquipCopyVehicle(object):
     __slots__ = ('__vehicle', )

@@ -1936,7 +1936,7 @@
 					<isLeft>true</isLeft>
 					<name>Track_VD_L0</name>
 					<forwardElastK>
-						0.65
+						0.74
 						<!--BW_String-->
 					</forwardElastK>
 					<backwardElastK>
@@ -1944,7 +1944,7 @@
 						<!--BW_String-->
 					</backwardElastK>
 					<offset>
-						-0.1
+						-0.04
 						<!--BW_String-->
 					</offset>
 				</node>
@@ -1952,7 +1952,7 @@
 					<isLeft>false</isLeft>
 					<name>Track_VD_R0</name>
 					<forwardElastK>
-						0.65
+						0.74
 						<!--BW_String-->
 					</forwardElastK>
 					<backwardElastK>
@@ -1960,7 +1960,7 @@
 						<!--BW_String-->
 					</backwardElastK>
 					<offset>
-						-0.1
+						-0.04
 						<!--BW_String-->
 					</offset>
 				</node>
@@ -1976,7 +1976,7 @@
 						<!--BW_String-->
 					</backwardElastK>
 					<offset>
-						-0.14
+						-0.04
 						<!--BW_String-->
 					</offset>
 				</node>
@@ -1992,7 +1992,7 @@
 						<!--BW_String-->
 					</backwardElastK>
 					<offset>
-						-0.14
+						-0.04
 						<!--BW_String-->
 					</offset>
 				</node>

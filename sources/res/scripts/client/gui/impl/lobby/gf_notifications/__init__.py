@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.lobby.gf_notifications.gf_notification_inject import GFNotificationInject
 from gui.impl.lobby.gf_notifications.utils import pushGFNotification
 from gui.impl.lobby.gf_notifications.constants import GFNotificationTemplates

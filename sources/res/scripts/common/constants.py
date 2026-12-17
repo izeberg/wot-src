@@ -833,7 +833,7 @@ class PREM_BONUS_TYPES:
 class PremiumConfigs(object):
     DAILY_BONUS = 'additionalBonus_config'
     PREM_QUESTS = 'premQuests_config'
-    PIGGYBANK = 'piggyBank_config'
+    PIGGY_BANK = 'piggyBank_config'
     IS_PREFERRED_MAPS_ENABLED = 'isPreferredMapsEnabled'
     PREFERRED_MAPS = 'preferredMaps_config'
     PREM_SQUAD = 'premSquad_config'
@@ -847,7 +847,6 @@ PLAYER_SUBSCRIPTIONS_CONFIG = 'player_subscriptions_config'
 IS_LOOT_BOXES_ENABLED = 'isLootBoxesEnabled'
 MAGNETIC_AUTO_AIM_CONFIG = 'magnetic_auto_aim_config'
 BATTLE_NOTIFIER_CONFIG = 'battle_notifier_config'
-BATTLE_ACHIEVEMENTS_CONFIG = 'battle_achievements_config'
 ACTIVE_TEST_CONFIRMATION_CONFIG = 'active_test_confirmation_config'
 TOURNAMENT_CONFIG = 'tournament_config'
 MISC_GUI_SETTINGS = 'misc_gui_settings'
@@ -903,6 +902,7 @@ class Configs(enum.Enum):
     CHALLENGES_CONFIG = 'challenges_config'
     PRE_BATTLE_HIGHLIGHTS_CONFIG = 'pbh_config'
     GAMEFACE_HUD_CONFIG = 'gameface_hud_config'
+    BATTLE_ACHIEVEMENTS_CONFIG = 'battle_achievements_config'
 
 
 INBATTLE_CONFIGS = [
@@ -1286,6 +1286,7 @@ class ATTACK_REASON(object):
     ULTIMATE = 'ultimate'
     OVERHEAT_EXECUTE = 'overheat_execute'
     HE_ROCKET = 'he_rocket'
+    HEAL = 'heal'
     NONE = 'none'
 
     @classmethod
@@ -1312,7 +1313,7 @@ ATTACK_REASONS = [
  ATTACK_REASON.CGF_WORLD, ATTACK_REASON.VEHICLE_EXPLOSION, ATTACK_REASON.BUNKER_DESTROYED,
  ATTACK_REASON.MINEFIELD_ZONE, ATTACK_REASON.BATTLESHIP, ATTACK_REASON.DESTROYER, ATTACK_REASON.DAMAGE_ZONE,
  ATTACK_REASON.ULTIMATE,
- ATTACK_REASON.OVERHEAT_EXECUTE, ATTACK_REASON.HE_ROCKET]
+ ATTACK_REASON.OVERHEAT_EXECUTE, ATTACK_REASON.HE_ROCKET, ATTACK_REASON.HEAL]
 ATTACK_REASON_INDICES = {value:index for index, value in enumerate(ATTACK_REASONS)}
 BOT_RAM_REASONS = (
  ATTACK_REASON.BRANDER_RAM, ATTACK_REASON.CLING_BRANDER_RAM)
@@ -3189,6 +3190,7 @@ class DUAL_GUN:
         COUNT = 4
 
 
+UNKNOWN_ENTITY_ID = 0
 UNKNOWN_VEHICLE_ID = 0
 UNKNOWN_RESPAWN_ID = -1
 UNKNOWN_GUN_INDEX = -1
@@ -4203,6 +4205,20 @@ class TARGET_DESIGNATOR_STATE:
     PRE_BATTLE = 3
 
 
+class MENACING_GAZE_MARK_STATE:
+    NOT_MARKED = 0
+    INCREASE = 1
+    DECREASE_DELAY = 2
+    DECREASE = 3
+    FULL = 4
+
+
+class MOBILITY_RAMMING_ENERGY_SOURCE(object):
+    PASSIVE = 0
+    NON_PEN_HIT = 1
+    PEN_HIT = 2
+
+
 VEHICLE_MIN_ABS_INITIAL_SPEED_IN_KM_PER_HOUR = 1
 VEHICLE_MIN_ABS_INITIAL_SPEED_IN_METERS_PER_SECOND = 0.1
 
@@ -4245,6 +4261,7 @@ class PHASED_MECHANIC_STATE:
     ACTIVE = 4
     DISABLED = 5
     EMPTY = 6
+    UNAVAILABLE = 7
 
     @classmethod
     def toString(cls, value):
@@ -4254,7 +4271,8 @@ class PHASED_MECHANIC_STATE:
            cls.READY: 'ready', 
            cls.ACTIVE: 'active', 
            cls.DISABLED: 'disabled', 
-           cls.EMPTY: 'empty'}.get(value)
+           cls.EMPTY: 'empty', 
+           cls.UNAVAILABLE: 'unavailable'}.get(value)
 
 
 class AcceleratorStatus(enum.IntEnum):
@@ -4372,3 +4390,19 @@ class BUSTLE_FEED_SWITCH_ACCESS:
     @staticmethod
     def isDisabled(status):
         return bool(status & BUSTLE_FEED_SWITCH_ACCESS.DISABLED)
+
+
+class SELF_HP_RECOVERY_INTERRUPT_REASON(enum.IntEnum):
+    NONE = 0
+    NATURAL = 1
+    MANUAL = 2
+    DAMAGE = 3
+    OTHER = 4
+
+    @classmethod
+    def toString(cls, value):
+        return {cls.NONE: 'reason not set', 
+           cls.NATURAL: 'successfully finished', 
+           cls.MANUAL: 'interrupted by user', 
+           cls.DAMAGE: 'interrupted by damage', 
+           cls.OTHER: 'interrupted by other reason'}.get(value)

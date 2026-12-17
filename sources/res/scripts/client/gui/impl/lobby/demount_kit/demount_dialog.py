@@ -1,6 +1,6 @@
+from __future__ import absolute_import
 import typing
 from gui.goodies.demount_kit import getDemountKitForOptDevice
-from gui.goodies.goodie_items import DemountKit
 from gui.impl import backport
 from gui.impl.dialogs.dialog_template import DialogTemplateView
 from gui.impl.dialogs.dialog_template_button import CancelButton, ConfirmButton
@@ -19,6 +19,7 @@ from skeletons.gui.game_control import IWalletController
 from skeletons.gui.shared import IItemsCache
 if typing.TYPE_CHECKING:
     from typing import Optional
+    from gui.goodies.goodie_items import DemountKit
     from gui.shared.gui_items.artefacts import OptionalDevice
 NOTHING = -1
 DEMOUNT_KIT = 0

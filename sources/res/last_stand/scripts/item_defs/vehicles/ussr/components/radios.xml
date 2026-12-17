@@ -5,6 +5,9 @@
 		<R113_LS_BOT>6005</R113_LS_BOT>
 		<Radio_R77_KV2_Mosquito_LS_BOT>6006</Radio_R77_KV2_Mosquito_LS_BOT>
 		<R113_LS_PLAYER>6007</R113_LS_PLAYER>
+		<R113_R73_KV4_LS_BOT>6000</R113_R73_KV4_LS_BOT>
+		<R113M_R148_Object_430_U_LS_BOT>6001</R113M_R148_Object_430_U_LS_BOT>
+		<R_123KR_R228_KR_1_LS_BOT>6002</R_123KR_R228_KR_1_LS_BOT>
 	</ids>
 	<shared>
 		<_12RT_LS_BOT>
@@ -59,5 +62,41 @@
 			<maxRegenHealth>150</maxRegenHealth>
 			<repairCost>3</repairCost>
 		</R113_LS_PLAYER>
+		<R113_R73_KV4_LS_BOT>
+			<userString>#last_stand.ussr_vehicles.extend:R113_R73_KV4_LS_BOT</userString>
+			<tags/>
+			<level>10</level>
+			<price>52200</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>700</distance>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>150</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</R113_R73_KV4_LS_BOT>
+		<R113M_R148_Object_430_U_LS_BOT>
+			<userString>#last_stand.ussr_vehicles.extend:R113M_R148_Object_430_U_LS_BOT</userString>
+			<tags/>
+			<level>10</level>
+			<price>52200</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>700</distance>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>150</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</R113M_R148_Object_430_U_LS_BOT>
+		<R_123KR_R228_KR_1_LS_BOT>
+			<userString>#last_stand.ussr_vehicles.extend:R_123KR_R228_KR_1_LS_BOT</userString>
+			<tags/>
+			<level>11</level>
+			<notInShop>true</notInShop>
+			<price>80000</price>
+			<weight>80</weight>
+			<distance>700</distance>
+			<maxHealth>250</maxHealth>
+			<maxRegenHealth>125</maxRegenHealth>
+			<repairCost>4</repairCost>
+		</R_123KR_R228_KR_1_LS_BOT>
 	</shared>
 </root>

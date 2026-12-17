@@ -47,6 +47,14 @@ package
       
       public static const INVITES_PREBATTLE_ALREADYJOINED_BATTLE_ROYALE:String = "#invites:invites/prebattle/alreadyJoined/BATTLE_ROYALE";
       
+      public static const INVITES_PREBATTLE_ALREADYJOINED_EVENT:String = "#invites:invites/prebattle/alreadyJoined/EVENT";
+      
+      public static const INVITES_PREBATTLE_ALREADYJOINED_EPIC:String = "#invites:invites/prebattle/alreadyJoined/EPIC";
+      
+      public static const INVITES_PREBATTLE_ALREADYJOINED_COMP7:String = "#invites:invites/prebattle/alreadyJoined/COMP7";
+      
+      public static const INVITES_PREBATTLE_ALREADYJOINED_COMP7_LIGHT:String = "#invites:invites/prebattle/alreadyJoined/COMP7_LIGHT";
+      
       public static const INVITES_TEXT_CREATORNAME:String = "#invites:invites/text/creatorName";
       
       public static const INVITES_TEXT_SQUAD:String = "#invites:invites/text/SQUAD";

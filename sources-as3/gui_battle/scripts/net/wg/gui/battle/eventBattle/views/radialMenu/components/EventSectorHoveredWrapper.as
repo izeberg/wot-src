@@ -1,6 +1,5 @@
 package net.wg.gui.battle.eventBattle.views.radialMenu.components
 {
-   import net.wg.data.constants.generated.BATTLEATLAS;
    import net.wg.gui.battle.components.BattleAtlasSprite;
    import net.wg.gui.battle.eventBattle.views.radialMenu.EventRadialMenu;
    import net.wg.gui.battle.views.radialMenu.components.SectorHoveredWrapper;
@@ -16,8 +15,6 @@ package net.wg.gui.battle.eventBattle.views.radialMenu.components
       public function EventSectorHoveredWrapper()
       {
          super();
-         this.ally.imageName = BATTLEATLAS.RADIAL_SINGLE_BG_ALLY_HOVER;
-         this.enemy.imageName = BATTLEATLAS.RADIAL_SINGLE_BG_ENEMY_HOVER;
       }
       
       public function setRadialState(param1:String) : void

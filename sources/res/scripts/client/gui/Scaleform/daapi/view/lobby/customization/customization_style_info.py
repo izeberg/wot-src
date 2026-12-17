@@ -6,7 +6,6 @@ from gui.ClientUpdateManager import g_clientUpdateManager
 from gui.Scaleform.daapi.view.lobby.customization.shared import getSuitableText
 from gui.Scaleform.daapi.view.meta.CustomizationStyleInfoMeta import CustomizationStyleInfoMeta
 from gui.shared.gui_items.gui_item_economics import ITEM_PRICE_EMPTY
-from gui.shared.utils.graphics import isRendererPipelineDeferred
 from gui.shared.view_helpers.blur_manager import CachedBlur
 from gui.customization.shared import C11nId, getTotalPurchaseInfo
 from gui.impl import backport
@@ -25,7 +24,6 @@ StyleInfoVO = namedtuple('StyleInfoVO', ('styleName', 'styleInfo', 'styleInfoBig
 ButtonVO = namedtuple('ButtonVO', ('enabled', 'label', 'disabledTooltip', 'visible'))
 ParamVO = namedtuple('ParamVO', ('iconSrc', 'paramText'))
 STYLE_INFO_BLUR_DELAY = 0.2
-BACKGROUND_ALPHA_FORWARD = 1.0
 BACKGROUND_ALPHA_DEFERRED = 0.5
 _INSERTION_OPEN_TAG = "<font size='16' face='$FieldFont' color='#E9E2BF'>"
 _INSERTION_OPEN_TAG_BIG = "<font size='18' face='$TitleFont' color='#E9E2BF'>"
@@ -253,5 +251,4 @@ class CustomizationStyleInfo(CustomizationStyleInfoMeta, CallbackDelayer):
             self.__blurRectId = self.__blur.addRect(blurRect)
 
     def __setBackgroundAlpha(self):
-        alpha = BACKGROUND_ALPHA_DEFERRED if isRendererPipelineDeferred() else BACKGROUND_ALPHA_FORWARD
-        self.as_setBackgroundAlphaS(alpha)
+        self.as_setBackgroundAlphaS(BACKGROUND_ALPHA_DEFERRED)

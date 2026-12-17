@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewFlags, ViewSettings
 from gui.impl.gen.view_models.views.lobby.collection.intro_view_model import IntroViewModel
 from gui.impl.pub import ViewImpl

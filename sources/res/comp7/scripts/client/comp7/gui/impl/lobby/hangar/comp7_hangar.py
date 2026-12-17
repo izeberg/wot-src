@@ -38,9 +38,9 @@ from gui.impl.lobby.hangar.presenters.space_interaction_presenter import SpaceIn
 from gui.impl.lobby.hangar.presenters.teaser_presenter import TeaserPresenter
 from gui.impl.lobby.hangar.presenters.utils import getMenuItems
 from comp7_core.gui.impl.lobby.hangar.presenters.comp7_core_vehicle_filters_presenter import Comp7CoreVehicleFiltersDataProvider
-from gui.impl.lobby.hangar.presenters.vehicle_inventory_presenter import VehicleInventoryPresenter
+from comp7.gui.impl.lobby.hangar.presenters.comp7_vehicle_inventory_presenter import Comp7VehicleInventoryPresenter
+from comp7.gui.impl.lobby.hangar.presenters.comp7_vehicles_statistics_presenter import Comp7VehiclesStatisticsPresenter
 from gui.impl.lobby.hangar.presenters.vehicle_menu_presenter import VehicleMenuPresenter
-from gui.impl.lobby.hangar.presenters.vehicle_statistics_presenter import VehiclesStatisticsPresenter
 from comp7.gui.impl.lobby.hangar.presenters.comp7_vehicles_info_presenter import Comp7VehiclesInfoPresenter
 from gui.impl.lobby.hangar.random.random_hangar import RANDOM_HANGAR_SOUND_SPACE
 from gui.impl.pub import WindowImpl
@@ -97,11 +97,11 @@ class Comp7Hangar(ViewComponent[RouterModel], IRoutableView):
         hangar = R.aliases.hangar.shared
         comp7Hangar = R.aliases.comp7.shared
         return {hangar.VehiclesInfo(): lambda : Comp7VehiclesInfoPresenter(self.__vehicleFilter), 
-           hangar.VehiclesStatistics(): lambda : VehiclesStatisticsPresenter(self.__vehicleFilter, self.__accountStyles), 
+           hangar.VehiclesStatistics(): lambda : Comp7VehiclesStatisticsPresenter(self.__vehicleFilter, self.__accountStyles), 
            hangar.Loadout(): Comp7LoadoutPresenter, 
            hangar.Crew(): CrewPresenter, 
            hangar.VehicleParams(): HangarVehicleParamsPresenter, 
-           hangar.VehiclesInventory(): lambda : VehicleInventoryPresenter(self.__vehicleFilter), 
+           hangar.VehiclesInventory(): lambda : Comp7VehicleInventoryPresenter(self.__vehicleFilter), 
            hangar.VehicleFilters(): lambda : Comp7CoreVehicleFiltersDataProvider(self.__carouselFilter), 
            hangar.MainMenu(): lambda : MainMenuPresenter(getMenuItems()), 
            hangar.VehicleMenu(): VehicleMenuPresenter, 

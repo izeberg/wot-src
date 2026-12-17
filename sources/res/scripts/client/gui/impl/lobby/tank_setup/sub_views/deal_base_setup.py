@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from BWUtil import AsyncReturn
 from gui.impl.lobby.tank_setup.configurations.base import BaseDealPanel
 from gui.impl.lobby.tank_setup.sub_views.base_setup import BaseSetupSubView
@@ -20,7 +21,7 @@ class DealBaseSetupSubView(BaseSetupSubView):
         result = True
         if self._asyncActionLock.isLocked:
             raise AsyncReturn(False)
-        elif self._interactor.hasChanged():
+        if self._interactor.hasChanged():
             dialogResult = yield wg_await(self._asyncActionLock.tryAsyncCommand(self._interactor.showExitConfirmDialog))
             if dialogResult is None or dialogResult.busy:
                 raise AsyncReturn(False)

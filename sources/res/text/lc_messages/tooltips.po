@@ -9,6 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 msgid "Calendar/nextMonth"
 msgstr "Нажмите, чтобы перейти к следующему месяцу."
@@ -8345,6 +8346,20 @@ msgstr "?empty?"
 msgid "notrecruitedtankman/girls_und_panzer_tsuchiya/label"
 msgstr "?empty?"
 
+msgid "notrecruitedtankman/ho27_men/desc"
+msgstr ""
+"Кого он только не играл! Стив Бушеми — настоящая легенда независимого кино. "
+"Его любят во всём мире за искренность и уязвимость, которые он привносит в "
+"каждый свой неординарный образ. Теперь он пробует себя в качестве танкового "
+"командира в «Новогоднем наступлении 2027» — и можно не сомневаться, что его "
+"портфолио пополнится ещё одной культовой ролью."
+
+msgid "notrecruitedtankman/ho27_men/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ho27_men/label"
+msgstr "Новогоднее наступление 2027"
+
 msgid "notrecruitedtankman/howToGet"
 msgstr "Как получить:"
 
@@ -9080,6 +9095,73 @@ msgstr "Достичь указанного уровня атмосферы пр
 msgid "notrecruitedtankman/ny26defaultGirl/label"
 msgstr "Новогоднее наступление 2026"
 
+msgid "notrecruitedtankman/ny27_girl_1/desc"
+msgstr ""
+"Выдавалась в награду за достижение определённого уровня атмосферы праздника "
+"в событии «Новогоднее наступление 2027». У девушки-танкиста изучено «Боевое "
+"братство», а также достаточно опыта для изучения дополнительного навыка на "
+"выбор."
+
+msgid "notrecruitedtankman/ny27_girl_1/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ny27_girl_1/label"
+msgstr "Новогоднее наступление 2027"
+
+msgid "notrecruitedtankman/ny27_girl_2/desc"
+msgstr ""
+"Выдавалась в награду за достижение определённого уровня атмосферы праздника "
+"в событии «Новогоднее наступление 2027». У девушки-танкиста изучено «Боевое "
+"братство», а также достаточно опыта для изучения дополнительного навыка на "
+"выбор."
+
+msgid "notrecruitedtankman/ny27_girl_2/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ny27_girl_2/label"
+msgstr "Новогоднее наступление 2027"
+
+msgid "notrecruitedtankman/ny27_girl_3/desc"
+msgstr ""
+"Выдавалась в награду за достижение определённого уровня атмосферы праздника "
+"в событии «Новогоднее наступление 2027». У девушки-танкиста изучено «Боевое "
+"братство», а также достаточно опыта для изучения дополнительного навыка на "
+"выбор."
+
+msgid "notrecruitedtankman/ny27_girl_3/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ny27_girl_3/label"
+msgstr "Новогоднее наступление 2027"
+
+msgid "notrecruitedtankman/ny27_girl_4/desc"
+msgstr ""
+"Выдавалась в награду за достижение определённого уровня атмосферы праздника "
+"в событии «Новогоднее наступление 2027». У девушки-танкиста изучено «Боевое "
+"братство», а также достаточно опыта для изучения дополнительного навыка на "
+"выбор."
+
+msgid "notrecruitedtankman/ny27_girl_4/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ny27_girl_4/label"
+msgstr "Новогоднее наступление 2027"
+
+msgid "notrecruitedtankman/ny27defaultGirl/desc"
+msgstr ""
+"Девушка-танкист выдаётся на определённом уровне атмосферы праздника. У неё "
+"изучено «Боевое братство» и достаточно опыта для изучения ещё одного навыка "
+"на выбор."
+
+msgid "notrecruitedtankman/ny27defaultGirl/event"
+msgstr "Новогоднее наступление 2027"
+
+msgid "notrecruitedtankman/ny27defaultGirl/howToGetInfo"
+msgstr "Достичь указанного уровня атмосферы праздника."
+
+msgid "notrecruitedtankman/ny27defaultGirl/label"
+msgstr "Новогоднее наступление 2027"
+
 msgid "notrecruitedtankman/offspring_commander/desc"
 msgstr ""
 "Неутомимый и харизматичный вокалист, талантливый гитарист и просто отличный "
@@ -9388,6 +9470,21 @@ msgstr "Собрать гоночную коллекцию «Виталий Ол
 msgid "notrecruitedtankman/race19_commanderC/label"
 msgstr "Уникальный командир"
 
+msgid "notrecruitedtankman/scuba_diver/desc"
+msgstr ""
+"«И вы называете это давлением?». Якуб Козак заслужил свои нашивки в "
+"засекреченных глубоководных операциях задолго до того, как впервые забрался "
+"в башню танка. Методичный и дисциплинированный, он освоился в новом деле "
+"быстрее, чем можно было ожидать. Если вы способны сохранять спокойствие, "
+"когда видимость на нуле, а дыхательная смесь на исходе, то одна сбитая "
+"гусеница вряд ли заставит вас нервничать."
+
+msgid "notrecruitedtankman/scuba_diver/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/scuba_diver/label"
+msgstr "?empty?"
+
 msgid "notrecruitedtankman/servicewoman/desc"
 msgstr ""
 "Какое бы задание ни получила Ядвига Волошин, она бралась за него с "
@@ -9403,6 +9500,21 @@ msgid "notrecruitedtankman/servicewoman/howToGetInfo"
 msgstr "?empty?"
 
 msgid "notrecruitedtankman/servicewoman/label"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ski_trooper/desc"
+msgstr ""
+"Товарищи по экипажу часто шутили, что Калеви Ярвинен чувствует себя на лыжах"
+" увереннее, чем на собственных ногах. К счастью, его это вполне устраивало. "
+"На службе в лыжном подразделении его будни почти не отличались от выходных: "
+"он часами исследовал бескрайнюю заснеженную глушь, которую теперь знает как "
+"свои пять пальцев. Всегда находчивому Калеви достаточно лишь верного ножа "
+"пуукко, чтобы обустроиться практически где угодно."
+
+msgid "notrecruitedtankman/ski_trooper/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ski_trooper/label"
 msgstr "?empty?"
 
 msgid "notrecruitedtankman/skillsTitle"
@@ -9774,6 +9886,34 @@ msgstr "?empty?"
 
 msgid "notrecruitedtankman/tankmen_bp1006_6/label"
 msgstr "Боевой пропуск: RoboCop"
+
+msgid "notrecruitedtankman/tankmen_bp1007_1/desc"
+msgstr ""
+"Если и есть время года прекраснее зимы, то этот парень о нём не слышал. "
+"Магия в воздухе, чувство единения, эгг-ног — всё это согревает душу. Эти "
+"пиджаки хотят отменить Рождество, потому что им не нравится, когда другие "
+"веселятся? Пусть только попробуют. Пока этот отрывной фанат праздников "
+"здесь, дух Рождества не умрёт. САНТА ЖЖЁТ, ДЕТКА!"
+
+msgid "notrecruitedtankman/tankmen_bp1007_1/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/tankmen_bp1007_1/label"
+msgstr "Новогоднее наступление 2027"
+
+msgid "notrecruitedtankman/tankmen_bp1007_2/desc"
+msgstr ""
+"Магнат кабельного телевидения мистер Хартли в этот праздничный сезон хочет "
+"одного — нового рекорда по просмотрам. Но Рождество всё ближе, а рейтинги "
+"его передачи «Последние новости» всё ещё на дне. Чтобы всё изменить, нужна "
+"сенсация года... Хорошо, что Хартли никогда не позволял правде встать на "
+"пути хорошего сюжета."
+
+msgid "notrecruitedtankman/tankmen_bp1007_2/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/tankmen_bp1007_2/label"
+msgstr "Новогоднее наступление 2027"
 
 msgid "notrecruitedtankman/tankmen_bp10_1/desc"
 msgstr ""
@@ -12329,6 +12469,76 @@ msgstr "Уникальный член экипажа"
 msgid "notrecruitedtankman/useBefore"
 msgstr "Доступно до: %(date)s"
 
+msgid "notrecruitedtankman/wdr26_1/desc"
+msgstr ""
+"Через перископ танка и в свой верный тактический бинокль Станислав "
+"Гавронский повидал всё, что только можно в танковых боях, и вышел из всех "
+"передряг, даже не опалив усов. Богатый опыт научил его быть готовым к любому"
+" развитию событий, а врождённое чутьё помогает безошибочно выбирать момент "
+"для атаки и всегда на шаг опережать противника."
+
+msgid "notrecruitedtankman/wdr26_1/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/wdr26_1/label"
+msgstr "Заслуженная награда"
+
+msgid "notrecruitedtankman/wdr26_2/desc"
+msgstr ""
+"На первый взгляд Фабрицио Манчини кажется воплощением непринуждённости и "
+"уверенности, с которой даже самые сложные манёвры на поле боя выглядят сущим"
+" пустяком. Но за этой обманчивой естественностью стоят годы упорных "
+"тренировок, железная дисциплина и несколько счастливых спасений от очень "
+"мощных взрывов."
+
+msgid "notrecruitedtankman/wdr26_2/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/wdr26_2/label"
+msgstr "Заслуженная награда"
+
+msgid "notrecruitedtankman/wdr26_3/desc"
+msgstr ""
+"Роберт Маккиннон — мастер на все руки в танковом деле. За свою долгую и "
+"славную службу он успел проявить себя практически в каждой боевой роли: от "
+"дерзких разведывательных вылазок на лёгких танках до жёстких лобовых "
+"столкновений на тяжёлых. Каким бы ни был приказ, на Маккиннона можно "
+"положиться: он доведёт дело до победного конца."
+
+msgid "notrecruitedtankman/wdr26_3/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/wdr26_3/label"
+msgstr "Заслуженная награда"
+
+msgid "notrecruitedtankman/wdr26_4/desc"
+msgstr ""
+"Ветеран множества дерзких штурмов, Ло Чжихуа лучше всего чувствует себя в "
+"гуще событий. Будь то смелая контратака, ближний бой с несколькими "
+"противниками или продвижение под шквальным огнём, невозмутимый Ло всегда "
+"выходит из боя невредимым и, как всегда, безупречно одетым."
+
+msgid "notrecruitedtankman/wdr26_4/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/wdr26_4/label"
+msgstr "Заслуженная награда"
+
+msgid "notrecruitedtankman/wdr26_5/desc"
+msgstr ""
+"В своё время Гельмут Ланг прославился как выдающийся снайпер и до сих пор "
+"пользуется благоговейным уважением союзников и невольным почтением "
+"противников, находясь далеко за пределами поля боя. Давно сменив боевое "
+"отделение на командный центр, теперь он оттачивает искусство составления "
+"боевых планов, таких же тщательно просчитанных и сокрушительно точных, "
+"какими всегда были его снайперские выстрелы с дальних дистанций."
+
+msgid "notrecruitedtankman/wdr26_5/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/wdr26_5/label"
+msgstr "Заслуженная награда"
+
 msgid "notrecruitedtankman/wt2021_boss/desc"
 msgstr ""
 "Выдающийся немецкий инженер, конструктор передового вооружения и защитных "
@@ -12713,8 +12923,8 @@ msgstr "Уникальный набор камуфляжных схем"
 
 msgid "personalMissions/awards/camouflageOnly/body"
 msgstr ""
-"Набор из 3 камуфляжных схем (летняя, зимняя и пустынная), доступный для "
-"бесплатного нанесения на наградную машину."
+"Набор из трёх камуфляжных схем (летняя, зимняя и пустынная), которые можно "
+"бесплатно нанести на наградную технику."
 
 msgid "personalMissions/awards/camouflageOnly/header"
 msgstr "Уникальный набор камуфляжных схем"
@@ -13464,6 +13674,20 @@ msgid "quests/bonuses/token/body"
 msgstr ""
 "Данная марка — наградной элемент, необходимый для выполнения определённой "
 "боевой задачи."
+
+msgid "quests/bonuses/token/challengeAccess/body"
+msgstr ""
+"«Вызов» состоит из цепочек сложных задач с ценными наградами для тех, кто их"
+" выполнит."
+
+msgid "quests/bonuses/token/challengeAccess/header"
+msgstr "Вызов: {{challengeName}}"
+
+msgid "quests/bonuses/token/challengeAccess/missions"
+msgid_plural "plural/quests/bonuses/token/challengeAccess/missions"
+msgstr[0] "{{count}} задача"
+msgstr[1] "{{count}} задачи"
+msgstr[2] "{{count}} задач"
 
 msgid "quests/bonuses/token/crew_bonus_x3/body"
 msgstr ""
@@ -14652,6 +14876,31 @@ msgstr "Базовые:"
 msgid "shell/mechanics/lowChargeShot/paramsHeader/specific"
 msgstr "Изменённые:"
 
+msgid "shell/mechanics/menacingGaze/description"
+msgstr ""
+"Отметьте машину противника, чтобы повысить точность и урон ваших выстрелов."
+
+msgid "shell/mechanics/menacingGaze/footnote/abilityStage"
+msgstr " зависит от уровня сопровождения"
+
+msgid "shell/mechanics/menacingGaze/paramsHeader/basic"
+msgstr "Базовые:"
+
+msgid "shell/mechanics/menacingGaze/paramsHeader/specific"
+msgstr "Улучшенные:"
+
+msgid "shell/mechanics/replaceableStacks/description"
+msgstr "?empty?"
+
+msgid "shell/mechanics/replaceableStacks/footnote/boostLevel"
+msgstr "?empty?"
+
+msgid "shell/mechanics/replaceableStacks/footnote/boostLevelDistance"
+msgstr "?empty?"
+
+msgid "shell/mechanics/replaceableStacks/infoBlock"
+msgstr "?empty?"
+
 msgid "shell/mechanics/shellCalibration/description"
 msgstr ""
 "Регулируемый взрыватель увеличивает средний урон или бронепробиваемость."
@@ -14890,6 +15139,12 @@ msgstr ""
 
 msgid "soundQualityOn/header"
 msgstr "Низкое качество"
+
+msgid "specialMechanics/replaceableStacks/avgDamage"
+msgstr "?empty?"
+
+msgid "specialMechanics/replaceableStacks/avgPiercingPower"
+msgstr "?empty?"
 
 msgid "specialMechanics/shellCalibration/avgDamage"
 msgstr ""
@@ -15680,6 +15935,119 @@ msgstr ""
 "Предельный угол, на который могут быть повёрнуты колёса. Влияет на "
 "манёвренность машины и её управляемость."
 
+msgid "tank_params/desc/menacingGazeAbilityCooldown"
+msgstr "Время до повторного использования системы."
+
+msgid "tank_params/desc/menacingGazeAbilityDuration"
+msgstr ""
+"Стандартное время действия системы, если после её активации не "
+"предпринимается никаких дальнейших действий."
+
+msgid "tank_params/desc/menacingGazeAverageDamage"
+msgstr ""
+"Среднее значение урона, наносимого базовым снарядом при пробитии брони на "
+"максимальном уровне сопровождения. Разброс урона составляет от –25% до +25% "
+"от среднего значения."
+
+msgid "tank_params/desc/menacingGazeAverageDamagePerLevel"
+msgstr ""
+"Среднее увеличение урона, наносимого базовым снарядом при пробитии брони, за"
+" каждый уровень сопровождения."
+
+msgid "tank_params/desc/menacingGazeDispersion"
+msgstr ""
+"Уменьшение разброса орудия на максимальном уровне сопровождения. Показывает,"
+" на сколько метров снаряд может отклониться от точки прицеливания за каждые "
+"100 метров расстояния до цели."
+
+msgid "tank_params/desc/menacingGazeDispersionPerLevel"
+msgstr ""
+"Среднее уменьшение разброса орудия за каждый уровень сопровождения. "
+"Показывает, на сколько метров снаряд может отклониться от точки прицеливания"
+" за каждые 100 метров расстояния до цели."
+
+msgid "tank_params/desc/menacingGazeLevelDecreaseDelay"
+msgstr ""
+"Время, в течение которого можно не наводить прицел на отмеченную машину "
+"противника, прежде чем уровень сопровождения начнёт снижаться."
+
+msgid "tank_params/desc/menacingGazeLevelDecreaseTime"
+msgstr "Время сохранения уровня сопровождения до его снижения."
+
+msgid "tank_params/desc/menacingGazeLevelObtainTime"
+msgstr ""
+"Время, в течение которого необходимо наводить прицел на отмеченную машину "
+"противника для получения уровня сопровождения."
+
+msgid "tank_params/desc/menacingGazeLevelPerHit"
+msgstr ""
+"Количество уровней сопровождения, получаемых за каждое попадание снарядом по"
+" отмеченной машине противника."
+
+msgid "tank_params/desc/menacingGazeMaximumLevel"
+msgstr ""
+"Максимальное количество уровней сопровождения, которое можно получить при "
+"наведении прицела на машину противника или при попадании по ней."
+
+msgid "tank_params/desc/mobilityRammingChargePerHit"
+msgstr ""
+"Заряд, получаемый за каждое попадание по машине противника без пробития "
+"брони."
+
+msgid "tank_params/desc/mobilityRammingChargePerPenetration"
+msgstr "Заряд, получаемый за каждое пробитие брони противника."
+
+msgid "tank_params/desc/mobilityRammingDamageAbsorption"
+msgstr "Снижение урона от тарана при активированной системе."
+
+msgid "tank_params/desc/mobilityRammingDuration"
+msgstr "Время действия системы после активации."
+
+msgid "tank_params/desc/mobilityRammingEffectDuration"
+msgstr ""
+"Время действия таранного эффекта, снижающего мобильность и скорость "
+"перезарядки противника."
+
+msgid "tank_params/desc/mobilityRammingEffectEnginePower"
+msgstr ""
+"Штраф к мощности двигателя противника, накладываемый таранным эффектом."
+
+msgid "tank_params/desc/mobilityRammingEffectGunReload"
+msgstr ""
+"Штраф к скорости перезарядки противника, накладываемый таранным эффектом."
+
+msgid "tank_params/desc/mobilityRammingEffectReverseSpeed"
+msgstr ""
+"Штраф к максимальной скорости движения назад у противника, накладываемый "
+"таранным эффектом."
+
+msgid "tank_params/desc/mobilityRammingEffectTopSpeed"
+msgstr ""
+"Штраф к максимальной скорости движения вперёд у противника, накладываемый "
+"таранным эффектом."
+
+msgid "tank_params/desc/mobilityRammingEffectTraverseSpeed"
+msgstr ""
+"Штраф к скорости поворота шасси противника, накладываемый таранным эффектом."
+
+msgid "tank_params/desc/mobilityRammingEnginePower"
+msgstr "Бонус к мощности двигателя, обеспечиваемый системой."
+
+msgid "tank_params/desc/mobilityRammingInitialCharge"
+msgstr "Заряд системы в начале боя."
+
+msgid "tank_params/desc/mobilityRammingReverseSpeed"
+msgstr "Бонус к максимальной скорости назад, обеспечиваемый системой."
+
+msgid "tank_params/desc/mobilityRammingTimeToFullCharge"
+msgstr "Время, необходимое для полной зарядки системы."
+
+msgid "tank_params/desc/mobilityRammingTopSpeed"
+msgstr "Бонус к максимальной скорости вперёд, обеспечиваемый системой."
+
+msgid "tank_params/desc/mobilityRammingTraverseSpeed"
+msgstr "Штраф к скорости поворота ходовой, накладываемый системой."
+
 msgid "tank_params/desc/movementTraverseDispersionTurbo"
 msgstr "Штраф к разбросу в движении в турбо-режиме."
 
@@ -15875,6 +16243,30 @@ msgid "tank_params/desc/secondaryTotalBurstSize"
 msgstr ""
 "Количество снарядов, доступных для вспомогательного орудия во время "
 "активации."
+
+msgid "tank_params/desc/selfHPRecoveryAbilityUsesPerBattle"
+msgstr "Количество доступных активаций системы за бой."
+
+msgid "tank_params/desc/selfHPRecoveryCooldown"
+msgstr "Время до повторного использования системы."
+
+msgid "tank_params/desc/selfHPRecoveryGunLoadingTime"
+msgstr "Время перезарядки орудия после выстрела во время ремонта."
+
+msgid "tank_params/desc/selfHPRecoveryGunTraverseSpeed"
+msgstr ""
+"Количество градусов в секунду, на которое орудие перемещается в пределах "
+"сектора обстрела во время ремонта."
+
+msgid "tank_params/desc/selfHPRecoveryPointRestore"
+msgstr ""
+"Количество очков прочности, восстанавливаемых при каждом использовании "
+"системы."
+
+msgid "tank_params/desc/selfHPRecoveryUptime"
+msgstr ""
+"Время, необходимое системе для восстановления прочности машины и ремонта "
+"повреждённых модулей."
 
 msgid "tank_params/desc/shellCalibrationAvgDamage"
 msgstr "Бонус к урону после успешного пробития брони противника."
@@ -16808,6 +17200,12 @@ msgstr "%(timeLeft)s до сброса лимита заработка бон"
 
 msgid "vehicleCrystal/limitStatus/progress/description"
 msgstr "%(current)s / %(max)s Недельный лимит заработка бон"
+
+msgid "vehicleFreeXpReserve/description"
+msgstr "Лимит хранилища свободного опыта"
+
+msgid "vehicleFreeXpReserve/limitReached"
+msgstr "Достигнут лимит хранилища св. опыта"
 
 msgid "vehicleIgr/days"
 msgstr "До завершения акции дней: %(days)s"

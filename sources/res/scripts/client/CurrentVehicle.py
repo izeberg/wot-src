@@ -51,10 +51,13 @@ class _CachedVehicle(object):
     def init(self):
         self._addListeners()
 
-    def destroy(self):
+    def fini(self):
         self._eManager.clear()
-        self._clearChangeCallback()
         self._removeListeners()
+        self.destroy()
+
+    def destroy(self):
+        self._clearChangeCallback()
 
     def selectVehicle(self, vehInvID=0, callback=None, waitingOverlapsUI=False):
         raise NotImplementedError
@@ -145,13 +148,16 @@ class _CurrentVehicle(_CachedVehicle):
         self.selectVehicle(prbVehicle or storedVehInvID)
         self.__updateBattleRoyaleData()
 
-    def destroy(self):
-        super(_CurrentVehicle, self).destroy()
-        self.__vehInvID = 0
+    def fini(self):
+        super(_CurrentVehicle, self).fini()
         self.hangarSpace.removeVehicle()
         if self.hangarSpace.spaceInited and not self.hangarSpace.space.getVehicleEntity():
             self.hangarSpace.resetLastUpdatedVehicle()
         self.selectNoVehicle()
+
+    def destroy(self):
+        super(_CurrentVehicle, self).destroy()
+        self.__vehInvID = 0
 
     def onIgrTypeChanged(self, *args):
         if self.isPremiumIGR():
@@ -546,6 +552,10 @@ class _CurrentPreviewVehicle(_CachedVehicle):
         self.onHeroStateUpdated = Event(self._eManager)
         return
 
+    def init(self):
+        super(_CurrentPreviewVehicle, self).init()
+        self.resetAppearance()
+
     def destroy(self):
         super(_CurrentPreviewVehicle, self).destroy()
         self.__isHeroTank = False
@@ -553,10 +563,6 @@ class _CurrentPreviewVehicle(_CachedVehicle):
         self.__defaultItem = None
         self.__vehAppearance = None
         return
-
-    def init(self):
-        super(_CurrentPreviewVehicle, self).init()
-        self.resetAppearance()
 
     def refreshModel(self, outfit=None):
         pass

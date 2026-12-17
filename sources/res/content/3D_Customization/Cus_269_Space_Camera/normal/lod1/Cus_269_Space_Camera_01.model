@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_269_Space_Camera/normal/lod2/Cus_269_Space_Camera_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.203498 -0.080471 -0.181268</min>
+		<max>0.084007 0.564946 0.266680</max>
+	</visibilityBox>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_269_Space_Camera/normal/lod1/Cus_269_Space_Camera_01</nodefullVisual>
+</root>

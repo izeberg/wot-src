@@ -14,7 +14,7 @@ from events_containers.common.containers import ContainersListener
 from PlayerEvents import g_playerEvents
 from ReplayEvents import g_replayEvents
 from aih_constants import CTRL_MODE_NAME
-from constants import IS_DEVELOPMENT, VEHICLE_SIEGE_STATE as _SIEGE_STATE, DUALGUN_CHARGER_STATUS, SERVER_TICK_LENGTH, STATIONARY_RELOAD_STATE, VEHICLE_MISC_STATUS, LowChargeShotReloadingState, AUTORELOADER_SURGE_STATE
+from constants import IS_DEVELOPMENT, VEHICLE_SIEGE_STATE as _SIEGE_STATE, DUALGUN_CHARGER_STATUS, SERVER_TICK_LENGTH, STATIONARY_RELOAD_STATE, VEHICLE_MISC_STATUS, LowChargeShotReloadingState, AUTORELOADER_SURGE_STATE, MENACING_GAZE_MARK_STATE
 from events_handler import eventHandler
 from gui import makeHtmlString, GUI_SETTINGS
 from gui.Scaleform.daapi.view.battle.shared.crosshair.settings import SHOT_RESULT_TO_ALT_COLOR
@@ -75,6 +75,7 @@ if TYPE_CHECKING:
     from vehicles.mechanics.gun_mechanics.propellant_gun import IPropellantGunMechanicState
     from vehicles.mechanics.gun_mechanics.auxiliary_rocket_launcher import AuxiliaryRocketLauncherState
     from ShellCalibrationController import ShellCalibrationModeState
+    from MenacingGazeController import MenacingGazeState
 _logger = logging.getLogger(__name__)
 _SETTINGS_KEY_TO_VIEW_ID = {AIM.ARCADE: CROSSHAIR_VIEW_ID.ARCADE, 
    AIM.SNIPER: CROSSHAIR_VIEW_ID.SNIPER}
@@ -1194,6 +1195,10 @@ class DevShotResultIndicatorPlugin(ShotResultIndicatorPlugin):
 
 class SiegeModePlugin(CrosshairPlugin):
     __slots__ = ('__siegeState', )
+    _NET_TYPE_OWNING_MECHANICS = (
+     VehicleMechanicKeys.AUXILIARY_ROCKET_LAUNCHER,
+     VehicleMechanicKeys.MENACING_GAZE,
+     VehicleMechanicKeys.PILLBOX_SIEGE_MODE)
 
     def __init__(self, parentObj):
         super(SiegeModePlugin, self).__init__(parentObj)
@@ -1246,7 +1251,7 @@ class SiegeModePlugin(CrosshairPlugin):
         if ctrl.isInPostmortem:
             if not hasVehicleDescrMechanic(vTypeDescr, VehicleMechanicKeys.PILLBOX_SIEGE_MODE):
                 self._parentObj.as_setNetSeparatorVisibleS(True)
-                self._parentObj.as_setNetTypeS(NET_TYPE_OVERRIDE.DISABLED)
+                self.__setNetType(vTypeDescr, NET_TYPE_OVERRIDE.DISABLED)
                 setNetSeparatorType = self.__getNetSeparatorOverride(vTypeDescr)
                 self._parentObj.as_setNetSeparatorTypeS(setNetSeparatorType)
             return
@@ -1260,6 +1265,10 @@ class SiegeModePlugin(CrosshairPlugin):
             self.__siegeState = _SIEGE_STATE.DISABLED
             self.__updateView()
         return
+
+    def __setNetType(self, vTypeDescr, netType):
+        if not any(hasVehicleDescrMechanic(vTypeDescr, key) for key in self._NET_TYPE_OWNING_MECHANICS):
+            self._parentObj.as_setNetTypeS(netType)
 
     def __onVehicleStateUpdated(self, stateID, value):
         if stateID == VEHICLE_VIEW_STATE.SIEGE_MODE:
@@ -1276,19 +1285,19 @@ class SiegeModePlugin(CrosshairPlugin):
             return
         else:
             vTypeDescr = vehicle.typeDescriptor
-            if hasVehicleDescrMechanic(vTypeDescr, VehicleMechanicKeys.PILLBOX_SIEGE_MODE) or hasVehicleDescrMechanic(vTypeDescr, VehicleMechanicKeys.LOW_CHARGE_SHOT):
+            if hasVehicleDescrMechanic(vTypeDescr, VehicleMechanicKeys.PILLBOX_SIEGE_MODE) or hasVehicleDescrMechanic(vTypeDescr, VehicleMechanicKeys.LOW_CHARGE_SHOT) or hasVehicleDescrMechanic(vTypeDescr, VehicleMechanicKeys.MENACING_GAZE):
                 return
             self._parentObj.as_setNetSeparatorTypeS(self.__getNetSeparatorOverride(vTypeDescr))
             if self.__hasStaticNetOverride(vTypeDescr):
                 separatorVisibility, netType = self.__getStaticNetOverride(vTypeDescr)
                 self._parentObj.as_setNetSeparatorVisibleS(separatorVisibility)
-                self._parentObj.as_setNetTypeS(netType)
+                self.__setNetType(vTypeDescr, netType)
                 return
             self._parentObj.as_setNetSeparatorVisibleS(self.__siegeState == _SIEGE_STATE.DISABLED)
             if self.__siegeState == _SIEGE_STATE.ENABLED:
-                self._parentObj.as_setNetTypeS(self.__getSiegeEnabledNetOverride(vTypeDescr))
+                self.__setNetType(vTypeDescr, self.__getSiegeEnabledNetOverride(vTypeDescr))
             elif self.__siegeState == _SIEGE_STATE.DISABLED:
-                self._parentObj.as_setNetTypeS(NET_TYPE_OVERRIDE.DISABLED)
+                self.__setNetType(vTypeDescr, NET_TYPE_OVERRIDE.DISABLED)
             visibleMask = CROSSHAIR_CONSTANTS.VISIBLE_NET if self._isHideAmmo() else CROSSHAIR_CONSTANTS.VISIBLE_ALL
             visibleMask = visibleMask if self.__siegeState not in _SIEGE_STATE.SWITCHING else CROSSHAIR_CONSTANTS.INVISIBLE
             self._parentObj.as_setNetVisibleS(visibleMask)
@@ -1701,12 +1710,10 @@ class SPGShotResultIndicatorPlugin(CrosshairPlugin):
     def __setEnabled(self, viewID):
         self.__isEnabled = viewID in (CROSSHAIR_VIEW_ID.STRATEGIC,) and self.settingsCore.getSetting(SPGAim.SHOTS_RESULT_INDICATOR)
         currentState = self.sessionProvider.shared.crosshair.getSPGShotsIndicatorState()
-        ammoCtrl = self.sessionProvider.shared.ammo
         if not self.__isEnabled:
             self.__clear()
-        elif currentState or ammoCtrl is not None and ammoCtrl.getAllShellsQuantityLeft() <= 0:
+        elif currentState:
             self.__onSPGShotsIndicatorStateChanged(currentState)
-        return
 
     def __clear(self):
         self.__cache.clear()
@@ -2232,14 +2239,27 @@ class AccuracyStacksPlugin(VehicleMechanicCrosshairPlugin, IMechanicStatesListen
 class OverheatStacksPlugin(VehicleMechanicCrosshairPlugin, IMechanicPassengerView):
 
     def setVisibleForPassenger(self, visibleForPassenger):
-        self.parentObj.as_setAlternateZoomPositionS(visibleForPassenger)
+        self.parentObj.as_setAlternateZoomPositionS(visibleForPassenger, CROSSHAIR_CONSTANTS.ALT_ZOOM_POSITION_DEFAULT)
 
     def _clearParentState(self):
-        self.parentObj.as_setAlternateZoomPositionS(False)
+        self.parentObj.as_setAlternateZoomPositionS(False, CROSSHAIR_CONSTANTS.ALT_ZOOM_POSITION_DEFAULT)
 
     def _getViewUpdaters(self):
         return [
          VehicleMechanicPassengerUpdater(VehicleMechanicKeys.OVERHEAT_STACKS, self)]
+
+
+class ReplaceableStacksPlugin(VehicleMechanicCrosshairPlugin, IMechanicPassengerView):
+
+    def setVisibleForPassenger(self, visibleForPassenger):
+        self.parentObj.as_setAlternateZoomPositionS(visibleForPassenger, CROSSHAIR_CONSTANTS.ALT_ZOOM_POSITION_REPLACEABLE_STACKS)
+
+    def _clearParentState(self):
+        self.parentObj.as_setAlternateZoomPositionS(False, CROSSHAIR_CONSTANTS.ALT_ZOOM_POSITION_REPLACEABLE_STACKS)
+
+    def _getViewUpdaters(self):
+        return [
+         VehicleMechanicPassengerUpdater(VehicleMechanicKeys.REPLACEABLE_STACKS, self)]
 
 
 class ChargePlugin(VehicleMechanicCrosshairPlugin, IMechanicStatesListenerLogic):
@@ -2305,6 +2325,11 @@ class ReticlePillboxPlugin(VehicleMechanicCrosshairPlugin, IMechanicPassengerVie
         return [
          VehicleMechanicPassengerUpdater(VehicleMechanicKeys.PILLBOX_SIEGE_MODE, self),
          VehicleMechanicStatesUpdater(VehicleMechanicKeys.PILLBOX_SIEGE_MODE, self)]
+
+    def _clearParentState(self):
+        self.__isVisibleForPassenger = False
+        self.__state = _SIEGE_STATE.DISABLED
+        self.__updateView()
 
     def __invalidateState(self, status):
         self.__state = status.state
@@ -2491,7 +2516,7 @@ class PropellantGunPlugin(VehicleMechanicCrosshairPlugin, IMechanicPassengerView
         self.__updateView()
 
     def _clearParentState(self):
-        self.parentObj.as_setAlternateZoomPositionS(False)
+        self.parentObj.as_setAlternateZoomPositionS(False, CROSSHAIR_CONSTANTS.ALT_ZOOM_POSITION_DEFAULT)
 
     def _getViewUpdaters(self):
         return [
@@ -2504,7 +2529,7 @@ class PropellantGunPlugin(VehicleMechanicCrosshairPlugin, IMechanicPassengerView
         self.__updateView()
 
     def __updateView(self):
-        self.parentObj.as_setAlternateZoomPositionS(self.__isVisibleForPassenger and self.__isUsableShell and self.__shellDamage > 0)
+        self.parentObj.as_setAlternateZoomPositionS(self.__isVisibleForPassenger and self.__isUsableShell and self.__shellDamage > 0, CROSSHAIR_CONSTANTS.ALT_ZOOM_POSITION_DEFAULT)
 
 
 class AuxiliaryRocketLauncherPlugin(VehicleMechanicCrosshairPlugin, IMechanicStatesListenerLogic):
@@ -2592,6 +2617,57 @@ class AutoreloaderSurgePlugin(VehicleMechanicCrosshairPlugin, IMechanicStatesLis
             self.parentObj.as_setAutoreloaderSurgeStateS(isActive)
 
 
+class MenacingGazePlugin(VehicleMechanicCrosshairPlugin, IMechanicPassengerView, IMechanicStatesListenerLogic):
+
+    def __init__(self, parentObj):
+        super(MenacingGazePlugin, self).__init__(parentObj)
+        self.__isVisibleForPassenger = False
+        self.__isMarked = False
+        self.__isMarkShown = False
+        self.__netType = None
+        return
+
+    def setVisibleForPassenger(self, visibleForPassenger):
+        self.__isVisibleForPassenger = visibleForPassenger
+        self.__updateView()
+
+    @eventHandler
+    def onStatePrepared(self, state):
+        self.__invalidateState(state)
+
+    @eventHandler
+    def onStateTransition(self, _, newState):
+        self.__invalidateState(newState)
+
+    def _getViewUpdaters(self):
+        return [
+         VehicleMechanicPassengerUpdater(VehicleMechanicKeys.MENACING_GAZE, self),
+         VehicleMechanicStatesUpdater(VehicleMechanicKeys.MENACING_GAZE, self)]
+
+    def _clearParentState(self):
+        self.__isVisibleForPassenger = self.__isMarked = False
+        self.__updateView()
+
+    def __invalidateState(self, state):
+        self.__isMarked = state.mark.stateID != MENACING_GAZE_MARK_STATE.NOT_MARKED
+        self.__updateView()
+
+    def __updateView(self):
+        netType = NET_TYPE_OVERRIDE.MENACING_GAZE if self.__isVisibleForPassenger else NET_TYPE_OVERRIDE.DISABLED
+        self.__setNetType(netType)
+        self.__setMarkShown(self.__isVisibleForPassenger and self.__isMarked)
+
+    def __setNetType(self, netType):
+        if self.__netType != netType:
+            self.__netType = netType
+            self.parentObj.as_setNetTypeS(netType)
+
+    def __setMarkShown(self, isShown):
+        if self.__isMarkShown != isShown:
+            self.__isMarkShown = isShown
+            self.parentObj.as_setAlternateZoomPositionS(isShown, CROSSHAIR_CONSTANTS.ALT_ZOOM_POSITION_DEFAULT)
+
+
 class VehicleMechanicsPlugin(PluginsCollection, IVehicleTrackedMechanicsView):
     _VEHICLE_MECHANIC_PLUGINS_MAP = {VehicleMechanicKeys.ACCURACY_STACKS: AccuracyStacksPlugin, 
        VehicleMechanicKeys.AUTORELOADER_SURGE: AutoreloaderSurgePlugin, 
@@ -2605,10 +2681,12 @@ class VehicleMechanicsPlugin(PluginsCollection, IVehicleTrackedMechanicsView):
        VehicleMechanicKeys.OVERHEAT_STACKS: OverheatStacksPlugin, 
        VehicleMechanicKeys.PILLBOX_SIEGE_MODE: ReticlePillboxPlugin, 
        VehicleMechanicKeys.PROPELLANT_GUN: PropellantGunPlugin, 
+       VehicleMechanicKeys.REPLACEABLE_STACKS: ReplaceableStacksPlugin, 
        VehicleMechanicKeys.SHELL_CALIBRATION: ShellCalibrationPlugin, 
        VehicleMechanicKeys.STANCE_DANCE: StanceDancePlugin, 
        VehicleMechanicKeys.STATIONARY_RELOAD: StationaryReloadingPlugin, 
-       VehicleMechanicKeys.TWIN_GUN: TwinGunPlugin}
+       VehicleMechanicKeys.TWIN_GUN: TwinGunPlugin, 
+       VehicleMechanicKeys.MENACING_GAZE: MenacingGazePlugin}
     __sessionProvider = dependency.descriptor(IBattleSessionProvider)
 
     def __init__(self, parentObj):

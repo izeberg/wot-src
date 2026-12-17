@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+import typing
 from gui.impl.gen.view_models.constants.item_highlight_types import ItemHighlightTypes
 from gui.impl.gen.view_models.views.lobby.tank_setup.sub_views.consumable_slot_model import ConsumableSlotModel
 from gui.impl.lobby.tank_setup.array_providers.base import VehicleBaseArrayProvider
@@ -7,6 +9,9 @@ from gui.impl import backport
 from gui.impl.gen import R
 OPEN_TAG = '{whiteSpanish_open}'
 CLOSE_TAG = '{whiteSpanish_close}'
+if typing.TYPE_CHECKING:
+    from gui.shared.gui_items.fitting_item import FittingItem
+    from gui.shared.gui_items.vehicle_equipment import _Equipment
 
 def formatValueToColorTag(value):
     return OPEN_TAG + str(value) + CLOSE_TAG
@@ -56,12 +61,13 @@ class ConsumableDeviceProvider(VehicleBaseArrayProvider):
         vehicle.consumables.setInstalled(*layout)
         isFit, reason = item.mayInstall(vehicle, slotID)
         vehicle.consumables.setInstalled(*installed)
-        installedItem = layout[slotID]
-        if installedItem is not None and installedItem.isBuiltIn and item not in layout:
+        if self._checkIsBuiltIn(item, slotID, layout):
             return (False, '')
-        else:
-            return (
-             isFit, reason)
+        return (isFit, reason)
+
+    def _checkIsBuiltIn(self, item, slotID, layout):
+        installedItem = layout[slotID]
+        return installedItem is not None and installedItem.isBuiltIn and item not in layout
 
     @classmethod
     def _getItemTypeID(cls):

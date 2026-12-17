@@ -17,6 +17,8 @@ package net.wg.data.constants.generated
       
       public static const COMMAND_ACTIVATE:String = "activate";
       
+      public static const COMMAND_DEACTIVATE:String = "deactivate";
+      
       public static const ALTERNATIVE_ACTIVATE:String = "altActivate";
       
       public static const PREPARING:String = "preparing";
@@ -25,7 +27,7 @@ package net.wg.data.constants.generated
       
       public static const SWITCH:String = "switch";
       
-      public static const COMMANDS:Array = [COMMAND_ACTIVATE,ALTERNATIVE_ACTIVATE,PREPARING,CANCELLED,SWITCH];
+      public static const COMMANDS:Array = [COMMAND_ACTIVATE,COMMAND_DEACTIVATE,ALTERNATIVE_ACTIVATE,PREPARING,CANCELLED,SWITCH];
        
       
       public function MECHANIC_WIDGET_HOTKEY_CONST()

@@ -547,6 +547,8 @@ package net.wg.data.constants
       
       public static const WHEELED_DASH:String = "WheeledDashWidgetUI";
       
+      public static const MOBILITY_RAMMING:String = "MobilityRammingWidgetUI";
+      
       public static const AUXILIARY_ROCKET_LAUNCHER:String = "AuxiliaryRocketLauncherWidgetUI";
       
       public static const SHELL_PARAMS_SWITCHER:String = "ShellParamsSwitcherWidgetUI";
@@ -566,6 +568,10 @@ package net.wg.data.constants
       public static const SIGHT_POINTER_WIDGET:String = "SightPointerWidgetUI";
       
       public static const SPEC_BOOST_MODE:String = "SpecBoostModeWidgetUI";
+      
+      public static const REPLACEABLE_STACKS_WIDGET:String = "ReplaceableStacksWidgetUI";
+      
+      public static const HP_RECOVERY:String = "HpRecoveryWidgetUI";
       
       public static const CONCENTRATION_DECOR_CROSSHAIR:String = "ConcentrationCrosshairUI";
       

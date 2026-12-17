@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging
 from frameworks.wulf import ViewFlags, ViewSettings
 from gui.Scaleform.Waiting import Waiting
@@ -63,6 +64,8 @@ class AccountDashboardView(ViewImpl):
             content = feature.createPopOverContent(event)
             if content:
                 return content
+
+        return
 
     def createToolTipContent(self, event, contentID):
         for feature in self._features.values():

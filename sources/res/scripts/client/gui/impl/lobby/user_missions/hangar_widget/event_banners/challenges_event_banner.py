@@ -15,6 +15,7 @@ from helpers import dependency, time_utils
 from shared_utils import first
 from skeletons.gui.challenges import IChallengesController
 from skeletons.gui.shared import IItemsCache
+_CUSTOM_ICONS_PATH = 'gui.maps.icons.hangarEventBanners.event.{}.c_{}'
 
 @dependency.replace_none_kwargs(challenges=IChallengesController, itemsCache=IItemsCache)
 def isChallengesBannerAvailable(challenges=None, itemsCache=None):
@@ -54,6 +55,14 @@ class ChallengesEventBanner(StandardEventBanner):
         if activeChallengeID:
             return self.__challenges.getChallenge(activeChallengeID).finishTime + time_utils.ONE_MINUTE
         return self.__challenges.getNearestChallengeFinishTime(self.__challenges.challengesAvailableForCompletions())
+
+    @property
+    def iconsPath(self):
+        challenge = self.__challenges.getHangarChallenge()
+        if challenge is None:
+            return ''
+        else:
+            return _CUSTOM_ICONS_PATH.format(self.NAME, challenge.challengeID)
 
     @property
     def showTimerBeforeEventEnd(self):

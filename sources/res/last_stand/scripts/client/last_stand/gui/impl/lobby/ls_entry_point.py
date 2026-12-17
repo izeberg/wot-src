@@ -53,7 +53,7 @@ class LSEventBanner(StandardEventBanner):
 
     @property
     def borderColor(self):
-        return '#FF3939'
+        return '#FF5B89'
 
     @property
     def bannerState(self):

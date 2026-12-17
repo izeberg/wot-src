@@ -1,5 +1,7 @@
+from __future__ import absolute_import, division
 import math
 from collections import defaultdict
+from future.utils import iteritems
 from itertools import chain
 from typing import TYPE_CHECKING
 from constants import NEW_PERK_SYSTEM as NPS
@@ -19,7 +21,7 @@ from helpers import dependency, time_utils
 from items.tankmen import MAX_SKILLS_EFFICIENCY, MAX_SKILL_LEVEL
 from skeletons.gui.game_control import ISpecialSoundCtrl
 from skeletons.gui.shared import IItemsCache
-from skill_formatters import SkillLvlFormatter
+from gui.impl.lobby.crew.crew_helpers.skill_formatters import SkillLvlFormatter
 if TYPE_CHECKING:
     from typing import Optional, List
     from frameworks.wulf import Array
@@ -85,7 +87,7 @@ def setTmanSkillsModel(sm, tman, useOnlyFull=False, possibleSkillsLevels=None, f
         possibleTotalMajorSkillProgress = tman.freeSkillsCount * MAX_SKILL_LEVEL + (possCnt - 1) * MAX_SKILL_LEVEL + possLvl.intSkillLvl
         possibleBonusSkillsProgress = possibleTotalMajorSkillProgress / NPS.BONUS_SKILL_ENABLING_FREQUENCY
         lastBonusSkillLvl = math.ceil(possibleBonusSkillsProgress % MAX_SKILL_LEVEL)
-        possibleFullBonusSkillsCount, possibleLastBonusSkillLvl = int(possibleBonusSkillsProgress) / MAX_SKILL_LEVEL, MAX_SKILL_LEVEL if MAX_SKILL_LEVEL - lastBonusSkillLvl < 1 else int(lastBonusSkillLvl)
+        possibleFullBonusSkillsCount, possibleLastBonusSkillLvl = int(possibleBonusSkillsProgress) // MAX_SKILL_LEVEL, MAX_SKILL_LEVEL if MAX_SKILL_LEVEL - lastBonusSkillLvl < 1 else int(lastBonusSkillLvl)
         possibleBonusSkillsLvl = [
          MAX_SKILL_LEVEL] * possibleFullBonusSkillsCount + [possibleLastBonusSkillLvl]
         possibleBonusSkillsLvl = possibleBonusSkillsLvl[:NPS.MAX_BONUS_SKILLS_PER_ROLE]
@@ -110,14 +112,14 @@ def setTmanMajorSkillsModel(listVM, tman, useOnlyFull=False, possibleSkillsLevel
         else:
             notFullEarnedSkillMdl = skillVM
 
-    for _ in xrange(tman.newFreeSkillsCount):
+    for _ in range(tman.newFreeSkillsCount):
         listVM.addViewModel(getNewSkillCrewWidgetTmanSkillModelNPS(MAX_SKILL_LEVEL, True))
 
     if notFullEarnedSkillMdl:
         listVM.addViewModel(notFullEarnedSkillMdl)
     else:
         newSkillsCount, lastNewSkillLevel = getTmanNewSkillCount(tman, useOnlyFull)
-        for index in xrange(newSkillsCount):
+        for index in range(newSkillsCount):
             lvl = 100.0 if index < newSkillsCount - 1 else lastNewSkillLevel.intSkillLvl
             listVM.addViewModel(getNewSkillCrewWidgetTmanSkillModelNPS(level=lvl))
 
@@ -126,7 +128,7 @@ def setTmanMajorSkillsModel(listVM, tman, useOnlyFull=False, possibleSkillsLevel
         if possibleSkillsCount > currSkillsCount:
             listVM.getValue(len(listVM) - 1).setLevel(100)
             newSkillsCount = possibleSkillsCount - currSkillsCount
-            for index in xrange(newSkillsCount):
+            for index in range(newSkillsCount):
                 lvl = 100.0 if index < newSkillsCount - 1 else possibleLastSkillLevel.formattedSkillLvl
                 listVM.addViewModel(getNewSkillCrewWidgetTmanSkillModelNPS(level=lvl))
 
@@ -140,7 +142,7 @@ def setTmanBonusSkillsModel(listVM, tman, bonusSlotsLevels=None, selectedRole=No
     empty = defaultdict(list)
     bonusSlotsLevels = bonusSlotsLevels or tman.bonusSlotsLevels
     selectedSkillIndex = 0
-    for role, skills in tman.bonusSkills.iteritems():
+    for role, skills in iteritems(tman.bonusSkills):
         for skill, lvl in zip(skills, bonusSlotsLevels):
             if lvl is None:
                 continue
@@ -227,8 +229,8 @@ def setRecruitTankmanModel(tm, recruitInfo, specialSoundCtrl=None, useOnlyFullSk
 @dependency.replace_none_kwargs(itemsCache=IItemsCache)
 def setTankmanRestoreInfo(vm, itemsCache=None):
     tankmenRestoreConfig = itemsCache.items.shop.tankmenRestoreConfig
-    freeDays = tankmenRestoreConfig.freeDuration / time_utils.ONE_DAY
-    billableDays = tankmenRestoreConfig.billableDuration / time_utils.ONE_DAY - freeDays
+    freeDays = tankmenRestoreConfig.freeDuration // time_utils.ONE_DAY
+    billableDays = tankmenRestoreConfig.billableDuration // time_utils.ONE_DAY - freeDays
     restoreCost = tankmenRestoreConfig.cost
     restoreLimit = tankmenRestoreConfig.limit
     vm.setFreePeriod(freeDays)

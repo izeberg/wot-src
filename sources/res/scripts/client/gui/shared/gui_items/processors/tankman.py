@@ -420,7 +420,7 @@ class TankmanChangeRole(GroupedRequestProcessor):
         self.__vehSlotIdx = vehSlotIdx
         tankman = self.itemsCache.items.getTankman(tankmanInvID)
         self.__vehicle = self.itemsCache.items.getItemByCD(self.__vehTypeCompDescr)
-        self.__retrainVehicle = tankman.vehicleNativeDescr.type.compactDescr != self.__vehicle.intCD
+        self.__retrainVehicle = tankman.vehicleNativeVehType.compactDescr != self.__vehicle.intCD
         super(TankmanChangeRole, self).__init__(BigWorld.player().inventory.changeTankmanRole, tankmanInvID, self.__roleIdx, self.__vehTypeCompDescr, groupID=groupID, groupSize=groupSize, plugins=(
          plugins.TankmanLockedValidator(tankman),
          plugins.VehicleCrewLockedValidator(self.__vehicle),

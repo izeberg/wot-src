@@ -1,4 +1,5 @@
 from __future__ import absolute_import
+import typing
 from future.utils import viewvalues
 from gui.Scaleform.genConsts.BLOCKS_TOOLTIP_TYPES import BLOCKS_TOOLTIP_TYPES
 from gui.Scaleform.locale.RES_ICONS import RES_ICONS
@@ -10,9 +11,11 @@ from gui.shared.formatters import text_styles
 from gui.shared.gui_items.Vehicle import getTypeBigIconPath
 from gui.shared.tooltips import formatters
 from gui.shared.tooltips.vehicle import VehicleInfoTooltipData, StatusBlockConstructor, HeaderBlockConstructor, SimplifiedStatsBlockConstructor, CommonStatsBlockConstructor
-from gui.shared.tooltips.module import ModuleBlockTooltipData, EffectsBlockConstructor, InventoryBlockConstructor, HeaderBlockConstructor as ModuleHeaderBlockConstructor
+from gui.shared.tooltips.module import ModuleBlockTooltipData, EffectsBlockConstructor, InventoryBlockConstructor, HeaderBlockConstructor as ModuleHeaderBlockConstructor, StatusBlockConstructor as ModuleStatusBlockConstructor
 from gui.shared.tooltips.shell import ShellBlockToolTipData
 from LSAccountEquipmentController import getLSConsumables
+if typing.TYPE_CHECKING:
+    from gui.shared.gui_items.artefacts import Equipment
 
 class EventVehicleInfoTooltipData(VehicleInfoTooltipData, IGlobalListener):
 
@@ -76,6 +79,9 @@ class EventModuleBlockTooltipData(ModuleBlockTooltipData):
     def _getInventoryBlockConstructor(self):
         return EventInventoryBlockConstructor
 
+    def _getStatusBlockConstructor(self):
+        return EventStatusBlockConstructor
+
 
 class EventModuleHeaderBlockConstructor(ModuleHeaderBlockConstructor):
 
@@ -105,6 +111,12 @@ class EventInventoryBlockConstructor(InventoryBlockConstructor):
         if 'LS_equipment' in module.tags:
             return set(v for v in viewvalues(inventoryVehicles) if getLSConsumables(v).installed.containsIntCD(module.intCD))
         return module.getInstalledVehicles(viewvalues(inventoryVehicles))
+
+
+class EventStatusBlockConstructor(ModuleStatusBlockConstructor):
+
+    def _checkIsBuiltIn(self, currentEquipment):
+        return False
 
 
 class EventShellBlockToolTipData(ShellBlockToolTipData):

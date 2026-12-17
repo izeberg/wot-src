@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from collections import namedtuple
 from constants import BATTLE_PROGRESS_CATEGORY
 from gui.battle_results.progress.progress_filters import dailyQuestsProgressFilter, weeklyQuestsProgressFilter, battleMattersProgressFilter, prestigeProgressFilter, battlePassProgressFilter, personalMissionProgressFilter, vehicleProgressFilter, commonBattleQuestsProgressFilter, challengesMissionsProgressFilter

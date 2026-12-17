@@ -29,6 +29,7 @@ from gui.shared.gui_items.dossier import getAchievementFactory
 from gui.shared.gui_items.dossier.achievements import MarkOfMasteryAchievement
 from server_side_replay.gui.wgcg.data_wrappers.server_replays import DataNames, StatParams as DataStatParams
 from server_side_replay.gui.wgcg.providers.server_replays_provider import ServerReplaysProvider
+from constants import SECONDS_IN_DAY
 from helpers import dependency
 from skeletons.gui.shared import IItemsCache
 if TYPE_CHECKING:
@@ -138,7 +139,7 @@ class BestReplaysPage(PageSubModelPresenter):
                 model.setState(State.SUCCESS)
                 model.setIsLoading(False)
             return
-        bestReplaysObj = self.__serverReplayProvider.getBestReplays(useFake=False, vehicleType=list(self.__filterState[ToggleGroupType.VEHICLETYPE.value]), vehicleLevel=list(self.__filterState[ToggleGroupType.VEHICLETIER.value]), nation=list(self.__filterState[ToggleGroupType.NATION.value]), vehicleCDs=list(self.__filterState[ToggleGroupType.VEHICLECD.value]), fromDate=time.time() - self.__filterState.lastDays * 24 * 60 * 60, isPrimeTime=self.__filterState.isPrimeTime, sortBy=_ModelToDataStatParam.get(self.__selectedSortBy, StatParams.EARNEDXP.value))
+        bestReplaysObj = self.__serverReplayProvider.getBestReplays(useFake=False, vehicleType=list(self.__filterState[ToggleGroupType.VEHICLETYPE.value]), vehicleLevel=list(self.__filterState[ToggleGroupType.VEHICLETIER.value]), nation=list(self.__filterState[ToggleGroupType.NATION.value]), vehicleCDs=list(self.__filterState[ToggleGroupType.VEHICLECD.value]), fromDate=int(time.time() - self.__filterState.lastDays * SECONDS_IN_DAY), isPrimeTime=self.__filterState.isPrimeTime, sortBy=_ModelToDataStatParam.get(self.__selectedSortBy, DataStatParams.EXP))
         if bestReplaysObj.isWaitingResponse and DataNames.BEST_REPLAYS not in self.__loadingData:
             self.__loadingData.append(DataNames.BEST_REPLAYS)
         topReplaysObj = self.__serverReplayProvider.getTopReplays(useFake=False)

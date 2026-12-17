@@ -181,8 +181,8 @@
 			</impactRadius>
 			<coneAngle>90</coneAngle>
 			<damage>
-				<armor>47</armor>
-				<devices>38</devices>
+				<armor>50</armor>
+				<devices>40</devices>
 			</damage>
 		</armorSpalls>
 	</_6pdr_57mm_HE_M1>
@@ -7211,6 +7211,36 @@
 			</damage>
 		</armorSpalls>
 	</_105mm_HE_M11A2E_M_V_Y>
+	<_105mm_HE_M11A2E_M_V_Y_7x7>
+		<id>141</id>
+		<userString>#usa_vehicles:_105mm_HE_M11A2E_M_V_Y_7x7</userString>
+		<icon>he_modern</icon>
+		<price>765</price>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>105</caliber>
+		<explosionRadius>
+			1.91
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>mainHighExplosive</effects>
+		<damage>
+			<armor>440</armor>
+			<devices>150</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				1.91
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>220</armor>
+				<devices>75</devices>
+			</damage>
+		</armorSpalls>
+	</_105mm_HE_M11A2E_M_V_Y_7x7>
 	<_105mm_AP_T32M2E5>
 		<id>216</id>
 		<userString>#usa_vehicles:_105mm_AP_T32M2E5</userString>
@@ -7353,6 +7383,22 @@
 		<normalizationAngle>2</normalizationAngle>
 		<ricochetAngle>70</ricochetAngle>
 	</_105mm_APCR_M392A2>
+	<_105mm_APCR_M392A2_CFE_A>
+		<id>380</id>
+		<userString>#usa_vehicles:_105mm_APCR_M392A2_CFE_A</userString>
+		<icon>ap_cr</icon>
+		<price>1005</price>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>105</caliber>
+		<isTracer>true</isTracer>
+		<effects>mainAPCR</effects>
+		<damage>
+			<armor>360</armor>
+			<devices>150</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_105mm_APCR_M392A2_CFE_A>
 	<_105mm_APCR_M735>
 		<id>174</id>
 		<userString>#usa_vehicles:_105mm_APCR_M735</userString>
@@ -7370,6 +7416,23 @@
 		<normalizationAngle>2</normalizationAngle>
 		<ricochetAngle>70</ricochetAngle>
 	</_105mm_APCR_M735>
+	<_105mm_APCR_M735_CFE_A>
+		<id>118</id>
+		<userString>#usa_vehicles:_105mm_APCR_M735_CFE_A</userString>
+		<icon>ap_cr_premium</icon>
+		<price>4400</price>
+		<improved>true</improved>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>105</caliber>
+		<isTracer>true</isTracer>
+		<effects>mainAPCR</effects>
+		<damage>
+			<armor>360</armor>
+			<devices>150</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_105mm_APCR_M735_CFE_A>
 	<_105mm_HE_M39A1>
 		<id>175</id>
 		<userString>#usa_vehicles:_105mm_HE_M39A1</userString>
@@ -7400,6 +7463,36 @@
 			</damage>
 		</armorSpalls>
 	</_105mm_HE_M39A1>
+	<_105mm_HE_M39A1_CFE_A>
+		<id>119</id>
+		<userString>#usa_vehicles:_105mm_HE_M39A1_CFE_A</userString>
+		<icon>he_modern</icon>
+		<price>765</price>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>105</caliber>
+		<explosionRadius>
+			1.91
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>mainHighExplosive</effects>
+		<damage>
+			<armor>420</armor>
+			<devices>150</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				1.91
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>220</armor>
+				<devices>75</devices>
+			</damage>
+		</armorSpalls>
+	</_105mm_HE_M39A1_CFE_A>
 	<_105mm_HE_T140E2>
 		<id>2201</id>
 		<userString>#usa_vehicles:_105mm_HE_T140E2</userString>
@@ -7446,6 +7539,22 @@
 		<normalizationAngle>2</normalizationAngle>
 		<ricochetAngle>70</ricochetAngle>
 	</_105mm_HVAPDS_T_T279E2>
+	<_105mm_HVAPDS_T_T279E2_7x7>
+		<id>139</id>
+		<userString>#usa_vehicles:_105mm_HVAPDS_T_T279E2_7x7</userString>
+		<icon>ap_cr</icon>
+		<price>1065</price>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>105</caliber>
+		<isTracer>true</isTracer>
+		<effects>mainAPCR</effects>
+		<damage>
+			<armor>360</armor>
+			<devices>150</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_105mm_HVAPDS_T_T279E2_7x7>
 	<_105mm_HEAT_T_T298E2>
 		<id>183</id>
 		<userString>#usa_vehicles:_105mm_HEAT_T_T298E2</userString>
@@ -7466,6 +7575,26 @@
 			<!--BW_String-->
 		</piercingPowerLossFactorByDistance>
 	</_105mm_HEAT_T_T298E2>
+	<_105mm_HEAT_T_T298E2_7x7>
+		<id>140</id>
+		<userString>#usa_vehicles:_105mm_HEAT_T_T298E2_7x7</userString>
+		<icon>hc_premium</icon>
+		<price>4800</price>
+		<improved>true</improved>
+		<kind>HOLLOW_CHARGE</kind>
+		<caliber>105</caliber>
+		<isTracer>true</isTracer>
+		<effects>mainHollowCharge</effects>
+		<damage>
+			<armor>360</armor>
+			<devices>150</devices>
+		</damage>
+		<ricochetAngle>85</ricochetAngle>
+		<piercingPowerLossFactorByDistance>
+			0.05
+			<!--BW_String-->
+		</piercingPowerLossFactorByDistance>
+	</_105mm_HEAT_T_T298E2_7x7>
 	<_105mm_HEAT_T_T384E3>
 		<id>186</id>
 		<userString>#usa_vehicles:_105mm_HEAT_T_T384E3</userString>

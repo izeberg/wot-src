@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.impl import backport
 from gui.impl.dialogs.dialog_template_button import CancelButton, ConfirmButton

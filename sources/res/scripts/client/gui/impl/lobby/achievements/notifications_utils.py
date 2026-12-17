@@ -1,5 +1,5 @@
+from __future__ import absolute_import
 import logging, weakref
-from abc import ABCMeta, abstractmethod
 from constants import AchievementsLayoutStates
 from achievements20.WTRStageChecker import WTRStageChecker
 from gui.impl.lobby.achievements.profile_utils import isSummaryEnabled, isWTREnabled, getStagesOfWTR, getNormalizedValue, isEditingEnabled, isLayoutEnabled
@@ -50,24 +50,20 @@ class NotificationsRuleProcessor(object):
 
 
 class _NotificationRule(object):
-    __metaclass__ = ABCMeta
     _lobbyContext = dependency.descriptor(ILobbyContext)
     _itemsCache = dependency.descriptor(IItemsCache)
 
     def __init__(self, achievementsCtrl):
         self._achievementsCtrl = achievementsCtrl
 
-    @abstractmethod
     def prereq(self):
-        pass
+        raise NotImplementedError
 
-    @abstractmethod
     def req(self):
-        pass
+        raise NotImplementedError
 
-    @abstractmethod
     def do(self):
-        pass
+        raise NotImplementedError
 
 
 class _NotificationNewSummaryPage(_NotificationRule):
@@ -102,7 +98,7 @@ class _NotificationRatingEnabled(_NotificationRule):
         requiredCountOfBattles = achievements20GeneralConfig.getRequiredCountOfBattles()
         battlesLeftCount = requiredCountOfBattles - stats.getBattlesCount()
         battlesLeftCountBeforeFeature = requiredCountOfBattles - self._achievementsCtrl.getInitialBattleCount()
-        return self.prereq() and battlesLeftCount <= 0 and cRating and battlesLeftCountBeforeFeature > 0
+        return self.prereq() and cRating and battlesLeftCount <= 0 < battlesLeftCountBeforeFeature
 
     def do(self):
         self._achievementsCtrl.showRankedComplete()

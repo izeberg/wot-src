@@ -11,16 +11,17 @@ from constants import CLIENT_INACTIVITY_TIMEOUT, ARENA_GUI_TYPE
 from gui.shared.utils import backoff
 from math_common import round_py2_style_int
 from messenger.m_constants import PROTO_TYPE
-from messenger.m_constants import USER_ACTION_ID, USER_TAG
+from messenger.m_constants import USER_ACTION_ID, USER_TAG, UserEntityScope
 from messenger.proto import proto_getter
 from messenger.proto.events import g_messengerEvents
 from messenger.proto.shared_find_criteria import MutedFindCriteria
 from messenger.storage import MessengerStorageDescriptor, UsersStorage
 from helpers import dependency
 from skeletons.account_helpers.settings_core import ISettingsCore
+from skeletons.gui.battle_session import IBattleSessionProvider
 from account_helpers.settings_core.settings_constants import SOUND
 from gui.shared.utils import getPlayerDatabaseID
-from messenger_common_chat2 import VOIP_CREDS_MODE_CHANNEL_REFRESH
+from messenger_common_chat2 import VOIP_CREDS_MODE_CHANNEL_REFRESH, getSessionIDFromLiveKitIdentity, makeLiveKitSessionIdentity
 _logger = logging.getLogger(__name__)
 _logger.addHandler(logging.NullHandler())
 _logger.setLevel(logging.DEBUG)
@@ -35,6 +36,7 @@ _LOG_DIGITS = re.compile('\\d+')
 
 class VOIPManager(VOIPHandler):
     settingsCore = dependency.descriptor(ISettingsCore)
+    sessionProvider = dependency.descriptor(IBattleSessionProvider)
     usersStorage = MessengerStorageDescriptor(UsersStorage)
 
     def __init__(self):
@@ -80,6 +82,7 @@ class VOIPManager(VOIPHandler):
         self.onCaptureDevicesUpdated = Event.Event(em)
         self.onCaptureDeviceSet = Event.Event(em)
         self.onPlayerSpeaking = Event.Event(em)
+        self.onBattlePlayerSpeaking = Event.Event(em)
         self.onInitialized = Event.Event(em)
         self.onFailedToConnect = Event.Event(em)
         self.onJoinedChannel = Event.Event(em)
@@ -183,6 +186,7 @@ class VOIPManager(VOIPHandler):
         usersEvents = g_messengerEvents.users
         usersEvents.onUsersListReceived += self.__me_onUsersListReceived
         usersEvents.onUserActionReceived += self.__me_onUserActionReceived
+        usersEvents.onBattleUserActionReceived += self.__me_onBattleUserActionReceived
 
     def onDisconnected(self):
         _logger.info('Unsubscribe')
@@ -194,6 +198,7 @@ class VOIPManager(VOIPHandler):
         usersEvents = g_messengerEvents.users
         usersEvents.onUsersListReceived -= self.__me_onUsersListReceived
         usersEvents.onUserActionReceived -= self.__me_onUserActionReceived
+        usersEvents.onBattleUserActionReceived -= self.__me_onBattleUserActionReceived
 
     def enable(self, enabled, isInitFromPrefs=False):
         if enabled:
@@ -486,8 +491,18 @@ class VOIPManager(VOIPHandler):
         BigWorld.VOIP.setCaptureDevice(deviceName)
 
     def isParticipantTalking(self, dbid):
-        outcome = self.__channelUsers.get(dbid, {}).get('talking', False)
-        return outcome
+        key = self.__findChannelUserKey(dbid)
+        if key is None:
+            return False
+        else:
+            return self.__channelUsers[key]['talking']
+
+    def isVehicleParticipantTalking(self, vehicleID):
+        for key, data in viewitems(self.__channelUsers):
+            if data['talking'] and self.__getParticipantIDs(key)[1] == vehicleID:
+                return True
+
+        return False
 
     def __requestCredentials(self, reset=0):
         _logger.info('RequestUserCredentials')
@@ -525,12 +540,22 @@ class VOIPManager(VOIPHandler):
         self.__awaitingTestCredentials = False
 
     def __onChatActionMute(self, dbid, muted):
-        _logger.debug('OnChatActionMute: dbID = %d, muted = %r', dbid, muted)
-        if dbid in self.__channelUsers and self.__channelUsers[dbid]['muted'] != muted:
-            self.__muteParticipantForMe(dbid, muted)
+        _logger.debug('OnChatActionMute: dbID = %r, muted = %r', dbid, muted)
+        key = self.__findChannelUserKey(dbid)
+        if key is not None and self.__channelUsers[key]['muted'] != muted:
+            self.__muteParticipantForMe(key, muted)
+        return
+
+    def __onBattleChatActionMute(self, avatarSessionID, muted):
+        if not self.isLiveKit():
+            return
+        _logger.debug('OnBattleChatActionMute: avatarSessionID = %r, muted = %r', avatarSessionID, muted)
+        key = makeLiveKitSessionIdentity(avatarSessionID)
+        if key in self.__channelUsers and self.__channelUsers[key]['muted'] != muted:
+            self.__muteParticipantForMe(key, muted)
 
     def __muteParticipantForMe(self, dbid, mute):
-        _logger.debug('MuteParticipantForMe: %d, %s', dbid, str(mute))
+        _logger.debug('MuteParticipantForMe: %r, %s', dbid, str(mute))
         self.__channelUsers[dbid]['muted'] = mute
         uri = self.__channelUsers[dbid]['uri']
         if self.isLiveKit():
@@ -548,6 +573,56 @@ class VOIPManager(VOIPHandler):
                 return True
 
         return False
+
+    def __getParticipantKey(self, uri):
+        if self.isLiveKit() and getSessionIDFromLiveKitIdentity(uri) is not None:
+            return uri
+        else:
+            return self.__extractDBIDFromURI(uri)[0]
+
+    def __getParticipantIDs(self, key):
+        arenaDP = self.sessionProvider.getArenaDP()
+        sessionID = getSessionIDFromLiveKitIdentity(key)
+        if sessionID is None:
+            return (
+             key, arenaDP.getVehIDByAccDBID(key) if arenaDP is not None else 0)
+        if arenaDP is None:
+            return (0, 0)
+        else:
+            vehicleID = arenaDP.getVehIDBySessionID(sessionID)
+            accountDBID = arenaDP.getVehicleInfo(vehicleID).player.accountDBID if vehicleID else 0
+            return (accountDBID, vehicleID)
+
+    def __findChannelUserKey(self, dbid):
+        if dbid in self.__channelUsers:
+            return dbid
+        else:
+            if not dbid:
+                return
+            for key in self.__channelUsers:
+                if getSessionIDFromLiveKitIdentity(key) is not None and self.__getParticipantIDs(key)[0] == dbid:
+                    return key
+
+            return
+
+    def __isParticipantMutedByUser(self, key):
+        sessionID = getSessionIDFromLiveKitIdentity(key)
+        if sessionID is not None:
+            battleUser = self.usersStorage.getUser(sessionID, scope=UserEntityScope.BATTLE)
+            if battleUser is not None and battleUser.isMuted():
+                return True
+            key = self.__getParticipantIDs(key)[0]
+            if not key:
+                return False
+        user = self.usersStorage.getUser(key)
+        return bool(user and user.isMuted())
+
+    def __notifyPlayerSpeaking(self, key, talking):
+        accountDBID, vehicleID = self.__getParticipantIDs(key)
+        if accountDBID:
+            self.onPlayerSpeaking(accountDBID, talking)
+        if vehicleID:
+            self.onBattlePlayerSpeaking(vehicleID, talking)
 
     def __extractDBIDFromURI(self, uri):
         if self.isLiveKit():
@@ -591,8 +666,8 @@ class VOIPManager(VOIPHandler):
     def __resetToInitializedState(self):
         _logger.debug('resetToInitializedState')
         if self.__currentChannel != '':
-            for dbid in self.__channelUsers:
-                self.onPlayerSpeaking(dbid, False)
+            for key in self.__channelUsers:
+                self.__notifyPlayerSpeaking(key, False)
 
             self.__channelUsers.clear()
             self.__restoreMasterVolume()
@@ -790,8 +865,8 @@ class VOIPManager(VOIPHandler):
             _logger.error('Session is not removed: %r', data)
             return
         _logger.debug('Session removed: %r', data)
-        for dbid in self.__channelUsers:
-            self.onPlayerSpeaking(dbid, False)
+        for key in self.__channelUsers:
+            self.__notifyPlayerSpeaking(key, False)
 
         self.__channelUsers.clear()
         self.__restoreMasterVolume()
@@ -816,52 +891,51 @@ class VOIPManager(VOIPHandler):
             _logger.error('Participant is not added: %r', data)
             return
         uri = data[VOIPCommon.KEY_PARTICIPANT_URI]
-        dbid, _ = self.__extractDBIDFromURI(uri)
-        if dbid == -1:
+        key = self.__getParticipantKey(uri)
+        if key == -1:
             return
-        isNewUser = dbid not in self.__channelUsers
+        isNewUser = key not in self.__channelUsers
         if isNewUser:
-            self.__channelUsers[dbid] = {'talking': False, 'uri': uri, 'muted': False}
-            self.onPlayerSpeaking(dbid, False)
+            self.__channelUsers[key] = {'talking': False, 'uri': uri, 'muted': False}
+            self.__notifyPlayerSpeaking(key, False)
         else:
-            self.__channelUsers[dbid]['uri'] = uri
-        user = self.usersStorage.getUser(dbid)
-        if user and user.isMuted():
-            self.__muteParticipantForMe(dbid, True)
+            self.__channelUsers[key]['uri'] = uri
+        if self.__isParticipantMutedByUser(key):
+            self.__muteParticipantForMe(key, True)
 
     def onParticipantRemoved(self, data):
         if int(data[VOIPCommon.KEY_RETURN_CODE]) != VOIPCommon.CODE_SUCCESS:
             _logger.error('Participant is not removed: %r', data)
             return
         uri = data[VOIPCommon.KEY_PARTICIPANT_URI]
-        dbid, _ = self.__extractDBIDFromURI(uri)
-        if dbid == -1:
+        key = self.__getParticipantKey(uri)
+        if key == -1:
             return
-        if dbid in self.__channelUsers:
-            del self.__channelUsers[dbid]
+        if key in self.__channelUsers:
+            del self.__channelUsers[key]
             if not self.__isAnyoneTalking():
                 self.__restoreMasterVolume()
-        self.onPlayerSpeaking(dbid, False)
+        self.__notifyPlayerSpeaking(key, False)
 
     def onParticipantUpdated(self, data):
         if int(data[VOIPCommon.KEY_RETURN_CODE]) != VOIPCommon.CODE_SUCCESS:
             _logger.error('Participant is not updated: %r', data)
             return
         uri = data[VOIPCommon.KEY_PARTICIPANT_URI]
-        dbid, _ = self.__extractDBIDFromURI(uri)
-        if dbid == -1:
+        key = self.__getParticipantKey(uri)
+        if key == -1:
             return
         talking = int(data[VOIPCommon.KEY_IS_SPEAKING])
-        if dbid in self.__channelUsers:
-            channelUser = self.__channelUsers[dbid]
+        if key in self.__channelUsers:
+            channelUser = self.__channelUsers[key]
             if channelUser['talking'] != talking:
                 channelUser['talking'] = talking
-                _logger.info('VOIP talking-state transition: dbid=%r talking=%r anyoneTalking=%r', dbid, talking, self.__isAnyoneTalking())
+                _logger.info('VOIP talking-state transition: participant=%r talking=%r anyoneTalking=%r', key, talking, self.__isAnyoneTalking())
                 if self.__isAnyoneTalking():
                     self.__muffleMasterVolume()
                 else:
                     self.__restoreMasterVolume()
-        self.onPlayerSpeaking(dbid, talking)
+        self.__notifyPlayerSpeaking(key, talking)
 
     def onLog(self, data):
         message = str(data[VOIPCommon.KEY_STATUS_STRING])
@@ -948,14 +1022,25 @@ class VOIPManager(VOIPHandler):
     def __me_onUsersListReceived(self, tags):
         if USER_TAG.MUTED not in tags:
             return
-        for user in self.usersStorage.getList(MutedFindCriteria()):
-            dbID = user.getID()
-            if dbID in self.__channelUsers:
-                self.__muteParticipantForMe(dbID, True)
+        else:
+            for user in self.usersStorage.getList(MutedFindCriteria()):
+                if user.getScope() == UserEntityScope.BATTLE:
+                    key = makeLiveKitSessionIdentity(user.getID()) if self.isLiveKit() else None
+                    key = key if key in self.__channelUsers else None
+                else:
+                    key = self.__findChannelUserKey(user.getID())
+                if key is not None:
+                    self.__muteParticipantForMe(key, True)
+
+            return
 
     def __me_onUserActionReceived(self, actionID, user, shadowMode):
         if actionID in (USER_ACTION_ID.MUTE_SET, USER_ACTION_ID.MUTE_UNSET):
             self.__onChatActionMute(user.getID(), user.isMuted())
+
+    def __me_onBattleUserActionReceived(self, actionID, user):
+        if actionID in (USER_ACTION_ID.MUTE_SET, USER_ACTION_ID.MUTE_UNSET):
+            self.__onBattleChatActionMute(user.getID(), user.isMuted())
 
     def isLiveKit(self):
         return self.getAPI() == VOIP_SUPPORTED_API.LIVEKIT

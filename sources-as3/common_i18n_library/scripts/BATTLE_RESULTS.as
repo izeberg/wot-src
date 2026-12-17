@@ -847,6 +847,10 @@ package
       
       public static const DETAILS_CALCULATIONS_PETCREDITS_SIMPLELABEL:String = "#battle_results:details/calculations/petCredits/simpleLabel";
       
+      public static const DETAILS_CALCULATIONS_PETXP_FULLLABEL:String = "#battle_results:details/calculations/petXP/fullLabel";
+      
+      public static const DETAILS_CALCULATIONS_PETXP_SIMPLELABEL:String = "#battle_results:details/calculations/petXP/simpleLabel";
+      
       public static const TANKSELECTOR_NEXT:String = "#battle_results:tankSelector/next";
       
       public static const VICTORYSCORE:String = "#battle_results:victoryScore";

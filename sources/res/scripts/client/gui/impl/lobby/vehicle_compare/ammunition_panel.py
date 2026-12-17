@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import wg_async as future_async
 from frameworks.wulf import ViewSettings, ViewFlags
 from gui.Scaleform.daapi.view.lobby.vehicle_compare import cmp_helpers

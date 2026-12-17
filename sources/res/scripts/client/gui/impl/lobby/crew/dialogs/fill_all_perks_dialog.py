@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.impl.dialogs.dialog_template_button import ConfirmButton, CancelButton
 from gui.impl.gen.resources import R

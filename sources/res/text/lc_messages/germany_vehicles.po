@@ -573,6 +573,9 @@ msgstr "Pz.Kpfw. Neu"
 msgid "Chassis_G198_Kampfpanzer_67"
 msgstr "Kampfpanzer 67"
 
+msgid "Chassis_G199_Kanonenjagdpanzer_70"
+msgstr "Kanonenjagdpanzer 70"
+
 msgid "Chassis_G200_Chi_Go"
 msgstr "Chi-Go"
 
@@ -582,11 +585,17 @@ msgstr "Pz.Jäg. I 7,5 cm"
 msgid "Chassis_G202_PzKpfw_T_34_747_r"
 msgstr "Pz.Kpfw. T 34 747 (r)"
 
+msgid "Chassis_G203_E_55"
+msgstr "E 55"
+
 msgid "Chassis_G204_PzVI_Tiger_P_CFE_A"
 msgstr "Tiger (P) Leoponsan"
 
 msgid "Chassis_G205_Jagdpanzer_7_Pfanne"
 msgstr "Jagdpanzer 7 Pfanne"
+
+msgid "Chassis_G206_VK_29_01"
+msgstr "VK 29.01"
 
 msgid "Chassis_G23_Grille"
 msgstr "Grille"
@@ -1135,6 +1144,9 @@ msgstr "FuG 12"
 
 msgid "FuG12A"
 msgstr "FuG 12 A"
+
+msgid "FuG12B"
+msgstr "FuG 12 B"
 
 msgid "FuG12_MapsTraining_Player_HT_2"
 msgstr "FuG 12"
@@ -3507,6 +3519,38 @@ msgstr ""
 msgid "G198_Kampfpanzer_67_short"
 msgstr "KPz 67"
 
+msgid "G199_Kanonenjagdpanzer_70"
+msgstr "Kanonenjagdpanzer 70"
+
+msgid "G199_Kanonenjagdpanzer_70_descr"
+msgstr ""
+"В 1977–1978 гг. в рамках немецкой части программы SP70 (совместный проект "
+"ФРГ, Великобритании и Италии по развитию самоходной артиллерии) возникла "
+"неофициальная инициатива использовать существующие наработки для создания "
+"тяжёлой противотанковой САУ нового поколения, условно обозначенной "
+"Kanonenjagdpanzer 70. Основная идея проекта — машина дальнего поражения, "
+"способная уничтожать танки до входа в эффективную зону огня советских 125-мм"
+" орудий, с максимальной унификацией узлов с макетами SP70. Однако рост "
+"массы, сложности со стабилизацией мощного орудия и изменение доктрины НАТО в"
+" пользу управляемых противотанковых ракет привели к тому, что проект остался"
+" только на бумаге."
+
+msgid "G199_Kanonenjagdpanzer_70_long_special"
+msgstr ""
+"Kanonenjagdpanzer 70 — немецкая ПТ-САУ X уровня. Башня полного вращения, "
+"достойная мобильность и выдающееся орудие делают её универсальной машиной. "
+"Хотя в основном она наносит урон со второй линии, эта самоходка также хорошо"
+" подходит для городских боёв. Она может заходить в тыл тяжёлых танков "
+"противника под прикрытием союзной техники и при необходимости даже "
+"разменивать очки прочности."
+
+msgid "G199_Kanonenjagdpanzer_70_short"
+msgstr "KanJPz 70"
+
+msgid "G199_Kanonenjagdpanzer_70_short_special"
+msgstr ""
+"Башня полного вращения, орудие с высоким разовым уроном и быстрым сведением"
+
 msgid "G200_Chi_Go"
 msgstr "Chi-Go"
 
@@ -3566,8 +3610,7 @@ msgstr "Pz.Kpfw. T 34 747 (r)"
 msgid "G202_PzKpfw_T_34_747_r_descr"
 msgstr ""
 "В 1941–1943 годах немецкие войска захватили на советско-германском фронте "
-"большое количество танков Т-34, которые использовали как в тылу для борьбы с"
-" партизанами, так и на передовой. 30 июня 1943 года Верховное командование "
+"большое количество танков Т-34. 30 июня 1943 года Верховное командование "
 "сухопутных сил (OKH — Oberkommando des Heeres) запустило программу по "
 "стандартизации и перераспределению трофейной техники на Восточном фронте. В "
 "частности, предполагались централизованная доработка и приведение машин к "
@@ -3589,6 +3632,33 @@ msgstr "Pz. T 34"
 
 msgid "G202_PzKpfw_T_34_747_r_short_special"
 msgstr "Хороший разброс, достойное бронирование и неплохая мобильность"
+
+msgid "G203_E_55"
+msgstr "E 55"
+
+msgid "G203_E_55_descr"
+msgstr ""
+"Машина создавалась в рамках программы «Entwicklung» с целью обеспечить "
+"высокую технологичность производства при минимальных затратах труда и "
+"материалов, одновременно предложив армии хорошо защищённый танк с достойными"
+" показателями мобильности и огневой мощи. Особое внимание уделялось защите "
+"экипажа и систем машины при действиях на заражённой местности, что должно "
+"было позволить эффективно выполнять боевые задачи даже в таких условиях. "
+"Однако, как и многие другие проекты программы «Entwicklung», этот танк "
+"остался на бумаге. Основными причинами стали новизна и техническая сложность"
+" конструкции, а также отсутствие острой необходимости в машине столь узкой "
+"специализации."
+
+msgid "G203_E_55_long_special"
+msgstr ""
+"E 55 наследует сильные стороны ветки E 50 Ausf. M: высокую скорость, прочную"
+" лобовую броню и очень точное орудие. Будучи значительно тяжелее среднего "
+"танка, он наиболее эффективен во главе атаки, где специальная система "
+"позволяет ему набирать дополнительный импульс и использовать свою массу "
+"против встречающейся на пути техники противника."
+
+msgid "G203_E_55_short"
+msgstr "E 55"
 
 msgid "G204_PzVI_Tiger_P_CFE_A"
 msgstr "Tiger (P) Leoponsan"
@@ -3648,6 +3718,39 @@ msgstr "Jg.Pz. 7 Pfanne"
 
 msgid "G205_Jagdpanzer_7_Pfanne_short_special"
 msgstr "Гидропневматическая подвеска, низкий разброс"
+
+msgid "G206_VK_29_01"
+msgstr "VK 29.01"
+
+msgid "G206_VK_29_01_descr"
+msgstr ""
+"По мере насыщения танковых частей новыми танками Panther и Tiger II в "
+"Имперское министерство вооружения и военного производства начали поступать "
+"запросы на разработку машины, которая превосходила бы Panther по "
+"подвижности, но при этом могла бороться с танками, поддерживать пехоту и "
+"уничтожать укрепления противника. Поскольку такие проекты, как Panther II, "
+"были серьёзно ограничены требованиями по максимальной унификации с Tiger II,"
+" инициативная группа конструкторов предложила проект среднего танка с "
+"достаточным бронированием, широким выбором возможного вооружения и хорошей "
+"манёвренностью. Однако состояние промышленности не позволяло наладить "
+"производство танков, которые настолько сильно отличались от серийных машин. "
+"Работы остановили на стадии аванпроекта всего через несколько месяцев после "
+"их начала."
+
+msgid "G206_VK_29_01_long_special"
+msgstr ""
+"VK 29.01 — немецкий штурмовой средний танк IX уровня. Его отличительная "
+"черта — 15-см орудие с огромным для своего типа разовым уроном, благодаря "
+"которому размен очков прочности с любым средним и большинством тяжёлых "
+"танков всегда складывается в пользу «немца», что и определяет общий стиль "
+"игры машины. Между тем, в умелых руках броня башни и корпуса способна отбить"
+" значительное количество снарядов."
+
+msgid "G206_VK_29_01_short"
+msgstr "VK 29.01"
+
+msgid "G206_VK_29_01_short_special"
+msgstr "Огромный разовый урон, хорошее бронирование корпуса и башни"
 
 msgid "G20_Marder_II"
 msgstr "Marder II"
@@ -4739,6 +4842,9 @@ msgstr "MTU MB 838 CaM-500"
 msgid "MTU_MB_838_CaM_501"
 msgstr "MTU MB 838 CaM 501"
 
+msgid "MTU_MB_871"
+msgstr "MTU MB 871"
+
 msgid "MTU_MB_881"
 msgstr "MTU MB 881"
 
@@ -5152,6 +5258,9 @@ msgstr ""
 "Maybach\n"
 "HL 230 TRM P30 (50)"
 
+msgid "Maybach_HL_230_TRM_P30_B"
+msgstr "Maybach HL 230 TRM P30 (B)"
+
 msgid "Maybach_HL_230_TRM_P30_G"
 msgstr "Maybach HL 230 TRM P30 (G)"
 
@@ -5353,6 +5462,9 @@ msgstr ""
 
 msgid "Maybach_HL_98"
 msgstr "Maybach HL 98"
+
+msgid "Maybach_HL_mit_Methanol_Wasser_Notleistung"
+msgstr "Maybach HL mit Methanol-Wasser-Notleistung"
 
 msgid "Maybach_NL38TR"
 msgstr "Maybach HL 38 TR"
@@ -6058,6 +6170,9 @@ msgstr "SEM 25W"
 msgid "SEM_25_D_funkgerat"
 msgstr "SEM 25D funkgerät"
 
+msgid "SEM_25_VHF_FM"
+msgstr "SEM 25 VHF FM"
+
 msgid "SEM_25_f"
 msgstr "SEM 25F"
 
@@ -6524,6 +6639,9 @@ msgstr "Pz.Kpfw. Neu"
 msgid "Turret_1_G198_Kampfpanzer_67"
 msgstr "Kampfpanzer 67"
 
+msgid "Turret_1_G199_Kanonenjagdpanzer_70"
+msgstr "Kanonenjagdpanzer 70"
+
 msgid "Turret_1_G200_Chi_Go"
 msgstr "Chi-Go"
 
@@ -6533,11 +6651,17 @@ msgstr "Pz.Jäg. I 7,5 cm"
 msgid "Turret_1_G202_PzKpfw_T_34_747_r"
 msgstr "Pz.Kpfw. T 34 747 (r)"
 
+msgid "Turret_1_G203_E_55"
+msgstr "E 55"
+
 msgid "Turret_1_G204_PzVI_Tiger_P_CFE_A"
 msgstr "Tiger (P) Leoponsan"
 
 msgid "Turret_1_G205_Jagdpanzer_7_Pfanne"
 msgstr "Jagdpanzer 7 Pfanne"
+
+msgid "Turret_1_G206_VK_29_01"
+msgstr "VK 29.01"
 
 msgid "Turret_1_G23_Grille"
 msgstr "Grille"
@@ -7486,8 +7610,14 @@ msgstr "10WSc A"
 msgid "_10WSc_j_7x7"
 msgstr "10WSc"
 
+msgid "_10WSh"
+msgstr "10WSh"
+
 msgid "_10_5_cm_Bordkanone_L7W"
 msgstr "10,5 cm Bordkanone L7W"
+
+msgid "_10_5_cm_Gr_39_Hl_mit_Kupfereinlage"
+msgstr "Gr. 39 Hl mit Kupfereinlage"
 
 msgid "_10_5_cm_Hochdruck_Panzerkanone_Muster_56_mit_Zusatzkammern"
 msgstr "10,5 cm Hochdruck-Panzerkanone Muster 56 mit Zusatzkammern"
@@ -7510,6 +7640,9 @@ msgstr "10,5 cm Panzerkanone Muster 55 mit Zusatzkammern"
 msgid "_10_5_cm_Panzerkanone_Muster_55_mit_Zusatzkammern_short"
 msgstr "10,5 cm Pz.K. 55 mit ZK"
 
+msgid "_10_5_cm_Pzgr_40_mit_Wolframkern"
+msgstr "Pzgr. 40 mit Wolframkern"
+
 msgid "_10_5_cm_Pzgr_55_Hartkern_fur_Zusatzkammerbetrieb"
 msgstr "Pzgr. 55 Hartkern für Zusatzkammerbetrieb"
 
@@ -7528,6 +7661,9 @@ msgstr "Pzgr. 57 Hartkern für Zusatzkammerbetrieb"
 msgid "_10_5_cm_Pzgr_57_fur_Zusatzkammerbetrieb"
 msgstr "Pzgr. 57 für Zusatzkammerbetrieb"
 
+msgid "_10_5_cm_Sprgr_18_mit_Hexogenfullung"
+msgstr "Sprgr. 18 mit Hexogenfüllung"
+
 msgid "_10_5_cm_Sprgr_56"
 msgstr "Sprgr. 56"
 
@@ -7536,6 +7672,12 @@ msgstr "Sprgr. 57"
 
 msgid "_10_5_cm_Stu_H_42_L_28_B"
 msgstr "10,5 cm Stu.H. 42 L/28 (B)"
+
+msgid "_10_5_cm_Waffe_1056"
+msgstr "10,5 cm Waffe 1056"
+
+msgid "_10_5_cm_Waffe_1056_short"
+msgstr "10,5 cm Waffe 1056"
 
 msgid "_110mm_MGK"
 msgstr "11 cm Mittelgeschw.-Kanone"
@@ -8068,6 +8210,9 @@ msgstr "Gr. 39 Hl/A L (Grille)"
 msgid "_150mm_Gr_39_Hl_B_G"
 msgstr "Gr. 39 Hl/B G"
 
+msgid "_150mm_Gr_39_Hl_C_B"
+msgstr "Gr. 39 Hl/C B"
+
 msgid "_150mm_Gr_39_Hl_C_G_E_100"
 msgstr "Gr. 39 Hl/C G (E 100)"
 
@@ -8088,6 +8233,9 @@ msgstr "Gr. HL"
 
 msgid "_150mm_Gr_Hl_A"
 msgstr "Gr. Hl/A"
+
+msgid "_150mm_KwK"
+msgstr "15 cm Kw.K."
 
 msgid "_150mm_KwK44_L38"
 msgstr "15 cm Kw.K. L/38"
@@ -8118,6 +8266,9 @@ msgstr "Pzgr 42"
 
 msgid "_150mm_Pzgr"
 msgstr "Pzgr."
+
+msgid "_150mm_Pzgr_42_B"
+msgstr "Pzgr. 42 B"
 
 msgid "_150mm_Pzgr_42_E_100"
 msgstr "Pzgr. 42 (E 100)"
@@ -8157,6 +8308,9 @@ msgstr "Sprgr. 18 (Grille)"
 
 msgid "_150mm_Sprgr_36"
 msgstr "Sprgr. 36"
+
+msgid "_150mm_Sprgr_45_B"
+msgstr "Sprgr. 45 B"
 
 msgid "_150mm_Sprgr_G"
 msgstr "Sprgr. G"
@@ -8217,6 +8371,18 @@ msgstr "15 cm s.F.H. 43"
 
 msgid "_150mm_s_I_G_33_L_11_Grille"
 msgstr "15 cm s.I.G. 33 L/11 (Grille)"
+
+msgid "_155mm_Kanone_FH70_46"
+msgstr "15,5 cm Kanone FH70/46"
+
+msgid "_15_5_cm_Hl_Gr_70"
+msgstr "15,5 cm Hl.Gr. 70"
+
+msgid "_15_5_cm_Pzgr_70_Hartkern"
+msgstr "15,5 cm Pzgr. 70 Hartkern"
+
+msgid "_15_5_cm_Sprgr_70"
+msgstr "15,5 cm Sprgr. 70"
 
 msgid "_170mm_Kanone_72"
 msgstr "17 cm Kanone 72"

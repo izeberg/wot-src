@@ -29,3 +29,11 @@ class ConsumablesPanelMeta(ConsumablesPanel):
     def as_setPreparedS(self, idx):
         if self._isDAAPIInited():
             return self.flashObject.as_setPrepared(idx)
+
+    def as_setAbilitiesIncompleteS(self, isIncomplete):
+        if self._isDAAPIInited():
+            return self.flashObject.as_setAbilitiesIncomplete(isIncomplete)
+
+    def as_setShellsPanelEnabledS(self, enabled):
+        if self._isDAAPIInited():
+            return self.flashObject.as_setShellsPanelEnabled(enabled)

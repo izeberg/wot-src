@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<Properties/>
+	<ClientMethods>
+		<showReflectionImpulse>
+			<Args>
+				<attackerID>OBJECT_ID</attackerID>
+				<attackerPosition>VECTOR3</attackerPosition>
+			</Args>
+		</showReflectionImpulse>
+	</ClientMethods>
+	<ofEntity>
+		<Vehicle/>
+	</ofEntity>
+</root>

@@ -1,5 +1,7 @@
+from __future__ import absolute_import
 import logging
 from collections import OrderedDict
+from future.utils import listvalues
 from typing import TYPE_CHECKING, NamedTuple, List
 from account_helpers.AccountSettings import EasyTankEquip
 from gui.easy_tank_equip.easy_tank_equip_helpers import getEasyTankEquipSetting, setEasyTankEquipSetting
@@ -82,7 +84,7 @@ class ConsumablesDataProvider(BaseDataProvider):
         return
 
     def setValuesFromCurrentPreset(self):
-        consumables = self.__consumablesPresets.values()[self.currentPresetIndex]
+        consumables = listvalues(self.__consumablesPresets)[self.currentPresetIndex]
         self.vehicle.consumables.setLayout(*consumables)
         self.vehicle.consumables.setInstalled(*consumables)
 
@@ -102,7 +104,7 @@ class ConsumablesDataProvider(BaseDataProvider):
         self.currentPresetIndex = presetIndex
 
     def swapSlots(self, firstSlot, secondSlot):
-        presetItems = self.__consumablesPresets.values()[self.currentPresetIndex]
+        presetItems = listvalues(self.__consumablesPresets)[self.currentPresetIndex]
         presetItems[firstSlot], presetItems[secondSlot] = presetItems[secondSlot], presetItems[firstSlot]
         self.__consumablesOrder[firstSlot], self.__consumablesOrder[secondSlot] = self.__consumablesOrder[secondSlot], self.__consumablesOrder[firstSlot]
         self.presets = self.__getPresetsInfo()
@@ -110,7 +112,7 @@ class ConsumablesDataProvider(BaseDataProvider):
     def getCurrentPresetItemsIds(self):
         if self.isProposalDisabled():
             return []
-        return [ consumable.intCD for consumable in self.__consumablesPresets.values()[self.currentPresetIndex] ]
+        return [ consumable.intCD for consumable in listvalues(self.__consumablesPresets)[self.currentPresetIndex] ]
 
     def saveAccountSettings(self):
         setEasyTankEquipSetting(EasyTankEquip.CONSUMABLES_CARD_SELECTED_PRESET_INDEX, self.currentPresetIndex)
@@ -118,7 +120,7 @@ class ConsumablesDataProvider(BaseDataProvider):
 
     def _getPresetDataForApplying(self):
         data = super(ConsumablesDataProvider, self)._getPresetDataForApplying()
-        data.update({'eqs': self.__consumablesPresets.values()[self.currentPresetIndex]})
+        data.update({'eqs': listvalues(self.__consumablesPresets)[self.currentPresetIndex]})
         return data
 
     def __getPresetsInfo(self):

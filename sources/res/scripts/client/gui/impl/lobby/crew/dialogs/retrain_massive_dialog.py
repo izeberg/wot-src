@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from typing import TYPE_CHECKING
 import BigWorld, SoundGroups
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
@@ -30,7 +31,7 @@ from helpers_common import getFinalRetrainCost, getRetrainCost
 from items.tankmen import TankmanDescr
 from skeletons.gui.app_loader import IAppLoader
 from skeletons.gui.shared import IItemsCache
-from base_crew_dialog_template_view import BaseCrewDialogTemplateView
+from gui.impl.lobby.crew.dialogs.base_crew_dialog_template_view import BaseCrewDialogTemplateView
 from gui.impl.lobby.crew.crew_helpers.tankman_helpers import getPriceDiscountMassRetrain
 if TYPE_CHECKING:
     from skeletons.gui.shared.utils.requesters import IShopRequester

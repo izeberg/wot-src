@@ -1,6 +1,6 @@
 package net.wg.gui.battle.components
 {
-   import flash.display.MovieClip;
+   import flash.display.DisplayObject;
    import flash.events.Event;
    import flash.events.MouseEvent;
    import net.wg.data.VO.daapi.DAAPIInvitationStatusVO;
@@ -508,7 +508,7 @@ package net.wg.gui.battle.components
       
       protected function onListRollOutHandler(param1:MouseEvent) : void
       {
-         if(this._isInteractive && !this._isStateRequested && !this.contextMenuMgr.isShown() && this.expandState != PLAYERS_PANEL_STATE.NONE)
+         if(this._isInteractive && !this._isStateRequested && !this.contextMenuMgr.isShown() && this.expandState != PLAYERS_PANEL_STATE.NONE && !this.isMouseOverLists())
          {
             this.onListRollOut(param1);
          }
@@ -549,16 +549,20 @@ package net.wg.gui.battle.components
          addToSquadS(param1.sessionID,PLAYER_SATISFACTION_RATING_CONSTANTS.IN_BATTLE_GUI);
       }
       
+      private function isMouseOverLists() : Boolean
+      {
+         if(!stage)
+         {
+            return false;
+         }
+         var _loc1_:DisplayObject = this.listLeft as DisplayObject;
+         var _loc2_:DisplayObject = this.listRight as DisplayObject;
+         return _loc1_ != null && _loc1_.hitTestPoint(stage.mouseX,stage.mouseY) || _loc2_ != null && _loc2_.hitTestPoint(stage.mouseX,stage.mouseY);
+      }
+      
       private function onMouseClickHandler(param1:MouseEvent) : void
       {
-         var _loc2_:MovieClip = this.listLeft as MovieClip;
-         var _loc3_:MovieClip = this.listRight as MovieClip;
-         var _loc4_:Boolean = !_loc2_ || !_loc2_.hitTestPoint(stage.mouseX,stage.mouseY);
-         var _loc5_:Boolean = !_loc3_ || !_loc3_.hitTestPoint(stage.mouseX,stage.mouseY);
-         if(_loc4_ && _loc5_)
-         {
-            this.onListRollOutHandler(new MouseEvent(MouseEvent.ROLL_OUT));
-         }
+         this.onListRollOutHandler(new MouseEvent(MouseEvent.ROLL_OUT));
          App.stage.removeEventListener(MouseEvent.CLICK,this.onMouseClickHandler);
       }
    }

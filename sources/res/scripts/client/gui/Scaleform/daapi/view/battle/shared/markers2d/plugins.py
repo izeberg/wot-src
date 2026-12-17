@@ -1,5 +1,5 @@
 from __future__ import absolute_import
-import logging
+import typing, logging
 from collections import defaultdict
 from functools import partial
 from future.utils import viewitems, viewvalues
@@ -26,7 +26,7 @@ from gui.battle_control.battle_constants import VEHICLE_VIEW_STATE
 from gui.doc_loaders import GuiColorsLoader
 from gui.shared import g_eventBus
 from gui.shared.events import GameEvent, DeathCamEvent
-from gui.shared.utils.plugins import IPlugin
+from gui.shared.utils.plugins import IPlugin, PluginsCollection
 from helpers import dependency
 from helpers import i18n
 from math_common import round_py2_style
@@ -36,6 +36,10 @@ from shared_utils import findFirst, nextTick
 from skeletons.account_helpers.settings_core import ISettingsCore
 from skeletons.gui.battle_session import IBattleSessionProvider
 from vehicle_systems.stricted_loading import makeCallbackWeak
+from gui.veh_mechanics.battle.updaters.updaters_common import ViewUpdatersCollection
+if typing.TYPE_CHECKING:
+    from typing import List
+    from gui.veh_mechanics.battle.updaters.updaters_common import IViewUpdater
 _logger = logging.getLogger(__name__)
 _LOCATION_SUBTYPE_TO_FLASH_SYMBOL_NAME = {LocationMarkerSubType.SPG_AIM_AREA_SUBTYPE: settings.MARKER_SYMBOL_NAME.STATIC_ARTY_MARKER, 
    LocationMarkerSubType.GOING_TO_MARKER_SUBTYPE: settings.MARKER_SYMBOL_NAME.LOCATION_MARKER, 
@@ -1196,3 +1200,30 @@ class BaseAreaMarkerPlugin(MarkerPlugin, ChatCommunicationComponent):
 
 class AreaMarkerPlugin(BaseAreaMarkerPlugin):
     pass
+
+
+class MarkerPluginCollection(PluginsCollection, MarkerPlugin):
+    pass
+
+
+class MarkersUpdatersPlugin(IPlugin):
+    __slots__ = ('__updatersCollection', )
+
+    def __init__(self, parentObj):
+        super(MarkersUpdatersPlugin, self).__init__(parentObj)
+        self.__updatersCollection = ViewUpdatersCollection()
+
+    def start(self):
+        super(MarkersUpdatersPlugin, self).start()
+        self.__updatersCollection.initialize(self._getViewUpdaters())
+
+    def stop(self):
+        self.__updatersCollection.finalize()
+        super(MarkersUpdatersPlugin, self).stop()
+
+    def fini(self):
+        self.__updatersCollection.destroy()
+        super(MarkersUpdatersPlugin, self).fini()
+
+    def _getViewUpdaters(self):
+        return []

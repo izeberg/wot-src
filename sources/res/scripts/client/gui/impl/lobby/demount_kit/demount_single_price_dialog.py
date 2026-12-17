@@ -1,6 +1,6 @@
+from __future__ import absolute_import
 import typing
 from gui.goodies.demount_kit import getDemountKitForOptDevice
-from gui.goodies.goodie_items import DemountKit
 from gui.impl.dialogs.dialog_template import DialogTemplateView
 from gui.impl.dialogs.dialog_template_button import CancelButton, CheckMoneyButton
 from gui.impl.dialogs.sub_views.content.simple_text_content import SimpleTextContent
@@ -19,6 +19,7 @@ from gui.shop import showBuyGoldForEquipment
 from helpers import dependency
 from skeletons.gui.shared import IItemsCache
 if typing.TYPE_CHECKING:
+    from gui.goodies.goodie_items import DemountKit
     from gui.shared.gui_items.gui_item_economics import ItemPrice
 
 class DemountOptionalDeviceSinglePriceDialog(DialogTemplateView):

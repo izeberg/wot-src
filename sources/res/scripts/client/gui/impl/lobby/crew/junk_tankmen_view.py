@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import nations
 from frameworks.wulf import ViewFlags, ViewSettings, WindowLayer, WindowFlags
 from gui.impl.gen.view_models.views.lobby.crew.junk_tankmen_view_model import JunkTankmenViewModel
@@ -56,7 +57,7 @@ class JunkTankmenView(BaseTankmanListView):
 
     def _fillTankmanCard(self, cardsList, tankman):
         tm = TankmanModel()
-        setTankmanModel(tm, tankman, tmanNativeVeh=self.itemsCache.items.getItemByCD(tankman.vehicleNativeDescr.type.compactDescr), tmanVeh=self.itemsCache.items.getVehicle(tankman.vehicleInvID))
+        setTankmanModel(tm, tankman, tmanNativeVeh=self.itemsCache.items.getItemByCD(tankman.vehicleNativeVehType.compactDescr), tmanVeh=self.itemsCache.items.getVehicle(tankman.vehicleInvID))
         setTmanSkillsModel(tm.skills, tankman)
         tm.setNation(nations.NAMES[tankman.nationID])
         tm.setHasVoiceover(False)

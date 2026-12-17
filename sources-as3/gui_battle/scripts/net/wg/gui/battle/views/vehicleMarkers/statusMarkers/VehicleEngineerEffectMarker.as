@@ -19,10 +19,10 @@ package net.wg.gui.battle.views.vehicleMarkers.statusMarkers
          super();
       }
       
-      override public function showEffectTimer(param1:Number, param2:Boolean, param3:Boolean, param4:Boolean = true, param5:Boolean = true) : void
+      override public function showEffectTimer(param1:Boolean, param2:Boolean, param3:Boolean = true, param4:Boolean = true) : void
       {
-         this.iconMc.gotoAndStop((!!param2 ? ATTACKER_PREFIX : DEFENDER_PREFIX) + color);
-         super.showEffectTimer(param1,param2,param3,param4,param5);
+         this.iconMc.gotoAndStop((!!param1 ? ATTACKER_PREFIX : DEFENDER_PREFIX) + color);
+         super.showEffectTimer(param1,param2,param3,param4);
       }
       
       override protected function onDispose() : void

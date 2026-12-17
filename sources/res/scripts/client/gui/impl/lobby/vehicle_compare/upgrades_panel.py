@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from helpers import dependency
 from frameworks.wulf import ViewFlags, ViewSettings
 from gui.Scaleform.daapi.view.lobby.vehicle_compare import cmp_helpers

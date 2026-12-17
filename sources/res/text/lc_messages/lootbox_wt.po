@@ -9,16 +9,6 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-
-msgid "autoOpenView/boxCount"
-msgid_plural "plural/autoOpenView/boxCount"
-msgstr[0] "%(count) оставшийся Модуль"
-msgstr[1] "%(count) оставшихся Модуля"
-msgstr[2] "%(count) оставшихся Модулей"
-
-msgid "awardViews/footer/backButton"
-msgstr "Назад к Модулям"
 
 msgid "boxTooltip/description/text/wt"
 msgstr ""
@@ -35,12 +25,6 @@ msgstr "Парадоксмодуль"
 msgid "common/boxCategory/upperCase/wt"
 msgstr "ПАРАДОКСМОДУЛЬ"
 
-msgid "common/getButton/lowerCase"
-msgstr "Получить Модули"
-
-msgid "common/getButton/upperCase"
-msgstr "ПОЛУЧИТЬ МОДУЛИ"
-
 msgid "common/loader"
 msgstr "Открытие Модуля..."
 
@@ -50,9 +34,6 @@ msgstr "Открывайте Модули, чтобы просмотреть с�
 msgid "common/statistics/header"
 msgstr "Открыто Модулей: %(count)"
 
-msgid "confirmResetLootBoxStatistics/description"
-msgstr "Вся информация об открытых Модулях будет удалена."
-
 msgid "entryPoint/boxes"
 msgstr "К МОДУЛЯМ"
 
@@ -61,22 +42,11 @@ msgstr ""
 "Специальные Модули, содержащие новые и уникальные предметы, включая премиум технику, элементы внешнего вида, внутриигровую валюту и прочие ценные награды.\n"
 "Модули можно купить во внутриигровом или Премиум магазине."
 
-msgid "entryPoint/tooltip/warningDescription"
-msgstr ""
-"В данный момент Модули невозможно открыть или получить по техническим "
-"причинам. Приносим извинения за временные неудобства."
-
-msgid "entryPoint/tooltip/warningTitle"
-msgstr "Модули временно недоступны"
-
 msgid "eventName/lowerCase"
 msgstr "Разрушить парадокс"
 
 msgid "eventName/upperCase"
 msgstr "РАЗРУШИТЬ ПАРАДОКС"
-
-msgid "guaranteedTitle/nextBox"
-msgstr "Гарантированная награда в следующем Модуле!"
 
 msgid "guaranteedTitle/text"
 msgstr "Максимум Модулей до гарантированной награды: %(count)"
@@ -99,14 +69,6 @@ msgstr ""
 " вы обязательно найдёте премиум машину, которой у вас ещё нет. После "
 "выпадения техники счётчик сбрасывается."
 
-msgid "infoPage/header/description"
-msgstr ""
-"Откройте Модуль с шансом выпадения ценных внутриигровых предметов! "
-"Подробности ниже."
-
-msgid "multipleRewardView/header/subTitle"
-msgstr "Из %(name) (открыто %(boxesCount) Модулей)"
-
 msgid "noBoxesView/description"
 msgstr ""
 "У вас нет Модулей. Вы можете приобрести их\n"
@@ -115,25 +77,5 @@ msgstr ""
 msgid "preview/backLabel"
 msgstr "К МОДУЛЯМ"
 
-msgid "quantityTitle/boxesAvailable"
-msgstr "Модулей в наличии: %(boxesCount)"
-
 msgid "quantityTitle/noBoxes"
 msgstr "Модули закончились"
-
-msgid "singleRewardView/tooltip/description"
-msgstr ""
-"Если у вас уже есть вся техника из списка возможных наград, каждая "
-"последующая машина, которую вы получите из Модулей, будет компенсирована "
-"золотом."
-
-msgid "singleRewardView/tooltip/remainingCount"
-msgid_plural "plural/singleRewardView/tooltip/remainingCount"
-msgstr[0] "%(remainingCount) Модуль"
-msgstr[1] "%(remainingCount) Модуля"
-msgstr[2] "%(remainingCount) Модулей"
-
-msgid "singleRewardView/tooltip/subtitle"
-msgstr ""
-"Гарантированная награда — машина из списка возможных наград.\n"
-"Если вы откроете %(remainingCount) Модулей и не получите такую технику, она выпадет при открытии %(count)-го Модуля. При выпадении такой машины счётчик сбрасывается."

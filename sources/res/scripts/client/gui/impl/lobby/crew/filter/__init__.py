@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from constants import MIN_VEHICLE_LEVEL, MAX_VEHICLE_LEVEL
 from gui import GUI_NATIONS, TANKMEN_ROLES_ORDER_DICT
@@ -109,7 +110,7 @@ def getVehicleTypeSettings(labelResId=R.strings.crew.filter.group.vehicleType.ba
 
 
 def getVehicleTierSettings(labelResId=R.strings.crew.filter.group.vehicleTier.longTitle()):
-    return FilterGroupSettings(toggleID=ToggleGroupType.VEHICLETIER.value, labelResId=labelResId, toggleType=ToggleGroupType.VEHICLETIER, toggles=[ ToggleButtonSettings(toggleID=str(level)) for level in xrange(MIN_VEHICLE_LEVEL, MAX_VEHICLE_LEVEL + 1)
+    return FilterGroupSettings(toggleID=ToggleGroupType.VEHICLETIER.value, labelResId=labelResId, toggleType=ToggleGroupType.VEHICLETIER, toggles=[ ToggleButtonSettings(toggleID=str(level)) for level in range(MIN_VEHICLE_LEVEL, MAX_VEHICLE_LEVEL + 1)
                                                                                                                                                   ])
 
 

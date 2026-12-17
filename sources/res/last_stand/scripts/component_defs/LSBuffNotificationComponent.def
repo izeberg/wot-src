@@ -2,13 +2,35 @@
 <root>
 	<DetailLevel>MY_VEHICLE</DetailLevel>
 	<Properties>
-		<startTime>
-			<Type>FLOAT</Type>
+		<notificationData>
+			<Type>
+				FIXED_DICT
+				<Properties>
+					<startTime>
+						<Type>FLOAT</Type>
+					</startTime>
+					<buffKey>
+						<Type>STRING</Type>
+					</buffKey>
+					<params>
+						<Type>
+							ARRAY
+							<of>
+								FIXED_DICT
+								<Properties>
+									<key>
+										<Type>STRING</Type>
+									</key>
+									<value>
+										<Type>FLOAT</Type>
+									</value>
+								</Properties>
+							</of>
+						</Type>
+					</params>
+				</Properties>
+			</Type>
 			<Flags>ALL_CLIENTS</Flags>
-			<Default>
-				0.0
-				<!--BW_String-->
-			</Default>
-		</startTime>
+		</notificationData>
 	</Properties>
 </root>

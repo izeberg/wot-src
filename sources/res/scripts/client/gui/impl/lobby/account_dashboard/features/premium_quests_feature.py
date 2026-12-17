@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from Event import Event
 from constants import PremiumConfigs, PREMIUM_TYPE
 from gui.impl.gen.view_models.views.lobby.account_dashboard.premium_quests_model import PremiumQuestsModel
@@ -5,7 +6,7 @@ from gui.impl.lobby.account_dashboard.features.base import FeatureItem
 from gui.impl.lobby.user_missions.hub.hub_view import DailyTabs
 from gui.impl.wrappers.function_helpers import replaceNoneKwargsModel
 from gui.server_events.events_dispatcher import showDailyQuests
-from gui.server_events.events_helpers import isPremiumQuestsEnable, premMissionsSortFunc
+from gui.server_events.events_helpers import isPremiumQuestsEnable, PremMissionsSortKey
 from helpers import dependency
 from skeletons.gui.game_control import IGameSessionController
 from skeletons.gui.lobby_context import ILobbyContext
@@ -36,7 +37,7 @@ class PremQuestsController(object):
     def update(self, *args):
         quests = self.eventsCache.getPremiumQuests().values()
         newCompletedQuestsCount = 0
-        for quest in sorted(quests, cmp=premMissionsSortFunc):
+        for quest in sorted(quests, key=PremMissionsSortKey):
             if quest.isCompleted():
                 newCompletedQuestsCount += 1
 

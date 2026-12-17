@@ -623,7 +623,7 @@
 		<isTracer>true</isTracer>
 		<effects>mediumHighExplosive</effects>
 		<damage>
-			<armor>140</armor>
+			<armor>150</armor>
 			<devices>81</devices>
 		</damage>
 		<armorSpalls>
@@ -633,7 +633,7 @@
 			</impactRadius>
 			<coneAngle>90</coneAngle>
 			<damage>
-				<armor>70</armor>
+				<armor>75</armor>
 				<devices>45</devices>
 			</damage>
 		</armorSpalls>
@@ -3522,6 +3522,72 @@
 			</damage>
 		</armorSpalls>
 	</_130mm_HE_Mark_80>
+	<_130mm_AP_Mark_46B>
+		<id>107</id>
+		<userString>#italy_vehicles:_130mm_AP_Mark_46B</userString>
+		<icon>ap</icon>
+		<price>1212</price>
+		<kind>ARMOR_PIERCING</kind>
+		<caliber>130</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeArmorPiercing</effects>
+		<damage>
+			<armor>530</armor>
+			<devices>180</devices>
+		</damage>
+		<normalizationAngle>5</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_130mm_AP_Mark_46B>
+	<_130mm_HEAT_Mark_71B>
+		<id>108</id>
+		<userString>#italy_vehicles:_130mm_HEAT_Mark_71B</userString>
+		<icon>hc_premium</icon>
+		<price>5600</price>
+		<improved>true</improved>
+		<kind>HOLLOW_CHARGE</kind>
+		<caliber>130</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeHollowCharge</effects>
+		<damage>
+			<armor>530</armor>
+			<devices>180</devices>
+		</damage>
+		<ricochetAngle>85</ricochetAngle>
+		<piercingPowerLossFactorByDistance>
+			0.05
+			<!--BW_String-->
+		</piercingPowerLossFactorByDistance>
+	</_130mm_HEAT_Mark_71B>
+	<_130mm_HE_Mark_80B>
+		<id>109</id>
+		<userString>#italy_vehicles:_130mm_HE_Mark_80B</userString>
+		<icon>he_modern</icon>
+		<price>791</price>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>130</caliber>
+		<explosionRadius>
+			2.78
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>largeHighExplosive</effects>
+		<damage>
+			<armor>660</armor>
+			<devices>180</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				2.78
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>330</armor>
+				<devices>90</devices>
+			</damage>
+		</armorSpalls>
+	</_130mm_HE_Mark_80B>
 	<Development_Shell>
 		<id>65000</id>
 		<userString>Development_Shell</userString>

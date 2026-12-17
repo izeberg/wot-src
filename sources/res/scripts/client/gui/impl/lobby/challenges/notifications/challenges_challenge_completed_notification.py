@@ -51,6 +51,7 @@ class ChallengesChallengeCompletedNotification(NotificationBase):
         self.__challenge = data.get('challenge', None)
         with self.viewModel as (tx):
             tx.setIsPopUp(self._isPopUp)
+            tx.setChallengeID(self.__challenge.challengeID)
             tx.setChallengeName(self.__challenge.name)
             tx.setAnyMissionsLeft(self.__challenges.isChallengeCompleted(self.__challenge))
             self.__setRewards(data.get('rewards', ''), tx)

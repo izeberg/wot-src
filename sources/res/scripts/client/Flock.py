@@ -207,13 +207,9 @@ class Flock(BigWorld.Entity, FlockLike):
         return
 
     def prerequisites(self):
-        if BigWorld.isForwardPipeline():
-            return []
         return self._getModelsToLoad()
 
     def onEnterWorld(self, prereqs):
-        if BigWorld.isForwardPipeline():
-            return
         self._loadModels(prereqs, self.spaceID)
         if self.models:
             self._addSound(self.models[0])

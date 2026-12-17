@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, BigWorld
 from frameworks.wulf import ViewSettings
 from advanced_achievements_client.items import SteppedAchievement

@@ -80,6 +80,7 @@ class IngameSoundNotifications(CallbackDelayer, TimeDeltaMeter):
         self.__delayedCallbacks.clear()
 
     def destroy(self):
+        BattleReplay.g_replayEvents.onTimeWarpStart -= self.__onTimeWarpStart
         CallbackDelayer.destroy(self)
         self.__isEnabled = False
         self._vsePlan.stop()

@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import viewitems
 from typing import TYPE_CHECKING
 from frameworks.wulf.view.submodel_presenter import SubModelPresenter
 from gui.impl.gen.view_models.views.lobby.easy_tank_equip.common.proposal_model import ProposalType
@@ -27,9 +29,9 @@ class EasyTankEquipDealPanel(BaseDealPanel):
     _prices = _DEFAULT_PRICES.copy()
 
     @classmethod
-    def updateDealPanelPrice(cls, vehicle, presets, dealPanelModel):
+    def updateDealPanelPrice(cls, vehicle, items, dealPanelModel):
         cls._prices.update(cls._DEFAULT_PRICES)
-        for proposalType, selectedPreset in presets.items():
+        for proposalType, selectedPreset in viewitems(items):
             cls.addItem(vehicle, selectedPreset, cls._prices)
             if proposalType == ProposalType.OPT_DEVICES:
                 cls._prices[cls._KITS] += selectedPreset.demountKits

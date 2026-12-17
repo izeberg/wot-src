@@ -82,6 +82,7 @@ class AppLoader(IAppLoader):
         add(appEvent.DESTROYED, self.__onAppDestroyed)
 
     def fini(self):
+        self.__space.fini()
         if self.__appFactory:
             self.__appFactory.destroy()
             self.__appFactory = None

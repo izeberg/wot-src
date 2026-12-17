@@ -17,6 +17,8 @@
 		<ArenaRiggedBattleComponent/>
 		<ArenaPBHComponent/>
 		<AccountPBHComponent/>
+		<BattleAchievementsComponent/>
+		<AccountBattleAchievementsComponent/>
 	</StaticComponents>
 	<DynamicComponents>
 		<OwnVehicle/>
@@ -51,6 +53,8 @@
 		<LiveTagsInfoComponent/>
 		<ArenaCommendationsMessageController/>
 		<AvatarCommendations/>
+		<ArenaAchievementsComponent/>
+		<VehicleAchievementsComponent/>
 		<VehicleCircle/>
 		<VehicleRadarDetection/>
 		<IlluminationFlareDetection/>
@@ -114,6 +118,8 @@
 		<StationaryReloadController/>
 		<LowChargeShotController/>
 		<LowChargeShotPublicController/>
+		<MobilityRammingController/>
+		<MobilityRammingMark/>
 		<NetworkReplicationPointComponent/>
 		<NetworkVehicleHierarchy/>
 		<ChargeShotComponent/>
@@ -128,11 +134,14 @@
 		<StagedJetBoostersController/>
 		<PropellantGunController/>
 		<WheeledDashController/>
+		<ReplaceableStacksController/>
 		<SightPointerComponent/>
+		<MenacingGazeController/>
 		<AuxiliaryRocketLauncherComponent/>
 		<ShellParamsSwitcherController/>
 		<ShellCalibrationController/>
 		<BustleFeedController/>
 		<SpecBoostModeComponent/>
+		<SelfHPRecoveryController/>
 	</DynamicComponents>
 </root>

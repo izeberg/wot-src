@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_303_Retro_Party/normal/lod3/Cus_303_Retro_Party</parent>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-0.621822 -0.003451 -0.727382</min>
+		<max>0.078669 0.483189 0.747952</max>
+	</visibilityBox>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_303_Retro_Party/normal/lod2/Cus_303_Retro_Party</nodefullVisual>
+</root>

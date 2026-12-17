@@ -1,3 +1,4 @@
+from __future__ import absolute_import, division
 from CurrentVehicle import g_currentVehicle
 from gui import SystemMessages
 from gui.impl.gen import R

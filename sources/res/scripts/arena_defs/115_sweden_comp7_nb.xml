@@ -62,11 +62,7 @@
 			</recon>
 			<pointsOfInterestUDO>
 				<point>
-					<position>-349.214996 445.109985</position>
-					<type>3</type>
-				</point>
-				<point>
-					<position>-26.694332 -3.278398</position>
+					<position>-290.628418 340.093994</position>
 					<type>1</type>
 				</point>
 				<point>
@@ -74,11 +70,15 @@
 					<type>1</type>
 				</point>
 				<point>
-					<position>352.738007 27.609100</position>
+					<position>-44.097637 -277.245575</position>
 					<type>3</type>
 				</point>
 				<point>
-					<position>-205.707993 -295.427002</position>
+					<position>-240.504745 241.015884</position>
+					<type>3</type>
+				</point>
+				<point>
+					<position>277.276978 -41.484966</position>
 					<type>3</type>
 				</point>
 			</pointsOfInterestUDO>
@@ -90,7 +90,11 @@
 					<position>237.861359 319.852936</position>
 				</team2>
 			</teamSpawnPoints>
-			<controlPoint>-148.626923 139.288040</controlPoint>
+			<boundingBox>
+				<bottomLeft>-500.000000 -400.000000</bottomLeft>
+				<upperRight>400.000000 500.000000</upperRight>
+			</boundingBox>
+			<controlPoint>-54.028301 31.584499</controlPoint>
 		</comp7>
 	</gameplayTypes>
 	<roadMap/>

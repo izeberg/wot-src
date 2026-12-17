@@ -51,6 +51,7 @@
 		<Ford_GAF_V8>58</Ford_GAF_V8>
 		<Continental_W_670_9A1>59</Continental_W_670_9A1>
 		<American_LFF_Corporation_V12>60</American_LFF_Corporation_V12>
+		<MTU_MB_838_CaM_500_CFE_A>61</MTU_MB_838_CaM_500_CFE_A>
 		<Continental_AOI-1195-5>62</Continental_AOI-1195-5>
 		<Continental_AV_1790_7B>63</Continental_AV_1790_7B>
 		<Continental_AOS_895_3>65</Continental_AOS_895_3>
@@ -230,6 +231,7 @@
 		<Continental_AV_1790_5C_7x7>507</Continental_AV_1790_5C_7x7>
 		<Continental_AVDS_1790_2_7x7>508</Continental_AVDS_1790_2_7x7>
 		<Continental_AV_1790_5G_7x7>509</Continental_AV_1790_5G_7x7>
+		<Continental_AOSI_1195_5_Y_V_7x7>510</Continental_AOSI_1195_5_Y_V_7x7>
 		<Development_Engine>65535</Development_Engine>
 		<Wright_Continental_R-975C4_MapsTraining_Dummy_MT_1>6</Wright_Continental_R-975C4_MapsTraining_Dummy_MT_1>
 		<Ford_GAC_1_MapsTraining_Player_HT_1>8</Ford_GAC_1_MapsTraining_Player_HT_1>
@@ -1950,6 +1952,27 @@
 			<rpm_min>474</rpm_min>
 			<rpm_max>2080</rpm_max>
 		</AOI_1490E4>
+		<Continental_AOSI_1195_5_Y_V_7x7>
+			<userString>#usa_vehicles:Continental_AOSI_1195_5_Y_V_7x7</userString>
+			<shortUserString>#usa_vehicles:Continental_AOSI_1195_5_Y_V_7x7_short</shortUserString>
+			<tags>gasoline</tags>
+			<level>10</level>
+			<price>100000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_Ford_GAA_pc</wwsoundPC>
+			<wwsoundNPC>eng_Ford_GAA_npc</wwsoundNPC>
+			<power>750</power>
+			<weight>998</weight>
+			<maxHealth>285</maxHealth>
+			<maxRegenHealth>142</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<fireStartingChance>
+				0.2
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>497</rpm_min>
+			<rpm_max>2663</rpm_max>
+		</Continental_AOSI_1195_5_Y_V_7x7>
 		<Continental_AOI_1490E3>
 			<userString>#usa_vehicles:Continental_AOI_1490E3</userString>
 			<shortUserString>#usa_vehicles:Continental_AOI_1490E3_short</shortUserString>
@@ -3068,6 +3091,26 @@
 			<rpm_min>325</rpm_min>
 			<rpm_max>2225</rpm_max>
 		</MTU_MB_838_CaM_500>
+		<MTU_MB_838_CaM_500_CFE_A>
+			<userString>#usa_vehicles:MTU_MB_838_CaM_500_CFE_A</userString>
+			<tags>diesel</tags>
+			<level>8</level>
+			<price>59000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_mtu_mb_838_PC</wwsoundPC>
+			<wwsoundNPC>eng_mtu_mb_838_NPC</wwsoundNPC>
+			<power>650</power>
+			<weight>1200</weight>
+			<maxHealth>260</maxHealth>
+			<maxRegenHealth>130</maxRegenHealth>
+			<repairCost>6</repairCost>
+			<fireStartingChance>
+				0.1
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>325</rpm_min>
+			<rpm_max>2225</rpm_max>
+		</MTU_MB_838_CaM_500_CFE_A>
 		<American_LFF_Corporation_V12>
 			<userString>#usa_vehicles:American_LFF_Corporation_V12</userString>
 			<shortUserString>#usa_vehicles:American_LFF_Corporation_V12_short</shortUserString>

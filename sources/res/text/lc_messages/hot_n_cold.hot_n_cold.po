@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: World Of Tanks\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2010-06-01 10:00+0300\n"
+"PO-Revision-Date: 2010-06-01 10:00+0300\n"
+"Last-Translator: WoT Translator <noreply@wargaming.net>\n"
+"Language-Team: WoT Team <noreply@wargaming.net>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "hud/heatLock/ally"
+msgstr "Ваша команда перешла в режим жары!"
+
+msgid "hud/heatLock/enemy"
+msgstr "Команда противника перешла в режим жары!"
+
+msgid "modifiersTooltip/autocannonNote"
+msgstr ""
+"*Бонус к скорости перезарядки не распространяется на технику с автопушками."
+
+msgid "modifiersTooltip/cold/desc"
+msgstr ""
+"Техника начинает бой в холодном состоянии и остаётся в нём, пока не получит "
+"урон и не перейдёт в горячее состояние, дающее новые модификаторы."
+
+msgid "modifiersTooltip/cold/title"
+msgstr "Холодное состояние"
+
+msgid "modifiersTooltip/hot/desc"
+msgstr ""
+"Техника нагревается при получении урона. Каждый уровень нагрева (1–4) на "
+"ограниченное время даёт бонусы к мобильности и огневой мощи."
+
+msgid "modifiersTooltip/hot/title"
+msgstr "Горячее состояние"
+
+msgid "modifiersTooltip/lifestealNote"
+msgstr ""
+"**Указаны минимальные значения. Вампиризм растёт по мере снижения прочности "
+"вашей машины."
+
+msgid "modifiersTooltip/modifier/dispersion"
+msgstr "Разброс в движении, а также при повороте корпуса и орудия (%)"
+
+msgid "modifiersTooltip/modifier/enginePower"
+msgstr "Мощность двигателя (%)"
+
+msgid "modifiersTooltip/modifier/gunLoading"
+msgstr "Заряжание орудия (%)*"
+
+msgid "modifiersTooltip/modifier/lifeSteal"
+msgstr "Вампиризм (%)**"
+
+msgid "modifiersTooltip/modifier/rammingDamage"
+msgstr "Урон, наносимый при таране (%)"
+
+msgid "modifiersTooltip/modifier/shellDamage"
+msgstr "Урон базовым снарядом (%)"
+
+msgid "modifiersTooltip/modifier/shellPenetration"
+msgstr "Бронепробиваемость базовым снарядом (%)"
+
+msgid "modifiersTooltip/modifier/shellVelocity"
+msgstr "Скорость полёта снаряда (%)"
+
+msgid "modifiersTooltip/modifier/topSpeed"
+msgstr "Максимальная скорость (км/ч)"
+
+msgid "modifiersTooltip/modifier/traverse"
+msgstr "Скорость поворота (%)"
+
+msgid "modifiersTooltip/modifier/turretTraverse"
+msgstr "Скорость поворота башни (%)"
+
+msgid "modifiersTooltip/subtitle/plural"
+msgstr "Модификаторы влияют на параметры:"
+
+msgid "modifiersTooltip/subtitle/single"
+msgstr "Модификатор влияет на параметр:"

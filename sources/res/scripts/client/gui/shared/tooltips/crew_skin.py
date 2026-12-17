@@ -16,7 +16,7 @@ _MAX_USERS_DISPLAYED = 10
 
 @dependency.replace_none_kwargs(itemsCache=IItemsCache)
 def _skinUsersRoleAndVehicleText(fstring, item, itemsCache=None):
-    return [ fstring.format(role=backport.text(R.strings.item_types.tankman.roles.dyn(tankman.role)()), vehicle=itemsCache.items.getItemByCD(tankman.vehicleNativeDescr.type.compactDescr).shortUserName) for invID, tankman in iteritems(itemsCache.items.getTankmen()) if invID in item.getTankmenIDs()
+    return [ fstring.format(role=backport.text(R.strings.item_types.tankman.roles.dyn(tankman.role)()), vehicle=itemsCache.items.getItemByCD(tankman.vehicleNativeVehType.compactDescr).shortUserName) for invID, tankman in iteritems(itemsCache.items.getTankmen()) if invID in item.getTankmenIDs()
            ]
 
 

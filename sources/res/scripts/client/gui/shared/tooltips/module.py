@@ -12,6 +12,7 @@ from gui.impl import backport
 from gui.impl.backport import backport_r
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.tank_setup.common.specialization_model import SpecializationModel
+from gui.impl.gen.view_models.views.lobby.tank_setup.tank_setup_constants import TankSetupConstants
 from gui.shared.formatters import text_styles, icons
 from gui.shared.gui_items import GUI_ITEM_TYPE, GUI_ITEM_ECONOMY_CODE, getKpiValueString
 from gui.shared.gui_items.gui_item_economics import isItemBuyPriceAvailable
@@ -25,17 +26,17 @@ from gui.shared.utils.requesters import REQ_CRITERIA
 from helpers import dependency
 from helpers.i18n import makeString as _ms
 from items.components.supply_slot_categories import SlotCategories
+from items.vehicle_mechanics_types import VehicleMechanicKeys
 from shared_utils import first
 from skeletons.account_helpers.settings_core import ISettingsCore
 from skeletons.gui.game_control import IWotPlusController, ILoadoutController
-from gui.impl.gen.view_models.views.lobby.tank_setup.tank_setup_constants import TankSetupConstants
-from items.vehicle_mechanics_types import VehicleMechanicKeys
 from skeletons.gui.lobby_context import ILobbyContext
 from skeletons.gui.shared import IItemsCache
 from skeletons.gui.shared.gui_items import IGuiItemsFactory
 from vehicles.mechanics.mechanic_helpers import hasVehicleDescrMechanic
 if typing.TYPE_CHECKING:
     from gui.shared.gui_items.Vehicle import Vehicle
+    from gui.shared.gui_items.artefacts import Equipment
 _logger = logging.getLogger(__name__)
 _TOOLTIP_WIDTH = 468
 _LOW_CHARGE_SHOT_TOOLTIP_WIDTH = 540
@@ -44,6 +45,9 @@ _EMPTY_TOOLTIP_WIDTH = 350
 _AUTOCANNON_SHOT_DISTANCE = 400
 _OPT_DEVICE_SPEC_ALPHA = 0.5
 _OPT_DEVICE_SELECTED_SPEC_ALPHA = 1
+_SUPPORTED_GUN_MECHANICS = (
+ VehicleMechanicKeys.LOW_CHARGE_SHOT,)
+_GUN_MECHANIC_TOOLTIP_WIDTHS = {VehicleMechanicKeys.LOW_CHARGE_SHOT: _LOW_CHARGE_SHOT_TOOLTIP_WIDTH}
 _MECHANICS_TEXT_ROOT = R.strings.tooltips.shell.mechanics
 _MECHANICS_IMAGE_ROOT = R.images.gui.maps.icons.tooltip.mechanics
 
@@ -131,7 +135,7 @@ class ModuleBlockTooltipData(BlocksTooltipData):
 
             if compatibleBlocks:
                 items.append(formatters.packBuildUpBlockData(compatibleBlocks, padding=formatters.packPadding(right=rightPadding, left=leftPadding)))
-        statusBlock = StatusBlockConstructor(module, statusConfig, leftPadding, rightPadding).construct()
+        statusBlock = self._getStatusBlockConstructor()(module, statusConfig, leftPadding, rightPadding).construct()
         if statusBlock and itemTypeID != GUI_ITEM_TYPE.OPTIONALDEVICE:
             statusTopPadding = -30 if showModuleCompatibles else blockTopPadding
             items.append(formatters.packBuildUpBlockData(statusBlock, padding=formatters.packPadding(left=leftPadding, right=rightPadding, top=statusTopPadding, bottom=-15)))
@@ -158,10 +162,15 @@ class ModuleBlockTooltipData(BlocksTooltipData):
         paramsConfig = self.context.getParamsConfiguration(self.item)
         vehicle = paramsConfig.vehicle
         if vehicle is not None and self.item.itemTypeID == GUI_ITEM_TYPE.GUN:
-            if hasVehicleDescrMechanic(vehicle.descriptor, VehicleMechanicKeys.LOW_CHARGE_SHOT):
-                self._invalidateWidth(_LOW_CHARGE_SHOT_TOOLTIP_WIDTH)
-                return TwoColumnsStatsBlockConstructor
+            for mechanic in _SUPPORTED_GUN_MECHANICS:
+                if hasVehicleDescrMechanic(vehicle.descriptor, mechanic):
+                    self._invalidateWidth(_GUN_MECHANIC_TOOLTIP_WIDTHS.get(mechanic, _TOOLTIP_WIDTH))
+                    return _GUN_MECHANIC_STATS_CONSTRUCTORS.get(mechanic, CommonStatsBlockConstructor)
+
         return CommonStatsBlockConstructor
+
+    def _getStatusBlockConstructor(self):
+        return StatusBlockConstructor
 
 
 class ModuleTooltipBlockConstructor(object):
@@ -938,12 +947,14 @@ class StatusBlockConstructor(ModuleTooltipBlockConstructor):
                 if tooltipHeader is not None or tooltipText is not None:
                     block.append(self._packStatusBlock(tooltipHeader, tooltipText, titleFormatter, padding=formatters.packPadding(top=-3)))
         if vehicle is not None and slotIdx is not None and module.itemTypeID == GUI_ITEM_TYPE.EQUIPMENT and module not in vehicle.consumables.installed:
-            currentEquipment = vehicle.consumables.installed[slotIdx]
-            if currentEquipment is not None and currentEquipment.isBuiltIn:
+            if self._checkIsBuiltIn(vehicle.consumables.installed[slotIdx]):
                 tooltipHeader, tooltipText = getComplexStatusWULF(R.strings.tooltips.moduleFits.can_not_remove_builtin_equipment)
                 if tooltipHeader is not None or tooltipText is not None:
                     block.append(self._packStatusBlock(tooltipHeader, tooltipText, text_styles.critical))
         return block
+
+    def _checkIsBuiltIn(self, currentEquipment):
+        return currentEquipment is not None and currentEquipment.isBuiltIn
 
     def _packStatusBlock(self, tooltipHeader, tooltipText, titleFormatter, padding=None, gap=1):
         return formatters.packTitleDescBlock(title=titleFormatter(tooltipHeader), desc=text_styles.standard(tooltipText), padding=padding, gap=gap)
@@ -1393,3 +1404,6 @@ class ModernizedKPIIterator(ComplexKPIIterator):
             curMod = item
 
         super(ModernizedKPIIterator, self).__init__(configuration, modules.index(module), *modules)
+
+
+_GUN_MECHANIC_STATS_CONSTRUCTORS = {VehicleMechanicKeys.LOW_CHARGE_SHOT: TwoColumnsStatsBlockConstructor}

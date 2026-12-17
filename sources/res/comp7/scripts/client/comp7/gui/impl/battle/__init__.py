@@ -66,6 +66,7 @@ def _extendEquipmentSounds():
        'comp7_berserk': 'comp_7_ability_buff_common', 
        'comp7_sure_shot': 'comp_7_ability_buff_common', 
        'comp7_sniper': 'comp_7_ability_bullseye', 
+       'comp7_gaze_sniper': 'comp_7_ability_bullseye', 
        'comp7_aggressive_detection': 'comp_7_ability_wheel', 
        'comp7_march': 'comp_7_ability_buff_common', 
        'comp7_redline': 'comp_7_ability_arty_apply'})
@@ -79,6 +80,7 @@ def _extendEquipmentSounds():
        'comp7_berserk': 'comp_7_ability_buff_end', 
        'comp7_sure_shot': 'comp_7_ability_buff_end', 
        'comp7_sniper': 'comp_7_ability_buff_end', 
+       'comp7_gaze_sniper': 'comp_7_ability_buff_end', 
        'comp7_aggressive_detection': 'comp_7_ability_buff_end', 
        'comp7_march': 'comp_7_ability_buff_end'})
     _EQUIPMENT_PREPARING_START_SOUNDS.update({'comp7_redline': 'comp_7_ability_arty_aim'})

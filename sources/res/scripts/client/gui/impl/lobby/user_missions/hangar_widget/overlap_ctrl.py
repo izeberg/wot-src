@@ -52,6 +52,8 @@ class OverlapCtrlMixin(object):
                 continue
             self.__lsmViewAliases.add(stateViewKey.alias)
 
+        self._updateWindowOverlapped()
+
     @property
     def readyForAnimations(self):
         return self._hangarSpace.spaceInited

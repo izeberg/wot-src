@@ -8,7 +8,7 @@ from soft_exception import SoftException
 from xml_config_specs import ObjParam
 from typing import TYPE_CHECKING
 if TYPE_CHECKING:
-    from typing import Dict, List, Tuple, Any
+    from typing import Dict, List, Tuple
     from ResMgr import DataSection
 
 def groupComponent(**specs):
@@ -20,7 +20,7 @@ def groupComponent(**specs):
             if len(parts) == 2 or len(parts) == 3:
                 groupName = parts[0]
                 idx = parts[(-1)]
-                return DynComponentsGroupsRepo.getGroup(groupName)[int(idx)][1]
+                return DynComponentsGroupsRepo.getGroup(groupName)[int(idx)][1].config
             else:
                 return
 
@@ -40,6 +40,20 @@ def groupComponent(**specs):
 
 class _UnregisteredComponentConfig(object):
     pass
+
+
+class _GroupComponentEntry(object):
+
+    def __init__(self, config, createInitParams):
+        self._config = config
+        self._createInitParams = createInitParams
+
+    @property
+    def config(self):
+        return self._config
+
+    def makeInitParams(self, kwargs):
+        return self._createInitParams(self._config, kwargs)
 
 
 class DynComponentsGroupsRepo(object):
@@ -92,8 +106,8 @@ class DynComponentsGroupsReader(object):
             componentClass = importClass(componentType, componentType)
             componentReader = getattr(componentClass, 'groupComponentReader', None)
             config = componentReader.read(componentSection, self._domain) if componentReader else _UnregisteredComponentConfig()
-            config.createInitParams = partial(self._createInitParams, componentClass)
-            group.append((componentType, config))
+            group.append((componentType,
+             _GroupComponentEntry(config, partial(self._createInitParams, componentClass))))
 
         return group
 

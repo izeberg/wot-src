@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, CGF
 from Event import Event
 from pet_system_common.pet_constants import PET_CAMERA_NAME
@@ -78,9 +79,9 @@ class PetStorageState(SFViewLobbyState, EventsHandler, SubhangarStateGroupConfig
         return True
 
     @classmethod
-    def goTo(cls, moveInstantly=True):
+    def goTo(cls, moveInstantly=True, ctx=None):
         inHangar = cls.__petController.canInteractInHangar
-        super(PetStorageState, cls).goTo(inHangar=inHangar)
+        super(PetStorageState, cls).goTo(inHangar=inHangar, ctx=ctx)
 
     def _onEntered(self, event):
         super(PetStorageState, self)._onEntered(event)

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<common>
+		<regularDevices>True</regularDevices>
+		<regularBoosters>True</regularBoosters>
+		<regularShells>True</regularShells>
+		<regularConsumables>True</regularConsumables>
+	</common>
+	<subMode>
+		<isExclusiveHelpPages>False</isExclusiveHelpPages>
+		<hasBattleQueueWarning>False</hasBattleQueueWarning>
+		<showInfoPageOnFirstVisit>True</showInfoPageOnFirstVisit>
+	</subMode>
+</root>

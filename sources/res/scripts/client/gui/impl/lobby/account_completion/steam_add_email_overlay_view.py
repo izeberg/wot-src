@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.impl.backport import text as loc
 from gui.impl.gen import R
@@ -31,6 +32,8 @@ class SteamAddEmailOverlayView(BaseCredentialsOverlayView):
             if tooltipId == TooltipConstants.SUBTITLE:
                 return SimpleTooltipContent(R.views.common.tooltip_window.simple_tooltip_content.SimpleTooltipContent(), body=loc(R.strings.tooltips.accountCompletion.email.titleTooltip()))
             return super(SteamAddEmailOverlayView, self).createToolTipContent(event, contentID)
+        else:
+            return
 
     def _onLoading(self, *args, **kwargs):
         super(SteamAddEmailOverlayView, self)._onLoading(*args, **kwargs)

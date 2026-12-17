@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import time, typing, SoundGroups
 from chat_shared import SYS_MESSAGE_TYPE
 from goodies.goodie_constants import GOODIE_VARIETY
@@ -19,7 +20,6 @@ from gui.impl.lobby.crew.dialogs.price_cards_content.perks_reset_price_list impo
 from gui.impl.pub.dialog_window import DialogButtons
 from gui.shared import event_dispatcher
 from gui.shared.gui_items.Tankman import Tankman
-from gui.shared.gui_items.gui_item_economics import ItemPrice
 from gui.shared.gui_items.processors.tankman import TankmanDropSkills
 from gui.shared.utils import decorators
 from gui.shop import showBuyGoldForCrew
@@ -29,9 +29,9 @@ from messenger import MessengerEntry
 from skeletons.gui.shared import IItemsCache
 from gui.impl.lobby.crew.crew_helpers.tankman_helpers import getPerksResetGracePeriod
 from collections import namedtuple
-from base_crew_dialog_template_view import BaseCrewDialogTemplateView
+from gui.impl.lobby.crew.dialogs.base_crew_dialog_template_view import BaseCrewDialogTemplateView
 if typing.TYPE_CHECKING:
-    pass
+    from gui.shared.gui_items.gui_item_economics import ItemPrice
 _LOC = R.strings.dialogs.perksReset
 
 class PerksResetDialog(BaseCrewDialogTemplateView):

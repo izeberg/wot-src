@@ -1,3 +1,5 @@
+from __future__ import absolute_import, division
+from past.builtins import cmp
 from gui.impl.gen.view_models.views.lobby.crew.crew_constants import CrewConstants
 from items.tankmen import MAX_SKILL_LEVEL
 

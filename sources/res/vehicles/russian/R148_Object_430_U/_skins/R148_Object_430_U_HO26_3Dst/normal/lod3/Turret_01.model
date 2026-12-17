@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/normal/lod4/Turret_01</parent>
+	<extent>192.000000</extent>
+	<nodefullVisual>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/normal/lod3/Turret_01</nodefullVisual>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-1.595202 -0.012827 -2.236453</min>
+		<max>1.622748 1.427319 1.669604</max>
+	</visibilityBox>
+</root>

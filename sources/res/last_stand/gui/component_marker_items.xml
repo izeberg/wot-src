@@ -166,9 +166,9 @@
 						<container>flags</container>
 						<color>
 							<default>
-								<fillColor>0xff4646</fillColor>
+								<fillColor>0x820000</fillColor>
 								<fillAlpha>
-									0.25
+									0.65
 									<!--BW_String-->
 								</fillAlpha>
 								<fillBlendMode>multiply</fillBlendMode>
@@ -182,8 +182,8 @@
 									0.85
 									<!--BW_String-->
 								</lineThickness>
-								<useGradient>true</useGradient>
-								<gradientColor>0x3e0f0f</gradientColor>
+								<useGradient>false</useGradient>
+								<gradientColor>0x2E0707</gradientColor>
 								<gradientAlpha>
 									1.0
 									<!--BW_String-->
@@ -192,7 +192,7 @@
 							<colorBlind>
 								<fillColor>0x685fff</fillColor>
 								<fillAlpha>
-									0.4
+									0.85
 									<!--BW_String-->
 								</fillAlpha>
 								<fillBlendMode>multiply</fillBlendMode>
@@ -206,7 +206,7 @@
 									0.85
 									<!--BW_String-->
 								</lineThickness>
-								<useGradient>true</useGradient>
+								<useGradient>false</useGradient>
 								<gradientColor>0x2e2a78</gradientColor>
 								<gradientAlpha>
 									1.0

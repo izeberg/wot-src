@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<Implements>
+		<Interface>ReplicableComponent</Interface>
+	</Implements>
+	<Properties>
+		<stateStatus>
+			<Type>MENACING_GAZE_ABILITY_STATUS</Type>
+			<Flags>ALL_CLIENTS</Flags>
+			<DetailLevel>MY_VEHICLE</DetailLevel>
+		</stateStatus>
+		<markInfo>
+			<Type>MENACING_GAZE_MARK_INFO</Type>
+			<Flags>ALL_CLIENTS</Flags>
+			<DetailLevel>MY_VEHICLE</DetailLevel>
+		</markInfo>
+	</Properties>
+	<CellMethods>
+		<tryActivate>
+			<Exposed>OWN_CLIENT</Exposed>
+			<Arg>OBJECT_ID</Arg>
+		</tryActivate>
+	</CellMethods>
+	<DefaultKeyName>menacingGazeController</DefaultKeyName>
+</root>

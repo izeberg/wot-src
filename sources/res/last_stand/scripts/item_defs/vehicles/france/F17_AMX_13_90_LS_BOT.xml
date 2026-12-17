@@ -2089,7 +2089,7 @@
 						<gun>35</gun>
 					</armor>
 					<reloadTime>
-						20.0
+						8.0
 						<!--BW_String-->
 					</reloadTime>
 					<invisibilityFactorAtShot>
@@ -2107,13 +2107,6 @@
 							<!--BW_String-->
 						</whileGunDamaged>
 					</shotDispersionFactors>
-					<clip>
-						<count>5</count>
-						<rate>
-							50.0
-							<!--BW_String-->
-						</rate>
-					</clip>
 					<aimingTime>
 						2.11
 						<!--BW_String-->

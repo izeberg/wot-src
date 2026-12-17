@@ -337,6 +337,14 @@ package
       
       public static const DETAILSHELP_MECHANICS_SIGHTPOINTER_PAGE2_DESCRIPTION:String = "#ingame_help:detailsHelp/mechanics/sightPointer/page2/description";
       
+      public static const DETAILSHELP_MECHANICS_MOBILITYRAMMING_PAGE1_TITLE:String = "#ingame_help:detailsHelp/mechanics/mobilityRamming/page1/title";
+      
+      public static const DETAILSHELP_MECHANICS_MOBILITYRAMMING_PAGE1_DESCRIPTION:String = "#ingame_help:detailsHelp/mechanics/mobilityRamming/page1/description";
+      
+      public static const DETAILSHELP_MECHANICS_MOBILITYRAMMING_PAGE2_TITLE:String = "#ingame_help:detailsHelp/mechanics/mobilityRamming/page2/title";
+      
+      public static const DETAILSHELP_MECHANICS_MOBILITYRAMMING_PAGE2_DESCRIPTION:String = "#ingame_help:detailsHelp/mechanics/mobilityRamming/page2/description";
+      
       public static const DETAILSHELP_MECHANICS_WHEELEDDASH_PAGE1_TITLE:String = "#ingame_help:detailsHelp/mechanics/wheeledDash/page1/title";
       
       public static const DETAILSHELP_MECHANICS_WHEELEDDASH_PAGE1_DESCRIPTION:String = "#ingame_help:detailsHelp/mechanics/wheeledDash/page1/description";
@@ -357,6 +365,10 @@ package
       
       public static const DETAILSHELP_MECHANICS_SHELLCALIBRATION_PAGE1_DESCRIPTION:String = "#ingame_help:detailsHelp/mechanics/shellCalibration/page1/description";
       
+      public static const DETAILSHELP_MECHANICS_SELFHPRECOVERY_PAGE1_TITLE:String = "#ingame_help:detailsHelp/mechanics/selfHPRecovery/page1/title";
+      
+      public static const DETAILSHELP_MECHANICS_SELFHPRECOVERY_PAGE1_DESCRIPTION:String = "#ingame_help:detailsHelp/mechanics/selfHPRecovery/page1/description";
+      
       public static const DETAILSHELP_MECHANICS_BUSTLEFEED_PAGE1_TITLE:String = "#ingame_help:detailsHelp/mechanics/bustleFeed/page1/title";
       
       public static const DETAILSHELP_MECHANICS_BUSTLEFEED_PAGE1_DESCRIPTION:String = "#ingame_help:detailsHelp/mechanics/bustleFeed/page1/description";
@@ -364,6 +376,14 @@ package
       public static const DETAILSHELP_MECHANICS_COMBATTHROTTLE_PAGE1_TITLE:String = "#ingame_help:detailsHelp/mechanics/combatThrottle/page1/title";
       
       public static const DETAILSHELP_MECHANICS_COMBATTHROTTLE_PAGE1_DESCRIPTION:String = "#ingame_help:detailsHelp/mechanics/combatThrottle/page1/description";
+      
+      public static const DETAILSHELP_MECHANICS_MENACINGGAZE_PAGE1_TITLE:String = "#ingame_help:detailsHelp/mechanics/menacingGaze/page1/title";
+      
+      public static const DETAILSHELP_MECHANICS_MENACINGGAZE_PAGE1_DESCRIPTION:String = "#ingame_help:detailsHelp/mechanics/menacingGaze/page1/description";
+      
+      public static const DETAILSHELP_MECHANICS_MENACINGGAZE_PAGE2_TITLE:String = "#ingame_help:detailsHelp/mechanics/menacingGaze/page2/title";
+      
+      public static const DETAILSHELP_MECHANICS_MENACINGGAZE_PAGE2_DESCRIPTION:String = "#ingame_help:detailsHelp/mechanics/menacingGaze/page2/description";
       
       public static const DETAILSHELP_NOKEYSWARNING:String = "#ingame_help:detailsHelp/noKeysWarning";
       

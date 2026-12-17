@@ -36,13 +36,23 @@ package net.wg.gui.battle.views.vehicleMarkers.statusMarkers
          {
             if(isInvalid(InvalidationType.DATA))
             {
-               this.timerTf.text = this._timeLeft + this._timeUnits;
+               this.updateTimerValue();
             }
-            if(isInvalid(InvalidationType.STATE))
+            if(isInvalid(InvalidationType.COLOR_SCHEME))
             {
-               this.timerTf.textColor = this._color;
+               this.updateTimerColor();
             }
          }
+      }
+      
+      protected function updateTimerValue() : void
+      {
+         this.timerTf.text = this._timeLeft + this._timeUnits;
+      }
+      
+      protected function updateTimerColor() : void
+      {
+         this.timerTf.textColor = this._color;
       }
       
       override protected function onDispose() : void
@@ -74,7 +84,7 @@ package net.wg.gui.battle.views.vehicleMarkers.statusMarkers
          if(this._color != param1)
          {
             this._color = param1;
-            invalidateState();
+            invalidate(InvalidationType.COLOR_SCHEME);
          }
       }
    }

@@ -1,6 +1,7 @@
-import logging
+from __future__ import absolute_import
+import logging, typing
 from collections import defaultdict, OrderedDict
-import typing
+from future.utils import listvalues, iteritems, viewitems
 from Event import SafeEvent
 from gui.Scaleform.daapi.view.lobby.header import battle_selector_items
 from gui.impl.gen.view_models.views.lobby.mode_selector.mode_selector_columns import ModeSelectorColumns
@@ -49,7 +50,7 @@ class ModeSelectorDataProvider(IGlobalListener):
 
     @property
     def itemList(self):
-        return self._items.values()
+        return listvalues(self._items)
 
     @property
     def isDemonstrator(self):
@@ -144,7 +145,7 @@ class ModeSelectorDataProvider(IGlobalListener):
             return
 
     def _updateItemsPosition(self):
-        self._items = OrderedDict(sorted(self._items.iteritems(), key=lambda x: x[1].priority, reverse=True))
+        self._items = OrderedDict(sorted(iteritems(self._items), key=lambda x: x[1].priority, reverse=True))
         for item in self.itemList:
             item.viewModel.hold()
 
@@ -159,7 +160,7 @@ class ModeSelectorDataProvider(IGlobalListener):
             counts[columnId] += 1
             item.viewModel.setPriority(item.priority)
 
-        for key, value in counts.iteritems():
+        for key, value in viewitems(counts):
             if key == ModeSelectorColumns.COLUMN_0 and value > 1:
                 _logger.warning('There must be a sole item in the first column')
             if key != ModeSelectorColumns.COLUMN_0 and value > self.MAX_COLUMN_SIZE:

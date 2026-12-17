@@ -506,10 +506,10 @@ class SoundGroups(object):
             Windowing.removeWindowAccessibilityHandler(self.__onWindowAccessibilityChanged)
 
     def unloadAll(self):
-        MusicControllerWWISE.destroy()
+        MusicControllerWWISE.unloadSpace()
 
     def preloadSoundGroups(self, arenaName):
-        MusicControllerWWISE.init(arenaName)
+        MusicControllerWWISE.loadSpace(arenaName)
 
     def getSound3D(self, node, event):
         if DEBUG_TRACE_SOUND is True:

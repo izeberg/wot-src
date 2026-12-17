@@ -37,6 +37,8 @@ class Comp7StatusNotificationTimerPanel(StatusNotificationTimerPanel):
          PoiNotificationsGroup,
          comp7_sn_items.IlluminationFlareSN,
          sn_items.StunSN,
+         sn_items.MobilityRammingSN,
+         sn_items.TargetDesignatorSpottedMarkerSN,
          comp7_sn_items.AoeHealSN,
          comp7_sn_items.AoeInspireSN,
          comp7_sn_items.RiskyAttackBuffSN,
@@ -72,7 +74,9 @@ class Comp7StatusNotificationTimerPanel(StatusNotificationTimerPanel):
         self.__genPoiTimersSettings(data)
         link = _LINKS.SECONDARY_TIMER_UI
         self._addNotificationTimerSetting(data, _TYPES.COMP7_ILLUMINATION_FLARE, _LINKS.COMP7_ILLUMINATION_FLARE_ICON, link, _COLORS.ORANGE)
+        self._addNotificationTimerSetting(data, _TYPES.TARGET_DESIGNATOR_SPOTTED_MARKER, _LINKS.TARGET_DESIGNATOR_ICON, link, _COLORS.ORANGE, noiseVisible=False, text=INGAME_GUI.SPOTTED_INDICATOR)
         self._addNotificationTimerSetting(data, _TYPES.STUN, _LINKS.STUN_ICON, link, _COLORS.ORANGE, noiseVisible=True, text=INGAME_GUI.STUN_INDICATOR)
+        self._addNotificationTimerSetting(data, _TYPES.MOBILITY_RAMMING_MARK, _LINKS.MOBILITY_RAMMING_ICON, link, _COLORS.ORANGE, noiseVisible=False, text=INGAME_GUI.MOBILITYRAMMINGMARK_INDICATOR)
         self.__gerRoleSkillsTimersSettings(data)
         return data
 

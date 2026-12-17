@@ -4,6 +4,7 @@ from future.utils import viewitems, viewvalues
 from itertools import chain
 from typing import List
 import BigWorld, CommandMapping, typing
+from CurrentVehicle import g_currentVehicle
 from frontline.gui.impl.gen.view_models.views.lobby.views.frontline_const import FrontlineState
 from frontline_common.frontline_constants import RESERVES_MODIFIER_NAMES
 from constants import FINISH_REASON
@@ -15,6 +16,8 @@ from gui.periodic_battles.models import PrimeTimeStatus
 from helpers import time_utils, dependency, i18n
 from items import vehicles
 from skeletons.gui.game_control import IEpicBattleMetaGameController
+if typing.TYPE_CHECKING:
+    from gui.shared.gui_items.Vehicle import Vehicle
 
 @dependency.replace_none_kwargs(epicController=IEpicBattleMetaGameController)
 def getFrontlineState(withPrimeTime=False, epicController=None):
@@ -59,6 +62,10 @@ def getHotKeyInfoListByIndex(index):
 def isHangarAvailable():
     frontlineState, _, _ = getFrontlineState()
     return frontlineState not in getStatesUnavailableForHangar()
+
+
+def isPrebattleStateVisible(vehicle):
+    return not g_currentVehicle.isPresent() or vehicle.invID == g_currentVehicle.invID
 
 
 class FLBattleTypeDescription(object):
@@ -142,7 +149,7 @@ class AbilitiesTemplates(object):
            'DirectSecondsTextParam': templateSeconds, 
            'DirectMetersTextParam': templateMeters, 
            'MulDirectPercentageTextParam': templatePercents, 
-           'AddDirectPercentageTextParam': self.percentsBySecond, 
+           'AddDirectPercentageTextParam': templatePercents, 
            'MulReciprocalPercentageTextParam': templatePercents, 
            'AddReciprocalPercentageTextParam': templatePercents, 
            'ShellStunSecondsTextParam': templateSeconds, 
@@ -153,6 +160,18 @@ class AbilitiesTemplates(object):
            'AddNestedPercentageTextParam': templatePercents, 
            'NestedShellStunSecondsTextParam': templateSeconds, 
            'MulNestedPercentageTextTupleValueParam': templatePercents}
+
+    @property
+    def skillParamsByIdentifier(self):
+        return {'healthRegenPerTick': self.percentsBySecond}
+
+    def getSkillParamTemplate(self, param, tooltipIdentifier, tooltipRenderer):
+        if isinstance(param, str):
+            return self.default
+        templatesByIdentifier = self.skillParamsByIdentifier
+        if tooltipIdentifier in templatesByIdentifier:
+            return templatesByIdentifier[tooltipIdentifier]
+        return self.skillParams.get(tooltipRenderer, self.default)
 
 
 TEMPLATES = AbilitiesTemplates(R.strings.fl_battle_abilities_setup.infoPanel.param.valueTemplate)
@@ -178,7 +197,7 @@ def getSkillParams(skillLevelData):
                    'value': str(param), 
                    'sign': SKILL_PARAM_SIGN.get(tooltipIdentifier, ''), 
                    'isDynamic': False, 
-                   'valueTemplate': str(backport.text(TEMPLATES.default if isinstance(param, str) else TEMPLATES.skillParams.get(tooltipRenderer, TEMPLATES.default)))})
+                   'valueTemplate': str(backport.text(TEMPLATES.getSkillParamTemplate(param, tooltipIdentifier, tooltipRenderer)))})
 
     paramsById = defaultdict(list)
     valuesById = defaultdict(set)

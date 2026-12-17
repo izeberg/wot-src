@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.impl.gen.view_models.views.lobby.crew.common.skill.skill_model import BattleBooster, SkillModel
 from helpers import dependency

@@ -1,5 +1,5 @@
 from __future__ import absolute_import, division
-from math import pi, fabs
+from math import pi, fabs, isnan
 import BigWorld, Math
 from math_common import round_py2_style_int
 
@@ -45,6 +45,8 @@ def decodeGunAngles(code, pitchLimits):
 
 
 def _clamp(minBound, value, maxBound):
+    if isnan(value):
+        return minBound
     if value < minBound:
         return minBound
     if value > maxBound:

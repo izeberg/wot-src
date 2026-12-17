@@ -2567,6 +2567,27 @@
 			<tags>direction_right_to_left disableVerticalMirror formfactor_square</tags>
 			<userString>#vehicle_customization:projection_decals/special/projection_decal_1164</userString>
 		</projection_decal>
+		<projection_decal>
+			<id>1524</id>
+			<texture>gui/maps/vehicles/decals/projection_decals/special/projection_decal_1227.dds</texture>
+			<mirror>true</mirror>
+			<tags>direction_right_to_left disableVerticalMirror formfactor_square</tags>
+			<userString>#vehicle_customization:projection_decals/special/projection_decal_1227</userString>
+		</projection_decal>
+		<projection_decal>
+			<id>1525</id>
+			<texture>gui/maps/vehicles/decals/projection_decals/special/projection_decal_1228.dds</texture>
+			<mirror>true</mirror>
+			<tags>direction_right_to_left disableVerticalMirror formfactor_square</tags>
+			<userString>#vehicle_customization:projection_decals/special/projection_decal_1228</userString>
+		</projection_decal>
+		<projection_decal>
+			<id>1529</id>
+			<texture>gui/maps/vehicles/decals/projection_decals/special/projection_decal_1233.dds</texture>
+			<mirror>true</mirror>
+			<userString>#vehicle_customization:projection_decals/special/projection_decal_1233</userString>
+			<tags>direction_right_to_left disableVerticalMirror formfactor_square</tags>
+		</projection_decal>
 	</itemGroup>
 	<itemGroup>
 		<name>V Day 2025</name>

@@ -57,6 +57,9 @@ class IResourceWellController(IGameController):
     def getRewardVehicle(self, rewardID):
         raise NotImplementedError
 
+    def getRewardSerialItemCD(self, rewardID):
+        raise NotImplementedError
+
     def getRewardStyleID(self, rewardID):
         raise NotImplementedError
 

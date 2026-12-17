@@ -208,11 +208,32 @@ msgstr ""
 msgid "premiumQuests/heading"
 msgstr "Премиум задачи"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Хранилище кредитов"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Хранилище свободного опыта"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Необходима премиум машина X уровня"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Хранилище золота"
+
+msgid "reserveStock/premiumRequired"
+msgstr "Необходим Танковый премиум аккаунт"
+
+msgid "reserveStock/reserveFull"
+msgstr "Хранилище заполнено"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Временно недоступно"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "Требуется подписка WoT Plus"
 
 msgid "temporarilyUnavailable"
 msgstr "Временно недоступно"

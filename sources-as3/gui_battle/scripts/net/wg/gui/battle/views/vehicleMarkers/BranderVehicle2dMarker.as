@@ -138,6 +138,12 @@ package net.wg.gui.battle.views.vehicleMarkers
       
       private var _markerParts:Vector.<VehicleMarkerPart> = null;
       
+      private var _lastHealthMode:int = -1;
+      
+      private var _lastHealthValue:int = -1;
+      
+      private var _lastHealthMax:int = -1;
+      
       public function BranderVehicle2dMarker()
       {
          super();
@@ -277,6 +283,10 @@ package net.wg.gui.battle.views.vehicleMarkers
          }
       }
       
+      public function playSightPointerSpottedEffect() : void
+      {
+      }
+      
       public function setEntityName(param1:String) : void
       {
          if(param1 == this._entityName)
@@ -379,16 +389,12 @@ package net.wg.gui.battle.views.vehicleMarkers
          }
       }
       
-      public function playSightPointerSpottedEffect() : void
-      {
-      }
-      
       public function showExInfo() : void
       {
          this.updateMarkerSettings();
       }
       
-      public function showStatusMarker(param1:int, param2:int, param3:Boolean, param4:Number, param5:int, param6:int, param7:Boolean = true, param8:Boolean = true) : void
+      public function showStatusMarker(param1:int, param2:int, param3:Boolean, param4:int, param5:int, param6:Boolean = true, param7:Boolean = true, param8:Boolean = true) : void
       {
          this.statusContainer.showMarker(param1,param2,param3,param4,param5,param6,param7,param8);
          this.updateMarkerSettings();
@@ -486,6 +492,12 @@ package net.wg.gui.battle.views.vehicleMarkers
          this.setMarkerState(param1);
       }
       
+      public function updateStatusCountdownTimer(param1:int, param2:Boolean) : void
+      {
+         this.statusContainer.updateCountdownTimer(param1,param2);
+         this.updateMarkerSettings();
+      }
+      
       public function updateStatusEffectTimer(param1:int, param2:Number, param3:Boolean = false) : void
       {
          this.statusContainer.updateEffectTimer(param1,param2,param3);
@@ -530,9 +542,8 @@ package net.wg.gui.battle.views.vehicleMarkers
       
       private function updateMarkerSettings() : void
       {
-         var _loc2_:Boolean = false;
          var _loc1_:Boolean = this.getIsPartVisible(HEALTH_BAR);
-         _loc2_ = this.getIsPartVisible(HEALTH_LBL);
+         var _loc2_:Boolean = this.getIsPartVisible(HEALTH_LBL);
          var _loc3_:Boolean = this.getIsPartVisible(DAMAGE_PANEL);
          if(_loc1_)
          {
@@ -701,26 +712,34 @@ package net.wg.gui.battle.views.vehicleMarkers
       
       private function setHealthText() : void
       {
-         var _loc1_:String = null;
-         var _loc2_:int = this.markerSettings[MARKER + (!!this.exInfo ? ALT : BASE) + HEALTH_LBL];
-         switch(_loc2_)
+         var _loc6_:String = null;
+         var _loc1_:int = this.markerSettings[MARKER + (!!this.exInfo ? ALT : BASE) + HEALTH_LBL];
+         var _loc2_:int = this._model.currHealth;
+         var _loc3_:int = this._model.maxHealth;
+         if(_loc1_ != this._lastHealthMode || _loc2_ != this._lastHealthValue || _loc3_ != this._lastHealthMax)
          {
-            case HPDisplayMode.PERCENTS:
-               _loc1_ = this.getHealthPercents() + PERCENT_STRING;
-               break;
-            case HPDisplayMode.CURRENT_AND_MAXIMUM:
-               _loc1_ = this._model.currHealth + SLASH_STRING + this._model.maxHealth;
-               break;
-            case HPDisplayMode.CURRENT:
-               _loc1_ = this._model.currHealth.toString();
-               break;
-            default:
-               _loc1_ = Values.EMPTY_STR;
+            this._lastHealthMode = _loc1_;
+            this._lastHealthValue = _loc2_;
+            this._lastHealthMax = _loc3_;
+            switch(_loc1_)
+            {
+               case HPDisplayMode.PERCENTS:
+                  _loc6_ = this.getHealthPercents() + PERCENT_STRING;
+                  break;
+               case HPDisplayMode.CURRENT_AND_MAXIMUM:
+                  _loc6_ = _loc2_ + SLASH_STRING + _loc3_;
+                  break;
+               case HPDisplayMode.CURRENT:
+                  _loc6_ = _loc2_.toString();
+                  break;
+               default:
+                  _loc6_ = Values.EMPTY_STR;
+            }
+            this.hpField.text = _loc6_;
          }
-         this.hpField.text = _loc1_;
-         var _loc3_:Boolean = this.getIsPartVisible(HEALTH_BAR);
-         var _loc4_:Boolean = this.getIsPartVisible(HEALTH_LBL);
-         if(_loc4_ && !_loc3_)
+         var _loc4_:Boolean = this.getIsPartVisible(HEALTH_BAR);
+         var _loc5_:Boolean = this.getIsPartVisible(HEALTH_LBL);
+         if(_loc5_ && !_loc4_)
          {
             this.hpField.x = -(this.hpField.width >> 1);
          }

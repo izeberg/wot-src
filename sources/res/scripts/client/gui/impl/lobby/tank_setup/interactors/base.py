@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, Event
 from gui.impl.lobby.tank_setup.tank_setup_helper import NONE_ID
 from gui.shared.utils import decorators

@@ -5,7 +5,7 @@ from last_stand_common.ls_battle_feedback import unpackGameplayActionFeedback
 from gui.Scaleform.daapi.view.battle.shared.ribbons_aggregator import RibbonsAggregator, _RibbonClassFactory, _ACCUMULATED_RIBBON_TYPES, _FEEDBACK_EVENTS_TO_IGNORE as _DEFAULT_EVENTS_TO_IGNORE, _FEEDBACK_EVENT_TO_RIBBON_CLS_FACTORY as _DEFAULT_RIBBON_FACTORIES, _CausedDamageRibbon, _RIBBON_TYPES_AGGREGATED_WITH_KILL_RIBBON as _DEFAULT_RIBBONS_AGGREGATED_WITH_KILL, DAMAGE_SOURCE, _Ribbon, _SingleVehicleReceivedHitRibbon, _AssistRibbonClassFactory, _RadioAssistRibbon, _TrackAssistRibbon, _StunAssistRibbon
 from gui.Scaleform.daapi.view.battle.shared.ribbons_panel import _singleVehRibbonFormatter, _getVehicleData, _formatCounter
 from last_stand.gui.ls_gui_constants import FEEDBACK_EVENT_ID
-from last_stand.gui.ls_vehicle_role_helper import getVehicleRole
+from last_stand_common.ls_utils.ls_vehicle_role_helper import getVehicleRole
 from last_stand_common.last_stand_constants import ATTACK_REASON, BATTLE_EVENT_TYPE
 from last_stand.gui.scaleform.genConsts.LS_BATTLE_EFFICIENCY_TYPES import LS_BATTLE_EFFICIENCY_TYPES
 from gui.Scaleform.genConsts.BATTLE_EFFICIENCY_TYPES import BATTLE_EFFICIENCY_TYPES
@@ -275,6 +275,13 @@ class _LSPassiveFireDamageRibbon(_LSCausedDamageRibbon):
 class _ObeliskDamageTransferRibbon(_LSCausedDamageRibbon):
     __slots__ = ()
     BATTLE_EFFICIENCY_TYPE = BATTLE_EFFICIENCY_TYPES.DAMAGE
+
+
+@aggregateWithKillRibbon
+@LSDamageRibbonsFactory.registerAttackReasonRibbon(ATTACK_REASON.LS_PASSIVE_REFLECT)
+class _LSPassiveReflectDamageRibbon(_LSCausedDamageRibbon):
+    __slots__ = ()
+    BATTLE_EFFICIENCY_TYPE = LS_BATTLE_EFFICIENCY_TYPES.LS_PASSIVE_REFLECT
 
 
 @LSReceiveDamageRibbonsFactory.registerAttackReasonRibbon(ATTACK_REASON.LS_BOMBER_EXPLOSION)

@@ -1,6 +1,7 @@
 from __future__ import absolute_import
 import typing
 from comp7.gui.impl.gen.view_models.views.lobby.comp7_battle_results_view_model import Comp7BattleResultsViewModel
+from comp7.gui.impl.lobby.tooltips.prestige_points_info_tooltip import PrestigePointsTooltip
 from frameworks.wulf import Array
 from gui.impl.gen.view_models.views.lobby.battle_results.detailed_personal_efficiency_item_model import DetailedPersonalEfficiencyItemModel
 from gui.impl.lobby.battle_results.submodel_presenters.battle_efficiency import getEfficiencyParametersToPropertiesMap
@@ -34,6 +35,10 @@ class Comp7BattleEfficiencySubPresenter(BattleResultsSubPresenter):
             paramType = event.getArgument('paramType')
             userName = event.getArgument('userName')
             return BattleResultsCriticalDamageTooltipView(self.parentView.arenaUniqueID, paramType, userName)
+        if contentID == R.views.comp7.mono.lobby.tooltips.prestige_points_info_tooltip():
+            battleResults = self.getBattleResults()
+            personalInfo = battleResults.reusable.getPersonalVehiclesInfo(battleResults.results['personal'])
+            return PrestigePointsTooltip(personalInfo)
         return super(Comp7BattleEfficiencySubPresenter, self).createToolTipContent(event, contentID)
 
     def packBattleResults(self, battleResults):

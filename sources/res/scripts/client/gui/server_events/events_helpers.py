@@ -230,16 +230,6 @@ def missionsSortFunc(q):
      q.getUserName())
 
 
-def premMissionsSortFunc(a, b):
-
-    def isChild(a, b):
-        if not b.getParents():
-            return 0
-        return a.getID() in b.getParents().values()[0]
-
-    return isChild(a, b) - isChild(b, a)
-
-
 def dailyQuestsSortFunc(q):
     return q.getSortKey()
 

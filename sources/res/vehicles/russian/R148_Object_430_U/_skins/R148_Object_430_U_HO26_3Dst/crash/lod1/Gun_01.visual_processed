@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>Scene Root</node>
+		<geometry>
+			<vertices>vertices</vertices>
+			<primitive>indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>tank_guns</identifier>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>0</materialKind>
+					<fx>shaders/std_effects/PBS_tank_crash.fx</fx>
+					<property>
+						crashTileMap
+						<Texture>vehicles/russian/Tank_detail/crash_tile.dds</Texture>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/Object_430_U_HO26_3Dst_guns_AM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/Object_430_U_HO26_3Dst_guns_ANM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/Object_430_U_HO26_3Dst_guns_GMM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>vehicles/russian/R148_Object_430_U/_skins/R148_Object_430_U_HO26_3Dst/Object_430_U_HO26_3Dst_guns_AO.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>-0.045784 0.037189 1.992529</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<boundingBox>
+		<min>-0.422633 -0.239687 -1.217052</min>
+		<max>0.331064 0.314065 5.202111</max>
+	</boundingBox>
+	<geometrySize>125334</geometrySize>
+</root>

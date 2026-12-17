@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from typing import TYPE_CHECKING
 from wg_async import wg_async
 from adisp import adisp_async

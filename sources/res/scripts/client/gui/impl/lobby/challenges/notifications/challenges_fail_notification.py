@@ -22,6 +22,7 @@ class ChallengesFailNotification(NotificationBase):
         data = self._getPayload()
         with self.viewModel as (tx):
             tx.setIsPopUp(self._isPopUp)
+            tx.setChallengeID(data.get('challengeID', 0))
             tx.setChallengeName(data.get('challengeName', ''))
 
     def __onClick(self):

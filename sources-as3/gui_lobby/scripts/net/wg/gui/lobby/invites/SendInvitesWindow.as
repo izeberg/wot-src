@@ -709,7 +709,9 @@ package net.wg.gui.lobby.invites
       private function checkAddButtonEnabling(param1:Event = null) : void
       {
          var _loc3_:Object = null;
-         if(_baseDisposed)
+         var _loc4_:ContactItemVO = null;
+         var _loc5_:ITreeItemInfo = null;
+         if(_baseDisposed || this.treeComponent == null || this.addUserButton == null)
          {
             return;
          }
@@ -721,11 +723,13 @@ package net.wg.gui.lobby.invites
             {
                if(_loc3_ is ContactItemVO)
                {
-                  _loc2_ = this.isUserValid(ContactItemVO(_loc3_).userPropsVO.tags);
+                  _loc4_ = ContactItemVO(_loc3_);
+                  _loc2_ = _loc4_.userPropsVO != null && this.isUserValid(_loc4_.userPropsVO.tags);
                }
                else if(_loc3_ is ITreeItemInfo)
                {
-                  _loc2_ = ITreeItemInfo(_loc3_).children.length > 0;
+                  _loc5_ = ITreeItemInfo(_loc3_);
+                  _loc2_ = _loc5_.children != null && _loc5_.children.length > 0;
                }
             }
             else

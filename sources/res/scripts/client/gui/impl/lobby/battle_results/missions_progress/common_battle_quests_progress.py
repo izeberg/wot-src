@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import constants
 from gui.battle_results.pbs_helpers.common import getBattleResults
 from gui.battle_results.progress.progress_helpers import getReceivedTokensInfo

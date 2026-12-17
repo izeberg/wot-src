@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<nodefullVisual>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/normal/lod1/Ribbons_gun_01_anim</nodefullVisual>
+	<parent>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/normal/lod2/Ribbons_gun_01_anim</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.991031 -0.125906 -1.871362</min>
+		<max>0.992630 0.252619 -1.409148</max>
+	</visibilityBox>
+</root>

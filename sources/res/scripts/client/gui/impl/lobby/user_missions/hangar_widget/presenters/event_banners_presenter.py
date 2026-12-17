@@ -7,7 +7,7 @@ from gui.impl.gen.view_models.views.lobby.user_missions.widget.event_banner_mode
 from gui.impl.gen.view_models.views.lobby.user_missions.widget.event_banners_list_model import EventBannersListModel
 from gui.impl.lobby.user_missions.hangar_widget.event_banners.event_banners_container import EventBannersContainer
 from gui.impl.lobby.user_missions.hangar_widget.overlap_ctrl import OverlapCtrlMixin
-from gui.impl.lobby.user_missions.hangar_widget.presenters.constants import UserMissionGroups
+from gui.impl.lobby.user_missions.hangar_widget.presenters.constants import READY_FOR_ANIMATIONS_DELAY, UserMissionGroups
 from gui.impl.lobby.user_missions.hangar_widget.presenters.base_child_presenter import UserMissionChildPresenter
 from gui.impl.lobby.user_missions.hangar_widget.services import IEventsService
 from gui.impl.lobby.user_missions.hangar_widget.tooltip_positioner import TooltipPositionerMixin
@@ -17,7 +17,6 @@ from skeletons.gui.shared.utils import IHangarSpace
 if TYPE_CHECKING:
     from gui.impl.lobby.user_missions.hangar_widget.event_banners.base_event_banner import BaseEventBanner
 _MAX_BANNERS = 5
-_SPACE_CREATED_UPDATE_DELAY = 0.7
 
 class EventBannersPresenter(UserMissionChildPresenter, TooltipPositionerMixin, OverlapCtrlMixin, ViewComponent[EventBannersListModel]):
     GROUP = UserMissionGroups.EVENTS
@@ -95,7 +94,7 @@ class EventBannersPresenter(UserMissionChildPresenter, TooltipPositionerMixin, O
             bannerModels.invalidate()
 
     def _onSpaceCreate(self):
-        BigWorld.callback(_SPACE_CREATED_UPDATE_DELAY, self._delayedUpdateAfterSpaceCreated)
+        BigWorld.callback(READY_FOR_ANIMATIONS_DELAY, self._delayedUpdateAfterSpaceCreated)
 
     def _delayedUpdateAfterSpaceCreated(self):
         self.__readyForAnimations = True

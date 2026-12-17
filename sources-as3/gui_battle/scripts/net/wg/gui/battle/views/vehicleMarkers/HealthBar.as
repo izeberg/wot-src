@@ -109,9 +109,28 @@ package net.wg.gui.battle.views.vehicleMarkers
          }
       }
       
+      public function showDeltaShineEffect() : void
+      {
+         if(!this._isSplashRunning)
+         {
+            return;
+         }
+         this.deltaShineEffect.x = this.hitSplash.x + (this.hitSplash.width >> 1);
+         this.deltaShineEffect.play();
+      }
+      
+      public function showGlitchEffect() : void
+      {
+         this.glitchEffect.play();
+      }
+      
       public function updateHealth(param1:int, param2:String) : void
       {
          if(this._maxHealth == 0)
+         {
+            return;
+         }
+         if(param1 == this._currHealth)
          {
             return;
          }
@@ -133,7 +152,7 @@ package net.wg.gui.battle.views.vehicleMarkers
       {
          var _loc4_:Number = NaN;
          var _loc3_:int = 0;
-         if(!isNaN(this._maxHealth) && this._maxHealth != 0)
+         if(this._maxHealth != 0 && !isNaN(this._maxHealth))
          {
             _loc4_ = HEALTH_BAR_WIDTH * (param1 * this._maxHealthMult);
             _loc3_ = !!param2 ? int(_loc4_ >> 0) : int(Math.round(_loc4_));
@@ -181,21 +200,6 @@ package net.wg.gui.battle.views.vehicleMarkers
       {
          this._currHealth = param1 >= 0 ? Number(param1) : Number(0);
          invalidate(INVALIDATE_BAR);
-      }
-      
-      public function showGlitchEffect() : void
-      {
-         this.glitchEffect.play();
-      }
-      
-      public function showDeltaShineEffect() : void
-      {
-         if(!this._isSplashRunning)
-         {
-            return;
-         }
-         this.deltaShineEffect.x = this.hitSplash.x + (this.hitSplash.width >> 1);
-         this.deltaShineEffect.play();
       }
       
       private function onHitSplashShowHandler(param1:Event) : void

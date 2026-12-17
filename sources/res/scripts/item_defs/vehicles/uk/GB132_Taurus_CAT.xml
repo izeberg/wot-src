@@ -3301,7 +3301,7 @@
 					<staticPitch>0</staticPitch>
 					<turretYawLimits>-3 3</turretYawLimits>
 					<staticTurretYaw>0</staticTurretYaw>
-					<reloadTime>27</reloadTime>
+					<reloadTime>32</reloadTime>
 					<aimingTime>
 						3.0
 						<!--BW_String-->
@@ -3502,7 +3502,7 @@
 				<!--BW_String-->
 			</wheelsCorrectionSpeed>
 			<wheelsCorrectionAngles>
-				<pitchMin>-10</pitchMin>
+				<pitchMin>-8</pitchMin>
 				<pitchMax>10</pitchMax>
 			</wheelsCorrectionAngles>
 		</pitch>

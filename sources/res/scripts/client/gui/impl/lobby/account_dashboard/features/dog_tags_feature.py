@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import BigWorld
 from account_helpers.AccountSettings import AccountSettings, DOG_TAGS
 from constants import DOG_TAGS_CONFIG

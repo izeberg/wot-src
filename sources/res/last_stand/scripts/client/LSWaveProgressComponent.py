@@ -8,12 +8,20 @@ from skeletons.gui.battle_session import IBattleSessionProvider
 class LSWaveProgressComponent(DynamicScriptComponent):
     guiSessionProvider = dependency.descriptor(IBattleSessionProvider)
 
+    def __init__(self, *args, **kwargs):
+        super(LSWaveProgressComponent, self).__init__(*args, **kwargs)
+        self.__isStateSynced = False
+
     @property
     def lsBattleGuiCtrl(self):
-        return self.guiSessionProvider.dynamic.getControllerByID(BATTLE_CTRL_ID.LS_BATTLE_GUI_CTRL)
+        if not self.__isStateSynced:
+            return None
+        else:
+            return self.guiSessionProvider.dynamic.getControllerByID(BATTLE_CTRL_ID.LS_BATTLE_GUI_CTRL)
 
     def _onAvatarReady(self):
         super(LSWaveProgressComponent, self)._onAvatarReady()
+        self.__isStateSynced = True
         if self.lsBattleGuiCtrl is not None:
             self.lsBattleGuiCtrl.updateEnemiesInfo(dict(self.enemiesInfo))
             self.lsBattleGuiCtrl.updateHealthBreakpoints(self.healthBreakpoints)

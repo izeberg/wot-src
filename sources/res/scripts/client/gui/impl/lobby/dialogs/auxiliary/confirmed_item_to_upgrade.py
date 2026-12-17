@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.lobby.dialogs.auxiliary.confirmed_item import ConfirmedItem, ConfirmedArtefact, ConfirmedOptDevice
 from gui.impl.lobby.dialogs.auxiliary.confirmed_item_helpers import getOverlayTypeByItem
 from gui.impl.gen.view_models.constants.item_highlight_types import ItemHighlightTypes

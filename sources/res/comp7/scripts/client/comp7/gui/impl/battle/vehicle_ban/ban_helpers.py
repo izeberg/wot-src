@@ -49,16 +49,15 @@ def _getOriginalVehicleCD(vehicleCD, comp7Controller=None):
 
 
 @dependency.replace_none_kwargs(sessionProvider=IBattleSessionProvider)
-def getOwnDatabaseID(sessionProvider=None):
+def getOwnVehicleID(sessionProvider=None):
     arenaDP = sessionProvider.getArenaDP()
     if arenaDP is None:
         return
     else:
         isObserver = arenaDP.getVehicleInfo().isObserver()
         if not isObserver:
-            return arenaDP.getVehicleInfo().player.accountDBID
-        attachedVehicleID = arenaDP.getAttachedVehicleID()
-        return arenaDP.getVehicleInfo(attachedVehicleID).player.accountDBID
+            return arenaDP.getPlayerVehicleID()
+        return arenaDP.getAttachedVehicleID()
 
 
 @dependency.replace_none_kwargs(comp7Controller=IComp7Controller, sessionProvider=IBattleSessionProvider)

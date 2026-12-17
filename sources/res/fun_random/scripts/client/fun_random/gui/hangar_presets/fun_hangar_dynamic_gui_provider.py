@@ -17,3 +17,7 @@ class FunRandomHangarDynamicGuiProvider(BaseHangarDynamicGuiProvider, FunSubMode
     @hasDesiredSubMode(abortAction='getDefaultBattleModifiers')
     def getBattleModifiers(self):
         return self.getDesiredSubMode().getModifiersDataProvider().getModifiers()
+
+    @hasDesiredSubMode()
+    def getHangarVehicleOutfit(self, vehicleDescr):
+        return self.getDesiredSubMode().getHangarVehicleOutfit(vehicleDescr)

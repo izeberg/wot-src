@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/normal/lod4/Chassis</parent>
+	<extent>192.000000</extent>
+	<nodefullVisual>vehicles/british/GB120_Concept_No_5/_skins/GB120_Concept_No_5_HO26_3Dst/normal/lod3/Chassis</nodefullVisual>
+	<visibilityBox>
+		<min>-1.448289 -0.007742 -2.475698</min>
+		<max>1.448289 1.300316 2.487783</max>
+	</visibilityBox>
+</root>

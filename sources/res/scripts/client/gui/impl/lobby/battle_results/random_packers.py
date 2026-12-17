@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.battle_results import stored_sorting
 from gui.battle_results.presenters.packers.team.team_stats_packer import TeamStats, TeamAchievementsPacker

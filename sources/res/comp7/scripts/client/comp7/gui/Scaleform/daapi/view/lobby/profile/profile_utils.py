@@ -70,6 +70,14 @@ class _MaxPrestigePointsField(commonProfileUtils._AbstractField):
 
 class _MaxWinSeriesField(commonProfileUtils._AbstractField):
 
+    def __call__(self, targetData, isCurrentUser):
+        if targetData.hasSuperPlatoonStats():
+            label, tooltip = self._label, self._tooltip
+        else:
+            label = PROFILE.SECTION_STATISTICS_SCORES_MAXWINSERIESSOLOPLATOON
+            tooltip = PROFILE.PROFILE_PARAMS_TOOLTIP_MAXWINSERIESSOLOPLATOON
+        return DetailedStatisticsUtils.getDetailedDataObject(label, self._buildData(targetData, isCurrentUser), tooltip, self._buildTooltipData(targetData, isCurrentUser))
+
     def _buildData(self, targetData, isCurrentUser):
         return ('{}/{}').format(backport.getIntegralFormat(ProfileUtils.getValueOrUnavailable(targetData.getMaxWinSeries())), backport.getIntegralFormat(ProfileUtils.getValueOrUnavailable(targetData.getMaxSquadWinSeries())))
 

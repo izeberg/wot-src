@@ -5,7 +5,7 @@ from datetime import datetime
 from functools import partial
 from math import ceil
 from future.utils import viewitems
-import BigWorld
+import BattleReplay, BigWorld, WWISE
 from gui import TANKMEN_ROLES_ORDER_DICT
 from last_stand.gui.scaleform.daapi.view.meta.ConsumablesPanelMeta import ConsumablesPanelMeta
 from last_stand.gui.ls_account_settings import getSettings, AccountSettingsKeys
@@ -20,14 +20,27 @@ from gui.battle_control.controllers.consumables.equipment_ctrl import NeedEntity
 from last_stand_common.last_stand_constants import BOOSTER_FACTOR_NAMES
 from last_stand_common.ls_utils.boosters import getVehicleBoosterFactorsComponent
 from PlayerEvents import g_playerEvents
+from ReplayEvents import g_replayEvents
 from helpers.CallbackDelayer import CallbackDelayer
 from last_stand.gui.ls_gui_constants import BATTLE_CTRL_ID
 from gui.battle_control import avatar_getter
+from last_stand.gui.sounds.sound_constants import ABILITY_DURATION_RTPC
+from typing import TYPE_CHECKING
+if TYPE_CHECKING:
+    from typing import Tuple
+    from gui.battle_control.controllers.consumables.equipment_ctrl import _EquipmentItem
+    from gui.battle_control.controllers.consumables.ammo_ctrl import _GunSettings
+    from gui.battle_control.controllers.consumables.opt_device_in_battle import OptDeviceInBattle
+    from items.vehicle_items import Shell
+    from last_stand_common.items.ls_artefacts import LSEquipmentVariant
 _logger = logging.getLogger(__name__)
 R_ICON_HUD = R.images.gui.maps.icons.artefact.hud
 R_TEXT = R.strings.artefacts
 _ACTIVE_EQUIPMENT_STAGES = (
  EQUIPMENT_STAGES.PREPARING, EQUIPMENT_STAGES.ACTIVE)
+_SLOT_TYPE_ABILITY = 'ability'
+_SLOT_TYPE_EMPTY = 'empty'
+_SLOT_TYPE_PASSIVE = 'passive'
 _PRESETS_CUSTOM_INDEXES = {AmmoPanelSwitchPreset.PRESET_1: [
                                   3, 5, 0, 2], 
    AmmoPanelSwitchPreset.PRESET_2: [
@@ -60,10 +73,37 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
         self._lsEquipmentGlowAllowed = {}
         self._callbackDelayer = CallbackDelayer()
         self._shellsCount = {}
+        self._drawnSlotTypes = {}
         self._lsEquipmentDataCache = {'usageCost': {}, 'duration': {}}
+        self._abilitiesNotificationLocked = False
+        self._shellsPanelEnabled = True
+        return
+
+    def as_setNextShellS(self, idx):
+        if not self._shellsPanelEnabled:
+            return
+        super(LSConsumablesPanel, self).as_setNextShellS(idx)
+
+    def as_setCurrentShellS(self, idx):
+        if not self._shellsPanelEnabled:
+            return
+        super(LSConsumablesPanel, self).as_setCurrentShellS(idx)
+
+    def as_setGlowS(self, idx, glowID):
+        if not self._shellsPanelEnabled and self._isShellSlot(idx):
+            return
+        super(LSConsumablesPanel, self).as_setGlowS(idx, glowID)
+
+    def as_resetS(self, slots=None):
+        if slots is not None:
+            slots = [ idx for idx in slots if not self._isStaticRowIdx(idx) ]
+            if not slots:
+                return
+        super(LSConsumablesPanel, self).as_resetS(slots)
         return
 
     def _populate(self):
+        self._shellsPanelEnabled = self._isShellsPanelEnabled()
         super(LSConsumablesPanel, self)._populate()
         g_playerEvents.onArenaPeriodChange += self._onArenaPeriodChange
         self._callbackDelayer.delayCallback(self.LS_EQUIPMENT_UPDATE_INTERVAL, self._onUpdateLSEquipmentTimer)
@@ -71,6 +111,12 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
         lsBattleGuiCtrl = self.sessionProvider.dynamic.getControllerByID(BATTLE_CTRL_ID.LS_BATTLE_GUI_CTRL)
         if lsBattleGuiCtrl:
             lsBattleGuiCtrl.onVehicleFactorsReady += self._updateFactors
+        prebattleCtrl = self.sessionProvider.dynamic.prebattleSetup
+        if prebattleCtrl is not None:
+            prebattleCtrl.onSelectionConfirmed += self._onSelectionConfirmed
+        self._notifyMissingAbilities()
+        self._updateShellsPanelEnabled()
+        return
 
     @classmethod
     def _initIndexes(cls):
@@ -79,6 +125,9 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
     def _dispose(self):
         self.sessionProvider.removeArenaCtrl(self)
         g_playerEvents.onArenaPeriodChange -= self._onArenaPeriodChange
+        prebattleCtrl = self.sessionProvider.dynamic.prebattleSetup
+        if prebattleCtrl is not None:
+            prebattleCtrl.onSelectionConfirmed -= self._onSelectionConfirmed
         self._lsEquipmentGlow.clear()
         self._lsEquipmentGlowAllowed.clear()
         self._callbackDelayer.destroy()
@@ -87,6 +136,7 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
         if lsBattleGuiCtrl:
             lsBattleGuiCtrl.onVehicleFactorsReady -= self._updateFactors
         super(LSConsumablesPanel, self)._dispose()
+        return
 
     def _updateFactors(self, diff):
         if not self.LS_BOOSTER_FACTORS & diff:
@@ -104,16 +154,46 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
                     newCount = self._getUsageCost(descriptor.compactDescr, variant, useCache=False) if self._hasUsageCost(item) else 0
                     self.as_updateAbilityCostS(idx, newCount)
                 if BOOSTER_FACTOR_NAMES.ABILITY_DURATION in diff:
-                    self._getDurationSeconds(descriptor.compactDescr, variant, useCache=False)
+                    self._getDurationSeconds(descriptor.compactDescr, variant, item, useCache=False)
                 self._updateEquipmentSlotTooltipText(idx, item)
 
     def _resetCds(self):
         super(LSConsumablesPanel, self)._resetCds()
         self._shellsCount.clear()
+        self._drawnSlotTypes.clear()
 
     def _reset(self):
         super(LSConsumablesPanel, self)._reset()
         self.as_resetPassiveAbilitiesS()
+
+    def _resetAmmo(self):
+        for idx in self._shellRowRange():
+            self._shellsCount.pop(self._cds[idx], None)
+
+        super(LSConsumablesPanel, self)._resetAmmo()
+        return
+
+    def _resetEquipments(self):
+        super(LSConsumablesPanel, self)._resetEquipments()
+        for idx in lrange(self._LS_EQUIPMENT_START_IDX, self._LS_EQUIPMENT_END_IDX + 1):
+            self._cds[idx] = None
+            if idx in self._extraKeys:
+                del self._extraKeys[idx]
+            keyCode, _ = self._genKey(idx)
+            if keyCode in self._keys:
+                del self._keys[keyCode]
+            self._mask &= ~(1 << idx)
+
+        self.as_resetS(lrange(self._LS_EQUIPMENT_START_IDX, self._LS_EQUIPMENT_END_IDX + 1))
+        self._lsEquipmentGlow.clear()
+        self._lsEquipmentGlowAllowed.clear()
+        self._lsEquipmentDataCache['usageCost'].clear()
+        self._lsEquipmentDataCache['duration'].clear()
+        return
+
+    def _resetOptDevices(self):
+        super(LSConsumablesPanel, self)._resetOptDevices()
+        self._trimOptDeviceSlots()
 
     def _generateEquipmentKey(self, idx, item):
         if item.getTags() and item.getTimeRemaining() >= 0.0:
@@ -121,12 +201,17 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
         else:
             return (None, None)
 
+    def _onGunSettingsSet(self, gunSettings):
+        super(LSConsumablesPanel, self)._onGunSettingsSet(gunSettings)
+        self._trimShellSlots(len(gunSettings.shots))
+
     def _onShellsAdded(self, intCD, descriptor, quantity, _, gunSettings, isInfinite):
         idx = self._bookNextSlotIdx(self._AMMO_START_IDX, self._AMMO_END_IDX)
         if idx is not None:
             self._addShellSlot(idx, intCD, descriptor, quantity, gunSettings, isInfinite)
             self._shellsCount[intCD] = quantity
             self._updateShellGlow(intCD, quantity)
+            self._updateShellsPanelEnabled()
         return
 
     def _onShellsUpdated(self, intCD, quantity, *args):
@@ -152,11 +237,119 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
             idx = self._bookNextSlotIdx(self._LS_EQUIPMENT_START_IDX, self._LS_EQUIPMENT_END_IDX)
             if idx is not None:
                 self._addLSEquipmentSlot(idx, intCD, item)
-        else:
+        elif not self._isStaticRowIdx(self._EQUIPMENT_START_IDX):
             idx = self._bookNextSlotIdx(self._EQUIPMENT_START_IDX, self._EQUIPMENT_END_IDX)
             if idx is not None:
                 self._addEquipmentSlot(idx, intCD, item)
+        self._notifyMissingAbilities()
         return
+
+    def _notifyMissingAbilities(self, *args):
+        if self._abilitiesNotificationLocked:
+            return
+        else:
+            if self.sessionProvider.dynamic.prebattleSetup is None:
+                return
+            if self._arenaPeriod is not None and self._arenaPeriod >= ARENA_PERIOD.BATTLE:
+                self._abilitiesNotificationLocked = True
+                visible = False
+            else:
+                visible = self._hasMissingAbility()
+            self._setAbilitiesNotificationVisible(visible)
+            return
+
+    def _onSelectionConfirmed(self, *args):
+        self._setShellsPanelEnabled(True)
+        if self._abilitiesNotificationLocked:
+            return
+        self._abilitiesNotificationLocked = True
+        self._setAbilitiesNotificationVisible(False)
+
+    def _setAbilitiesNotificationVisible(self, visible):
+        self.as_setAbilitiesIncompleteS(visible)
+
+    def _hasMissingAbility(self):
+        ctrl = self.sessionProvider.shared.equipments
+        if ctrl is None:
+            return False
+        else:
+            return any(self._isLSEmptySlot(item) for _, item in viewitems(ctrl.getEquipments()))
+
+    def _updateShellsPanelEnabled(self):
+        self._setShellsPanelEnabled(self._isShellsPanelEnabled())
+
+    def _isShellsPanelEnabled(self):
+        prebattleCtrl = self.sessionProvider.dynamic.prebattleSetup
+        if prebattleCtrl is None or BattleReplay.isPlaying():
+            return True
+        if self._arenaPeriod is not None and self._arenaPeriod >= ARENA_PERIOD.BATTLE:
+            return True
+        else:
+            return prebattleCtrl.isSelectionConfirmed()
+
+    def _isShellSlot(self, idx):
+        return self._cds[idx] in self._shellsCount
+
+    def _isStaticRowIdx(self, idx):
+        return self._AMMO_START_IDX <= idx <= self._AMMO_END_IDX or self._LS_EQUIPMENT_START_IDX <= idx <= self._LS_EQUIPMENT_END_IDX or self._OPT_DEVICE_START_IDX <= idx <= self._OPT_DEVICE_END_IDX
+
+    def _shellRowRange(self):
+        return lrange(self._AMMO_START_IDX, self._AMMO_END_IDX + 1)
+
+    def _trimShellSlots(self, shellTypesCount):
+        tail = lrange(self._AMMO_START_IDX + shellTypesCount, self._AMMO_END_IDX + 1)
+        if tail:
+            super(LSConsumablesPanel, self).as_resetS(tail)
+
+    def _trimOptDeviceSlots(self):
+        vehicleState = self.sessionProvider.shared.vehicleState
+        vehicle = vehicleState.getControllingVehicle() if vehicleState is not None else None
+        if vehicle is None:
+            return
+        else:
+            installed = sum(1 for device in vehicle.typeDescriptor.optionalDevices if device is not None)
+            tail = lrange(self._OPT_DEVICE_START_IDX + installed, self._OPT_DEVICE_END_IDX + 1)
+            if tail:
+                super(LSConsumablesPanel, self).as_resetS(tail)
+            return
+
+    def _dropSlotOnTypeChange(self, idx, item):
+        slotType = self._slotTypeFor(item)
+        if self._drawnSlotTypes.get(idx) != slotType:
+            super(LSConsumablesPanel, self).as_resetS([idx])
+            self.as_resetPassiveAbilitiesS([idx])
+        self._drawnSlotTypes[idx] = slotType
+
+    @classmethod
+    def _slotTypeFor(cls, item):
+        if cls._isLSEmptySlot(item):
+            return _SLOT_TYPE_EMPTY
+        if cls._isLSPassive(item):
+            return _SLOT_TYPE_PASSIVE
+        return _SLOT_TYPE_ABILITY
+
+    def _setShellsPanelEnabled(self, enabled):
+        wasEnabled = self._shellsPanelEnabled
+        self._shellsPanelEnabled = enabled
+        self.as_setShellsPanelEnabledS(enabled)
+        if enabled and not wasEnabled:
+            self._restoreShellIndicators()
+
+    def _restoreShellIndicators(self):
+        ammoCtrl = self.sessionProvider.shared.ammo
+        if ammoCtrl is None:
+            return
+        else:
+            nextShellCD = ammoCtrl.getNextShellCD()
+            if nextShellCD is not None and nextShellCD in self._cds:
+                self.as_setNextShellS(self._cds.index(nextShellCD))
+            currentShellCD = ammoCtrl.getCurrentShellCD()
+            if currentShellCD is not None and currentShellCD in self._cds:
+                self.as_setCurrentShellS(self._cds.index(currentShellCD))
+            for intCD, count in self._shellsCount.items():
+                self._updateShellGlow(intCD, count, count)
+
+            return
 
     def _onEquipmentUpdated(self, intCD, item):
         if item.index > 0:
@@ -177,6 +370,7 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
 
     def _addLSEquipmentSlot(self, idx, intCD, item):
         self._cds[idx] = intCD
+        self._dropSlotOnTypeChange(idx, item)
         if self._isLSSituational(item):
             bwKey, sfKey = (None, None)
         else:
@@ -254,7 +448,7 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
                     self._showEquipmentGlow(idx)
                 else:
                     self._showPermanentGlow(idx)
-            elif item.becomeReady:
+            elif item.becomeReady and not g_replayEvents.isTimeWarp:
                 self._showEquipmentGlow(idx, glowType if not self._isAnyEquipmentModuleInState(item, (DEVICE_STATE_CRITICAL,)) else CONSUMABLES_PANEL_SETTINGS.GLOW_ID_ORANGE)
             elif idx in self._equipmentsGlowCallbacks:
                 self._clearEquipmentGlow(idx)
@@ -327,6 +521,8 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
         if period == self._arenaPeriod:
             return
         self._arenaPeriod = period
+        self._notifyMissingAbilities()
+        self._updateShellsPanelEnabled()
         if period != ARENA_PERIOD.BATTLE:
             return
         for idx, glowID in self._lsEquipmentGlow.items():
@@ -364,7 +560,7 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
             if int(variant.durationSeconds) > 0:
                 body = ('\n').join((
                  body,
-                 backport.text(R.strings.last_stand_battle.consumablesPanel.tooltip.durationTime(), time=str(int(self._getDurationSeconds(descriptor.compactDescr, variant))))))
+                 backport.text(R.strings.last_stand_battle.consumablesPanel.tooltip.durationTime(), time=str(int(self._getDurationSeconds(descriptor.compactDescr, variant, item))))))
         cooldownSeconds = variant.cooldownSeconds
         if cooldownSeconds:
             tooltipStr = R.strings.last_stand_tooltips.consumables.params.cooldownSeconds()
@@ -546,7 +742,7 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
         self._lsEquipmentDataCache['usageCost'][intCD] = cost
         return cost
 
-    def _getDurationSeconds(self, intCD, variant, useCache=True):
+    def _getDurationSeconds(self, intCD, variant, item, useCache=True):
         if useCache and intCD in self._lsEquipmentDataCache['duration']:
             return self._lsEquipmentDataCache['duration'][intCD]
         duration = int(variant.durationSeconds)
@@ -554,9 +750,18 @@ class LSConsumablesPanel(ConsumablesPanelMeta):
             factorsComponent = getVehicleBoosterFactorsComponent(avatar_getter.getPlayerVehicle())
             applyFactor = ceil(factorsComponent.applyFactors(duration, BOOSTER_FACTOR_NAMES.ABILITY_DURATION)) if factorsComponent else duration
             duration = max(1, int(applyFactor))
+            self._setSoundParams(item, duration)
         self._lsEquipmentDataCache['duration'][intCD] = duration
         return duration
 
     @classmethod
     def _hasDuration(cls, item):
         return not cls._isSuperShell(item)
+
+    def _setSoundParams(self, item, duration):
+        descriptor = item.getDescriptor()
+        rtpcName, timeCorrection = ABILITY_DURATION_RTPC.get(descriptor.groupName, (None,
+                                                                                    None))
+        if rtpcName:
+            WWISE.WW_setRTCPGlobal(rtpcName, max(0, duration - timeCorrection))
+        return

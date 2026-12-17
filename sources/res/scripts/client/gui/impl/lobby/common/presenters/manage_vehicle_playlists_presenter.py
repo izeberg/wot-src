@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.Scaleform.framework.entities.EventSystemEntity import EventSystemEntity
 from gui.impl.gen.view_models.views.lobby.hangar.manageable_vehicle_playlists_model import ManageableVehiclePlaylistsModel
 from gui.impl.gui_decorators import args2params

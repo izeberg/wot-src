@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>content/3D_Customization/Cus_275_Polar_Anemometer/normal/lod2/Cus_275_Polar_Anemometer_02</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.232679 0.313273 -0.195540</min>
+		<max>0.128855 0.460361 0.208732</max>
+	</visibilityBox>
+	<nodefullVisual>content/3D_Customization/Cus_275_Polar_Anemometer/normal/lod1/Cus_275_Polar_Anemometer_02</nodefullVisual>
+</root>

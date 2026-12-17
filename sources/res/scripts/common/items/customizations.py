@@ -216,13 +216,15 @@ class OutfitLogEntry(object):
         value = {'attachment_cd': 0, 
            'attachment_slot': 0, 
            'attachment_scaleFactorId': 0, 
-           'attachment_rotated': 0}
+           'attachment_rotated': 0, 
+           'attachment_serial_number': ''}
         try:
             attachment = self._attachments[number]
             value['attachment_cd'] = cn.AttachmentItem.makeIntDescr(attachment.id)
             value['attachment_slot'] = attachment.slotId
             value['attachment_scaleFactorId'] = attachment.scaleFactorId
             value['attachment_rotated'] = attachment.rotated
+            value['attachment_serial_number'] = attachment.serialNumber
         except IndexError:
             pass
 

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf.view.view import ViewSettings
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.maps_training.maps_training_scenario_tooltip_model import MapsTrainingScenarioTooltipModel

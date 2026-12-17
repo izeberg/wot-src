@@ -185,8 +185,8 @@ msgstr "Карты со случайными событиями"
 
 msgid "detailsHelp/devMaps/zone/description"
 msgstr ""
-"Ваша машина может быть уничтожена в области случайного события (например, во"
-" время крушения самолёта)."
+"В зоне случайного события (например, в месте крушения самолёта) ваша техника"
+" может быть уничтожена."
 
 msgid "detailsHelp/dualGun/quick_fire"
 msgstr ""
@@ -402,6 +402,42 @@ msgstr ""
 msgid "detailsHelp/mechanics/lowChargeShot/page1/title"
 msgstr "Многозарядная система заряжания"
 
+msgid "detailsHelp/mechanics/menacingGaze/page1/description"
+msgstr ""
+"Чтобы отметить машину противника, наведите на неё прицел и нажмите горячую "
+"клавишу."
+
+msgid "detailsHelp/mechanics/menacingGaze/page1/title"
+msgstr "Система сопровождения цели"
+
+msgid "detailsHelp/mechanics/menacingGaze/page2/description"
+msgstr ""
+"Отметьте машину противника, чтобы повысить уровень сопровождения. Чем дольше"
+" вы держите её на прицеле или стреляете по ней, тем выше точность и урон "
+"ваших выстрелов. При отведении прицела в сторону эффекты будут постепенно "
+"ослабевать, пока вы снова не сфокусируетесь на отмеченной цели."
+
+msgid "detailsHelp/mechanics/menacingGaze/page2/title"
+msgstr "Система сопровождения цели"
+
+msgid "detailsHelp/mechanics/mobilityRamming/page1/description"
+msgstr ""
+"При полном заряде систему можно активировать, чтобы повысить мобильность и "
+"защиту от урона при таране за счёт снижения скорости поворота ходовой. "
+"Система заряжается пассивно, а также при попаданиях по противнику — как с "
+"пробитием, так и без."
+
+msgid "detailsHelp/mechanics/mobilityRamming/page1/title"
+msgstr "Система импульсного ускорения"
+
+msgid "detailsHelp/mechanics/mobilityRamming/page2/description"
+msgstr ""
+"Лобовой таран противника при активированной системе временно снижает его "
+"мобильность и скорость перезарядки."
+
+msgid "detailsHelp/mechanics/mobilityRamming/page2/title"
+msgstr "Помощь при таране"
+
 msgid "detailsHelp/mechanics/overheatStacks/page1/description"
 msgstr ""
 "Оставаясь неподвижным или двигаясь медленнее определённой скорости, вы набираете преднагрев, который увеличивает средний урон и точность вашего следующего выстрела.\n"
@@ -483,6 +519,15 @@ msgstr ""
 
 msgid "detailsHelp/mechanics/rocketAcceleration/page2/title"
 msgstr "Преимущества и недостатки"
+
+msgid "detailsHelp/mechanics/selfHPRecovery/page1/description"
+msgstr ""
+"Машина может остановиться для проведения полевого ремонта, восстановления "
+"прочности и починки повреждённых модулей. Во время ремонта машина не может "
+"двигаться, но способна вести огонь, отражая атаки противника."
+
+msgid "detailsHelp/mechanics/selfHPRecovery/page1/title"
+msgstr "Система аварийного восстановления"
 
 msgid "detailsHelp/mechanics/shellCalibration/page1/description"
 msgstr ""

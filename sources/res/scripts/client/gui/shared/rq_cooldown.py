@@ -18,7 +18,7 @@ class REQUEST_SCOPE(object):
     WGCG = 6
     STRONGHOLD = 7
     BATTLE_ACTION = 8
-    WGNP = 8
+    WGNP = 9
 
 
 _REQUEST_SCOPE_TO_EVENT = {REQUEST_SCOPE.GLOBAL: events.CoolDownEvent.GLOBAL, 
@@ -30,6 +30,7 @@ _REQUEST_SCOPE_TO_EVENT = {REQUEST_SCOPE.GLOBAL: events.CoolDownEvent.GLOBAL,
    REQUEST_SCOPE.STRONGHOLD: events.CoolDownEvent.STRONGHOLD, 
    REQUEST_SCOPE.BATTLE_ACTION: events.CoolDownEvent.BATTLE_ACTION, 
    REQUEST_SCOPE.WGNP: events.CoolDownEvent.WGNP}
+_EVENT_TO_REQUEST_SCOPE = {event:scope for scope, event in _REQUEST_SCOPE_TO_EVENT.items()}
 _g_coolDowns = {}
 
 def isRequestInCoolDown(scopeID, rqTypeID):
@@ -67,6 +68,10 @@ def fireCoolDownEvent(scopeID, rqTypeID, coolDown=DEFAULT_COOLDOWN_TO_REQUEST):
         LOG_WARNING('Type of event is not found, it is ignored', scopeID)
         return
     g_eventBus.handleEvent(events.CoolDownEvent(_REQUEST_SCOPE_TO_EVENT[scopeID], rqTypeID, coolDown), scope=EVENT_BUS_SCOPE.LOBBY)
+
+
+def getRequestScopeByEvent(eventType):
+    return _EVENT_TO_REQUEST_SCOPE.get(eventType)
 
 
 class RequestCooldownManager(object):

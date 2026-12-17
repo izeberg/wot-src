@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewFlags, ViewSettings
 from gui.game_control import restore_contoller
 from gui.impl.auxiliary.vehicle_helper import fillVehicleInfo
@@ -129,7 +130,7 @@ class MemberChangeView(BaseCrewView, BaseTankmanListView):
 
     def _setWidgets(self, **kwargs):
         super(MemberChangeView, self)._setWidgets(**kwargs)
-        self.__paramsView = VehicleSkillPreviewParamsPresenter()
+        self.__paramsView = VehicleSkillPreviewParamsPresenter(self.__currentVehicle.invID)
         self.setChildView(R.views.lobby.hangar.subViews.VehicleParams(), self.__paramsView)
         self.__filterPanelWidget = FilterPanelWidget(getTankmanLocationSettings(), self.__getPopoverGroupSettings(), R.strings.crew.filter.popup.default.title(), self.__filterState, title=R.strings.crew.tankmanList.filter.title(), panelType=FilterPanelType.MEMBERCHANGE, popoverTooltipHeader=R.strings.crew.tankmanList.tooltip.popover.header(), popoverTooltipBody=R.strings.crew.tankmanList.tooltip.popover.body(), hasDiscountAlert=self.__isChangeRoleDiscountAvailable)
         self.setChildView(FilterPanelWidget.LAYOUT_ID(), self.__filterPanelWidget)
@@ -315,7 +316,7 @@ class MemberChangeView(BaseCrewView, BaseTankmanListView):
     def __createTankmanModelByTankman(self, tankman):
         tm = MemberChangeTankmanModel()
         tankmanCurrVehicle = self.itemsCache.items.getVehicle(tankman.vehicleInvID)
-        setTankmanModel(tm, tankman, tmanNativeVeh=self.itemsCache.items.getItemByCD(tankman.vehicleNativeDescr.type.compactDescr), tmanVeh=tankmanCurrVehicle)
+        setTankmanModel(tm, tankman, tmanNativeVeh=self.itemsCache.items.getItemByCD(tankman.vehicleNativeVehType.compactDescr), tmanVeh=tankmanCurrVehicle)
         if tankman.invID == self.__tankmanId:
             tm.setCardState(TankmanCardState.SELECTED)
         elif tankman.isInTank and self.__currentVehicle.intCD == tankmanCurrVehicle.intCD and tankman.role in self.__currentVehicle.descriptor.type.crewRoles[self.__slotIdx]:

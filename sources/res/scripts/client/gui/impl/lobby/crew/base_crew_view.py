@@ -1,7 +1,8 @@
+from __future__ import absolute_import
 from typing import TYPE_CHECKING, Optional
 from AccountCommands import LOCK_REASON
 from PlayerEvents import g_playerEvents
-from crew_sounds import CREW_SOUND_SPACE, CREW_SOUND_OVERLAY_SPACE
+from gui.impl.lobby.crew.crew_sounds import CREW_SOUND_SPACE, CREW_SOUND_OVERLAY_SPACE
 from frameworks.wulf import WindowLayer
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.crew.common.base_crew_view_model import BaseCrewViewModel

@@ -3,7 +3,7 @@ from future.utils import viewitems
 import BigWorld, BattleReplay
 from PlayerEvents import g_playerEvents
 from ReplayEvents import g_replayEvents
-from comp7.gui.impl.battle.vehicle_ban.ban_helpers import fillComp7VehicleModel, getOwnDatabaseID
+from comp7.gui.impl.battle.vehicle_ban.ban_helpers import fillComp7VehicleModel, getOwnVehicleID
 from comp7.gui.impl.gen.view_models.views.battle.ban_widget_model import BanWidgetModel
 from comp7.gui.impl.gen.view_models.views.battle.banned_vehicle_model import BannedVehicleModel
 from comp7.gui.impl.gen.view_models.views.battle.enums import BanState, CandidateState
@@ -93,7 +93,7 @@ class BanWidgetView(ViewImpl):
         vehicleBanCtrl = self.__getVehicleBanCtrl()
         banPhase = vehicleBanCtrl.getArenaPrebattlePhase()
         model.setBanState(BAN_STATES_MAPPING[banPhase])
-        vehicleCDToBan, isConfirmed = vehicleBanCtrl.getPlayerChoiceForBan(getOwnDatabaseID())
+        vehicleCDToBan, isConfirmed = vehicleBanCtrl.getPlayerChoiceForBan(getOwnVehicleID())
         fillComp7VehicleModel(model.vehicleToBan, vehicleCDToBan)
         model.setConfirmedChoice(isConfirmed)
         candidates = vehicleBanCtrl.candidatesForBan.get('candidates')
@@ -122,7 +122,7 @@ class BanWidgetView(ViewImpl):
         arenaDP = self.__sessionProvider.getArenaDP()
         vehicleBanCtrl = self.__getVehicleBanCtrl()
         model.setBanState(BanState.FINISHED)
-        ownVehicleID = arenaDP.getVehIDByAccDBID(getOwnDatabaseID())
+        ownVehicleID = getOwnVehicleID()
         ownTeam = arenaDP.getVehicleInfo(ownVehicleID).team
         for teamID, banVehicleInfo in viewitems(vehicleBanCtrl.bannedVehicles):
             bannedVehicleCD = banVehicleInfo['vehicleCD']

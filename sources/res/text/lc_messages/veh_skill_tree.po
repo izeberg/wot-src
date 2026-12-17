@@ -321,6 +321,9 @@ msgstr "Уменьшает время сведения в одиночном р�
 msgid "tooltips/description/allShellDamage"
 msgstr "Увеличивает урон, наносимый всеми типами снарядов."
 
+msgid "tooltips/description/allShellsPenetration"
+msgstr "Увеличивает бронепробиваемость снарядов всех типов."
+
 msgid "tooltips/description/allShellsVelocity"
 msgstr "Увеличивает скорость полёта снарядов всех типов."
 
@@ -407,6 +410,26 @@ msgstr ""
 msgid "tooltips/description/cz46_mechanic_1"
 msgstr ""
 "Увеличивает урон после пробития на {colorTagOpen}{value}%{colorTagClose}"
+
+msgid "tooltips/description/cz47_mechanic_0"
+msgstr ""
+"Уменьшает время наведения на машину противника для получения уровня "
+"сопровождения на {colorTagOpen}{value} с{colorTagClose}."
+
+msgid "tooltips/description/cz47_mechanic_1"
+msgstr ""
+"Замедляет потерю уровня сопровождения, когда вы не наводитесь на машину "
+"противника, на {colorTagOpen}{value} с{colorTagClose}."
+
+msgid "tooltips/description/cz47_mechanic_2"
+msgstr ""
+"Увеличивает задержку перед началом потери уровней сопровождения на "
+"{colorTagOpen}{value} с{colorTagClose}."
+
+msgid "tooltips/description/cz47_mechanic_3"
+msgstr ""
+"Уменьшает время подготовки системы на {colorTagOpen}{value} "
+"с{colorTagClose}."
 
 msgid "tooltips/description/damagedGunDispersion"
 msgstr "Уменьшает разброс орудия при повреждённом орудии."
@@ -533,6 +556,26 @@ msgid "tooltips/description/g189_mechanic_3"
 msgstr ""
 "Уменьшает время получения максимального уровня преднагрева на "
 "{colorTagOpen}{value} с{colorTagClose}."
+
+msgid "tooltips/description/g203_mechanic_0"
+msgstr ""
+"Уменьшает время полной зарядки системы на {colorTagOpen}{value} "
+"с{colorTagClose}."
+
+msgid "tooltips/description/g203_mechanic_1"
+msgstr ""
+"Увеличивает заряд, получаемый за попадание без пробития, на "
+"{colorTagOpen}{value}%{colorTagClose}."
+
+msgid "tooltips/description/g203_mechanic_2"
+msgstr ""
+"Увеличивает заряд, получаемый за попадание с пробитием, на "
+"{colorTagOpen}{value}%{colorTagClose}."
+
+msgid "tooltips/description/g203_mechanic_3"
+msgstr ""
+"Увеличивает время действия системы на {colorTagOpen}{value} "
+"с{colorTagClose}."
 
 msgid "tooltips/description/gb147_mechanic_0"
 msgstr ""
@@ -786,6 +829,19 @@ msgstr ""
 "Увеличивает бонус к урону за уровень нагрева на "
 "{colorTagOpen}{value0}%{colorTagClose}&nbsp;/&nbsp;{colorTagOpen}{value1}%{colorTagClose}&nbsp;/&nbsp;{colorTagOpen}{value2}%{colorTagClose}."
 
+msgid "tooltips/description/r245_mechanic_0"
+msgstr ""
+"Уменьшает время подготовки системы на {colorTagOpen}{value} "
+"с{colorTagClose}."
+
+msgid "tooltips/description/r245_mechanic_1"
+msgstr ""
+"Уменьшает время подготовки системы на {colorTagOpen}{value} "
+"с{colorTagClose}."
+
+msgid "tooltips/description/r245_mechanic_2"
+msgstr "Уменьшает время ремонта на {colorTagOpen}{value} с{colorTagClose}."
+
 msgid "tooltips/description/reducedRammingDamage"
 msgstr "Уменьшает урон от тарана, наносимый машинами противника."
 
@@ -1004,6 +1060,9 @@ msgstr "Время сведения"
 msgid "tooltips/title/allShellDamage"
 msgstr "Весь урон от снарядов"
 
+msgid "tooltips/title/allShellsPenetration"
+msgstr "Бронепробиваемость снарядом"
+
 msgid "tooltips/title/allShellsVelocity"
 msgstr "Скорость полёта"
 
@@ -1066,6 +1125,18 @@ msgstr "Регулируемый взрыватель: бронепробити�
 
 msgid "tooltips/title/cz46_mechanic_1"
 msgstr "Регулируемый взрыватель: урон"
+
+msgid "tooltips/title/cz47_mechanic_0"
+msgstr "Адаптивное сопровождение"
+
+msgid "tooltips/title/cz47_mechanic_1"
+msgstr "Оптимизация сопровождения"
+
+msgid "tooltips/title/cz47_mechanic_2"
+msgstr "Модифицированная инерция перекалибровки"
+
+msgid "tooltips/title/cz47_mechanic_3"
+msgstr "Система управления переменной выдержкой"
 
 msgid "tooltips/title/damagedGunDispersion"
 msgstr "Ситуационный разброс орудия"
@@ -1156,6 +1227,18 @@ msgstr "Система точного термоконтроля"
 
 msgid "tooltips/title/g189_mechanic_3"
 msgstr "Генератор повышенной мощности"
+
+msgid "tooltips/title/g203_mechanic_0"
+msgstr "Воздушный насос высокого давления"
+
+msgid "tooltips/title/g203_mechanic_1"
+msgstr "Рекуперативный откатный тормоз"
+
+msgid "tooltips/title/g203_mechanic_2"
+msgstr "Усиленный буфер накатника"
+
+msgid "tooltips/title/g203_mechanic_3"
+msgstr "Воздушный баллон высокого давления"
 
 msgid "tooltips/title/gb147_mechanic_0"
 msgstr "Люльки с предварительной загрузкой"
@@ -1330,6 +1413,15 @@ msgstr "Механизированный лоток заряжания"
 
 msgid "tooltips/title/r230_mechanic_3"
 msgstr "Режим теплового перегруза"
+
+msgid "tooltips/title/r245_mechanic_0"
+msgstr "Низководородные сварочные электроды"
+
+msgid "tooltips/title/r245_mechanic_1"
+msgstr "Сварочные электроды большого диаметра"
+
+msgid "tooltips/title/r245_mechanic_2"
+msgstr "Сварочные электроды с толстым покрытием"
 
 msgid "tooltips/title/reducedRammingDamage"
 msgstr "Сниженный урон от тарана"

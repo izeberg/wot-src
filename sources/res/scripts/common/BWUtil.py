@@ -16,6 +16,7 @@ except NameError:
     _basestring = str
 
 _PY2 = sys.version_info.major < 3
+PYTHON_SUFFIX = '' if _PY2 else '_py3'
 
 class _BuiltinsAccessor(object):
 
@@ -190,10 +191,27 @@ def findPlatformName():
         try:
             platformData = platform.linux_distribution()
         except AttributeError:
-            sys.stderr.write('Unable to detect linux distribution. An old version of Python may be present. BigWorld requires Python 2.7.\n')
-            return
+            platformData = _readRedHatRelease()
+            if platformData is None:
+                sys.stderr.write('Unable to detect linux distribution.\n')
+                return
 
         return finaliseShortNameFromReleaseInfo(*platformData)
+
+
+def _readRedHatRelease():
+    import re
+    try:
+        with io.open('/etc/redhat-release', encoding='utf-8') as (f):
+            match = re.match('(.+?) release ([\\d.]+)(?: \\((.*)\\))?', f.readline())
+    except (IOError, OSError):
+        return
+
+    if match is None:
+        return
+    else:
+        return (
+         match.group(1), match.group(2), match.group(3) or '')
 
 
 def getPlatformArchitecutre():

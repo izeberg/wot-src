@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing
 from helpers.dependency import replace_none_kwargs
 from skeletons.gui.game_control import IWotPlusController
@@ -12,7 +13,7 @@ _logger = logging.getLogger(__name__)
 def _getVehicleFromTankman(tankman, itemsCache=None):
     if tankman.vehicleDescr:
         return itemsCache.items.getVehicle(tankman.vehicleInvID)
-    return itemsCache.items.getItemByCD(tankman.vehicleNativeDescr.type.compactDescr)
+    return itemsCache.items.getItemByCD(tankman.vehicleNativeVehType.compactDescr)
 
 
 @replace_none_kwargs(wotPlusCtrl=IWotPlusController)

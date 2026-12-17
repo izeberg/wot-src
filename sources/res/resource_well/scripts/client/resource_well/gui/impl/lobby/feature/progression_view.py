@@ -10,21 +10,25 @@ from gui.impl.auxiliary.vehicle_helper import fillVehicleInfo
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.vehicle_preview.top_panel.top_panel_tabs_model import TabID
 from gui.impl.gui_decorators import args2params
+from gui.impl.lobby.vehicle_hub.states import VehicleHubState
 from gui.impl.pub import ViewImpl, WindowImpl
 from gui.impl.wrappers.function_helpers import replaceNoneKwargsModel
-from gui.shared.event_dispatcher import showHangar
+from gui.shared.event_dispatcher import showHangar, showVehicleHubOverview
 from gui.shared.utils.scheduled_notifications import SimpleNotifier
 from helpers import dependency, time_utils
 from resource_well.gui.feature.constants import PurchaseMode
 from resource_well.gui.feature.processors import ResourceWellTakeBackProcessor
-from resource_well.gui.feature.resource_well_helpers import isEventEndingsSoon, getRewardStyle, getSerialNumber
+from resource_well.gui.feature.resource_well_helpers import isEventEndingsSoon, getRewardPreviewOutfit, getRewardProductType, getRewardStyle, getSerialNumber
+from resource_well.gui.impl.gen.view_models.views.lobby.enums import ProductType
 from resource_well.gui.impl.gen.view_models.views.lobby.progression_view_model import ProgressionViewModel, ProgressionState
 from resource_well.gui.impl.gen.view_models.views.lobby.reward_model import RewardModel, RewardState
+from resource_well.gui.impl.lobby.feature.resource_well_panel_presenter import ResourceWellHubCtx
 from resource_well.gui.impl.lobby.feature.sounds import RESOURCE_WELL_SOUND_SPACE
 from resource_well.gui.impl.lobby.feature.tooltips.progress_tooltip import ProgressTooltip
 from resource_well.gui.impl.lobby.feature.tooltips.serial_number_tooltip import SerialNumberTooltip
 from resource_well.gui.shared.event_dispatcher import showResourceWellVehiclePreview, showMainWindow, showResourcesLoadingWindow
 from skeletons.gui.resource_well import IResourceWellController
+from skeletons.gui.shared.utils import IHangarSpace
 if typing.TYPE_CHECKING:
     from resource_well.helpers.server_settings import RewardConfig
     from gui.shared.gui_items.Vehicle import Vehicle
@@ -33,6 +37,7 @@ _FULL_PROGRESS = 100
 class ProgressionView(ViewImpl):
     _COMMON_SOUND_SPACE = RESOURCE_WELL_SOUND_SPACE
     __resourceWell = dependency.descriptor(IResourceWellController)
+    __hangarSpace = dependency.descriptor(IHangarSpace)
 
     def __init__(self, layoutID=R.views.resource_well.mono.lobby.progression_view()):
         settings = ViewSettings(layoutID, model=ProgressionViewModel(), flags=ViewFlags.LOBBY_SUB_VIEW)
@@ -47,7 +52,7 @@ class ProgressionView(ViewImpl):
 
     def createToolTipContent(self, event, contentID):
         if contentID == R.views.resource_well.mono.lobby.tooltips.serial_number_tooltip():
-            return SerialNumberTooltip(parentLayout=self.layoutID)
+            return SerialNumberTooltip(ProductType(event.getArgument('productType')), parentLayout=self.layoutID)
         if contentID == R.views.resource_well.mono.lobby.tooltips.progress_tooltip():
             return ProgressTooltip(progress=self.viewModel.getProgression())
         return super(ProgressionView, self).createToolTipContent(event, contentID)
@@ -63,7 +68,8 @@ class ProgressionView(ViewImpl):
         if self.__notifier is not None:
             self.__notifier.stopNotification()
             self.__notifier.clear()
-            self.__resourceWell.stopNumberRequesters()
+            if not self.__isGoingToVehicleHubPreview():
+                self.__resourceWell.stopNumberRequesters()
         super(ProgressionView, self)._finalize()
         return
 
@@ -139,6 +145,7 @@ class ProgressionView(ViewImpl):
         model = RewardModel()
         model.setRewardId(rewardID)
         model.setHasStyle(reward.isSerial)
+        model.setProductType(getRewardProductType(rewardID, resourceWell=self.__resourceWell))
         model.setVehiclesLeftCount(self.__resourceWell.getRewardLeftCount(rewardID))
         model.setVehiclesLimit(reward.limit)
         model.setState(self.__getRewardState(rewardID, rewardVehicle))
@@ -174,9 +181,9 @@ class ProgressionView(ViewImpl):
 
     @args2params(str)
     def __showPreview(self, rewardId):
+        vehicle = self.__resourceWell.getRewardVehicle(rewardId)
         rewardConfig = self.__resourceWell.config.getRewardConfig(rewardId)
         previewStyle = getRewardStyle(rewardId, resourceWell=self.__resourceWell) if rewardConfig.isSerial else None
-        vehicle = self.__resourceWell.getRewardVehicle(rewardId)
         purchaseMode = self.__resourceWell.getPurchaseMode()
         if purchaseMode == PurchaseMode.SEQUENTIAL_PRODUCT:
             style = previewStyle or (getRewardStyle(rewardConfig.availableAfter, resourceWell=self.__resourceWell) if rewardConfig.availableAfter else None)
@@ -186,7 +193,19 @@ class ProgressionView(ViewImpl):
         else:
             style = previewStyle
             topPanelData = None
-        showResourceWellVehiclePreview(vehicle.intCD, rewardId, style, previewStyle, topPanelData)
+        if style is None:
+            outfit = getRewardPreviewOutfit(rewardId, vehicle)
+            self.__removeHangarVehicle(vehicle.intCD)
+            showVehicleHubOverview(vehicle.intCD, outfit=outfit, featureCtx=ResourceWellHubCtx(rewardID=rewardId))
+            return
+        else:
+            showResourceWellVehiclePreview(vehicle.intCD, rewardId, style, previewStyle, topPanelData)
+            return
+
+    def __removeHangarVehicle(self, vehicleCD):
+        typeDescriptor = getattr(self.__hangarSpace.getVehicleEntity(), 'typeDescriptor', None)
+        if typeDescriptor is not None and typeDescriptor.type.compactDescr != vehicleCD:
+            self.__hangarSpace.removeVehicle()
         return
 
     @args2params(str)
@@ -242,6 +261,18 @@ class ProgressionView(ViewImpl):
         with self.viewModel.transaction() as (model):
             self.__fillProgression(model=model)
             self.__fillRewards(model.getRewards())
+
+    @staticmethod
+    def __isGoingToVehicleHubPreview():
+        lsm = getLobbyStateMachine()
+        if lsm is None:
+            return False
+        else:
+            vhState = lsm.getStateByCls(VehicleHubState)
+            if vhState is None or not vhState.isEntered():
+                return False
+            vhCtx = vhState.serializeParams().get('vhCtx')
+            return vhCtx is not None and isinstance(vhCtx.featureCtx, ResourceWellHubCtx)
 
 
 class ProgressionWindow(WindowImpl):

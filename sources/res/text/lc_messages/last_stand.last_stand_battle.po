@@ -10,52 +10,61 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "LS_aoeDamageInstantShotReady"
-msgstr "Устройство «Энерговыстрел» готово к применению."
+msgstr "«Энерговыстрел» готов к применению."
+
+msgid "LS_aoeDamageNonTargetReady"
+msgstr "«Энерговыстрел» готов к применению."
 
 msgid "LS_aoeDrainEnemyHpInstantShotReady"
-msgstr "Устройство «Выстрел вампира» готово к применению."
+msgstr "«Выстрел вампира» готов к применению."
+
+msgid "LS_aoeDrainEnemyHpNonTargetReady"
+msgstr "«Выстрел вампира» готов к применению."
 
 msgid "LS_aoeStunInstantShotReady"
-msgstr "Устройство «Оглушающий выстрел» готово к применению."
+msgstr "«Оглушающий выстрел» готов к применению."
+
+msgid "LS_aoeStunNonTargetReady"
+msgstr "«Оглушающий выстрел» готов к применению."
 
 msgid "LS_damageShieldReady"
-msgstr "Устройство «Энергощит» готово к применению."
+msgstr "«Энергощит» готов к применению."
 
 msgid "LS_doubleDamageReady"
-msgstr "Устройство «Двойной урон» готово к применению."
+msgstr "«Двойной урон» готов к применению."
 
 msgid "LS_extraDamageSituationalReady"
 msgstr "«Ситуационный урон» готов."
 
 msgid "LS_fastReloadReady"
-msgstr "Устройство «Ускоренная перезарядка» готово к применению."
+msgstr "«Ускоренная перезарядка» готова к применению."
 
 msgid "LS_healSituationalReady"
 msgstr "«Ситуационный ремонт» готов."
 
 msgid "LS_invisibilityReady"
-msgstr "Устройство «Теневое восстановление» готово к применению."
+msgstr "«Теневое восстановление» готово к применению."
 
 msgid "LS_nitroReady"
-msgstr "Устройство «Рывок» готово к применению."
+msgstr "«Рывок» готов к применению."
 
 msgid "LS_pickupSouls"
 msgstr "Вы собрали %(souls)s ед. мириума"
 
 msgid "LS_selfRepairReady"
-msgstr "Умение «Экстренный ремонт» готово к применению."
+msgstr "«Экстренный ремонт» готов к применению."
 
 msgid "LS_situationalNitroReady"
 msgstr "«Ситуационная мобильность» готова."
 
 msgid "LS_teamRepairKitReady"
-msgstr "Устройство «Групповой ремонт» готово к применению."
+msgstr "«Групповой ремонт» готов к применению."
 
 msgid "LS_teamRepairKitUsed"
-msgstr "%(player)s активирует устройство «Групповой ремонт»."
+msgstr "%(player)s активирует «Групповой ремонт»."
 
 msgid "LS_teamRepairKitUsedSelf"
-msgstr "Устройство «Групповой ремонт» активировано."
+msgstr "«Групповой ремонт» активирован."
 
 msgid "arena/marker/attention_to_camp"
 msgstr "Внимание на зону %(gridId)s"
@@ -168,11 +177,20 @@ msgstr "Приготовиться!"
 msgid "battleHint/waveReinforcements"
 msgstr "Прибыло подкрепление&nbsp;противника!"
 
+msgid "battle_carousel/confirm"
+msgstr "Подтвердить выбор"
+
+msgid "battle_carousel/tooltip/confirm"
+msgstr "После подтверждения вы не сможете выбрать другую машину."
+
 msgid "common/close"
 msgstr "ЗАКРЫТЬ"
 
 msgid "consumablesPanel/tooltip/durationTime"
 msgstr "Продолжительность: %(time)s с"
+
+msgid "consumablesPanelMessages/warning"
+msgstr "Тактические устройства не выбраны"
 
 msgid "damageLog/personal_death_zone"
 msgstr "Урон зоной"
@@ -213,6 +231,9 @@ msgstr "Неуязвимость модулей"
 msgid "efficiencyRibbons/nitroActivated"
 msgstr "«Ситуационная мобильность» активирована"
 
+msgid "efficiencyRibbons/passiveReflect"
+msgstr "Урон от «Зеркальной брони»"
+
 msgid "efficiencyRibbons/passiveVampire"
 msgstr "Заживление"
 
@@ -235,7 +256,7 @@ msgid "eventStats/difficulty"
 msgstr "Сложность: «%(difficulty)s»"
 
 msgid "eventStats/eventName"
-msgstr "Последний рубеж: Северные земли"
+msgstr "Последний рубеж: Резонанс"
 
 msgid "eventStats/globalTask"
 msgstr "Цель: уничтожить все волны противника"
@@ -267,7 +288,7 @@ msgstr ""
 "уничтожит его, и бой завершится поражением."
 
 msgid "help/title"
-msgstr "ПОСЛЕДНИЙ РУБЕЖ: СЕВЕРНЫЕ ЗЕМЛИ"
+msgstr "ПОСЛЕДНИЙ РУБЕЖ: РЕЗОНАНС"
 
 msgid "help/title_0"
 msgstr "ВОЛНЫ ПРОТИВНИКА"
@@ -290,40 +311,11 @@ msgstr "Нажмите"
 msgid "hitMarker/useless"
 msgstr "Бессмысленно!"
 
-msgid "loading/description_0"
-msgstr ""
-"Для победы уничтожьте все волны противника.\n"
-"С каждой последующей волной его сила растёт."
-
-msgid "loading/description_1"
-msgstr ""
-"Правильно подобранные тактические устройства дополняют друг друга и могут значительно повысить вашу эффективность.\n"
-"Важно: в режиме «Последний рубеж» инструкции и все снаряды бесплатны."
-
-msgid "loading/description_2"
-msgstr ""
-"Часть урона, нанесённого Обелиску, передаётся технике противника. За "
-"уничтожение Обелиска вы получаете случайный бонус."
-
-msgid "loading/description_3"
-msgstr ""
-"Защищайте АТЛАС от финального эхо-танка Зеро. Если он достигнет АТЛАСА, то "
-"уничтожит его, и бой завершится поражением."
+msgid "loading/difficulty"
+msgstr "Сложность: «{{difficultyName}}»"
 
 msgid "loading/title"
 msgstr "Загружается..."
-
-msgid "loading/title_0"
-msgstr "ВОЛНЫ ПРОТИВНИКА"
-
-msgid "loading/title_1"
-msgstr "СОВЕТЫ ПО ВЫЖИВАНИЮ"
-
-msgid "loading/title_2"
-msgstr "ИСПОЛЬЗУЙТЕ ОБЕЛИСКИ В БОЮ"
-
-msgid "loading/title_3"
-msgstr "ЗАЩИЩАЙТЕ АТЛАС"
 
 msgid "player_errors/equipment/LS_engineIsDestroyed"
 msgstr "Невозможно применить [%(name)s]: двигатель уничтожен."
@@ -362,6 +354,12 @@ msgstr "Союзник %(target)s уничтожен смертельной зо
 
 msgid "player_messages/killedByPhaseTimerAlly"
 msgstr "Союзник %(target)s уничтожен."
+
+msgid "player_messages/killedEnemyByReflectAlly"
+msgstr "Противник %(target)s уничтожен «Зеркальной бронёй» (%(attacker)s)."
+
+msgid "player_messages/killedEnemyByReflectSelf"
+msgstr "Противник %(target)s уничтожен «Зеркальной бронёй»."
 
 msgid "postmortemPanel/doNotLeaveGame/desc"
 msgstr "Если ваш отряд сможет отразить эту волну."
@@ -408,7 +406,7 @@ msgid "prebattle/description/message"
 msgstr "Цель: уничтожить все волны противника"
 
 msgid "prebattle/description/title"
-msgstr "Последний рубеж: сложность «%(difficulty)s»"
+msgstr "Сложность: «%(difficulty)s»"
 
 msgid "prebattle/difficulty/107"
 msgstr "Стандарт"
@@ -418,6 +416,17 @@ msgstr "Продвинутый"
 
 msgid "prebattle/difficulty/109"
 msgstr "Жесть"
+
+msgid "prebattle/playerSelectVehicleMessage"
+msgstr "Команда сформирована. Выбирайте технику и в бой!"
+
+msgid "prebattle/vehicleSelection/title"
+msgstr "Выбор машины"
+
+msgid "prebattle/waiting/additionalInfo"
+msgstr ""
+"Выбирайте машину, наиболее подходящую для текущей карты и состава вашей "
+"команды."
 
 msgid "prebattle/waiting/title"
 msgstr "Ожидание игроков..."
@@ -442,6 +451,9 @@ msgstr "Я заберу обелиск!"
 
 msgid "radialMenu/obeliskHelp"
 msgstr "Разрушьте обелиск!"
+
+msgid "statusNotificationTimers/fatalBlock"
+msgstr "Экстренный протокол"
 
 msgid "statusNotificationTimers/obeliskShield"
 msgstr "Энергощит"

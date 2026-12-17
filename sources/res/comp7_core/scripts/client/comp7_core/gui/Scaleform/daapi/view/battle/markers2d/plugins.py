@@ -1,6 +1,6 @@
 from __future__ import absolute_import
 from future.utils import viewitems
-import BigWorld
+import BigWorld, VOIP
 from account_helpers.settings_core.settings_constants import MARKERS
 from comp7_core.gui.battle_control.arena_info.arena_vos import Comp7CoreKeys
 from comp7_core.gui.Scaleform.daapi.view.battle.markers2d import settings
@@ -89,9 +89,15 @@ class Comp7VehicleMarkerPlugin(VehicleMarkerPlugin):
         if prebattleCtrl is not None:
             prebattleCtrl.onTeammateSelectionStatuses += self.__onTeammateSelectionStatuses
             prebattleCtrl.onBattleStarted += self.__onBattleStarted
+        voipMgr = VOIP.getVOIPManager()
+        if voipMgr is not None:
+            voipMgr.onBattlePlayerSpeaking += self.__onBattlePlayerSpeaking
         return
 
     def stop(self):
+        voipMgr = VOIP.getVOIPManager()
+        if voipMgr is not None:
+            voipMgr.onBattlePlayerSpeaking -= self.__onBattlePlayerSpeaking
         prebattleCtrl = self.sessionProvider.dynamic.prebattleSetup
         if prebattleCtrl is not None:
             prebattleCtrl.onTeammateSelectionStatuses -= self.__onTeammateSelectionStatuses
@@ -120,6 +126,10 @@ class Comp7VehicleMarkerPlugin(VehicleMarkerPlugin):
     def _setMarkerInitialState(self, marker, vInfo):
         super(Comp7VehicleMarkerPlugin, self)._setMarkerInitialState(marker, vInfo)
         self.__setModeSpecificData(marker, vInfo)
+        voipMgr = VOIP.getVOIPManager()
+        if voipMgr is not None and self.bwProto.voipController.isVOIPEnabled():
+            self.__setSpeaking(marker, voipMgr.isVehicleParticipantTalking(vInfo.vehicleID))
+        return
 
     def _onVehicleFeedbackReceived(self, eventID, vehicleID, value):
         super(Comp7VehicleMarkerPlugin, self)._onVehicleFeedbackReceived(eventID, vehicleID, value)
@@ -179,6 +189,16 @@ class Comp7VehicleMarkerPlugin(VehicleMarkerPlugin):
 
     def _getGuiPropsName(self, vInfo, guiProps):
         return guiProps.name()
+
+    def __onBattlePlayerSpeaking(self, vehicleID, isSpeaking):
+        marker = self._markers.get(vehicleID)
+        if marker is not None and self.bwProto.voipController.isVOIPEnabled():
+            self.__setSpeaking(marker, bool(isSpeaking))
+        return
+
+    def __setSpeaking(self, marker, isSpeaking):
+        if marker.setSpeaking(isSpeaking):
+            self._invokeMarker(marker.getMarkerID(), 'setSpeaking', isSpeaking)
 
     def __setModeSpecificData(self, marker, vInfo):
         self.__setRole(marker, vInfo)
@@ -275,7 +295,7 @@ class Comp7VehicleMarkerPlugin(VehicleMarkerPlugin):
             return
 
     def __updateConfirmedMarker(self, vehicleID, handle, isShown):
-        self._updateStatusMarkerState(vehicleID=vehicleID, isShown=isShown, handle=handle, statusID=BATTLE_MARKER_STATES.CONFIRMED_STATE, duration=0, animated=True, isSourceVehicle=False, blinkAnim=False)
+        self._updateStatusMarkerState(vehicleID=vehicleID, isShown=isShown, handle=handle, statusID=BATTLE_MARKER_STATES.CONFIRMED_STATE, animated=True, isSourceVehicle=False, blinkAnim=False)
 
     def __updateAbilityMarker(self, vehicleID, state, handle, stateID, showCountdown=False):
         vehicle = BigWorld.entities.get(vehicleID)

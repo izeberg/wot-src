@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from account_helpers.settings_core.settings_constants import CONTROLS
 from wg_async import wg_async, wg_await, await_callback
 from BWUtil import AsyncReturn

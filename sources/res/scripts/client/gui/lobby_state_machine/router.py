@@ -1,12 +1,12 @@
 from __future__ import absolute_import
 import json, logging, typing
 from frameworks_common.state_machine import BaseStateObserver, visitor
-from gui.Scaleform.lobby_entry import getLobbyStateMachine
 from gui.lobby_state_machine.resource_mapping import resLayoutToStateId, stateIdToResLayout
-from gui.shared import g_eventBus, EVENT_BUS_SCOPE
+from gui.lobby_state_machine.states import LobbyState
+from gui.Scaleform.lobby_entry import getLobbyStateMachine
+from gui.shared import EVENT_BUS_SCOPE, g_eventBus
 from gui.shared.events import NavigationEvent
 from helpers.events_handler import EventsHandler
-from gui.lobby_state_machine.states import UntrackedState, LobbyState
 if typing.TYPE_CHECKING:
     from frameworks_common.state_machine import State
     from gui.impl.gen.view_models.views.lobby.common.router_model import RouterModel
@@ -22,14 +22,14 @@ class Router(EventsHandler):
         self._routableView = routableView
         self._routePrefix = routePrefix
         self._route = ''
-        self._params = {}
+        self._params = ''
 
     def init(self):
         self._subscribe()
 
     def fini(self):
         self._unsubscribe()
-        self._params = {}
+        self._params = ''
         self._route = ''
         self._routePrefix = ''
         self._routableView = None
@@ -46,12 +46,11 @@ class Router(EventsHandler):
 
     def _getEvents(self):
         model = self._routableView.getRouterModel()
-        events = (
+        return (
          (
           model.navigateTo, self.__navigateTo),
          (
           model.navigateBack, self.__navigateBack))
-        return events
 
     def _encodeRoute(self, stateId):
         resourceMappedRoute = stateIdToResLayout(stateId)
@@ -65,17 +64,11 @@ class Router(EventsHandler):
         return route
 
     def _encodeParams(self, params):
-        encodedParams = ''
-        if UntrackedState.LOAD_PARAMS_KEY in params:
-            _logger.info('Marshalling _UntrackedStateForwardedParams into JSON is unsupported. Removing "%s" from params. Params pre-removal: %r', UntrackedState.LOAD_PARAMS_KEY, params)
-            params = dict(params)
-            del params[UntrackedState.LOAD_PARAMS_KEY]
         try:
-            encodedParams = json.dumps(params)
-        except (TypeError, UnicodeDecodeError) as e:
-            _logger.info('Unable to marshall params into JSON: %r. Exception: %r', params, e)
-
-        return encodedParams
+            return json.dumps(params, default=lambda _: None, skipkeys=True)
+        except (TypeError, ValueError, UnicodeDecodeError):
+            _logger.exception('Unable to marshall params into JSON: %r', params)
+            return ''
 
     def _decodeStateId(self, route):
         resourceMappedRoute = resLayoutToStateId(route)
@@ -95,7 +88,7 @@ class Router(EventsHandler):
     def __updateModel(self):
         _logger.debug('Encoded route: %r', self._route)
         _logger.debug('Encoded params: %r', self._params)
-        with self._routableView.getRouterModel().transaction() as (model):
+        with self._routableView.getRouterModel() as (model):
             model.setRoute(self._route)
             model.setParams(self._params)
 

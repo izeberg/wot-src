@@ -1086,6 +1086,28 @@ package
       public static const BADGE_251:String = "#badge:badge_251";
       
       public static const BADGE_251_DESCR:String = "#badge:badge_251_descr";
+      
+      public static const BADGE_252:String = "#badge:badge_252";
+      
+      public static const BADGE_252_DESCR:String = "#badge:badge_252_descr";
+      
+      public static const BADGE_253:String = "#badge:badge_253";
+      
+      public static const BADGE_253_DESCR:String = "#badge:badge_253_descr";
+      
+      public static const BADGE_254:String = "#badge:badge_254";
+      
+      public static const BADGE_254_DESCR:String = "#badge:badge_254_descr";
+      
+      public static const BADGE_255:String = "#badge:badge_255";
+      
+      public static const BADGE_255_DESCR:String = "#badge:badge_255_descr";
+      
+      public static const BADGE_256:String = "#badge:badge_256";
+      
+      public static const BADGE_256_DESCR:String = "#badge:badge_256_descr";
+      
+      public static const SUFFIX_BADGE_256:String = "#badge:suffix/badge_256";
        
       
       public function BADGE()

@@ -1,6 +1,8 @@
+from __future__ import absolute_import
 import json
-from HTMLParser import HTMLParser
+from future.moves.html.parser import HTMLParser
 from gui.impl.gen.view_models.views.lobby.platoon.slot_label_element_model import Types
+from soft_exception import SoftException
 
 def getStyle(attrs):
     result = {}
@@ -29,6 +31,9 @@ class SlotLabelHtmlParser(HTMLParser, object):
         super(SlotLabelHtmlParser, self).__init__()
         self.parsingResult = []
 
+    def error(self, message):
+        raise SoftException(('SlotLabelHtmlParser: {}').format(message))
+
     def handle_starttag(self, tag, attrs):
         self.parsingResult.append({'tag': tag, 'attrs': self.__attrsToDict(attrs)})
 
@@ -56,4 +61,4 @@ class SlotLabelHtmlParser(HTMLParser, object):
 
     @staticmethod
     def __attrsToDict(attrs):
-        return {parameter:value for parameter, value in attrs}
+        return dict(attrs)

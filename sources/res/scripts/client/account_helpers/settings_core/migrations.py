@@ -1573,6 +1573,33 @@ def _migrateTo160(core, data, initialized):
        GAME.SHOW_PERSONAL_ANIMATED_DOGTAG: True})
 
 
+def _migrateTo161(core, data, initialized):
+    from account_helpers.settings_core.ServerSettingsManager import SETTINGS_SECTIONS
+    clear = data['clear']
+    storedValue = _getSettingsCache().getSectionSettings(SETTINGS_SECTIONS.HOLIDAY_OPS, 0)
+    if storedValue:
+        clear[SETTINGS_SECTIONS.HOLIDAY_OPS] = clear.get(SETTINGS_SECTIONS.HOLIDAY_OPS, 0) | storedValue
+    newYearFilter = 1024
+    storedValue = _getSettingsCache().getSectionSettings(SETTINGS_SECTIONS.MAPBOX_CAROUSEL_FILTER_2, 0)
+    if storedValue & newYearFilter:
+        clear[SETTINGS_SECTIONS.MAPBOX_CAROUSEL_FILTER_2] = clear.get(SETTINGS_SECTIONS.MAPBOX_CAROUSEL_FILTER_2, 0) | newYearFilter
+
+
+def _migrateTo162(core, data, initialized):
+    from account_helpers.settings_core.ServerSettingsManager import SETTINGS_SECTIONS
+    dataKeys = (
+     'carousel_filter',
+     'rankedCarouselFilter2',
+     'epicCarouselFilter2',
+     'comp7CarouselFilter2',
+     'comp7LightCarouselFilter2',
+     SETTINGS_SECTIONS.ROYALE_CAROUSEL_FILTER_2,
+     SETTINGS_SECTIONS.MAPBOX_CAROUSEL_FILTER_2,
+     SETTINGS_SECTIONS.FUN_RANDOM_CAROUSEL_FILTER_2)
+    for dataKey in dataKeys:
+        data.setdefault(dataKey, {})['freeXpReserve'] = False
+
+
 _versions = (
  (
   1, _initializeDefaultSettings, True, False),
@@ -1891,7 +1918,11 @@ _versions = (
  (
   159, _migrateTo159, False, False),
  (
-  160, _migrateTo160, False, False))
+  160, _migrateTo160, False, False),
+ (
+  161, _migrateTo161, False, False),
+ (
+  162, _migrateTo162, False, False))
 
 @adisp_async
 @adisp_process

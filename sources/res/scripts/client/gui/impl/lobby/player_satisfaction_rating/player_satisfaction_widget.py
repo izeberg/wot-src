@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import logging
+from future.utils import viewitems
 from constants import PlayerSatisfactionRating as RatingEnum
 from gui.Scaleform.daapi.view.meta.PlayerSatisfactionWidgetMeta import PlayerSatisfactionWidgetMeta
 from gui.Scaleform.genConsts.PLAYER_SATISFACTION_RATING import PLAYER_SATISFACTION_RATING
@@ -10,7 +12,7 @@ _RATING_TO_CHOICE_MAP = {RatingEnum.NONE: PLAYER_SATISFACTION_RATING.NONE,
    RatingEnum.USUAL: PLAYER_SATISFACTION_RATING.USUAL, 
    RatingEnum.WORSE: PLAYER_SATISFACTION_RATING.WORSE, 
    RatingEnum.BETTER: PLAYER_SATISFACTION_RATING.BETTER}
-_CHOICE_TO_RATING_MAP = {choice:rating for rating, choice in _RATING_TO_CHOICE_MAP.iteritems()}
+_CHOICE_TO_RATING_MAP = {choice:rating for rating, choice in viewitems(_RATING_TO_CHOICE_MAP)}
 
 class PlayerSatisfactionWidget(PlayerSatisfactionWidgetMeta, IBattleResultsComponent):
     __battleResults = dependency.descriptor(IBattleResultsService)

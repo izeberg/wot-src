@@ -1,7 +1,9 @@
 from __future__ import absolute_import
+import typing
 from builtins import map
-from typing import List, Any, Sequence
 from visual_script.misc import ASPECT, BLOCK_MODE
+if typing.TYPE_CHECKING:
+    from typing import Any, List, Sequence
 
 def buildStrKeysValue(*args):
     return (';').join(args)

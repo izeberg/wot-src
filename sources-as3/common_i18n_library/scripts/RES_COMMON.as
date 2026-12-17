@@ -31,8 +31,6 @@ package
       
       public static const MAPS_ICONS_BLUEPRINTS_FRAGMENT_CONVERSION_BG:String = "../maps/icons/blueprints/fragment/conversion/bg.png";
       
-      public static const MAPS_ICONS_CHALLENGES_AWARDS_VIEW_BG:String = "../maps/icons/challenges/awards_view/bg.png";
-      
       public static const MAPS_ICONS_COLLECTIONS_INTRO_BG:String = "../maps/icons/collections/intro/bg.png";
       
       public static const MAPS_ICONS_CRYSTALSINFO_BG:String = "../maps/icons/crystalsInfo/bg.png";
@@ -64,6 +62,8 @@ package
       public static const MAPS_ICONS_PRESTIGE_VEHICLESTATISTICSVIEW_BG:String = "../maps/icons/prestige/vehicleStatisticsView/bg.png";
       
       public static const MAPS_ICONS_RANKEDBATTLES_AWARDS_BG:String = "../maps/icons/rankedBattles/awards/bg.png";
+      
+      public static const MAPS_ICONS_SENIORITYAWARDS_BG:String = "../maps/icons/seniorityAwards/bg.png";
       
       public static const MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_BG:String = "../maps/icons/skillTree/notifications/perk_available/bg.png";
       

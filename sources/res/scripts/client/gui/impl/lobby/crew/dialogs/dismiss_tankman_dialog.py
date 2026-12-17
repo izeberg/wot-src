@@ -1,4 +1,5 @@
-from base_crew_dialog_template_view import BaseCrewDialogTemplateView
+from __future__ import absolute_import
+from gui.impl.lobby.crew.dialogs.base_crew_dialog_template_view import BaseCrewDialogTemplateView
 from gui.impl.dialogs.dialog_template_button import CancelButton, ConfirmButton
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.crew.dialogs.dismiss_tankman_dialog_model import DismissTankmanDialogModel
@@ -55,7 +56,7 @@ class DismissTankmanDialog(BaseCrewDialogTemplateView):
             self._fillViewModel(vm)
 
     def _fillViewModel(self, vm):
-        tmanNativeVeh = self._itemsCache.items.getItemByCD(self._tankman.vehicleNativeDescr.type.compactDescr)
+        tmanNativeVeh = self._itemsCache.items.getItemByCD(self._tankman.vehicleNativeVehType.compactDescr)
         hasFullSkills = self._tankman.descriptor.getFullSkillsCount() > 0
         setTankmanModel(vm.tankman, self._tankman, tmanNativeVeh)
         vm.setIsRecoveryPossible(self._tankman.isRestorable())
@@ -67,7 +68,7 @@ class DismissTankmanDialog(BaseCrewDialogTemplateView):
             vm.setPerkLevel(lastSkill.level)
         if self._tankman.isRestorable():
             tankmenRestoreConfig = self._itemsCache.items.shop.tankmenRestoreConfig
-            restoreDays = tankmenRestoreConfig.billableDuration / time_utils.ONE_DAY
+            restoreDays = tankmenRestoreConfig.billableDuration // time_utils.ONE_DAY
             dismissedTmenList = self._restoreCtrl.getDismissedTankmen()
             dismissedTmenSize = len(dismissedTmenList)
             vm.setDismissPeriod(restoreDays)
@@ -75,7 +76,7 @@ class DismissTankmanDialog(BaseCrewDialogTemplateView):
             vm.setIsLimitReached(isLmtReached)
             if isLmtReached and dismissedTmenSize:
                 replacedTman = dismissedTmenList[(-1)]
-                replacedTmanVeh = self._itemsCache.items.getItemByCD(replacedTman.vehicleNativeDescr.type.compactDescr)
+                replacedTmanVeh = self._itemsCache.items.getItemByCD(replacedTman.vehicleNativeVehType.compactDescr)
                 setReplacedTankmanModel(vm.replacedTankman, replacedTman, replacedTmanVeh)
         vm.setTrainingLevel(self._tankman.roleLevel if hasFullSkills else 0)
         self.getButton(DialogButtons.SUBMIT).isDisabled = hasFullSkills and self._tankman.roleLevel == MAX_ROLE_LEVEL

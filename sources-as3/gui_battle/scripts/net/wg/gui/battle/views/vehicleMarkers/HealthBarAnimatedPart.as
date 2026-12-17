@@ -114,8 +114,7 @@ package net.wg.gui.battle.views.vehicleMarkers
          this._animationType = param1;
          var _loc2_:String = this._partType == VehicleMarkersConstants.HB_ANIMATED_PART_SPLASH ? VMAtlasItemName.getDamageBarName(param1) : VMAtlasItemName.getHitAnimationName(param1);
          var _loc3_:Point = this._partType == VehicleMarkersConstants.HB_ANIMATED_PART_SPLASH ? DMG_BAR_XY : EXPLOSION_XY;
-         var _loc4_:Point = new Point(_loc3_.x,_loc3_.y);
-         RootSWFAtlasManager.instance.drawGraphics(ATLAS_CONSTANTS.VEHICLE_MARKER_ATLAS,_loc2_,this.animateMc.graphics,_loc4_);
+         RootSWFAtlasManager.instance.drawGraphics(ATLAS_CONSTANTS.VEHICLE_MARKER_ATLAS,_loc2_,this.animateMc.graphics,_loc3_);
       }
       
       protected function setState() : void

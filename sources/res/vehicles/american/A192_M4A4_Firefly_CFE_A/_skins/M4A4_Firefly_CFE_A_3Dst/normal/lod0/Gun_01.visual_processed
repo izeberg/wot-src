@@ -111,10 +111,6 @@
 						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
 					</property>
 					<property>
-						g_useDetailMetallic
-						<Bool>true</Bool>
-					</property>
-					<property>
 						metallicGlossMap
 						<Texture>vehicles/american/A192_M4A4_Firefly_CFE_A/_skins/M4A4_Firefly_CFE_A_3Dst/M4A4_Firefly_CFA_A_3Dst_guns_GMM.dds</Texture>
 					</property>
@@ -133,6 +129,31 @@
 					<property>
 						colorIdMap
 						<Texture>vehicles/american/A192_M4A4_Firefly_CFE_A/M4A4_Firefly_CFE_A_guns_ID.dds</Texture>
+					</property>
+					<property>
+						g_detailParams
+						<matrix>
+							<element>50270208</element>
+							<element>1020082760</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+							<element>4261412864</element>
+							<element>0</element>
+						</matrix>
+					</property>
+					<property>
+						g_glossMax
+						<Float>0.900000</Float>
 					</property>
 				</material>
 				<groupOrigin>0.000040 0.055881 -1.848276</groupOrigin>

@@ -1,3 +1,4 @@
+import logging
 from collections import namedtuple
 from constants import IGR_TYPE
 from gui import makeHtmlString
@@ -18,6 +19,7 @@ _VEHICLE_STATE_PREFIX = '{0} ('
 _VEHICLE_STATE_SUFFIX = ')'
 _DIFF_FORMAT = '+ {}'
 _LINE_FEED = '\n'
+_logger = logging.getLogger(__name__)
 
 def getUnknownPlayerName(isEnemy=False):
     if isEnemy:
@@ -28,7 +30,12 @@ def getUnknownPlayerName(isEnemy=False):
 I18nDeathReason = namedtuple('I18nDeathReason', 'i18nString prefix suffix')
 
 def makeI18nDeathReason(deathReason):
-    state = backport.text(R.strings.battle_results.common.vehicleState.dyn(('dead{}').format(deathReason), R.invalid)())
+    textID = R.strings.battle_results.common.vehicleState.dyn(('dead{}').format(deathReason), R.invalid)()
+    if textID:
+        state = backport.text(textID)
+    else:
+        _logger.warning('Missing death reason vehicleState/dead%i', deathReason)
+        state = ''
     return I18nDeathReason(state, _VEHICLE_STATE_PREFIX.format(state), _VEHICLE_STATE_SUFFIX)
 
 

@@ -7,6 +7,7 @@ from future.utils import listvalues, viewitems, viewvalues
 from typing import Optional
 import BigWorld, Event, SoundGroups
 from AvatarInputHandler.AimingSystems import getShotTargetInfo
+from ReplayEvents import g_replayEvents
 from aih_constants import CTRL_MODE_NAME
 from constants import VEHICLE_SETTING, EQUIPMENT_STAGES, ARENA_BONUS_TYPE
 from gui.impl import backport
@@ -309,6 +310,8 @@ class _EquipmentItem(object):
         return self._descriptor and 'avatar' in self._descriptor.tags
 
     def _soundUpdate(self, prevQuantity, quantity):
+        if g_replayEvents.isTimeWarp:
+            return
         if prevQuantity > quantity and self._stage != self._prevStage:
             if self._stage != EQUIPMENT_STAGES.NOT_RUNNING:
                 EquipmentSound.playSound(self._descriptor.compactDescr)

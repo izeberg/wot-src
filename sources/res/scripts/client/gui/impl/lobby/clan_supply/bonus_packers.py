@@ -1,7 +1,8 @@
-import logging
+from __future__ import absolute_import
+import logging, typing
 from collections import defaultdict
 from copy import deepcopy
-import typing
+from past.builtins import basestring
 from adisp import adisp_process
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.impl.backport import TooltipData
@@ -74,7 +75,7 @@ def findVehicle(rewards):
             vehIntCD = first(first(vehicleReward[1]).keys())
         elif isinstance(vehicleReward[1], dict):
             vehIntCD = first(vehicleReward[1].keys())
-    if isinstance(vehIntCD, (str, unicode)) and vehIntCD.isdigit():
+    if isinstance(vehIntCD, basestring) and vehIntCD.isdigit():
         return int(vehIntCD)
     else:
         return vehIntCD
@@ -95,7 +96,7 @@ class TmanTemplateBonusPacker(BaseBonusUIPacker):
     @classmethod
     def _pack(cls, bonus):
         result = []
-        for tokenID in bonus.getTokens().iterkeys():
+        for tokenID in bonus.getTokens():
             if tokenID.startswith(RECRUIT_TMAN_TOKEN_PREFIX):
                 packed = cls._packTmanTemplateToken(tokenID, bonus)
                 if packed is not None:
@@ -119,7 +120,7 @@ class TmanTemplateBonusPacker(BaseBonusUIPacker):
     @classmethod
     def _getToolTip(cls, bonus):
         tooltipData = []
-        for tokenID in bonus.getTokens().iterkeys():
+        for tokenID in bonus.getTokens():
             if tokenID.startswith(RECRUIT_TMAN_TOKEN_PREFIX):
                 tooltipData.append(TooltipData(tooltip=None, isSpecial=True, specialAlias=TOOLTIPS_CONSTANTS.TANKMAN_NOT_RECRUITED, specialArgs=[
                  tokenID]))
@@ -129,7 +130,7 @@ class TmanTemplateBonusPacker(BaseBonusUIPacker):
     @classmethod
     def _getContentId(cls, bonus):
         result = []
-        for tokenID in bonus.getTokens().iterkeys():
+        for tokenID in bonus.getTokens():
             if tokenID.startswith(RECRUIT_TMAN_TOKEN_PREFIX):
                 result.append(BACKPORT_TOOLTIP_CONTENT_ID)
 

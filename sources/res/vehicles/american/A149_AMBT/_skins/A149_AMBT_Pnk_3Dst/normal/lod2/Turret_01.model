@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/american/A149_AMBT/_skins/A149_AMBT_Pnk_3Dst/normal/lod2/Turret_01</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/american/A149_AMBT/_skins/A149_AMBT_Pnk_3Dst/normal/lod3/Turret_01</parent>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-1.315237 -0.050693 -1.579376</min>
+		<max>1.293866 1.463148 1.874306</max>
+	</visibilityBox>
+</root>

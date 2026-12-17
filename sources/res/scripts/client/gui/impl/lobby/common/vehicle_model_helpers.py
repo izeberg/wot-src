@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from frameworks.wulf.view.array import fillViewModelsArray
 from gui.impl.gen.view_models.common.vehicle_mechanic_model import VehicleMechanicModel, MechanicsRank, MechanicsEnum

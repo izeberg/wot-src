@@ -84,6 +84,10 @@ def isBustleFeedShotGun(descr):
     return descr is not None and hasVehicleDescrMechanic(descr, VehicleMechanicKeys.BUSTLE_FEED)
 
 
+def isMenacingGaze(descr):
+    return descr is not None and hasVehicleDescrMechanic(descr, VehicleMechanicKeys.MENACING_GAZE)
+
+
 def isBurstGun(gun):
     if gun is not None:
         return gun.burst != component_constants.DEFAULT_GUN_BURST

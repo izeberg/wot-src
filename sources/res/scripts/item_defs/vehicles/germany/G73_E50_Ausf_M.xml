@@ -3943,6 +3943,12 @@
 			<guns>
 				<_105mm_Kw_K_L_52_Ausf_K>
 					shared
+					<unlocks>
+						<vehicle>
+							G203_E_55
+							<cost>325000</cost>
+						</vehicle>
+					</unlocks>
 					<maxAmmo>48</maxAmmo>
 					<aimingTime>
 						2.1

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import inspect
 from gui.battle_results.presenters.packers.tooltips.efficiency_tooltips import DamageAssistedParameter, SpottedParameter, DamageBlockedByArmorParameter, DamageDealtParameter, KillsParameter, StunParameter, CapturePointsParameter, DefencePointsParameter, EfficiencyTooltipsPacker
 from gui.impl.gen.view_models.views.lobby.battle_results.base_capture_info_model import BaseCaptureInfoModel

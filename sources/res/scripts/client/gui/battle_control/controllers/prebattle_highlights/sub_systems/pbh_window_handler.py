@@ -1,6 +1,6 @@
 from __future__ import absolute_import
 import logging, typing, Windowing
-from frameworks.wulf import WindowLayer
+from frameworks.wulf import WindowLayer, WindowStatus
 from gui.battle_control.controllers.prebattle_highlights.sub_systems.base_sub_system import BasePbhSubSystem
 from gui.impl.battle.prebattle_highlights.utils import getPrebattleHighlightsWindow
 from gui.impl.common.fade_manager import FadeManager, FadingCoverWindow, DefaultFadingCover
@@ -77,18 +77,12 @@ class PbhWindowHandler(BasePbhSubSystem):
             self.__uiLogger.logUnfocusClientEvent()
 
     def stopFlow(self):
-        if self.__window is not None:
-            self.__window.destroy()
-            self.__window = None
-            self.__windowReady = False
+        self.__destroyWindow()
         Windowing.removeWindowAccessibilityHandler(self.__onWindowAccessibilityChanged)
         self.__uiLogger.reset()
-        return
 
     def clear(self):
-        if self.__window is not None:
-            self.__window = None
-            self.__windowReady = False
+        self.__destroyWindow()
         self.__inFade = False
         self.__fadeManager = None
         super(PbhWindowHandler, self).clear()
@@ -98,10 +92,7 @@ class PbhWindowHandler(BasePbhSubSystem):
         self.__preload()
 
     def forceStopFlow(self):
-        if self.__window is not None:
-            self.__window.destroy()
-            self.__window = None
-            self.__windowReady = False
+        self.__destroyWindow()
         if self.__fadeManager is not None:
             self.__fadeManager.hideImmediately()
         return
@@ -127,6 +118,16 @@ class PbhWindowHandler(BasePbhSubSystem):
                 self.__window.load()
         self.__fadeManager.preload()
         return
+
+    def __destroyWindow(self):
+        if self.__window is None:
+            return
+        else:
+            if self.__window.windowStatus not in (WindowStatus.DESTROYED, WindowStatus.DESTROYING):
+                self.__window.destroy()
+            self.__window = None
+            self.__windowReady = False
+            return
 
     def __onPBHWindowReady(self):
         _logger.debug('[PBH] onPBHWindowReady')

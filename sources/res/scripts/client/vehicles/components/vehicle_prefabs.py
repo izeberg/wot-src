@@ -73,6 +73,16 @@ class VehiclePrefabSpawner(ContainersListener, IComponentLifeCycleListenerLogic)
         return
 
 
+class VehicleFixedPrefabSpawner(VehiclePrefabSpawner):
+
+    def __init__(self, vehicle, prefabPath):
+        super(VehicleFixedPrefabSpawner, self).__init__(vehicle)
+        self.__fixedPrefabPath = prefabPath
+
+    def _getPrefabPath(self, typeDescriptor, skin):
+        return self.__fixedPrefabPath
+
+
 class VehiclePrefabSetsSpawner(VehiclePrefabSpawner):
     _PREFABS_SET_KEY = ''
 
@@ -96,3 +106,9 @@ def createMechanicPrefabSpawner(vehicle, component):
     mechanicPrefabSpawner = VehicleMechanicPrefabSpawner(vehicle)
     component.lifeCycleEvents.lateSubscribe(mechanicPrefabSpawner)
     return mechanicPrefabSpawner
+
+
+def createFixedPrefabSpawner(vehicle, component, prefabPath):
+    fixedPrefabSpawner = VehicleFixedPrefabSpawner(vehicle, prefabPath)
+    component.lifeCycleEvents.lateSubscribe(fixedPrefabSpawner)
+    return fixedPrefabSpawner

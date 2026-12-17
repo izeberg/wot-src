@@ -119,7 +119,7 @@
 						<Vector4>3.506849 0.876712 0.000000 0.000000</Vector4>
 					</property>
 				</material>
-				<groupOrigin>1.406400 0.696855 -0.200220</groupOrigin>
+				<groupOrigin>1.406400 0.680055 -0.200220</groupOrigin>
 			</primitiveGroup>
 		</geometry>
 	</renderSet>
@@ -179,14 +179,14 @@
 						<Vector4>3.506849 0.876712 0.000000 0.000000</Vector4>
 					</property>
 				</material>
-				<groupOrigin>-1.414176 0.727368 -0.491883</groupOrigin>
+				<groupOrigin>-1.414176 0.710068 -0.491883</groupOrigin>
 			</primitiveGroup>
 		</geometry>
 	</renderSet>
 	<constraints/>
 	<boundingBox>
-		<min>-1.769904 -0.001018 -3.377306</min>
-		<max>1.769710 1.439369 3.777746</max>
+		<min>-1.769904 -0.001933 -3.377306</min>
+		<max>1.769710 1.422069 3.777746</max>
 	</boundingBox>
 	<geometrySize>60198</geometrySize>
 </root>

@@ -9,7 +9,7 @@ from gui.shared.gui_items.fitting_item import canBuyWithGoldExchange
 
 @dependency.replace_none_kwargs(itemsCache=IItemsCache)
 def formatDeletedTankmanStr(tankman, itemsCache=None):
-    vehicle = itemsCache.items.getItemByCD(tankman.vehicleNativeDescr.type.compactDescr)
+    vehicle = itemsCache.items.getItemByCD(tankman.vehicleNativeVehType.compactDescr)
     return tankman.fullUserName + ' (%s, %s)' % (tankman.roleUserName, vehicle.userName)
 
 

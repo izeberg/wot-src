@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, BigWorld
 from adisp import adisp_process
 from enum import Enum
@@ -40,6 +41,7 @@ from gui.shared.events import ChannelCarouselEvent
 from gui.shared.gui_items.badge import Badge
 from helpers import i18n, dependency
 from helpers.CallbackDelayer import CallbackDelayer
+from math_common import round_py2_style_int
 from messenger.ext import channel_num_gen
 from messenger.m_constants import PROTO_TYPE
 from messenger.m_constants import USER_TAG
@@ -427,7 +429,7 @@ class SquadMembersView(ViewImpl, CallbackDelayer):
         if BonusState.hasAnyBitSet(bonusState, BonusState.SQUAD_CREDITS_BONUS | BonusState.PREM_CREDITS_BONUS):
             squadPremiumBonus = self._lobbyContext.getServerSettings().squadPremiumBonus
             amount = squadPremiumBonus.ownCredits if BonusState.hasAnyBitSet(bonusState, BonusState.PREM_CREDITS_BONUS) else squadPremiumBonus.mateCredits
-            amount = int(round(amount * 100))
+            amount = round_py2_style_int(amount * 100)
             creditBonusModel = BonusModel()
             creditBonusModel.setCurrency(BonusModel.CREDITS)
             creditBonusModel.setAmount(amount)
@@ -577,6 +579,8 @@ class SquadMembersView(ViewImpl, CallbackDelayer):
         for it in slotModelArray:
             if it.player.getAccID() == str(accountDBID):
                 return it.player.voice.setIsSpeaking(isSpeak)
+
+        return
 
     def __updateVoiceChatToggleState(self, *_):
         voipMgr = VOIP.getVOIPManager()

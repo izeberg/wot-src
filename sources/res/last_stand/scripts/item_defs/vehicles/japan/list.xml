@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<J14_Type_61_LS_BOT>
+		<id>6000</id>
+		<userString>#last_stand.japan_vehicles.extend:J14_Type_61_LS_BOT</userString>
+		<description>#last_stand.japan_vehicles.extend:J14_Type_61_LS_BOT_descr</description>
+		<shortUserString>#last_stand.japan_vehicles.extend:J14_Type_61_LS_BOT_short</shortUserString>
+		<price>3600000</price>
+		<notInShop>true</notInShop>
+		<tags>mediumTank lsrole_sentry role_MT_sniper HD mediumTank1 improvedVentilation_class2_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>9</level>
+	</J14_Type_61_LS_BOT>
+	<J20_Type_2605_LS_BOT>
+		<id>6001</id>
+		<userString>#last_stand.japan_vehicles.extend:J20_Type_2605_LS_BOT</userString>
+		<shortUserString>#last_stand.japan_vehicles.extend:J20_Type_2605_LS_BOT_short</shortUserString>
+		<description>#last_stand.japan_vehicles.extend:J20_Type_2605_LS_BOT_descr</description>
+		<price>6100000</price>
+		<notInShop>true</notInShop>
+		<tags>heavyTank lsrole_alpha role_HT_assault HD heavyTank1 improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_superheavy_user earn_crystals event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>10</level>
+	</J20_Type_2605_LS_BOT>
+	<J25_Type_4_LS_BOT>
+		<id>6002</id>
+		<userString>#last_stand.japan_vehicles.extend:J25_Type_4_LS_BOT</userString>
+		<shortUserString>#last_stand.japan_vehicles.extend:J25_Type_4_LS_BOT_short</shortUserString>
+		<description>#last_stand.japan_vehicles.extend:J25_Type_4_LS_BOT_descr</description>
+		<price>3700000</price>
+		<notInShop>true</notInShop>
+		<tags>heavyTank lsrole_alpha role_HT_assault HD heavyTank1 improvedVentilation_class1_user tankRammer_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_superheavy_user event_battles lockCrew secret lockOutfit cannot_be_sold</tags>
+		<level>9</level>
+	</J25_Type_4_LS_BOT>
+</root>

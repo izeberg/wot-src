@@ -6,7 +6,7 @@ from items.components import component_constants
 class HangarConfig(object):
     __slots__ = [
      'cfg', 'vStartAngles', 'vStartPos', 'emblemsAlphaDamaged', 'emblemsAlphaUndamaged',
-     'shadowLightDir', 'shadowModelName', 'shadowForwardYOffset', 'shadowDeferredYOffset',
+     'shadowLightDir', 'shadowModelName', 'shadowDeferredYOffset',
      'shadowDefaultTextureName', 'shadowEmptyTextureName', 'vehicleGunPitch', 'vehicleTurretYaw',
      'camMinDistVehicleHullLengthK', 'camCapsuleScale', 'camCapsuleGunScale', 'cameraName', 'translation',
      'pivotTransform']
@@ -19,7 +19,6 @@ class HangarConfig(object):
         self.emblemsAlphaUndamaged = component_constants.ZERO_FLOAT
         self.shadowLightDir = Vector3()
         self.shadowModelName = component_constants.EMPTY_STRING
-        self.shadowForwardYOffset = component_constants.ZERO_FLOAT
         self.shadowDeferredYOffset = component_constants.ZERO_FLOAT
         self.shadowDefaultTextureName = component_constants.EMPTY_STRING
         self.shadowEmptyTextureName = component_constants.EMPTY_STRING
@@ -50,15 +49,13 @@ class HangarConfig(object):
     def loadConfig(self, xml, defaultCfg=None):
         if defaultCfg is None:
             defaultCfg = self
-        defaultFakeShadowOffsetsCfg = {'shadow_forward_y_offset': 0.0, 'shadow_deferred_y_offset': 0.0}
         self.vStartAngles = self.loadConfigValue('v_start_angles', xml, xml.readVector3, defaultCfg)
         self.vStartPos = self.loadConfigValue('v_start_pos', xml, xml.readVector3, defaultCfg)
         self.emblemsAlphaDamaged = self.loadConfigValue('emblems_alpha_damaged', xml, xml.readFloat, defaultCfg)
         self.emblemsAlphaUndamaged = self.loadConfigValue('emblems_alpha_undamaged', xml, xml.readFloat, defaultCfg)
         self.shadowLightDir = self.loadConfigValue('shadow_light_dir', xml, xml.readVector3, defaultCfg)
         self.shadowModelName = self.loadConfigValue('shadow_model_name', xml, xml.readString, defaultCfg)
-        self.shadowForwardYOffset = self.loadConfigValue('shadow_forward_y_offset', xml, xml.readFloat, defaultFakeShadowOffsetsCfg)
-        self.shadowDeferredYOffset = self.loadConfigValue('shadow_deferred_y_offset', xml, xml.readFloat, defaultFakeShadowOffsetsCfg)
+        self.shadowDeferredYOffset = self.loadConfigValue('shadow_deferred_y_offset', xml, xml.readFloat, {'shadow_deferred_y_offset': 0.0})
         self.shadowDefaultTextureName = self.loadConfigValue('shadow_default_texture_name', xml, xml.readString, defaultCfg)
         self.shadowEmptyTextureName = self.loadConfigValue('shadow_empty_texture_name', xml, xml.readString, defaultCfg)
         defaultVehicleAnglesCfg = {'vehicle_gun_pitch': 0.0, 'vehicle_turret_yaw': 0.0}
@@ -81,12 +78,9 @@ class HangarConfig(object):
         self.loadConfigValue(hangarPathKey, xml, xml.readString)
 
     def loadCustomizationConfig(self, xml):
-        defaultFakeShadowOffsetsCfg = {'shadow_forward_y_offset': 0.0, 
-           'shadow_deferred_y_offset': 0.0}
         self.vStartPos = self.loadConfigValue('v_start_pos', xml, xml.readVector3, self)
         self.vStartAngles = self.loadConfigValue('v_start_angles', xml, xml.readVector3, self)
-        self.shadowForwardYOffset = self.loadConfigValue('shadow_forward_y_offset', xml, xml.readFloat, defaultFakeShadowOffsetsCfg)
-        self.shadowDeferredYOffset = self.loadConfigValue('shadow_deferred_y_offset', xml, xml.readFloat, defaultFakeShadowOffsetsCfg)
+        self.shadowDeferredYOffset = self.loadConfigValue('shadow_deferred_y_offset', xml, xml.readFloat, {'shadow_deferred_y_offset': 0.0})
         self.cameraName = self.loadConfigValue('camera_name', xml, xml.readString, self)
         self.translation = self.loadConfigValue('translation', xml, xml.readVector3, self)
         pivotCfg = xml['pivotTransform']
@@ -100,15 +94,12 @@ class HangarConfig(object):
             self.pivotTransform['offsetDistance'] = self.loadConfigValue('offsetDistance', pivotCfg, pivotCfg.readFloat, self)
 
     def loadSecondaryConfig(self, xml):
-        defaultShadowOffsetsCfg = {'shadow_forward_y_offset': 0.0, 
-           'shadow_deferred_y_offset': 0.0}
         self.vStartPos = self.loadConfigValue('v_start_pos', xml, xml.readVector3, self)
         self.vStartAngles = self.loadConfigValue('v_start_angles', xml, xml.readVector3, self)
         for i in range(0, 3):
             self.vStartAngles[i] = self['v_start_angles'][i] = math.radians(self['v_start_angles'][i])
 
-        self.shadowForwardYOffset = self.loadConfigValue('shadow_forward_y_offset', xml, xml.readFloat, defaultShadowOffsetsCfg)
-        self.shadowDeferredYOffset = self.loadConfigValue('shadow_deferred_y_offset', xml, xml.readFloat, defaultShadowOffsetsCfg)
+        self.shadowDeferredYOffset = self.loadConfigValue('shadow_deferred_y_offset', xml, xml.readFloat, {'shadow_deferred_y_offset': 0.0})
 
     def loadConfigValue(self, name, xml, fn, defaultCfg=None):
         if xml.has_key(name):

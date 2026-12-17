@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from account_helpers.AccountSettings import Winback, AccountSettings
 from gui.Scaleform.daapi.view.lobby.header import battle_selector_items
 from gui.impl.gen import R

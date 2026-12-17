@@ -1,4 +1,4 @@
-
+from __future__ import absolute_import
 
 def getStateMachineRegistrators():
     from gui.impl.lobby.clan_supply.states import registerStates, registerTransitions

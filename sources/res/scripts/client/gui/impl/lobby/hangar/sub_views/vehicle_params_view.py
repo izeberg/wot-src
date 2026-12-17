@@ -19,7 +19,7 @@ from gui.shared.items_parameters.comparator import PARAM_STATE
 from gui.shared.items_parameters.param_name_helper import getVehicleParameterText
 from gui.shared.items_parameters.params_constants import HIDDEN_PARAM_DEFAULTS
 from gui.shared.items_parameters.params_helper import hasSituationalEffect
-from gui.shared.tooltips.contexts import HangarParamContext
+from gui.shared.tooltips.contexts import HangarParamContext, InventoryVehicleParamContext
 from helpers import dependency
 from skeletons.gui.app_loader import IAppLoader
 from skeletons.gui.game_control import IIGRController
@@ -488,11 +488,26 @@ class VehicleCompareParamsPresenter(_VehicleParamsPresenterBase):
 
 
 class VehicleSkillPreviewParamsPresenter(CurrentVehicleParamsPresenter):
+    __itemsCache = dependency.descriptor(IItemsCache)
 
-    def __init__(self):
-        super(VehicleSkillPreviewParamsPresenter, self).__init__()
+    def __init__(self, vehicleInvID):
+        self.__vehicleInvID = vehicleInvID
         self.__skillNames = []
         self.__highlightedSkills = []
+        super(VehicleSkillPreviewParamsPresenter, self).__init__()
+        self.setContext(InventoryVehicleParamContext(vehicleInvID))
+
+    def setVehicleInvID(self, vehicleInvID):
+        self.__vehicleInvID = vehicleInvID
+        self.setContext(InventoryVehicleParamContext(vehicleInvID))
+        if self._getVehicle() is not None:
+            self._updateStockParams()
+            self.updateModel()
+        return
+
+    def _getVehicle(self):
+        vehicle = self.__itemsCache.items.getVehicle(self.__vehicleInvID)
+        return vehicle or super(VehicleSkillPreviewParamsPresenter, self)._getVehicle()
 
     def updateForSkill(self, skillNames, highlightedSkills=None):
         self.__skillNames = skillNames

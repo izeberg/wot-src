@@ -1187,6 +1187,12 @@ package
       
       public static const PROFILE_PARAMS_TOOLTIP_MAXWINSERIES_BODY:String = "#profile:profile/params/tooltip/maxWinSeries/body";
       
+      public static const SECTION_STATISTICS_SCORES_MAXWINSERIESSOLOPLATOON:String = "#profile:section/statistics/scores/maxWinSeriesSoloPlatoon";
+      
+      public static const PROFILE_PARAMS_TOOLTIP_MAXWINSERIESSOLOPLATOON_HEADER:String = "#profile:profile/params/tooltip/maxWinSeriesSoloPlatoon/header";
+      
+      public static const PROFILE_PARAMS_TOOLTIP_MAXWINSERIESSOLOPLATOON_BODY:String = "#profile:profile/params/tooltip/maxWinSeriesSoloPlatoon/body";
+      
       public static const PROFILE_SECTION_STATISTICS_SCORES_MAXHEALTHREPAIR:String = "#profile:profile/section/statistics/scores/maxHealthRepair";
       
       public static const PROFILE_PARAMS_TOOLTIP_MAXHEALTHREPAIR_VEHICLE_HEADER:String = "#profile:profile/params/tooltip/maxHealthRepair/vehicle/header";

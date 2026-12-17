@@ -27,3 +27,6 @@ class TransitionBase(with_metaclass(abc.ABCMeta, object)):
     @abc.abstractmethod
     def update(self):
         return False
+
+    def debugSuffix(self):
+        return ''

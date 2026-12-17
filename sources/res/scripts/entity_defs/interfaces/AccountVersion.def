@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
 	<Properties>
-		<requiredVersion_2420>
+		<requiredVersion_2430>
 			<Type>STRING</Type>
 			<Flags>BASE_AND_CLIENT</Flags>
-			<Default>ct_2.4.2_1</Default>
-		</requiredVersion_2420>
+			<Default>ct_2.4.3</Default>
+		</requiredVersion_2430>
 	</Properties>
 </root>

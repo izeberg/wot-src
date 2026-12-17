@@ -1348,10 +1348,7 @@
 						<isLeft>true</isLeft>
 						<destructionEffect/>
 						<physicalParams>
-							<renderModelOffset>
-								-0.09154
-								<!--BW_String-->
-							</renderModelOffset>
+							<renderModelOffset>-0.036544</renderModelOffset>
 							<interpolationsCount>1</interpolationsCount>
 							<lengthwiseSpringLength>0.174932</lengthwiseSpringLength>
 							<widthwiseSpringLength>0.636811</widthwiseSpringLength>
@@ -1361,10 +1358,7 @@
 							<wheelGroups>
 								<wheelGroup>
 									<wheelName>WD_L5</wheelName>
-									<groupRadius>
-										0.4046
-										<!--BW_String-->
-									</groupRadius>
+									<groupRadius>0.371395</groupRadius>
 									<groupInnerOffset>
 										0.4555
 										<!--BW_String-->
@@ -1398,7 +1392,10 @@
 									<wheelName>WD_L3</wheelName>
 									<wheelName>WD_L2</wheelName>
 									<wheelName>WD_L1</wheelName>
-									<groupRadius>0.120511</groupRadius>
+									<groupRadius>
+										0.125
+										<!--BW_String-->
+									</groupRadius>
 									<groupInnerOffset>
 										0.4555
 										<!--BW_String-->
@@ -1410,10 +1407,7 @@
 								</wheelGroup>
 								<wheelGroup>
 									<wheelName>WD_L0</wheelName>
-									<groupRadius>
-										0.37244
-										<!--BW_String-->
-									</groupRadius>
+									<groupRadius>0.347108</groupRadius>
 									<groupInnerOffset>
 										0.4555
 										<!--BW_String-->
@@ -1468,10 +1462,7 @@
 						<isLeft>false</isLeft>
 						<destructionEffect/>
 						<physicalParams>
-							<renderModelOffset>
-								-0.09154
-								<!--BW_String-->
-							</renderModelOffset>
+							<renderModelOffset>-0.036544</renderModelOffset>
 							<interpolationsCount>1</interpolationsCount>
 							<lengthwiseSpringLength>0.174933</lengthwiseSpringLength>
 							<widthwiseSpringLength>0.636811</widthwiseSpringLength>
@@ -1481,10 +1472,7 @@
 							<wheelGroups>
 								<wheelGroup>
 									<wheelName>WD_R5</wheelName>
-									<groupRadius>
-										0.4046
-										<!--BW_String-->
-									</groupRadius>
+									<groupRadius>0.371395</groupRadius>
 									<groupInnerOffset>
 										-0.4555
 										<!--BW_String-->
@@ -1519,7 +1507,7 @@
 									<wheelName>WD_R2</wheelName>
 									<wheelName>WD_R1</wheelName>
 									<groupRadius>
-										0.12051
+										0.125
 										<!--BW_String-->
 									</groupRadius>
 									<groupInnerOffset>
@@ -1533,10 +1521,7 @@
 								</wheelGroup>
 								<wheelGroup>
 									<wheelName>WD_R0</wheelName>
-									<groupRadius>
-										0.37244
-										<!--BW_String-->
-									</groupRadius>
+									<groupRadius>0.347108</groupRadius>
 									<groupInnerOffset>
 										-0.4555
 										<!--BW_String-->
@@ -1870,12 +1855,9 @@
 				<left>
 					<trackPairIdx>0</trackPairIdx>
 					<segmentsCount>83</segmentsCount>
-					<segmentsOuterThickness>
-						0.08
-						<!--BW_String-->
-					</segmentsOuterThickness>
+					<segmentsOuterThickness>0.073639</segmentsOuterThickness>
 					<segmentsInnerThickness>
-						-0.03
+						0.00055
 						<!--BW_String-->
 					</segmentsInnerThickness>
 					<segmentsPlaneOffset>
@@ -1958,6 +1940,34 @@
 						<wheel>
 							<name>WD_L0</name>
 							<radius>0.347108</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L1</name>
+							<radius>
+								0.125
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L2</name>
+							<radius>
+								0.125
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L3</name>
+							<radius>
+								0.125
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L4</name>
+							<radius>
+								0.125
+								<!--BW_String-->
+							</radius>
 						</wheel>
 					</radiusOverrides>
 					<teethSyncs>
@@ -2111,12 +2121,9 @@
 				<right>
 					<trackPairIdx>0</trackPairIdx>
 					<segmentsCount>83</segmentsCount>
-					<segmentsOuterThickness>
-						0.08
-						<!--BW_String-->
-					</segmentsOuterThickness>
+					<segmentsOuterThickness>0.073639</segmentsOuterThickness>
 					<segmentsInnerThickness>
-						-0.03
+						0.00055
 						<!--BW_String-->
 					</segmentsInnerThickness>
 					<segmentsPlaneOffset>
@@ -2202,6 +2209,34 @@
 						<wheel>
 							<name>WD_R0</name>
 							<radius>0.347108</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R1</name>
+							<radius>
+								0.125
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R2</name>
+							<radius>
+								0.125
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R3</name>
+							<radius>
+								0.125
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R4</name>
+							<radius>
+								0.125
+								<!--BW_String-->
+							</radius>
 						</wheel>
 					</radiusOverrides>
 					<teethSyncs>

@@ -1,0 +1,2373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<xmlns:xmlref>http://bwt/xmlref</xmlns:xmlref>
+	<crew>
+		<commander>radioman</commander>
+		<driver/>
+		<gunner>loader</gunner>
+	</crew>
+	<supplySlots>3 1 1 6 6 6 7 8 8 8</supplySlots>
+	<postProgressionTree>role_LT_universal</postProgressionTree>
+	<customRoleSlotOptions>2 4</customRoleSlotOptions>
+	<speedLimits>
+		<forward>68</forward>
+		<backward>22</backward>
+	</speedLimits>
+	<invisibility>
+		<moving>
+			0.319
+			<!--BW_String-->
+		</moving>
+		<still>
+			0.319
+			<!--BW_String-->
+		</still>
+		<camouflageBonus>
+			0.03
+			<!--BW_String-->
+		</camouflageBonus>
+		<firePenalty>
+			0.479
+			<!--BW_String-->
+		</firePenalty>
+	</invisibility>
+	<optDevsOverrides>
+		<camouflageNet>
+			<invisibilityBonus>
+				0.1 0.125
+				<!--BW_String-->
+			</invisibilityBonus>
+		</camouflageNet>
+		<deluxeCamouflageNet>
+			<invisibilityBonus>
+				0.125
+				<!--BW_String-->
+			</invisibilityBonus>
+		</deluxeCamouflageNet>
+		<additionalInvisibilityDevice>
+			<invisibilityBonus>
+				0.06 0.08
+				<!--BW_String-->
+			</invisibilityBonus>
+		</additionalInvisibilityDevice>
+		<trophyBasicAdditionalInvisibilityDevice>
+			<invisibilityBonus>
+				0.06
+				<!--BW_String-->
+			</invisibilityBonus>
+		</trophyBasicAdditionalInvisibilityDevice>
+		<trophyUpgradedAdditionalInvisibilityDevice>
+			<invisibilityBonus>
+				0.09
+				<!--BW_String-->
+			</invisibilityBonus>
+		</trophyUpgradedAdditionalInvisibilityDevice>
+		<deluxeAdditionalInvisibilityDevice>
+			<invisibilityBonus>
+				0.1
+				<!--BW_String-->
+			</invisibilityBonus>
+		</deluxeAdditionalInvisibilityDevice>
+	</optDevsOverrides>
+	<repairCost>
+		13.5
+		<!--BW_String-->
+	</repairCost>
+	<camouflage>
+		<priceFactor>
+			2.0
+			<!--BW_String-->
+		</priceFactor>
+		<density>
+			0.86 0.86
+			<!--BW_String-->
+		</density>
+	</camouflage>
+	<hull>
+		<armor>
+			<armor_1>15</armor_1>
+			<armor_2>20</armor_2>
+			<armor_3>20</armor_3>
+			<armor_4>15</armor_4>
+			<armor_5>10</armor_5>
+			<armor_6>10</armor_6>
+			<armor_7>30</armor_7>
+			<armor_8>0</armor_8>
+			<armor_9>25</armor_9>
+			<armor_10>50</armor_10>
+			<armor_11>40</armor_11>
+		</armor>
+		<primaryArmor>armor_10 armor_3 armor_4</primaryArmor>
+		<weight>9810</weight>
+		<maxHealth>1280</maxHealth>
+		<ammoBayHealth>
+			<maxHealth>260</maxHealth>
+			<maxRegenHealth>180</maxRegenHealth>
+			<repairCost>
+				1.0
+				<!--BW_String-->
+			</repairCost>
+		</ammoBayHealth>
+		<models>
+			<undamaged>vehicles/french/F88_AMX_13_105/normal/lod0/Hull.model</undamaged>
+			<destroyed>vehicles/french/F88_AMX_13_105/crash/lod0/Hull.model</destroyed>
+			<exploded>vehicles/french/F88_AMX_13_105/crash/lod0/Hull.model</exploded>
+		</models>
+		<swinging>
+			<lodDist>FAR</lodDist>
+			<pitchParams>
+				0.28 34 0.42 1 0.03 0.3
+				<!--BW_String-->
+			</pitchParams>
+			<rollParams>
+				1 0.28 34 0.42 1 0.03 0.3
+				<!--BW_String-->
+			</rollParams>
+			<sensitivityToImpulse>
+				0.59
+				<!--BW_String-->
+			</sensitivityToImpulse>
+		</swinging>
+		<exhaust>
+			<pixie>gas_medium</pixie>
+			<nodes>HP_Track_Exhaus_1</nodes>
+			<tags>
+				<diesel>diesel_medium</diesel>
+			</tags>
+		</exhaust>
+		<turretPositions>
+			<turret>
+				0.000040 0.327225 -0.44042
+				<!--BW_String-->
+			</turret>
+		</turretPositions>
+		<hitTester>
+			<collisionModelServer>vehicles/french/F88_AMX_13_105/collision/Hull.model</collisionModelServer>
+			<collisionModelClient>vehicles/french/F88_AMX_13_105/collision_client/Hull.model</collisionModelClient>
+		</hitTester>
+		<hangarShadowTexture>vehicles/french/F88_AMX_13_105/AMX_13_105_HangarShadowMap.dds</hangarShadowTexture>
+		<customizationSlots>
+			<slot>
+				<slotType>clan</slotType>
+				<slotId>10000</slotId>
+				<rayStart>
+					1.07762 0.420373 1.0055
+					<!--BW_String-->
+				</rayStart>
+				<rayEnd>
+					1.07549 0.220415 1.00906
+					<!--BW_String-->
+				</rayEnd>
+				<rayUp>0 0 -1</rayUp>
+				<size>
+					0.24
+					<!--BW_String-->
+				</size>
+			</slot>
+			<slot>
+				<slotType>paint</slotType>
+				<slotId>11000</slotId>
+				<anchorPosition>
+					0 0.260246 1.44283
+					<!--BW_String-->
+				</anchorPosition>
+				<anchorDirection>
+					0 0.177508 0.984119
+					<!--BW_String-->
+				</anchorDirection>
+			</slot>
+			<slot>
+				<slotType>camouflage</slotType>
+				<slotId>12000</slotId>
+				<anchorPosition>
+					0 0.260246 1.44283
+					<!--BW_String-->
+				</anchorPosition>
+				<anchorDirection>
+					0 0.177508 0.984119
+					<!--BW_String-->
+				</anchorDirection>
+			</slot>
+			<slot>
+				<slotType>player</slotType>
+				<slotId>13000</slotId>
+				<rayStart>
+					-1.05997 0.267191 1.95363
+					<!--BW_String-->
+				</rayStart>
+				<rayEnd>
+					-1.06192 0.16724 1.95607
+					<!--BW_String-->
+				</rayEnd>
+				<rayUp>0 0 -1</rayUp>
+				<size>
+					0.25
+					<!--BW_String-->
+				</size>
+			</slot>
+			<slot>
+				<slotType>inscription</slotType>
+				<slotId>14000</slotId>
+				<rayStart>
+					-0.450757 0.490349 1.40697
+					<!--BW_String-->
+				</rayStart>
+				<rayEnd>
+					-0.450757 0.11938 1.25737
+					<!--BW_String-->
+				</rayEnd>
+				<rayUp>0 0 -1</rayUp>
+				<size>
+					0.667
+					<!--BW_String-->
+				</size>
+				<hideIfDamaged>true</hideIfDamaged>
+			</slot>
+		</customizationSlots>
+		<customization>
+			<customizableVehicleAreas>
+				<paint>HULL</paint>
+				<camouflage>HULL</camouflage>
+			</customizableVehicleAreas>
+		</customization>
+		<camouflage>
+			<tiling>
+				2 2 0.000000 0.000000
+				<!--BW_String-->
+			</tiling>
+			<density>
+				119.869 120.169
+				<!--BW_String-->
+			</density>
+			<aoTextureSize>1024 1024</aoTextureSize>
+		</camouflage>
+	</hull>
+	<chassis>
+		<Chassis_F88_AMX_13_105_LS_BOT>
+			<userString>#france_vehicles:Chassis_F88_AMX_13_105</userString>
+			<tags/>
+			<level>10</level>
+			<price>82500</price>
+			<notInShop>true</notInShop>
+			<armor>
+				<leftTrack>15</leftTrack>
+				<rightTrack>15</rightTrack>
+			</armor>
+			<weight>1400</weight>
+			<terrainResistance>
+				0.9 1 1.6
+				<!--BW_String-->
+			</terrainResistance>
+			<brakeForce>16000</brakeForce>
+			<rotationIsAroundCenter>false</rotationIsAroundCenter>
+			<rotationSpeed>40</rotationSpeed>
+			<shotDispersionFactors>
+				<vehicleMovement>
+					0.15
+					<!--BW_String-->
+				</vehicleMovement>
+				<vehicleRotation>
+					0.15
+					<!--BW_String-->
+				</vehicleRotation>
+			</shotDispersionFactors>
+			<bulkHealthFactor>
+				3.0
+				<!--BW_String-->
+			</bulkHealthFactor>
+			<maxHealth>250</maxHealth>
+			<maxRegenHealth>190</maxRegenHealth>
+			<repairCost>
+				5.0
+				<!--BW_String-->
+			</repairCost>
+			<models>
+				<undamaged>vehicles/french/F88_AMX_13_105/normal/lod0/Chassis.model</undamaged>
+				<destroyed>vehicles/french/F88_AMX_13_105/crash/lod0/Chassis.model</destroyed>
+				<exploded>vehicles/french/F88_AMX_13_105/crash/lod0/Chassis.model</exploded>
+			</models>
+			<traces>
+				<lodDist>MEDIUM</lodDist>
+				<size>
+					0.34 0.36
+					<!--BW_String-->
+				</size>
+				<bufferPrefs>mediumTank</bufferPrefs>
+				<textureSet>usa_02</textureSet>
+			</traces>
+			<tracks>
+				<lodDist>MEDIUM_TRACK</lodDist>
+				<trackPair>
+					<trackPairIdx>0</trackPairIdx>
+					<leftMaterial>track_mat_L_skinned</leftMaterial>
+					<rightMaterial>track_mat_R_skinned</rightMaterial>
+					<textureScale>
+						-2.7
+						<!--BW_String-->
+					</textureScale>
+					<trackDebris>
+						<isLeft>true</isLeft>
+						<destructionEffect/>
+						<physicalParams>
+							<renderModelOffset>
+								-0.02474
+								<!--BW_String-->
+							</renderModelOffset>
+							<interpolationsCount>1</interpolationsCount>
+							<lengthwiseSpringLength>0.112795</lengthwiseSpringLength>
+							<widthwiseSpringLength>0.344167</widthwiseSpringLength>
+							<hingeJointStiffness>500</hingeJointStiffness>
+							<torsionStiffnessStep>5</torsionStiffnessStep>
+							<wheelGroups>
+								<wheelGroup>
+									<wheelName>WD_L5</wheelName>
+									<groupRadius>0.308474</groupRadius>
+									<groupInnerOffset>0.275181</groupInnerOffset>
+									<groupOuterOffset>-0.175181</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_L4</wheelName>
+									<wheelName>WD_L3</wheelName>
+									<wheelName>WD_L2</wheelName>
+									<wheelName>WD_L1</wheelName>
+									<groupRadius>0.143853</groupRadius>
+									<groupInnerOffset>0.275181</groupInnerOffset>
+									<groupOuterOffset>-0.175181</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>W_L4</wheelName>
+									<wheelName>W_L3</wheelName>
+									<wheelName>W_L2</wheelName>
+									<wheelName>W_L1</wheelName>
+									<wheelName>W_L0</wheelName>
+									<groupRadius>0.335973</groupRadius>
+									<groupInnerOffset>0.275181</groupInnerOffset>
+									<groupOuterOffset>-0.175181</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_L0</wheelName>
+									<groupRadius>0.333932</groupRadius>
+									<groupInnerOffset>0.275181</groupInnerOffset>
+									<groupOuterOffset>-0.175181</groupOuterOffset>
+								</wheelGroup>
+							</wheelGroups>
+							<hullCollider>
+								<boxCollider>
+									<row0>1.741517 -0.000000 0.000000</row0>
+									<row1>0.000000 1.010389 -0.000000</row1>
+									<row2>-0.000000 0.000000 4.975450</row2>
+									<row3>0.000000 0.853055 -0.025487</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>2.577000 -0.000000 0.000001</row0>
+									<row1>0.000000 0.299804 -0.010850</row1>
+									<row2>-0.000001 0.158973 4.392691</row2>
+									<row3>0.000000 1.196000 0.008425</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>2.577000 0.000000 0.000000</row0>
+									<row1>0.000000 0.268896 0.133023</row1>
+									<row2>0.000000 -0.176941 0.357672</row2>
+									<row3>-0.000000 1.203265 2.322384</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>2.577061 -0.000001 -0.000005</row0>
+									<row1>-0.000000 0.240765 -0.178976</row1>
+									<row2>0.000001 0.348660 0.469030</row2>
+									<row3>0.000001 1.046279 -2.319586</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>0.300000 0.000000 0.000000</row0>
+									<row1>0.000000 0.537929 -0.020773</row1>
+									<row2>0.000000 0.190172 4.924659</row2>
+									<row3>-1.412000 0.915093 -0.000000</row3>
+								</boxCollider>
+							</hullCollider>
+						</physicalParams>
+					</trackDebris>
+					<trackDebris>
+						<isLeft>false</isLeft>
+						<destructionEffect/>
+						<physicalParams>
+							<renderModelOffset>
+								-0.02474
+								<!--BW_String-->
+							</renderModelOffset>
+							<interpolationsCount>1</interpolationsCount>
+							<lengthwiseSpringLength>0.112795</lengthwiseSpringLength>
+							<widthwiseSpringLength>0.344167</widthwiseSpringLength>
+							<hingeJointStiffness>500</hingeJointStiffness>
+							<torsionStiffnessStep>5</torsionStiffnessStep>
+							<wheelGroups>
+								<wheelGroup>
+									<wheelName>WD_R5</wheelName>
+									<groupRadius>0.309144</groupRadius>
+									<groupInnerOffset>-0.275181</groupInnerOffset>
+									<groupOuterOffset>0.175181</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_R4</wheelName>
+									<wheelName>WD_R3</wheelName>
+									<wheelName>WD_R2</wheelName>
+									<wheelName>WD_R1</wheelName>
+									<groupRadius>0.143195</groupRadius>
+									<groupInnerOffset>-0.275181</groupInnerOffset>
+									<groupOuterOffset>0.175181</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>W_R4</wheelName>
+									<wheelName>W_R3</wheelName>
+									<wheelName>W_R2</wheelName>
+									<wheelName>W_R1</wheelName>
+									<wheelName>W_R0</wheelName>
+									<groupRadius>0.335206</groupRadius>
+									<groupInnerOffset>-0.275181</groupInnerOffset>
+									<groupOuterOffset>0.175181</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_R0</wheelName>
+									<groupRadius>0.333407</groupRadius>
+									<groupInnerOffset>-0.275181</groupInnerOffset>
+									<groupOuterOffset>0.175181</groupOuterOffset>
+								</wheelGroup>
+							</wheelGroups>
+							<hullCollider>
+								<boxCollider>
+									<row0>1.741517 -0.000000 0.000000</row0>
+									<row1>0.000000 1.010389 -0.000000</row1>
+									<row2>-0.000000 0.000000 4.975450</row2>
+									<row3>0.000000 0.853055 -0.025487</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>2.577000 -0.000000 0.000001</row0>
+									<row1>0.000000 0.299804 -0.010850</row1>
+									<row2>-0.000001 0.158973 4.392691</row2>
+									<row3>0.000000 1.196000 0.008425</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>2.577000 0.000000 0.000000</row0>
+									<row1>0.000000 0.268896 0.133023</row1>
+									<row2>0.000000 -0.176941 0.357672</row2>
+									<row3>-0.000000 1.203265 2.322384</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>2.577061 -0.000001 -0.000005</row0>
+									<row1>-0.000000 0.240765 -0.178976</row1>
+									<row2>0.000001 0.348660 0.469030</row2>
+									<row3>0.000001 1.046279 -2.319586</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>0.300000 0.000000 -0.000000</row0>
+									<row1>0.000000 0.537929 -0.020773</row1>
+									<row2>0.000000 0.190172 4.924659</row2>
+									<row3>1.411530 0.915093 -0.000000</row3>
+								</boxCollider>
+							</hullCollider>
+						</physicalParams>
+					</trackDebris>
+				</trackPair>
+			</tracks>
+			<wheels>
+				<lodDist>MEDIUM</lodDist>
+				<wheel>
+					<isLeft>true</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_L0</name>
+					<radius>
+						0.33627
+						<!--BW_String-->
+					</radius>
+					<syncAngle>
+						21.1765
+						<!--BW_String-->
+					</syncAngle>
+				</wheel>
+				<group>
+					<isLeft>true</isLeft>
+					<template>WD_L</template>
+					<radius>
+						0.12
+						<!--BW_String-->
+					</radius>
+					<startIndex>1</startIndex>
+					<count>4</count>
+				</group>
+				<wheel>
+					<isLeft>true</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_L5</name>
+					<radius>0.290396</radius>
+					<syncAngle>
+						21.1765
+						<!--BW_String-->
+					</syncAngle>
+				</wheel>
+				<group>
+					<isLeft>true</isLeft>
+					<template>W_L</template>
+					<radius>0.335973</radius>
+					<startIndex>0</startIndex>
+					<count>5</count>
+				</group>
+				<wheel>
+					<isLeft>false</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_R0</name>
+					<radius>0.336013</radius>
+					<syncAngle>
+						21.1765
+						<!--BW_String-->
+					</syncAngle>
+				</wheel>
+				<group>
+					<isLeft>false</isLeft>
+					<template>WD_R</template>
+					<radius>
+						0.12
+						<!--BW_String-->
+					</radius>
+					<startIndex>1</startIndex>
+					<count>4</count>
+				</group>
+				<wheel>
+					<isLeft>false</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_R5</name>
+					<radius>0.290417</radius>
+					<syncAngle>
+						21.1765
+						<!--BW_String-->
+					</syncAngle>
+				</wheel>
+				<group>
+					<isLeft>false</isLeft>
+					<template>W_R</template>
+					<radius>0.335206</radius>
+					<startIndex>0</startIndex>
+					<count>5</count>
+				</group>
+			</wheels>
+			<drivingWheels>WD_L0 WD_L5</drivingWheels>
+			<effects>
+				<lodDist>MEDIUM</lodDist>
+				<mud>mediumTankMud</mud>
+			</effects>
+			<wwsoundPC>treads_type_pc</wwsoundPC>
+			<wwsoundNPC>trds_chf_npc</wwsoundNPC>
+			<hullPosition>0.000000 0.921952 0.000000</hullPosition>
+			<hitTester>
+				<collisionModelServer>vehicles/french/F88_AMX_13_105/collision/Chassis.model</collisionModelServer>
+				<collisionModelClient>vehicles/french/F88_AMX_13_105/collision_client/Chassis.model</collisionModelClient>
+			</hitTester>
+			<topRightCarryingPoint>
+				1.08161 1.44437
+				<!--BW_String-->
+			</topRightCarryingPoint>
+			<maxClimbAngle>25</maxClimbAngle>
+			<navmeshGirth>
+				6.0
+				<!--BW_String-->
+			</navmeshGirth>
+			<AODecals>
+				<decal>
+					<transform>
+						<row0>3.518480 -0.000000 0.000000</row0>
+						<row1>-0.000000 1.151030 -0.000000</row1>
+						<row2>-0.000000 0.000000 5.148280</row2>
+						<row3>-0.000000 0.000000 0.000001</row3>
+					</transform>
+				</decal>
+			</AODecals>
+			<groundNodes>
+				<group>
+					<template>Track_L</template>
+					<startIndex>0</startIndex>
+					<count>5</count>
+					<isLeft>true</isLeft>
+					<minOffset>
+						-0.05
+						<!--BW_String-->
+					</minOffset>
+					<maxOffset>
+						0.1
+						<!--BW_String-->
+					</maxOffset>
+				</group>
+				<group>
+					<template>Track_R</template>
+					<startIndex>0</startIndex>
+					<count>5</count>
+					<isLeft>false</isLeft>
+					<minOffset>
+						-0.05
+						<!--BW_String-->
+					</minOffset>
+					<maxOffset>
+						0.1
+						<!--BW_String-->
+					</maxOffset>
+				</group>
+			</groundNodes>
+			<trackThickness>
+				-0.0146
+				<!--BW_String-->
+			</trackThickness>
+			<trackNodes>
+				<enable>true</enable>
+				<linkBones>false</linkBones>
+				<maxAmplitude>
+					0.05
+					<!--BW_String-->
+				</maxAmplitude>
+				<maxOffset>
+					0.05
+					<!--BW_String-->
+				</maxOffset>
+				<gravity>
+					-9.8
+					<!--BW_String-->
+				</gravity>
+				<elasticity>1100</elasticity>
+				<damping>2</damping>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VD_L0</name>
+					<backwardElastK>2</backwardElastK>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VD_R0</name>
+					<backwardElastK>2</backwardElastK>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VD_L1</name>
+					<forwardElastK>
+						1.5
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.5
+						<!--BW_String-->
+					</backwardElastK>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VD_R1</name>
+					<forwardElastK>
+						1.5
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.5
+						<!--BW_String-->
+					</backwardElastK>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L0</name>
+					<forwardElastK>
+						2.2
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						0.9
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.051
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L1</name>
+					<forwardElastK>2</forwardElastK>
+					<backwardElastK>
+						0.9
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.051
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L2</name>
+					<forwardElastK>
+						1.8
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						0.9
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.051
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L3</name>
+					<forwardElastK>
+						1.6
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.2
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.051
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L4</name>
+					<forwardElastK>
+						1.4
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.2
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.051
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R0</name>
+					<forwardElastK>
+						2.2
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						0.9
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.051
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R1</name>
+					<forwardElastK>2</forwardElastK>
+					<backwardElastK>
+						0.9
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.051
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R2</name>
+					<forwardElastK>
+						1.8
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						0.9
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.051
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R3</name>
+					<forwardElastK>
+						1.6
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.2
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.051
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R4</name>
+					<forwardElastK>
+						1.4
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.2
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.051
+						<!--BW_String-->
+					</offset>
+				</node>
+			</trackNodes>
+			<splineDesc>
+				<trackPair>
+					<trackPairIdx>0</trackPairIdx>
+					<segmentModelLeft>vehicles/french/F88_AMX_13_105/track/segment.model</segmentModelLeft>
+					<segmentModelRight>vehicles/french/F88_AMX_13_105/track/segment.model</segmentModelRight>
+					<left>vehicles/french/F88_AMX_13_105/track/left.track</left>
+					<right>vehicles/french/F88_AMX_13_105/track/right.track</right>
+					<segmentLength>
+						0.115
+						<!--BW_String-->
+					</segmentLength>
+					<segmentOffset>
+						0.071
+						<!--BW_String-->
+					</segmentOffset>
+					<atlas>
+						<UTiles>1</UTiles>
+						<VTiles>1</VTiles>
+					</atlas>
+				</trackPair>
+				<lodDist>SPLINE_TRACK</lodDist>
+			</splineDesc>
+			<physicalTracks>
+				<left>
+					<segmentsCount>93</segmentsCount>
+					<segmentsOuterThickness>0.027837</segmentsOuterThickness>
+					<segmentsInnerThickness>-0.021642</segmentsInnerThickness>
+					<segmentsPlaneOffset>
+						-1.08159
+						<!--BW_String-->
+					</segmentsPlaneOffset>
+					<springsLength>
+						<backwardMovement>
+							<back>0.115289</back>
+							<top>0.112459</top>
+							<front>0.109049</front>
+							<bottom>0.047444</bottom>
+						</backwardMovement>
+						<forwardMovement>
+							<back>0.107866</back>
+							<top>0.106201</top>
+							<front>0.115231</front>
+							<bottom>0.047444</bottom>
+						</forwardMovement>
+					</springsLength>
+					<mainSegment>
+						<model>vehicles/french/F88_AMX_13_105/track/segment.model</model>
+						<length>0.115711</length>
+					</mainSegment>
+					<collisionHull>
+						<bottom>
+							<part>
+								<xStart>
+									-1.11663
+									<!--BW_String-->
+								</xStart>
+								<xStep>
+									0.01
+									<!--BW_String-->
+								</xStep>
+								<ySamples>
+									0.72161 0.713735 0.707364 0.702241 0.6982 0.695132 0.692962
+									<!--BW_String-->
+								</ySamples>
+							</part>
+							<part>
+								<xStart>
+									-1.05663
+									<!--BW_String-->
+								</xStart>
+								<xStep>0.057855</xStep>
+								<ySamples>0.692962 0.696756</ySamples>
+							</part>
+							<part>
+								<xStart>-0.998779</xStart>
+								<xStep>
+									0.01
+									<!--BW_String-->
+								</xStep>
+								<ySamples>
+									0.696756 0.700364 0.705001 0.710806 0.717989 0.726889 0.738107
+									<!--BW_String-->
+								</ySamples>
+							</part>
+							<part>
+								<xStart>0.908315</xStart>
+								<xStep>
+									0.01
+									<!--BW_String-->
+								</xStep>
+								<ySamples>
+									0.804588 0.795322 0.787858 0.781822 0.776984 0.773197 0.770361
+									<!--BW_String-->
+								</ySamples>
+							</part>
+							<part>
+								<xStart>0.968315</xStart>
+								<xStep>0.057856</xStep>
+								<ySamples>0.770361 0.770532</ySamples>
+							</part>
+							<part>
+								<xStart>
+									1.02617
+									<!--BW_String-->
+								</xStart>
+								<xStep>
+									0.01
+									<!--BW_String-->
+								</xStep>
+								<ySamples>
+									0.770532 0.773433 0.777291 0.782207 0.788336 0.795913 0.805326
+									<!--BW_String-->
+								</ySamples>
+							</part>
+						</bottom>
+						<top>
+							<part>
+								<xStart>
+									-2.44517
+									<!--BW_String-->
+								</xStart>
+								<xStep>0.057856</xStep>
+								<ySamples>
+									0.775864 0.832678 0.872809 0.90259 0.920779 0.937243 0.939333 0.941423 0.943513 0.945603 0.947693 0.949783 0.951873 0.953963 0.956053 0.958143 0.960233 0.962323 0.964413 0.966504 0.968594 0.970684 0.972774 0.974864 0.976954 0.979044 0.981134 0.983224 0.985314 0.987404 0.989504 0.991609 0.993714 0.995819 0.997924 1.00003 1.00213 1.00424 1.00634 1.00845 1.01055 1.01266 1.01477 1.01687 1.01898 1.02108 1.02319 1.02529 1.0274 1.0295 1.03161 1.03371 1.03582 1.03792 1.04003 1.04213 1.04424 1.04634 1.04845 1.05055 1.05266 1.05476 1.05687 1.05897 1.06108 1.06318 1.06529 1.06739 1.0695 1.0716 1.07371 1.07581 1.07792 1.08002 1.08196 1.08351 1.08468 1.08467 1.08465 1.08463 1.07746 1.06421 1.0428 1.00496 0.954376
+									<!--BW_String-->
+								</ySamples>
+							</part>
+						</top>
+					</collisionHull>
+					<bottomWheels>
+						<wheel>WD_L5</wheel>
+						<wheel>W_L4</wheel>
+						<wheel>W_L3</wheel>
+						<wheel>W_L2</wheel>
+						<wheel>W_L1</wheel>
+						<wheel>W_L0</wheel>
+						<wheel>WD_L0</wheel>
+					</bottomWheels>
+					<snapWheels>
+						<topFront>
+							<wheelName>WD_L0</wheelName>
+							<basePos>
+								2.11295 0.73298
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>
+								0.28876 0.118922
+								<!--BW_String-->
+							</shiftVec>
+							<jointIdx>12</jointIdx>
+						</topFront>
+						<topBack>
+							<wheelName>WD_L5</wheelName>
+							<basePos>
+								-2.12726 0.579544
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>-0.276935 0.074699</shiftVec>
+							<jointIdx>56</jointIdx>
+						</topBack>
+						<bottomBack>
+							<wheelName>W_L4</wheelName>
+							<basePos>
+								-1.34114 0.340111
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>0.007798 -0.314331</shiftVec>
+							<jointIdx>68</jointIdx>
+						</bottomBack>
+						<bottomFront>
+							<wheelName>W_L0</wheelName>
+							<basePos>
+								1.46403 0.340109
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>0.010623 -0.314151</shiftVec>
+							<jointIdx>0</jointIdx>
+						</bottomFront>
+					</snapWheels>
+					<radiusOverrides>
+						<wheel>
+							<name>WD_L5</name>
+							<radius>0.285897</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L4</name>
+							<radius>
+								0.12
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L3</name>
+							<radius>
+								0.12
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L2</name>
+							<radius>
+								0.12
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L1</name>
+							<radius>
+								0.12
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L0</name>
+							<radius>0.311431</radius>
+						</wheel>
+					</radiusOverrides>
+					<teethSyncs>
+						<syncWithMainModel>true</syncWithMainModel>
+						<segmentSyncPivotOffset>
+							-1.082
+							<!--BW_String-->
+						</segmentSyncPivotOffset>
+						<sync>
+							<name>WD_L5</name>
+							<startAngle>-604.695984</startAngle>
+							<teethCount>17</teethCount>
+						</sync>
+						<sync>
+							<name>WD_L0</name>
+							<startAngle>-601.049988</startAngle>
+							<teethCount>17</teethCount>
+						</sync>
+					</teethSyncs>
+					<sourceCollisionHullPoints>
+						<top>
+							<range>
+								<point>
+									-1.00173 0.820483 -2.44509
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.877297 -2.38724
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.917428 -2.32938
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.947209 -2.27153
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.965398 -2.21367
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.981862 -2.15582
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.983952 -2.09796
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.986042 -2.0401
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.988132 -1.98225
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.990223 -1.92439
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.992313 -1.86654
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.994403 -1.80868
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.996493 -1.75083
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.998583 -1.69297
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.00067 -1.63511
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.00276 -1.57726
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.00485 -1.5194
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.00694 -1.46155
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.00903 -1.40369
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.01112 -1.34584
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.01321 -1.28798
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.0153 -1.23012
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.01739 -1.17227
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.01948 -1.11441
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.02157 -1.05656
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.02366 -0.998702
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.02575 -0.940846
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.02784 -0.88299
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.02993 -0.825135
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.03202 -0.767279
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.03412 -0.709423
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.03623 -0.651567
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.03833 -0.593712
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.04044 -0.535856
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.04254 -0.478
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.04465 -0.420145
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.04675 -0.362289
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.04886 -0.304433
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.05096 -0.246578
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.05307 -0.188722
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.05518 -0.130866
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.05728 -0.073011
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.05939 -0.015155
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.06149 0.042701
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.0636 0.100557
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.0657 0.158412
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.06781 0.216268
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.06991 0.274124
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.07202 0.331979
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.07412 0.389835
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.07623 0.447691
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.07833 0.505546
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.08044 0.563402
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.08254 0.621258
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.08465 0.679114
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.08675 0.736969
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.08886 0.794825
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.09096 0.85268
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.09307 0.910536
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.09517 0.968392
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.09728 1.02625
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.09938 1.0841
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.10149 1.14196
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.10359 1.19982
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.1057 1.25767
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.1078 1.31553
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.10991 1.37338
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.11202 1.43124
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.11412 1.48909
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.11623 1.54695
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.11833 1.6048
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.12044 1.66266
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.12254 1.72052
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.12465 1.77837
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.12658 1.83623
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.12813 1.89408
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.1293 1.95194
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.12929 2.00979
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.12927 2.06765
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.12926 2.12551
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.12208 2.18336
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.10884 2.24122
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00175 1.08742 2.29907
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 1.04958 2.35693
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.998998 2.41478
+									<!--BW_String-->
+								</point>
+							</range>
+						</top>
+						<bottom>
+							<range>
+								<point>
+									-1.00173 0.811591 -1.69297
+									<!--BW_String-->
+								</point>
+							</range>
+							<range>
+								<point>
+									-1.00173 0.846552 -1.05656
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00173 0.82722 -0.998702
+									<!--BW_String-->
+								</point>
+							</range>
+							<range>
+								<point>
+									-1.00174 0.896697 0.158412
+									<!--BW_String-->
+								</point>
+							</range>
+							<range>
+								<point>
+									-1.00174 0.915418 0.968392
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.00174 0.912371 1.02625
+									<!--BW_String-->
+								</point>
+							</range>
+						</bottom>
+					</sourceCollisionHullPoints>
+					<trackPairIdx>0</trackPairIdx>
+				</left>
+				<right>
+					<segmentsCount>93</segmentsCount>
+					<segmentsOuterThickness>0.027888</segmentsOuterThickness>
+					<segmentsInnerThickness>-0.020875</segmentsInnerThickness>
+					<segmentsPlaneOffset>
+						1.08161
+						<!--BW_String-->
+					</segmentsPlaneOffset>
+					<springsLength>
+						<backwardMovement>
+							<back>0.115289</back>
+							<top>0.112459</top>
+							<front>0.109049</front>
+							<bottom>0.047444</bottom>
+						</backwardMovement>
+						<forwardMovement>
+							<back>0.107866</back>
+							<top>0.106201</top>
+							<front>0.115231</front>
+							<bottom>0.047444</bottom>
+						</forwardMovement>
+					</springsLength>
+					<mainSegment>
+						<model>vehicles/french/F88_AMX_13_105/track/segment.model</model>
+						<length>0.118541</length>
+					</mainSegment>
+					<collisionHull>
+						<bottom>
+							<part>
+								<xStart>
+									-1.77963
+									<!--BW_String-->
+								</xStart>
+								<xStep>
+									0.01
+									<!--BW_String-->
+								</xStep>
+								<ySamples>
+									0.682853 0.674791 0.668262 0.662998 0.658828 0.655636 0.653345
+									<!--BW_String-->
+								</ySamples>
+							</part>
+							<part>
+								<xStart>
+									-1.71963
+									<!--BW_String-->
+								</xStart>
+								<xStep>
+									0.05927
+									<!--BW_String-->
+								</xStep>
+								<ySamples>0.653345 0.656806</ySamples>
+							</part>
+							<part>
+								<xStart>
+									-1.66036
+									<!--BW_String-->
+								</xStart>
+								<xStep>
+									0.01
+									<!--BW_String-->
+								</xStep>
+								<ySamples>
+									0.656806 0.66038 0.664973 0.67072 0.677825 0.686614 0.697659
+									<!--BW_String-->
+								</ySamples>
+							</part>
+							<part>
+								<xStart>
+									-1.12766
+									<!--BW_String-->
+								</xStart>
+								<xStep>
+									0.01
+									<!--BW_String-->
+								</xStep>
+								<ySamples>
+									0.730747 0.720791 0.712795 0.70632 0.701102 0.696971 0.693815
+									<!--BW_String-->
+								</ySamples>
+							</part>
+							<part>
+								<xStart>
+									-1.06766
+									<!--BW_String-->
+								</xStart>
+								<xStep>
+									0.05927
+									<!--BW_String-->
+								</xStep>
+								<ySamples>0.693815 0.692532</ySamples>
+							</part>
+							<part>
+								<xStart>
+									-1.00839
+									<!--BW_String-->
+								</xStart>
+								<xStep>
+									0.01
+									<!--BW_String-->
+								</xStep>
+								<ySamples>
+									0.692532 0.695212 0.698824 0.703459 0.709255 0.716418 0.725282
+									<!--BW_String-->
+								</ySamples>
+							</part>
+						</bottom>
+						<top>
+							<part>
+								<xStart>
+									-2.43088
+									<!--BW_String-->
+								</xStart>
+								<xStep>
+									0.05927
+									<!--BW_String-->
+								</xStep>
+								<ySamples>
+									0.761016 0.827816 0.877567 0.908439 0.927054 0.938034 0.940191 0.942347 0.944504 0.946661 0.948818 0.950974 0.953131 0.955288 0.957445 0.959601 0.961758 0.963915 0.966072 0.968228 0.970385 0.972542 0.974698 0.976855 0.979012 0.981169 0.983326 0.985482 0.987639 0.989796 0.991952 0.994109 0.996266 0.998423 1.00058 1.00274 1.00489 1.00705 1.00921 1.01136 1.01352 1.01568 1.01783 1.01999 1.02213 1.02427 1.0264 1.02854 1.03067 1.03281 1.03494 1.03708 1.03921 1.04135 1.04348 1.04562 1.04776 1.04989 1.05203 1.05416 1.0563 1.05843 1.06057 1.0627 1.06484 1.06697 1.06911 1.07118 1.07036 1.06953 1.06859 1.06495 1.06351 1.06902 1.07454 1.08005 1.08177 1.08175 1.07075 1.05663 1.02247 0.975645 0.93278
+									<!--BW_String-->
+								</ySamples>
+							</part>
+						</top>
+					</collisionHull>
+					<bottomWheels>
+						<wheel>WD_R5</wheel>
+						<wheel>W_R4</wheel>
+						<wheel>W_R3</wheel>
+						<wheel>W_R2</wheel>
+						<wheel>W_R1</wheel>
+						<wheel>W_R0</wheel>
+						<wheel>WD_R0</wheel>
+					</bottomWheels>
+					<snapWheels>
+						<topFront>
+							<wheelName>WD_R0</wheelName>
+							<basePos>
+								2.11295 0.732981
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>0.289594 0.117519</shiftVec>
+							<jointIdx>13</jointIdx>
+						</topFront>
+						<topBack>
+							<wheelName>WD_R5</wheelName>
+							<basePos>
+								-2.12819 0.579544
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>-0.276985 0.079865</shiftVec>
+							<jointIdx>57</jointIdx>
+						</topBack>
+						<bottomBack>
+							<wheelName>W_R4</wheelName>
+							<basePos>
+								-1.45998 0.34004
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>-0.003026 -0.314316</shiftVec>
+							<jointIdx>68</jointIdx>
+						</bottomBack>
+						<bottomFront>
+							<wheelName>W_R0</wheelName>
+							<basePos>
+								1.34015 0.340038
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>0.003833 -0.314307</shiftVec>
+							<jointIdx>0</jointIdx>
+						</bottomFront>
+					</snapWheels>
+					<radiusOverrides>
+						<wheel>
+							<name>WD_R5</name>
+							<radius>0.287292</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R4</name>
+							<radius>
+								0.12
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R3</name>
+							<radius>
+								0.12
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R2</name>
+							<radius>
+								0.12
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R1</name>
+							<radius>
+								0.12
+								<!--BW_String-->
+							</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R0</name>
+							<radius>0.311631</radius>
+						</wheel>
+					</radiusOverrides>
+					<teethSyncs>
+						<syncWithMainModel>true</syncWithMainModel>
+						<segmentSyncPivotOffset>
+							1.082
+							<!--BW_String-->
+						</segmentSyncPivotOffset>
+						<sync>
+							<name>WD_R5</name>
+							<startAngle>-605.088989</startAngle>
+							<teethCount>17</teethCount>
+						</sync>
+						<sync>
+							<name>WD_R0</name>
+							<startAngle>-601.049988</startAngle>
+							<teethCount>17</teethCount>
+						</sync>
+					</teethSyncs>
+					<sourceCollisionHullPoints>
+						<top>
+							<range>
+								<point>
+									1.13183 0.805756 -2.4308
+									<!--BW_String-->
+								</point>
+								<point>
+									1.06183 0.872552 -2.37153
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 0.922299 -2.31226
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 0.953172 -2.25299
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 0.971787 -2.19372
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 0.982766 -2.13445
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 0.984923 -2.07518
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 0.98708 -2.01591
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 0.989237 -1.95664
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 0.991393 -1.89737
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 0.99355 -1.8381
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 0.995707 -1.77883
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 0.997864 -1.71956
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.00002 -1.66029
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.00218 -1.60102
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.00433 -1.54175
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.00649 -1.48248
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.00865 -1.42321
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.0108 -1.36394
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.01296 -1.30466
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.01512 -1.24539
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.01727 -1.18612
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.01943 -1.12685
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.02159 -1.06758
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.02375 -1.00831
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.0259 -0.949043
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.02806 -0.889772
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.03022 -0.830502
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.03237 -0.771232
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.03453 -0.711961
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.03669 -0.652691
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.03884 -0.59342
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.041 -0.53415
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.04316 -0.47488
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.04531 -0.415609
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.04747 -0.356339
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.04963 -0.297069
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.05178 -0.237798
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.05394 -0.178528
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.0561 -0.119257
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.05825 -0.059987
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.06041 -0.000717
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.06257 0.058554
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.06472 0.117824
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.06686 0.177095
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.069 0.236365
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.07114 0.295635
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.07327 0.354906
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.07541 0.414176
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.07754 0.473446
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.07968 0.532717
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.08181 0.591987
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.08395 0.651258
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.08608 0.710528
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.08822 0.769798
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.09035 0.829069
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.09249 0.888339
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.09463 0.947609
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.09676 1.00688
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.0989 1.06615
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.10103 1.12542
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.10317 1.18469
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.1053 1.24396
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.10744 1.30323
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.10957 1.3625
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.11171 1.42177
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.11385 1.48104
+									<!--BW_String-->
+								</point>
+								<point>
+									1.17181 1.11592 1.54031
+									<!--BW_String-->
+								</point>
+								<point>
+									1.17181 1.1151 1.59958
+									<!--BW_String-->
+								</point>
+								<point>
+									1.17181 1.11428 1.65885
+									<!--BW_String-->
+								</point>
+								<point>
+									1.17181 1.11333 1.71812
+									<!--BW_String-->
+								</point>
+								<point>
+									1.17181 1.1097 1.77739
+									<!--BW_String-->
+								</point>
+								<point>
+									1.17181 1.10826 1.83667
+									<!--BW_String-->
+								</point>
+								<point>
+									1.17181 1.11377 1.89594
+									<!--BW_String-->
+								</point>
+								<point>
+									1.17181 1.11928 1.95521
+									<!--BW_String-->
+								</point>
+								<point>
+									1.17181 1.12479 2.01448
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.1265 2.07375
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.12648 2.13302
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.11549 2.19229
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00181 1.10136 2.25156
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00182 1.06721 2.31083
+									<!--BW_String-->
+								</point>
+								<point>
+									1.17182 1.02039 2.3701
+									<!--BW_String-->
+								</point>
+								<point>
+									1.08182 0.97752 2.42937
+									<!--BW_String-->
+								</point>
+							</range>
+						</top>
+						<bottom>
+							<range>
+								<point>
+									1.00183 0.804817 -1.71956
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00183 0.782542 -1.66029
+									<!--BW_String-->
+								</point>
+							</range>
+							<range>
+								<point>
+									1.00183 0.837269 -1.06758
+									<!--BW_String-->
+								</point>
+								<point>
+									1.00183 0.841051 -1.00831
+									<!--BW_String-->
+								</point>
+							</range>
+							<range>
+								<point>
+									1.00182 0.90092 0.177095
+									<!--BW_String-->
+								</point>
+							</range>
+							<range>
+								<point>
+									1.00182 0.925077 1.00688
+									<!--BW_String-->
+								</point>
+							</range>
+						</bottom>
+					</sourceCollisionHullPoints>
+					<trackPairIdx>0</trackPairIdx>
+				</right>
+			</physicalTracks>
+			<customizationSlots>
+				<slot>
+					<slotType>paint</slotType>
+					<slotId>21000</slotId>
+					<anchorPosition>
+						-1.25677 0.544197 0.00448
+						<!--BW_String-->
+					</anchorPosition>
+					<anchorDirection>-0.917658 0.397357 0.003271</anchorDirection>
+				</slot>
+				<slot>
+					<slotType>style</slotType>
+					<slotId>29000</slotId>
+					<anchorPosition>
+						0 1.99923 -0.878973
+						<!--BW_String-->
+					</anchorPosition>
+					<anchorDirection>0 1 0</anchorDirection>
+				</slot>
+			</customizationSlots>
+			<customization>
+				<customizableVehicleAreas>
+					<paint>CHASSIS</paint>
+					<camouflage/>
+				</customizableVehicleAreas>
+			</customization>
+			<repairTime>
+				4.57142878
+				<!--BW_String-->
+			</repairTime>
+		</Chassis_F88_AMX_13_105_LS_BOT>
+	</chassis>
+	<turrets0>
+		<Turret_1_F88_AMX_13_105_LS_BOT>
+			<userString>#france_vehicles:Turret_1_F88_AMX_13_105</userString>
+			<tags>oscillating</tags>
+			<level>10</level>
+			<price>66000</price>
+			<notInShop>true</notInShop>
+			<armor>
+				<armor_1>30</armor_1>
+				<armor_2>20</armor_2>
+				<armor_3>20</armor_3>
+				<armor_4>20</armor_4>
+				<armor_5>10</armor_5>
+				<armor_6>10</armor_6>
+				<armor_7>20</armor_7>
+				<armor_8>0</armor_8>
+				<armor_9>40</armor_9>
+			</armor>
+			<primaryArmor>armor_9 armor_3 armor_4</primaryArmor>
+			<weight>2800</weight>
+			<maxHealth>320</maxHealth>
+			<rotationSpeed>38</rotationSpeed>
+			<turretRotatorHealth>
+				<maxHealth>150</maxHealth>
+				<maxRegenHealth>75</maxRegenHealth>
+				<repairCost>
+					1.0
+					<!--BW_String-->
+				</repairCost>
+			</turretRotatorHealth>
+			<circularVisionRadius>400</circularVisionRadius>
+			<surveyingDeviceHealth>
+				<maxHealth>110</maxHealth>
+				<maxRegenHealth>55</maxRegenHealth>
+				<repairCost>
+					1.0
+					<!--BW_String-->
+				</repairCost>
+			</surveyingDeviceHealth>
+			<guns>
+				<_105mm_D1504_F88_AMX_13_105_LS_BOT>
+					shared
+					<maxAmmo>33</maxAmmo>
+					<armor>
+						<armor_1>40</armor_1>
+						<armor_2>30</armor_2>
+						<armor_3>20</armor_3>
+						<armor_4>20</armor_4>
+						<armor_5>20</armor_5>
+						<armor_6>10</armor_6>
+						<armor_7>40</armor_7>
+						<armor_8>0</armor_8>
+						<armor_9>40</armor_9>
+						<gun>35</gun>
+					</armor>
+					<turretYawLimits>-180 180</turretYawLimits>
+					<pitchLimits>
+						<minPitch>
+							0.00000 -12.00 0.25000 -12.00 0.31944 -7.00 0.68056 -7.00 0.75000 -12.00 1.00000 -12.00
+							<!--BW_String-->
+						</minPitch>
+						<maxPitch>0 8 1 8</maxPitch>
+					</pitchLimits>
+					<shotDispersionRadius>
+						0.42
+						<!--BW_String-->
+					</shotDispersionRadius>
+					<reloadTime>7</reloadTime>
+					<shotDispersionFactors>
+						<turretRotation>
+							0.12
+							<!--BW_String-->
+						</turretRotation>
+						<afterShot>
+							3.5
+							<!--BW_String-->
+						</afterShot>
+						<whileGunDamaged>
+							2.0
+							<!--BW_String-->
+						</whileGunDamaged>
+					</shotDispersionFactors>
+					<invisibilityFactorAtShot>
+						0.198
+						<!--BW_String-->
+					</invisibilityFactorAtShot>
+					<aimingTime>
+						2.3
+						<!--BW_String-->
+					</aimingTime>
+					<models>
+						<undamaged>vehicles/french/F88_AMX_13_105/normal/lod0/Gun_01.model</undamaged>
+						<destroyed>vehicles/french/F88_AMX_13_105/crash/lod0/Gun_01.model</destroyed>
+						<exploded>vehicles/french/F88_AMX_13_105/crash/lod0/Gun_01.model</exploded>
+					</models>
+					<hitTester>
+						<collisionModelServer>vehicles/french/F88_AMX_13_105/collision/Gun_01.model</collisionModelServer>
+						<collisionModelClient>vehicles/french/F88_AMX_13_105/collision_client/Gun_01.model</collisionModelClient>
+					</hitTester>
+					<effects>shot_large_mb</effects>
+					<reloadEffect>reload_automat_reloading_85_107</reloadEffect>
+					<customizationSlots>
+						<slot>
+							<slotType>paint</slotType>
+							<slotId>41000</slotId>
+							<anchorPosition>
+								0.000022 0.000109 2.51361
+								<!--BW_String-->
+							</anchorPosition>
+							<anchorDirection>0 0 1</anchorDirection>
+							<applyTo>4096</applyTo>
+						</slot>
+						<slot>
+							<slotType>paint</slotType>
+							<slotId>41001</slotId>
+							<anchorPosition>0.000301 0.219623 -0.074499</anchorPosition>
+							<anchorDirection>
+								0.000203 1 -0
+								<!--BW_String-->
+							</anchorDirection>
+							<applyTo>16384</applyTo>
+						</slot>
+						<slot>
+							<slotType>camouflage</slotType>
+							<slotId>42000</slotId>
+							<anchorPosition>
+								0.000022 0.000109 2.51361
+								<!--BW_String-->
+							</anchorPosition>
+							<anchorDirection>0 0 1</anchorDirection>
+							<applyTo>4096</applyTo>
+						</slot>
+						<slot>
+							<slotType>insigniaOnGun</slotType>
+							<slotId>49000</slotId>
+							<rayStart>
+								0.000044 0.000218 3.13
+								<!--BW_String-->
+							</rayStart>
+							<rayEnd>
+								0.000044 0.000218 3.63
+								<!--BW_String-->
+							</rayEnd>
+							<rayUp>
+								0.1 0 0
+								<!--BW_String-->
+							</rayUp>
+							<size>
+								0.5
+								<!--BW_String-->
+							</size>
+						</slot>
+					</customizationSlots>
+					<customization>
+						<customizableVehicleAreas>
+							<paint>GUN GUN_2</paint>
+							<camouflage>GUN</camouflage>
+						</customizableVehicleAreas>
+					</customization>
+					<edgeByVisualModel>false</edgeByVisualModel>
+					<camouflage>
+						<tiling>
+							2 1 0.000000 0.000000
+							<!--BW_String-->
+						</tiling>
+						<density>
+							116.217 125.992
+							<!--BW_String-->
+						</density>
+						<aoTextureSize>1024 512</aoTextureSize>
+					</camouflage>
+				</_105mm_D1504_F88_AMX_13_105_LS_BOT>
+			</guns>
+			<models>
+				<undamaged>vehicles/french/F88_AMX_13_105/normal/lod0/Turret_01.model</undamaged>
+				<destroyed>vehicles/french/F88_AMX_13_105/crash/lod0/Turret_01.model</destroyed>
+				<exploded>vehicles/french/F88_AMX_13_105/crash/lod0/Turret_01.model</exploded>
+			</models>
+			<hitTester>
+				<collisionModelServer>vehicles/french/F88_AMX_13_105/collision/Turret_01.model</collisionModelServer>
+				<collisionModelClient>vehicles/french/F88_AMX_13_105/collision_client/Turret_01.model</collisionModelClient>
+			</hitTester>
+			<gunPosition>
+				-0.000040 0.504824 0.03252
+				<!--BW_String-->
+			</gunPosition>
+			<wwturretRotatorSoundManual>tur_mech_trav</wwturretRotatorSoundManual>
+			<showEmblemsOnGun>true</showEmblemsOnGun>
+			<physicsShape>
+				1.431 -0.31 1.02 0 0.808 0.537 0.047 0 0.557 0.5 0.22 0.447 0.375 0 0
+				<!--BW_String-->
+			</physicsShape>
+			<customizationSlots>
+				<slot>
+					<slotType>paint</slotType>
+					<slotId>31000</slotId>
+					<anchorPosition>
+						0 0.279211 0.093954
+						<!--BW_String-->
+					</anchorPosition>
+					<anchorDirection>0 1 0</anchorDirection>
+				</slot>
+				<slot>
+					<slotType>camouflage</slotType>
+					<slotId>32000</slotId>
+					<anchorPosition>
+						0 0.279211 0.093954
+						<!--BW_String-->
+					</anchorPosition>
+					<anchorDirection>0 1 0</anchorDirection>
+				</slot>
+				<slot>
+					<slotType>player</slotType>
+					<slotId>33000</slotId>
+					<isMirrored>true</isMirrored>
+					<rayStart>
+						-0.429265 -0.022776 -1.78706
+						<!--BW_String-->
+					</rayStart>
+					<rayEnd>
+						-0.429265 -0.02333 -1.38708
+						<!--BW_String-->
+					</rayEnd>
+					<rayUp>0 1 0</rayUp>
+					<size>
+						0.23
+						<!--BW_String-->
+					</size>
+				</slot>
+			</customizationSlots>
+			<customization>
+				<customizableVehicleAreas>
+					<paint>TURRET</paint>
+					<camouflage>TURRET</camouflage>
+				</customizableVehicleAreas>
+			</customization>
+			<camouflage>
+				<tiling>
+					0.5 0.2 0.000000 0.000000
+					<!--BW_String-->
+				</tiling>
+				<density>
+					167.478 170.287
+					<!--BW_String-->
+				</density>
+				<aoTextureSize>512 256</aoTextureSize>
+			</camouflage>
+		</Turret_1_F88_AMX_13_105_LS_BOT>
+	</turrets0>
+	<engines>
+		<SOFAM_8Gxb_B_F88_AMX_13_105_LS_BOT>shared</SOFAM_8Gxb_B_F88_AMX_13_105_LS_BOT>
+	</engines>
+	<fuelTanks>
+		<Large_LS_BOT>shared</Large_LS_BOT>
+	</fuelTanks>
+	<radios>
+		<SCR_528_Fr_F88_AMX_13_105_LS_BOT>shared</SCR_528_Fr_F88_AMX_13_105_LS_BOT>
+	</radios>
+	<clientAdjustmentFactors/>
+	<crewXpFactor>
+		1.0
+		<!--BW_String-->
+	</crewXpFactor>
+	<physics>
+		<detailed>
+			<engines>
+				<SOFAM_8Gxb_B_F88_AMX_13_105_LS_BOT>
+					<smplEnginePower>600</smplEnginePower>
+					<smplFwMaxSpeed>68</smplFwMaxSpeed>
+				</SOFAM_8Gxb_B_F88_AMX_13_105_LS_BOT>
+			</engines>
+			<chassis>
+				<Chassis_F88_AMX_13_105_LS_BOT>
+					<axleCount>5</axleCount>
+					<grounds>
+						<soft>
+							<rollingFriction>
+								0.161
+								<!--BW_String-->
+							</rollingFriction>
+						</soft>
+						<medium>
+							<rollingFriction>0.100625</rollingFriction>
+						</medium>
+						<firm>
+							<rollingFriction>0.090562</rollingFriction>
+						</firm>
+					</grounds>
+				</Chassis_F88_AMX_13_105_LS_BOT>
+			</chassis>
+		</detailed>
+	</physics>
+	<effects>
+		<collision/>
+	</effects>
+	<emblems>
+		<default>15504</default>
+		<lodDist>MEDIUM</lodDist>
+		<alpha>
+			0.86
+			<!--BW_String-->
+		</alpha>
+	</emblems>
+</root>

@@ -1,3 +1,5 @@
+from __future__ import absolute_import, division
+from future.utils import viewitems
 import ArenaType, BigWorld, Math
 from AvatarInputHandler.cameras import getViewProjectionMatrix
 from ClientSelectableCameraObject import ClientSelectableCameraObject
@@ -19,6 +21,9 @@ from gui.impl.lobby.maps_training.maps_training_tactical_maps_config import Tact
 from gui.impl.lobby.maps_training.scenario_tooltip import ScenarioTooltip
 from gui.prb_control.entities.listener import IGlobalListener
 from gui.impl.lobby.hangar.presenters.utils import fillMenuSharedItems, navigateTo
+from gui.impl.lobby.maps_training.maps_training_base_view import MapsTrainingBaseView
+from gui.impl.lobby.maps_training.sound_constants import MAPS_TRAINING_SOUND_SPACE
+from gui.Scaleform.daapi.settings.views import VIEW_ALIAS
 from gui.server_events.bonuses import getNonQuestBonuses
 from gui.shared import g_eventBus, events, EVENT_BUS_SCOPE
 from gui.shared.gui_items.Vehicle import Vehicle
@@ -29,12 +34,10 @@ from items import vehicles
 from skeletons.gui.game_control import IMapsTrainingController
 from skeletons.gui.lobby_context import ILobbyContext
 from skeletons.gui.shared import IItemsCache
+from soft_exception import SoftException
 from maps_training_common.maps_training_constants import VEHICLE_TYPE, VEHICLE_CLASSES_ORDER, SCENARIO_INDEXES
-from gui.Scaleform.daapi.settings.views import VIEW_ALIAS
 from skeletons.gui.shared.utils import IHangarSpace
-from gui.impl.lobby.maps_training.maps_training_base_view import MapsTrainingBaseView
 from vehicle_systems.tankStructure import TankNodeNames
-from gui.impl.lobby.maps_training.sound_constants import MAPS_TRAINING_SOUND_SPACE
 
 class _MapsTrainingStatesObserver(StateIdsObserver):
     __mapsTrainingCtrl = dependency.descriptor(IMapsTrainingController)
@@ -70,6 +73,8 @@ class MapsTrainingView(MapsTrainingBaseView, IGlobalListener):
     _DEFAULT_MAP_DIFFICULTY = 3
     _DISABLED_MAP_GROUP_ID = 2
     _COMMON_SOUND_SPACE = MAPS_TRAINING_SOUND_SPACE
+    _BACKGROUND_ALPHA = 1.0
+    _SELECTED_MAP_BACKGROUND_ALPHA = 0
     lobbyContext = dependency.descriptor(ILobbyContext)
     itemsCache = dependency.descriptor(IItemsCache)
     mapsTrainingController = dependency.descriptor(IMapsTrainingController)
@@ -235,12 +240,14 @@ class MapsTrainingView(MapsTrainingBaseView, IGlobalListener):
             if isNotComplete:
                 self.__fillBonusArray(finalBonusArray, mapBonuses)
         self.mapsTrainingController.setSelectedMap(self.__selectedMap)
+        self._backgroundAlpha = self._SELECTED_MAP_BACKGROUND_ALPHA if isMapSelected else self._BACKGROUND_ALPHA
+        self.appLoader.getApp().setBackgroundAlpha(self._backgroundAlpha)
 
     def __getRewards(self, geometryID, stage):
         config = self.mapsTrainingController.getConfig()
         finalBonuses = []
         mapRewardsConfig = config['rewards'][geometryID][stage]
-        for rewardName, rewardData in mapRewardsConfig.iteritems():
+        for rewardName, rewardData in viewitems(mapRewardsConfig):
             finalBonuses.extend(getNonQuestBonuses(rewardName, rewardData))
 
         return finalBonuses
@@ -278,7 +285,7 @@ class MapsTrainingView(MapsTrainingBaseView, IGlobalListener):
             points = selectedMapModel.getPoints()
             points.clear()
             teamData = mapConfig.teams[scenario.team]
-            for teamId, teamForBaseData in mapConfig.teams.iteritems():
+            for teamId, teamForBaseData in viewitems(mapConfig.teams):
                 teamPointModel = self.__createPointModel(('team{}').format(teamId), [], teamForBaseData.isLeft, teamForBaseData.tooltipImage, teamForBaseData.position, MapsTrainingMinimapPoint.POINT_TYPE_BASE if teamId == scenario.team else MapsTrainingMinimapPoint.POINT_TYPE_ENEMY_BASE)
                 points.addViewModel(teamPointModel)
 
@@ -316,10 +323,12 @@ class MapsTrainingView(MapsTrainingBaseView, IGlobalListener):
             if scenario.vehicleType == vehicleData.type:
                 return (vehDescr.name, vehicleData.userName)
 
+        raise SoftException('No vehicle found for scenario')
+
     def __getTargets(self, scenario):
         goals = self.__getScenarioConfig(scenario.vehicleType, scenario.team)['goals']
         for vehCls in VEHICLE_CLASSES_ORDER:
-            for _ in xrange(goals[vehCls]):
+            for _ in range(goals[vehCls]):
                 yield vehCls
 
     def __getScenarioConfig(self, vehType, team):

@@ -1,2 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<root/>
+<root>
+	<forbiddenVehicles>
+		<vehicle>ussr:R245_Object_720</vehicle>
+		<vehicle>germany:G203_E_55</vehicle>
+		<vehicle>czech:Cz47_Vz_75</vehicle>
+	</forbiddenVehicles>
+</root>

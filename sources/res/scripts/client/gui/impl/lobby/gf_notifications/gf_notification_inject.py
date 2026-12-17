@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging
 from gui.shared.system_factory import collectGamefaceNotifications
 from gui.Scaleform.framework.entities.inject_component_adaptor import InjectComponentAdaptor
@@ -25,4 +26,4 @@ class PresentersFactory(object):
             return (resId, clazz)
         else:
             _logger.error("can't fined presenter for %s", gfTemplate)
-            return
+            return (None, None)

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.lobby.tank_setup.ammunition_setup.hangar import HangarAmmunitionSetupView
 from gui.impl.gen import R
 from helpers import dependency

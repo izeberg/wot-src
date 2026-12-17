@@ -37,8 +37,6 @@ package net.wg.gui.lobby.components
       
       protected static const TOP_PANEL_HEIGHT:int = 34;
       
-      private static const INV_PAGE:String = "InvPage";
-      
       private static const INV_PAGINATOR_DATA:String = "InvPaginnatorData";
       
       private static const FADE_IN_DELAY:int = 200;
@@ -69,8 +67,6 @@ package net.wg.gui.lobby.components
       public var bg:Sprite;
       
       protected var _paddings:Rectangle = null;
-      
-      private var _missionData:BaseMissionDetailedViewVO;
       
       private var _data:BaseMissionDetailsContainerVO;
       
@@ -137,7 +133,6 @@ package net.wg.gui.lobby.components
          this._pageController = null;
          this._paddings = null;
          this._data = null;
-         this._missionData = null;
          this.btnClose.dispose();
          this.btnClose = null;
          this.view.dispose();
@@ -209,13 +204,6 @@ package net.wg.gui.lobby.components
             this.waiting.hide();
             this.playFadeInTween();
          }
-         if(this._data != null && this._missionData != null && isInvalid(INV_PAGE))
-         {
-            if(this._currentMissionIndex < this._data.len)
-            {
-               this.view.setData(this._missionData);
-            }
-         }
          if(isInvalid(InvalidationType.SIZE))
          {
             this.btnClose.visible = this._paddings.y == 0;
@@ -228,8 +216,7 @@ package net.wg.gui.lobby.components
       
       override protected function setMissionData(param1:BaseMissionDetailedViewVO) : void
       {
-         this._missionData = param1;
-         invalidate(INV_PAGE);
+         this.view.setData(param1);
       }
       
       public function isFullScreenModeSupported() : Boolean

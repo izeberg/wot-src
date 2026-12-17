@@ -13,7 +13,7 @@ from last_stand.gui.shared.utils import checkAbilities
 from last_stand_common import last_stand_constants
 from last_stand.gui import ls_gui_constants
 from last_stand.gui.battle_control import ls_battle_constants
-from last_stand.control_modes import LSArcadeControlMode, LSSniperControlMode
+from last_stand.control_modes import LSArcadeControlMode, LSSniperControlMode, LSVehiclesSelectionControlMode
 from gui.override_scaleform_views_manager import g_overrideScaleFormViewsConfig
 from gui.prb_control.prb_utils import initGuiTypes, initScaleformGuiTypes, initBattleCtrlIDs
 from gui.shared.system_factory import registerScaleformBattlePackages
@@ -76,6 +76,8 @@ class ClientLastStandBattleMode(last_stand_constants.LastStandBattleMode):
         from last_stand.gui.game_control.ls_difficulty_missions_controller import LSDifficultyMissionsController
         from last_stand.skeletons.ls_story_point_controller import ILSStoryPointController
         from last_stand.gui.game_control.ls_story_point_controller import LSStoryPointController
+        from last_stand.skeletons.ls_role_passives_controller import ILSRolePassivesController
+        from last_stand.gui.game_control.ls_role_passives_controller import LSRolePassivesController
         return (
          (
           ILSController, LSController, False),
@@ -98,7 +100,9 @@ class ClientLastStandBattleMode(last_stand_constants.LastStandBattleMode):
          (
           ILSDifficultyMissionsController, LSDifficultyMissionsController, False),
          (
-          ILSStoryPointController, LSStoryPointController, False))
+          ILSStoryPointController, LSStoryPointController, False),
+         (
+          ILSRolePassivesController, LSRolePassivesController, False))
 
     @property
     def _client_awardControllerHandlers(self):
@@ -163,6 +167,11 @@ class ClientLastStandBattleMode(last_stand_constants.LastStandBattleMode):
           EPlatoonLayout.MEMBER, PlatoonLayout(R.views.last_stand.lobby.MembersWindow(), MembersWindow)),
          (
           EPlatoonLayout.SEARCH, PlatoonLayout(R.views.last_stand.lobby.SearchingDropdown(), SearchWindow))]
+
+    @property
+    def _client_prebattleCtrlMode(self):
+        from AvatarInputHandler import _CTRL_MODE
+        return (_CTRL_MODE.VEHICLES_SELECTION, _CTRL_MODE.POSTMORTEM)
 
     @property
     def _client_readyVehicleCheckers(self):
@@ -268,7 +277,9 @@ class ClientLastStandBattleMode(last_stand_constants.LastStandBattleMode):
         return {CTRL_MODE_NAME.ARCADE: (
                                  LSArcadeControlMode, 'arcadeMode', CTRL_TYPE.USUAL), 
            CTRL_MODE_NAME.SNIPER: (
-                                 LSSniperControlMode, 'sniperMode', CTRL_TYPE.USUAL)}
+                                 LSSniperControlMode, 'sniperMode', CTRL_TYPE.USUAL), 
+           CTRL_MODE_NAME.VEHICLES_SELECTION: (
+                                             LSVehiclesSelectionControlMode, 'vehiclesSelection', CTRL_TYPE.USUAL)}
 
     @property
     def _client_equipmentTriggers(self):
@@ -297,6 +308,12 @@ class ClientLastStandBattleMode(last_stand_constants.LastStandBattleMode):
           'LS_aoeStunInstantShot', _LSInstantShot, LSEquipmentReplayItem),
          (
           'LS_aoeDrainEnemyHpInstantShot', _LSInstantShot, LSEquipmentReplayItem),
+         (
+          'LS_aoeDamageNonTarget', _LSInstantShot, LSEquipmentReplayItem),
+         (
+          'LS_aoeStunNonTarget', _LSInstantShot, LSEquipmentReplayItem),
+         (
+          'LS_aoeDrainEnemyHpNonTarget', _LSInstantShot, LSEquipmentReplayItem),
          (
           'LS_invisibility', LSEquipmentItem, LSEquipmentReplayItem),
          (
@@ -399,6 +416,7 @@ def preInit():
     addAttackReasonTypesFromExtension(last_stand_constants.ATTACK_REASON, __name__)
     addDamageResistanceReasonsFromExtension(last_stand_constants.DamageResistanceReason, __name__)
     addDamageInfoCodes(last_stand_constants.DAMAGE_INFO_CODES_PER_ATTACK_REASON, __name__)
+    last_stand_constants.registerReplayConfigs(__name__)
     battleMode = ClientLastStandBattleMode(__name__)
     battleMode.registerCommon()
     battleMode.registerClient()
@@ -413,6 +431,7 @@ def preInit():
     battleMode.registerClientAwardControllerHandlers()
     battleMode.registerScaleformRequiredLibraries()
     battleMode.registerBattleEntry()
+    battleMode.registerPrebattleCtrlMode()
     battleMode.registerLobbyContextMenuOptions()
     battleMode.registerDynamicObjectCache()
     battleMode.registerBattleResultsConfig()
@@ -445,6 +464,7 @@ def preInit():
     battleMediumMode.registerClientBattleResultReusabled()
     battleMediumMode.registerClientAdvancedChatComponent()
     battleMediumMode.registerControlModes()
+    battleMediumMode.registerPrebattleCtrlMode()
     battleHardMode = ClientLastStandHardBattleMode(__name__)
     battleHardMode.registerCommon()
     battleHardMode.registerClientHangarPresets()
@@ -453,6 +473,7 @@ def preInit():
     battleHardMode.registerClientBattleResultReusabled()
     battleHardMode.registerClientAdvancedChatComponent()
     battleHardMode.registerControlModes()
+    battleHardMode.registerPrebattleCtrlMode()
     registerAdditionalParams(__name__)
 
 

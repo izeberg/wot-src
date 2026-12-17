@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.gen.view_models.views.lobby.tank_setup.common.deal_panel_model import DealPanelModel
 from gui.impl.gen.view_models.views.lobby.tank_setup.common.setup_tab_model import SetupTabModel
 from gui.impl.common.tabs_controller import TabsController

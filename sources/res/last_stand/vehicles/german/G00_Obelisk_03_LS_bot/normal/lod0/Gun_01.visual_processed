@@ -126,7 +126,7 @@
 					</property>
 					<property>
 						camoEmissionParams
-						<Vector4>3.000000 3.000000 0.000000 1.000000</Vector4>
+						<Vector4>4.000000 4.000000 0.000000 1.000000</Vector4>
 					</property>
 				</material>
 				<groupOrigin>-0.001531 -0.036296 -0.123900</groupOrigin>
@@ -138,5 +138,10 @@
 		<min>-0.484863 -1.097035 -0.397924</min>
 		<max>0.481801 1.024443 0.645724</max>
 	</boundingBox>
+	<missingBspMaterial>
+		<material>
+			<identifier>tank_guns</identifier>
+		</material>
+	</missingBspMaterial>
 	<geometrySize>243808</geometrySize>
 </root>

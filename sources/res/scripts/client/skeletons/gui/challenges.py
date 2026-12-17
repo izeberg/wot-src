@@ -57,6 +57,9 @@ class IChallengesController(IGameController):
     def getSoonEndingChallengesForCompletions(self):
         raise NotImplementedError
 
+    def getHangarChallenge(self):
+        raise NotImplementedError
+
     def getChallengeProgress(self, challengeID):
         raise NotImplementedError
 

@@ -45,6 +45,11 @@ msgstr ""
 "Сборка машин завершена. Все экземпляры доставлены своим владельцам. "
 "Вложенные ресурсы скоро будут возвращены на ваш аккаунт."
 
+msgid "serviceChannelMessages/resourceWell/oneVehicleAttachmentStart/text"
+msgstr ""
+"Командир, у вас есть возможность стать обладателем %(vehicle)s с номерным "
+"3D-стилем. Количество экземпляров ограничено!"
+
 msgid "serviceChannelMessages/resourceWell/oneVehicleStart/text"
 msgstr ""
 "Командир, у вас есть возможность стать обладателем %(vehicle)s с номерным "
@@ -52,6 +57,10 @@ msgstr ""
 
 msgid "serviceChannelMessages/resourceWell/pause/text"
 msgstr "Конструкторское бюро временно недоступно. Идут технические работы."
+
+msgid ""
+"serviceChannelMessages/resourceWell/reward/serialAttachmentVehicle/additionalText"
+msgstr "Номер стиля: %(serialNumber)s"
 
 msgid ""
 "serviceChannelMessages/resourceWell/reward/serialVehicle/additionalText"

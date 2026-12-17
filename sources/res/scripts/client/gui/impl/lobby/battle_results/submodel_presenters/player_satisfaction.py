@@ -1,5 +1,7 @@
-from typing import TYPE_CHECKING
+from __future__ import absolute_import
 import logging
+from future.utils import viewitems
+from typing import TYPE_CHECKING
 from helpers import dependency
 from gui.impl.gui_decorators import args2params
 from gui.battle_results.presenters.battle_results_sub_presenter import BattleResultsSubPresenter
@@ -17,7 +19,7 @@ _RATING_TO_CHOICE_MAP = {RatingEnum.NONE: PlayerSatisfactionStates.NONE,
    RatingEnum.USUAL: PlayerSatisfactionStates.USUAL, 
    RatingEnum.WORSE: PlayerSatisfactionStates.WORSE, 
    RatingEnum.BETTER: PlayerSatisfactionStates.BETTER}
-_CHOICE_TO_RATING_MAP = {choice:rating for rating, choice in _RATING_TO_CHOICE_MAP.iteritems()}
+_CHOICE_TO_RATING_MAP = {choice:rating for rating, choice in viewitems(_RATING_TO_CHOICE_MAP)}
 
 class PlayerSatisfactionSubPresenter(BattleResultsSubPresenter):
     __battleResults = dependency.descriptor(IBattleResultsService)

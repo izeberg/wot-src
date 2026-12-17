@@ -3,7 +3,7 @@ import operator
 from future.utils import viewitems
 import BigWorld
 from gui.shared import g_eventBus, EVENT_BUS_SCOPE
-from gui.shared.rq_cooldown import getRequestCoolDown
+from gui.shared.rq_cooldown import getRequestCoolDown, getRequestScopeByEvent
 
 class CooldownHelper(object):
 
@@ -49,13 +49,18 @@ class CooldownHelper(object):
         self.__handler(False)
 
     def _checkCooldowns(self):
-        cooldowns = {}
-        for requestID in self._requestIDs:
-            cooldowns[requestID] = getRequestCoolDown(self._eventScope, requestID)
+        scopeID = getRequestScopeByEvent(self._eventType)
+        if scopeID is None:
+            return
+        else:
+            cooldowns = {}
+            for requestID in self._requestIDs:
+                cooldowns[requestID] = getRequestCoolDown(scopeID, requestID)
 
-        if cooldowns:
-            requestID, cooldown = max(viewitems(cooldowns), key=operator.itemgetter(1))
-            if cooldown > 0:
-                self.__isInCooldown = True
-                self.__handler(True)
-                self._loadCallback(cooldown)
+            if cooldowns:
+                requestID, cooldown = max(viewitems(cooldowns), key=operator.itemgetter(1))
+                if cooldown > 0:
+                    self.__isInCooldown = True
+                    self.__handler(True)
+                    self._loadCallback(cooldown)
+            return

@@ -54,6 +54,10 @@ package net.wg.gui.components.tooltips
       
       private var _timeStartBuild:Number = 0;
       
+      private var _buildWorkTime:Number = 0;
+      
+      private var _buildWorkStartTime:Number = -1;
+      
       private const CURSOR_OFFSET:Number = 10;
       
       private const BORDER_OFFSET:Number = 15;
@@ -96,13 +100,18 @@ package net.wg.gui.components.tooltips
          super.configUI();
          if(this._data && !this._isRedrawed)
          {
+            this.startBuildWork();
             this.redraw();
+            this.endBuildWork();
          }
       }
       
       public function build(param1:Object, param2:ITooltipProps) : void
       {
          this._timeStartBuild = getTimer();
+         this._buildWorkTime = 0;
+         this._buildWorkStartTime = -1;
+         this.startBuildWork();
          this.initData(param1);
          this._props = param2;
          this.topPosition = this.bgShadowMargin.top + this.contentMargin.top;
@@ -111,6 +120,7 @@ package net.wg.gui.components.tooltips
          {
             this.redraw();
          }
+         this.endBuildWork();
       }
       
       public function cleanUp() : void
@@ -149,9 +159,31 @@ package net.wg.gui.components.tooltips
          var _loc2_:Number = getTimer() - this._timeStartBuild;
          _loc1_ = Math.max(_loc1_ - _loc2_,0);
          this._showDelayIntervalID = setTimeout(this.startShow,_loc1_,this);
-         if(_loc2_ > this.LIMIT_BUILD_TIME)
+         var _loc3_:Number = this._buildWorkTime;
+         if(this._buildWorkStartTime >= 0)
+         {
+            _loc3_ += getTimer() - this._buildWorkStartTime;
+         }
+         if(_loc3_ > this.LIMIT_BUILD_TIME)
          {
             DebugUtils.LOG_WARNING("Tooltip is going to long time. May be there are too many nested blocks or slow computer performance.");
+         }
+      }
+      
+      protected final function startBuildWork() : void
+      {
+         if(this._buildWorkStartTime < 0)
+         {
+            this._buildWorkStartTime = getTimer();
+         }
+      }
+      
+      protected final function endBuildWork() : void
+      {
+         if(this._buildWorkStartTime >= 0)
+         {
+            this._buildWorkTime += getTimer() - this._buildWorkStartTime;
+            this._buildWorkStartTime = -1;
          }
       }
       

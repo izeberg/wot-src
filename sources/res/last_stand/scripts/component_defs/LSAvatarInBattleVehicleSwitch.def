@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<Properties>
+		<vehiclesExtraData>
+			<Type>
+				ARRAY
+				<of>
+					FIXED_DICT
+					<Properties>
+						<compDescr>
+							<Type>STRING</Type>
+						</compDescr>
+						<isEquipmentEmpty>
+							<Type>BOOL</Type>
+						</isEquipmentEmpty>
+					</Properties>
+				</of>
+			</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</vehiclesExtraData>
+	</Properties>
+	<ofEntity>
+		<Avatar/>
+	</ofEntity>
+</root>

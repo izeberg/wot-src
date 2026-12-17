@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 from collections import defaultdict
+from future.utils import iteritems, itervalues
 import nations
 from blueprints.BlueprintTypes import BlueprintTypes
 from frameworks.wulf import ViewSettings, Array
@@ -103,7 +105,7 @@ class BlueprintsConversionView(FullScreenDialogView):
             nId = nations.INDICES[model.getAdditionalPriceOptions()[index].getNationName()]
             sliderStep = model.getAdditionalPriceOptions()[index].getValue()
             oldCount = model.getUsedAdditionalPrice()[index].getValue()
-            newFragmentsCount = model.getCount() + (newCount - oldCount) / sliderStep
+            newFragmentsCount = model.getCount() + (newCount - oldCount) // sliderStep
             model.setCount(newFragmentsCount)
             _, intelligenceCost = self.__blueprints.getRequiredIntelligenceAndNational(self.__vehicle.level)
             model.usedMainPrice.setValue(int(newFragmentsCount * intelligenceCost))
@@ -149,7 +151,7 @@ class BlueprintsConversionView(FullScreenDialogView):
     def __setNationalPriceOptions(self, optionsArray):
         optionsArray.clear()
         options = self.__blueprints.getNationalRequiredOptions(self.__vehicle.intCD, self.__vehicle.level)
-        for nId, cost in options.iteritems():
+        for nId, cost in iteritems(options):
             nationName = nations.MAP[nId]
             price = BlueprintPrice()
             price.setNationName(nationName)
@@ -172,7 +174,7 @@ class BlueprintsConversionView(FullScreenDialogView):
         item.setIcon(R.images.gui.maps.icons.blueprints.fragment.special.intelligence())
         item.setFragmentCD(BlueprintTypes.INTELLIGENCE_DATA)
         fragmentsBalance.currency.clearItems()
-        for nId, fragmentCount in self.__allyFragmentsBalance.iteritems():
+        for nId, fragmentCount in iteritems(self.__allyFragmentsBalance):
             item = FragmentItemModel()
             item.setValue(self.gui.systemLocale.getNumberFormat(fragmentCount))
             nationName = nations.MAP[nId]
@@ -188,7 +190,7 @@ class BlueprintsConversionView(FullScreenDialogView):
             fragmentCount = self.__blueprints.getIntelligenceCount()
             item = fragmentsBallance.intelligenceBalance
             item.setValue(self.gui.systemLocale.getNumberFormat(fragmentCount))
-            for index, fragmentCount in enumerate(self.__allyFragmentsBalance.itervalues()):
+            for index, fragmentCount in enumerate(itervalues(self.__allyFragmentsBalance)):
                 item = model.currency.getItem(index)
                 item.setValue(self.gui.systemLocale.getNumberFormat(fragmentCount))
 
@@ -251,7 +253,7 @@ class BlueprintsConversionView(FullScreenDialogView):
         nationUsedDict = defaultdict(lambda : 0)
         for nId, balance in priorityOrder:
             toFill = self.__fragmentsCount - totalCount
-            canCraftFragments = min(int(balance / options[nId]) if options[nId] else 0, toFill)
+            canCraftFragments = min(balance // options[nId] if options[nId] else 0, toFill)
             nationUsedDict[nId] = int(canCraftFragments * options[nId])
             totalCount += canCraftFragments
             if totalCount == self.__fragmentsCount:

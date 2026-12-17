@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from shared_utils import CONST_CONTAINER
 
 class GFNotificationTemplates(CONST_CONTAINER):
@@ -11,3 +12,4 @@ class GFNotificationTemplates(CONST_CONTAINER):
     CHALLENGES_START_NOTIFICATION = 'ChallengesStartNotification'
     CHALLENGES_MISSION_COMPLETED_NOTIFICATION = 'ChallengesMissionCompletedNotification'
     CHALLENGES_CHALLENGE_COMPLETED_NOTIFICATION = 'ChallengesChallengeCompletedNotification'
+    FREE_XP_VEHICLE_OBTAINED_NOTIFICATION = 'FreeXPVehicleObtainedNotification'

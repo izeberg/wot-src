@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_295_Takeout_HotPot/normal/lod2/Cus_295_Takeout_HotPot_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.270343 -0.070144 -0.267362</min>
+		<max>0.277605 0.621110 0.317913</max>
+	</visibilityBox>
+	<nodefullVisual>content/3D_Customization/Cus_295_Takeout_HotPot/normal/lod1/Cus_295_Takeout_HotPot_01</nodefullVisual>
+	<tank>true</tank>
+</root>

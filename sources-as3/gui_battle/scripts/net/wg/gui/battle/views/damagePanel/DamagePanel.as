@@ -134,6 +134,10 @@ package net.wg.gui.battle.views.damagePanel
       
       private var _hasWheel:Boolean = false;
       
+      private var _isAutorotationOff:Boolean = false;
+      
+      private var _isMovementBlocked:Boolean = false;
+      
       private var _playerName:String = "";
       
       private var _clanName:String = "";
@@ -199,9 +203,8 @@ package net.wg.gui.battle.views.damagePanel
       
       override protected function configUI() : void
       {
-         var _loc1_:Shape = null;
          super.configUI();
-         _loc1_ = null;
+         var _loc1_:Shape = null;
          var _loc2_:int = 0;
          while(_loc2_ < CRUISE_STATE_COUNT)
          {
@@ -371,7 +374,8 @@ package net.wg.gui.battle.views.damagePanel
             this._tankmenCtrl.reset();
             this.speedModeIndicator.gotoAndStop(LABEL_SIEGE_MODE_DISABLED);
             this.updateSpeed(0);
-            this.setAutoRotation(true);
+            this._isAutorotationOff = false;
+            this.setLockChassis();
             this._isReseted = true;
          }
          this._isAlive = true;
@@ -380,7 +384,22 @@ package net.wg.gui.battle.views.damagePanel
       
       public function as_setAutoRotation(param1:Boolean) : void
       {
-         this.setAutoRotation(param1);
+         if(param1 != this._isAutorotationOff)
+         {
+            return;
+         }
+         this._isAutorotationOff = !param1;
+         this.setLockChassis();
+      }
+      
+      public function as_setIsMovementBlocked(param1:Boolean) : void
+      {
+         if(param1 == this._isMovementBlocked)
+         {
+            return;
+         }
+         this._isMovementBlocked = param1;
+         this.setLockChassis();
       }
       
       public function as_setCrewDeactivated() : void
@@ -468,7 +487,7 @@ package net.wg.gui.battle.views.damagePanel
          this.visible = param1;
       }
       
-      public function as_showStatus(param1:int, param2:int, param3:Boolean) : void
+      public function as_showStatus(param1:int, param2:Number, param3:Boolean) : void
       {
          if(param1 == STUN_STATUS_ID)
          {
@@ -499,6 +518,11 @@ package net.wg.gui.battle.views.damagePanel
       public function as_updateHealth(param1:String, param2:int) : void
       {
          this.updateHealth(param1,param2);
+      }
+      
+      public function as_setHealthRestoreDelta(param1:int) : void
+      {
+         this.healthBar.delta = param1;
       }
       
       public function as_updateRepairingDevice(param1:String, param2:int, param3:Number, param4:int) : void
@@ -550,16 +574,13 @@ package net.wg.gui.battle.views.damagePanel
          return _loc8_;
       }
       
-      private function setAutoRotation(param1:Boolean) : void
+      private function setLockChassis() : void
       {
-         if(!param1)
+         if(this._lockChassis == null)
          {
             this.initLockChassis();
          }
-         if(this._lockChassis != null)
-         {
-            this._lockChassis.visible = !param1;
-         }
+         this._lockChassis.visible = this._isAutorotationOff || this._isMovementBlocked;
       }
       
       private function updateHealth(param1:String, param2:int) : void

@@ -44,18 +44,18 @@
 		</vehicleFilter>
 		<script>
 			last_stand_common.items.ls_artefacts.LSEquipment
-			<durationSeconds>6</durationSeconds>
-			<cooldownSeconds>3</cooldownSeconds>
+			<durationSeconds>5</durationSeconds>
+			<cooldownSeconds>5</cooldownSeconds>
 			<reuseCount>-1</reuseCount>
-			<usageCost>25</usageCost>
+			<usageCost>35</usageCost>
 			<dynComponentsGroups>LS_nitro</dynComponentsGroups>
 			<variantIdFormat>{hydraulicChassis}</variantIdFormat>
 			<variants>
 				<variant>
 					<id>hasHydraulicChassis</id>
-					<cooldownSeconds>3</cooldownSeconds>
-					<durationSeconds>6</durationSeconds>
-					<usageCost>25</usageCost>
+					<cooldownSeconds>5</cooldownSeconds>
+					<durationSeconds>5</durationSeconds>
+					<usageCost>35</usageCost>
 					<equipmentItem>LS_nitro</equipmentItem>
 					<dynComponentsGroups>LS_nitro_siege</dynComponentsGroups>
 				</variant>
@@ -75,8 +75,8 @@
 		<vehicleFilter>
 			<exclude>
 				<vehicle>
-					<minLevel>1</minLevel>
-					<maxLevel>10</maxLevel>
+					<minLevel>8</minLevel>
+					<maxLevel>9</maxLevel>
 				</vehicle>
 			</exclude>
 		</vehicleFilter>
@@ -248,7 +248,7 @@
 			<cooldownSeconds>3</cooldownSeconds>
 			<durationSeconds>0</durationSeconds>
 			<reuseCount>-1</reuseCount>
-			<usageCost>50</usageCost>
+			<usageCost>35</usageCost>
 			<dynComponentsGroups>LS_aoeDamageInstantShot</dynComponentsGroups>
 		</script>
 	</LS_aoeDamageInstantShot>
@@ -306,6 +306,87 @@
 			<dynComponentsGroups>LS_aoeStunInstantShot</dynComponentsGroups>
 		</script>
 	</LS_aoeStunInstantShot>
+	<LS_aoeDamageNonTarget>
+		<id>21014</id>
+		<userString>#last_stand.artefacts.extend:LS_aoeDamageNonTarget/name</userString>
+		<description>#last_stand.artefacts.extend:LS_aoeDamageNonTarget/descr</description>
+		<longDescriptionSpecial>#last_stand.artefacts.extend:LS_aoeDamageNonTarget/long_special</longDescriptionSpecial>
+		<shortDescriptionSpecial>#last_stand.artefacts.extend:LS_aoeDamageNonTarget/short_special</shortDescriptionSpecial>
+		<icon>ls_aoeDamageInstantShot 0 0</icon>
+		<price>10000</price>
+		<notInShop>true</notInShop>
+		<tags>LS_equipment notForRegularSlot dynComponentsGroup notForSale</tags>
+		<vehicleFilter>
+			<include>
+				<vehicle>
+					<minLevel>8</minLevel>
+					<maxLevel>9</maxLevel>
+				</vehicle>
+			</include>
+		</vehicleFilter>
+		<script>
+			last_stand_common.items.ls_artefacts.LSEquipment
+			<cooldownSeconds>3</cooldownSeconds>
+			<durationSeconds>0</durationSeconds>
+			<reuseCount>-1</reuseCount>
+			<usageCost>35</usageCost>
+			<dynComponentsGroups>LS_aoeDamageHitPointShot</dynComponentsGroups>
+		</script>
+	</LS_aoeDamageNonTarget>
+	<LS_aoeDrainEnemyHpNonTarget>
+		<id>21015</id>
+		<userString>#last_stand.artefacts.extend:LS_aoeDrainEnemyHpNonTarget/name</userString>
+		<description>#last_stand.artefacts.extend:LS_aoeDrainEnemyHpNonTarget/descr</description>
+		<longDescriptionSpecial>#last_stand.artefacts.extend:LS_aoeDrainEnemyHpNonTarget/long_special</longDescriptionSpecial>
+		<shortDescriptionSpecial>#last_stand.artefacts.extend:LS_aoeDrainEnemyHpNonTarget/short_special</shortDescriptionSpecial>
+		<icon>ls_aoeDrainEnemyHpInstantShot 0 0</icon>
+		<price>10000</price>
+		<notInShop>true</notInShop>
+		<tags>LS_equipment notForRegularSlot dynComponentsGroup notForSale</tags>
+		<vehicleFilter>
+			<include>
+				<vehicle>
+					<minLevel>8</minLevel>
+					<maxLevel>9</maxLevel>
+				</vehicle>
+			</include>
+		</vehicleFilter>
+		<script>
+			last_stand_common.items.ls_artefacts.LSEquipment
+			<cooldownSeconds>3</cooldownSeconds>
+			<durationSeconds>0</durationSeconds>
+			<reuseCount>-1</reuseCount>
+			<usageCost>25</usageCost>
+			<dynComponentsGroups>LS_aoeDrainEnemyHpHitPointShot</dynComponentsGroups>
+		</script>
+	</LS_aoeDrainEnemyHpNonTarget>
+	<LS_aoeStunNonTarget>
+		<id>21016</id>
+		<userString>#last_stand.artefacts.extend:LS_aoeStunNonTarget/name</userString>
+		<description>#last_stand.artefacts.extend:LS_aoeStunNonTarget/descr</description>
+		<longDescriptionSpecial>#last_stand.artefacts.extend:LS_aoeStunNonTarget/long_special</longDescriptionSpecial>
+		<shortDescriptionSpecial>#last_stand.artefacts.extend:LS_aoeStunNonTarget/short_special</shortDescriptionSpecial>
+		<icon>ls_aoeStunInstantShot 0 0</icon>
+		<price>10000</price>
+		<notInShop>true</notInShop>
+		<tags>LS_equipment notForRegularSlot dynComponentsGroup notForSale</tags>
+		<vehicleFilter>
+			<include>
+				<vehicle>
+					<minLevel>8</minLevel>
+					<maxLevel>9</maxLevel>
+				</vehicle>
+			</include>
+		</vehicleFilter>
+		<script>
+			last_stand_common.items.ls_artefacts.LSEquipment
+			<cooldownSeconds>3</cooldownSeconds>
+			<durationSeconds>0</durationSeconds>
+			<reuseCount>-1</reuseCount>
+			<usageCost>25</usageCost>
+			<dynComponentsGroups>LS_aoeStunHitPointShot</dynComponentsGroups>
+		</script>
+	</LS_aoeStunNonTarget>
 	<LS_doubleDamage>
 		<id>21010</id>
 		<userString>#last_stand.artefacts.extend:LS_doubleDamage/name</userString>
@@ -329,7 +410,7 @@
 			<cooldownSeconds>3</cooldownSeconds>
 			<durationSeconds>-1</durationSeconds>
 			<reuseCount>-1</reuseCount>
-			<usageCost>50</usageCost>
+			<usageCost>35</usageCost>
 			<dynComponentsGroups>LS_doubleDamage</dynComponentsGroups>
 		</script>
 	</LS_doubleDamage>
@@ -394,7 +475,7 @@
 					<type>DamageVehicle</type>
 					<applyTo>Team1</applyTo>
 					<args>
-						<damage>600</damage>
+						<damage>550</damage>
 					</args>
 				</action>
 			</actions>
@@ -461,7 +542,7 @@
 					<type>DamageVehicle</type>
 					<applyTo>Team1</applyTo>
 					<args>
-						<damage>600</damage>
+						<damage>700</damage>
 					</args>
 				</action>
 			</actions>

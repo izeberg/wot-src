@@ -1,6 +1,8 @@
+from __future__ import absolute_import
 import logging
 from collections import namedtuple
 from enum import Enum
+from future.utils import viewitems
 from constants import PREBATTLE_TYPE, QUEUE_TYPE, BATTLE_MODE_VEHICLE_TAGS, BATTLE_MODE_VEH_TAGS_EXCEPT_EPIC
 from gui.impl.gen import R
 from gui.impl.lobby.platoon.view.platoon_members_view import MembersWindow
@@ -30,7 +32,7 @@ ePlatoonLayouts = {EPlatoonLayout.WELCOME: {DEFAULT_LAYOUTS_KEY: PlatoonLayout(R
 
 def buildCurrentLayouts(prbType=DEFAULT_LAYOUTS_KEY):
     layouts = {}
-    for layout, layoutData in ePlatoonLayouts.iteritems():
+    for layout, layoutData in viewitems(ePlatoonLayouts):
         layouts[layout] = layoutData[prbType] if prbType in layoutData else layoutData[DEFAULT_LAYOUTS_KEY]
 
     return layouts

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from Event import Event
 from frameworks_common.state_machine import BaseStateObserver
 from frameworks.wulf import ViewFlags, ViewSettings, WindowLayer, WindowStatus
@@ -146,10 +147,10 @@ class PetHouseMarkerView(PetHangarMarkerView):
     def viewModel(self):
         return super(PetHouseMarkerView, self).getViewModel()
 
-    def _setMarkerVisible(self, isVisible):
+    def _setMarkerVisible(self, value):
         with self.viewModel.transaction() as (model):
-            if model.getIsVisible() != isVisible:
-                model.setIsVisible(isVisible)
+            if model.getIsVisible() != value:
+                model.setIsVisible(value)
 
     def __update(self, *_):
         with self.getViewModel().transaction() as (tx):

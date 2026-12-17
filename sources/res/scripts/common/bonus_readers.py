@@ -3,7 +3,7 @@ import time
 from future.utils import lmap, viewitems
 from past.builtins import xrange
 from past.utils import old_div
-from typing import Union, TYPE_CHECKING
+from typing import TYPE_CHECKING
 import dossiers2
 from dynamic_currencies import g_dynamicCurrenciesData
 import items, calendar
@@ -23,8 +23,10 @@ from customization_quests_common import validateCustomizationQuestToken
 from py2to3.compat import base64compat
 if TYPE_CHECKING:
     from ResMgr import DataSection
+    from typing import Any, Dict, Union
 __all__ = [
- 'readBonusSection', 'readUTC', 'getSupportedBonuses', '_BONUS_READERS', 'getSupportedBonusesIdsNames']
+ 'readBonusSection', 'readUTC', 'getSupportedBonuses', '_BONUS_READERS', 'getSupportedBonusesIdsNames',
+ 'isBonusContained']
 
 def bonusReaderLimitDecorator(invoiceLimit, readFunction):
 
@@ -476,6 +478,8 @@ def __readBonus_vehicle(bonus, _name, section, eventType, checkLimit):
     if section.has_key('rent'):
         __readBonus_rent(extra, None, section['rent'])
     if section.has_key('customization'):
+        if section.has_key('outfits'):
+            raise SoftException(('Vehicle {} can not have both customization and outfits').format(vehicles.getVehicleType(vehTypeCompDescr).name))
         __readBonus_vehicleCustomizations(extra, None, section['customization'])
     if section.has_key('customCompensation'):
         __readBonus_customCompensation(extra, None, section['customCompensation'])
@@ -516,21 +520,58 @@ def __readBonus_customCompensationDetails(bonus, _name, section):
 
 
 def __readBonus_vehicleCustomizations(bonus, _name, section):
+    hasStyle = section.has_key('styleId')
+    hasAttachments = section.has_key('attachments')
+    if not (hasStyle or hasAttachments):
+        raise SoftException('Vehicle customization must have styleId or attachments')
+    bonus['customization'] = {}
+    if hasStyle:
+        bonus['customization'].update(__readVehicleStyle(section))
+    if hasAttachments:
+        bonus['customization']['attachments'] = __readVehicleAttachments(section['attachments'])
+
+
+def __readVehicleStyle(section):
     custData = {'value': 1, 
        'custType': 'style', 
        'id': section.readInt('styleId', -1)}
-    if section.has_key('customCompensation'):
-        __readBonus_customCompensation(custData, None, section['customCompensation'])
+    if not section.has_key('customCompensation'):
+        raise SoftException(('Vehicle style {} must have customCompensation').format(custData['id']))
+    __readBonus_customCompensation(custData, None, section['customCompensation'])
     if section.has_key('serialNumberSequence'):
         custData['serialNumberSequence'] = section.readString('serialNumberSequence')
     isValid, item = validateCustomizationItem(custData)
     if not isValid:
         raise SoftException(item)
-    bonus['customization'] = {'styleId': custData['id'], 
+    style = {'styleId': custData['id'], 
        'customCompensation': custData['customCompensation']}
     if 'serialNumberSequence' in custData:
-        bonus['customization']['serialNumberSequence'] = custData['serialNumberSequence']
-    return
+        style['serialNumberSequence'] = custData['serialNumberSequence']
+    return style
+
+
+def __readVehicleAttachments(section):
+    attachments = []
+    for subsection in section.values():
+        custData = {'value': 1, 
+           'custType': 'attachment', 
+           'id': subsection.readInt('id', -1)}
+        if not subsection.has_key('customCompensation'):
+            raise SoftException(('Vehicle attachment {} must have customCompensation').format(custData['id']))
+        __readBonus_customCompensation(custData, None, subsection['customCompensation'])
+        if subsection.has_key('serialNumberSequence'):
+            custData['serialNumberSequence'] = subsection.readString('serialNumberSequence')
+        isValid, item = validateCustomizationItem(custData)
+        if not isValid:
+            raise SoftException(item)
+        attachment = {'id': custData['id'], 
+           'slotId': subsection.readInt('slotId'), 
+           'customCompensation': custData['customCompensation']}
+        if 'serialNumberSequence' in custData:
+            attachment['serialNumberSequence'] = custData['serialNumberSequence']
+        attachments.append(attachment)
+
+    return attachments
 
 
 def __readBonus_tankmen(bonus, vehTypeCompDescr, section, eventType, checkLimit):
@@ -1266,3 +1307,15 @@ def __readBonusSubSection(config, bonusReaders, section, eventType=None, checkLi
 
     return (
      resultLimitIDs, bonus)
+
+
+def isBonusContained(bonusToCheck, fullBonus):
+    if isinstance(bonusToCheck, dict):
+        if not isinstance(fullBonus, dict):
+            return False
+        return all(key in fullBonus and isBonusContained(value, fullBonus[key]) for key, value in viewitems(bonusToCheck))
+    if isinstance(bonusToCheck, (list, tuple)):
+        if not isinstance(fullBonus, (list, tuple)):
+            return False
+        return all(item in fullBonus for item in bonusToCheck)
+    return bonusToCheck == fullBonus

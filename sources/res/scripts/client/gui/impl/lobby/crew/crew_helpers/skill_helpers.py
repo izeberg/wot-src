@@ -1,4 +1,6 @@
+from __future__ import absolute_import, division
 import copy
+from future.utils import viewitems
 from typing import Tuple
 from constants import NEW_PERK_SYSTEM as NPS
 from gui.impl.gen.view_models.views.lobby.crew.crew_constants import CrewConstants
@@ -11,10 +13,10 @@ from items.components import perks_constants
 from items.components.component_constants import EMPTY_STRING
 from items.components.skills_constants import ROLES_BY_SKILLS
 from items.tankmen import COMMON_SKILLS, MAX_SKILLS_EFFICIENCY, MAX_SKILLS_EFFICIENCY_XP, MAX_SKILL_LEVEL, generateCompactDescr, SKILLS_BY_ROLES
-from skill_formatters import SkillLvlFormatter
+from gui.impl.lobby.crew.crew_helpers.skill_formatters import SkillLvlFormatter
 
 def isTankmanSkillIrrelevant(tankman, skill):
-    return not any([ skill.name in SKILLS_BY_ROLES.get(role) for role in tankman.roles() ])
+    return not any(skill.name in SKILLS_BY_ROLES.get(role) for role in tankman.roles())
 
 
 def getSkillsLevelsForXp(tankman, possibleXp=0):
@@ -64,9 +66,9 @@ def getTmanWithSkill(tankman, tankmanVehicle, skill, itemsFactory, isBonus=False
     tmanDescr = tankman.descriptor
     skills = tmanDescr.skills[:]
     lastSkillLevel = tmanDescr.lastSkillLevel
-    bonusSkillsLevels = [ lvl for lvl in tmanDescr.bonusSkillsLevels ]
+    bonusSkillsLevels = list(tmanDescr.bonusSkillsLevels)
     rolesBonusSkills = {}
-    for role, bonusSkills in tankman.bonusSkills.iteritems():
+    for role, bonusSkills in viewitems(tankman.bonusSkills):
         rolesBonusSkills[role] = [ bonusSkill.name for bonusSkill in bonusSkills if bonusSkill ]
 
     if isBonus and skill.roleType in rolesBonusSkills:
@@ -90,7 +92,7 @@ def getMaxSkillsEffAndLikeOwnVehTman(tankman, tankmanVehicle, itemsFactory, remo
     if tankmanVehicle:
         _, vehicleTypeID = tankmanVehicle.descriptor.type.id
     rolesBonusSkills = {}
-    for role, bonusSkills in tankman.bonusSkills.iteritems():
+    for role, bonusSkills in viewitems(tankman.bonusSkills):
         rolesBonusSkills[role] = [ skill.name for skill in bonusSkills if skill and not (removeSkillCopies and skill.name in tmanDescr.skills) ]
 
     skilledTman = itemsFactory.createTankman(generateCompactDescr(tmanDescr.getPassport(), vehicleTypeID, tmanDescr.role, tmanDescr.roleLevel, tmanDescr.skills[:], tmanDescr.lastSkillLevel, skillsEfficiencyXP=MAX_SKILLS_EFFICIENCY_XP, rolesBonusSkills=rolesBonusSkills), vehicle=tankmanVehicle, vehicleSlotIdx=tankman.vehicleSlotIdx, bonusSkillsLevels=[
@@ -103,7 +105,7 @@ def getVehicleWithSkilledTman(skilledTman, tankman, tankmanVehicle, skillName=''
     if skillName in COMMON_SKILLS:
         newVehicle.crew = newVehicle.getCrewWithSkills([skillName])
     else:
-        crewItems = list()
+        crewItems = []
         skilledTmanDescr = tankman.descriptor
         for slotIdx, tman in newVehicle.crew:
             if tman and tman.descriptor.role == skilledTmanDescr.role:

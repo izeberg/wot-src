@@ -1,6 +1,8 @@
+from __future__ import absolute_import
 import logging
 from collections import OrderedDict
 from enum import Enum
+from future.utils import listvalues
 from typing import TYPE_CHECKING
 from gui.game_control.wotlda.loadout_model import BaseOptDeviceLoadoutModel
 from gui.goodies.demount_kit import isDemountKitApplicableTo, getDemountKitForOptDevice
@@ -116,7 +118,7 @@ class OptDevicesDataProvider(BaseDataProvider):
         return
 
     def setValuesFromCurrentPreset(self):
-        devices = self.__optDevicesPresets.values()[self.currentPresetIndex]
+        devices = listvalues(self.__optDevicesPresets)[self.currentPresetIndex]
         self.__installOptDevices(devices)
 
     def revertChangesFromSelectedPreset(self):
@@ -136,7 +138,7 @@ class OptDevicesDataProvider(BaseDataProvider):
         self.currentPresetIndex = presetIndex
 
     def swapSlots(self, firstSlot, secondSlot):
-        presetItems = self.__optDevicesPresets.values()[self.currentPresetIndex]
+        presetItems = listvalues(self.__optDevicesPresets)[self.currentPresetIndex]
         presetItems[firstSlot], presetItems[secondSlot] = presetItems[secondSlot], presetItems[firstSlot]
         self.presets = self.__getPresetsInfo()
 
@@ -150,12 +152,12 @@ class OptDevicesDataProvider(BaseDataProvider):
     def getCurrentPresetItemsIds(self):
         if self.isProposalDisabled():
             return []
-        return [ optDevice.intCD for optDevice in self.__optDevicesPresets.values()[self.currentPresetIndex] ]
+        return [ optDevice.intCD for optDevice in listvalues(self.__optDevicesPresets)[self.currentPresetIndex] ]
 
     def _getPresetDataForApplying(self):
         data = super(OptDevicesDataProvider, self)._getPresetDataForApplying()
-        demountInfo = self.__optDevicesForDemount.values()[self.currentPresetIndex]
-        data.update({'optDevices': self.__optDevicesPresets.values()[self.currentPresetIndex], 
+        demountInfo = listvalues(self.__optDevicesForDemount)[self.currentPresetIndex]
+        data.update({'optDevices': listvalues(self.__optDevicesPresets)[self.currentPresetIndex], 
            'demountByDemountKit': demountInfo.byDemountKit, 
            'demountForFree': demountInfo.forFree})
         return data
@@ -170,7 +172,7 @@ class OptDevicesDataProvider(BaseDataProvider):
         standardPreset = self.__optDevicesPresets[OptDevicesPresetType.STANDARD]
         if not standardPreset:
             return True
-        return any([ device1.intCD != device2.intCD for device1, device2 in zip(standardPreset, optDevices) ])
+        return any(device1.intCD != device2.intCD for device1, device2 in zip(standardPreset, optDevices))
 
     def __isStandardPresetNeeded(self, optDevices):
         return len(optDevices) == self.__optDevicesCapacity and all(optDevices)
@@ -223,7 +225,7 @@ class OptDevicesDataProvider(BaseDataProvider):
         return SlotInfo(storedItemsCount=optDeviceInventoryCount, installedItemsCount=optDeviceOnVehicleCount, itemPrice=itemPrice)
 
     def __isOptDevicesPresetInstalled(self, optDevices):
-        return all([ self.__installedOptDevices.containsIntCD(optDevice.intCD) for optDevice in optDevices ])
+        return all(self.__installedOptDevices.containsIntCD(optDevice.intCD) for optDevice in optDevices)
 
     def __getOptDevices(self, criteria):
         return self.__itemsCache.items.getItems(GUI_ITEM_TYPE.OPTIONALDEVICE, criteria=criteria, nationID=self.vehicle.nationID).values()

@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import viewitems
 from frameworks.wulf import ViewSettings, WindowFlags
 from gui.impl import backport
 from gui.impl.gen import R
@@ -44,7 +46,7 @@ class DedicationRewardView(ViewImpl):
         rewards = []
         for bonus in bonuses:
             items = []
-            for key, value in bonus.iteritems():
+            for key, value in viewitems(bonus):
                 items.extend(getNonQuestBonuses(key, value))
 
             rewards.extend(items)

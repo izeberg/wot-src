@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+		<node>
+			<identifier>nodes_01</identifier>
+			<transform>
+				<row0>1.000000 0.000000 0.000000</row0>
+				<row1>0.000000 1.000000 0.000000</row1>
+				<row2>0.000000 0.000000 1.000000</row2>
+				<row3>0.000000 0.000000 0.000000</row3>
+			</transform>
+			<node>
+				<identifier>static</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.000000 0.000000 0.000000</row3>
+				</transform>
+				<node>
+					<identifier>door_L</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 1.000000</row2>
+						<row3>-0.110445 0.187640 0.000000</row3>
+					</transform>
+					<node>
+						<identifier>door_L_BlendBone</identifier>
+						<transform>
+							<row0>1.000000 0.000000 0.000000</row0>
+							<row1>0.000000 1.000000 0.000000</row1>
+							<row2>0.000000 0.000000 -1.000000</row2>
+							<row3>0.110445 -0.187640 0.000000</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>door_R</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 1.000000</row2>
+						<row3>0.110445 0.187640 0.000000</row3>
+					</transform>
+					<node>
+						<identifier>door_R_BlendBone</identifier>
+						<transform>
+							<row0>1.000000 0.000000 0.000000</row0>
+							<row1>0.000000 1.000000 0.000000</row1>
+							<row2>0.000000 0.000000 -1.000000</row2>
+							<row3>-0.110445 -0.187640 0.000000</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>spring</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 1.000000</row2>
+						<row3>0.000000 0.150000 -0.000000</row3>
+					</transform>
+					<node>
+						<identifier>body</identifier>
+						<transform>
+							<row0>1.000000 0.000000 0.000000</row0>
+							<row1>0.000000 1.000000 0.000000</row1>
+							<row2>0.000000 0.000000 1.000000</row2>
+							<row3>-0.000000 0.120932 -0.000000</row3>
+						</transform>
+						<node>
+							<identifier>arm_L</identifier>
+							<transform>
+								<row0>0.000000 1.000000 0.000000</row0>
+								<row1>-1.000000 0.000000 0.000000</row1>
+								<row2>0.000000 0.000000 1.000000</row2>
+								<row3>-0.066138 0.132636 -0.005776</row3>
+							</transform>
+							<node>
+								<identifier>arm_L_BlendBone</identifier>
+								<transform>
+									<row0>0.000000 -1.000000 0.000000</row0>
+									<row1>1.000000 0.000000 0.000000</row1>
+									<row2>0.000000 0.000000 -1.000000</row2>
+									<row3>-0.403569 -0.066138 0.005776</row3>
+								</transform>
+							</node>
+						</node>
+						<node>
+							<identifier>arm_R</identifier>
+							<transform>
+								<row0>0.000000 -1.000000 0.000000</row0>
+								<row1>-1.000000 0.000000 0.000000</row1>
+								<row2>-0.000000 -0.000000 -1.000000</row2>
+								<row3>0.066138 0.132637 -0.005776</row3>
+							</transform>
+							<node>
+								<identifier>arm_R_BlendBone</identifier>
+								<transform>
+									<row0>0.000000 -1.000000 -0.000000</row0>
+									<row1>-1.000000 0.000000 0.000000</row1>
+									<row2>0.000000 -0.000000 1.000000</row2>
+									<row3>0.403569 0.066138 -0.005776</row3>
+								</transform>
+							</node>
+						</node>
+						<node>
+							<identifier>neck</identifier>
+							<transform>
+								<row0>1.000000 0.000000 0.000000</row0>
+								<row1>0.000000 1.000000 0.000000</row1>
+								<row2>0.000000 0.000000 1.000000</row2>
+								<row3>-0.000000 0.135335 -0.000000</row3>
+							</transform>
+							<node>
+								<identifier>head</identifier>
+								<transform>
+									<row0>1.000000 0.000000 0.000000</row0>
+									<row1>0.000000 1.000000 0.000000</row1>
+									<row2>0.000000 0.000000 1.000000</row2>
+									<row3>0.000000 0.117757 0.000000</row3>
+								</transform>
+								<node>
+									<identifier>hat_B</identifier>
+									<transform>
+										<row0>-0.947085 -0.207282 -0.245080</row0>
+										<row1>0.299072 -0.847112 -0.439268</row1>
+										<row2>-0.116558 -0.489321 0.864280</row2>
+										<row3>-0.011246 0.080653 -0.068904</row3>
+									</transform>
+									<node>
+										<identifier>hat_B_BlendBone</identifier>
+										<transform>
+											<row0>-0.947085 0.299073 -0.116558</row0>
+											<row1>-0.207282 -0.847112 -0.489321</row1>
+											<row2>0.245080 0.439268 -0.864280</row2>
+											<row3>0.097801 0.485325 0.354122</row3>
+										</transform>
+									</node>
+								</node>
+								<node>
+									<identifier>hat_L</identifier>
+									<transform>
+										<row0>0.761376 -0.648307 0.002211</row0>
+										<row1>0.607808 0.712619 -0.350347</row1>
+										<row2>0.225556 0.268089 0.936618</row2>
+										<row3>-0.062225 0.074534 -0.007663</row3>
+									</transform>
+									<node>
+										<identifier>hat_L_BlendBone</identifier>
+										<transform>
+											<row0>0.761376 0.607808 0.225556</row0>
+											<row1>-0.648307 0.712619 0.268089</row1>
+											<row2>-0.002211 0.350347 -0.936618</row2>
+											<row3>0.435443 -0.391408 -0.139254</row3>
+										</transform>
+									</node>
+								</node>
+								<node>
+									<identifier>hat_R</identifier>
+									<transform>
+										<row0>0.458919 0.843968 0.277690</row0>
+										<row1>0.599867 -0.524878 0.603873</row1>
+										<row2>0.655403 -0.110551 -0.747145</row2>
+										<row3>0.028402 0.088711 0.016844</row3>
+									</transform>
+									<node>
+										<identifier>hat_R_BlendBone</identifier>
+										<transform>
+											<row0>0.458919 0.599867 0.655403</row0>
+											<row1>0.843968 -0.524878 -0.110551</row1>
+											<row2>-0.277690 -0.603873 0.747145</row2>
+											<row3>-0.534841 0.294402 0.061709</row3>
+										</transform>
+									</node>
+								</node>
+								<node>
+									<identifier>head_BlendBone</identifier>
+									<transform>
+										<row0>1.000000 0.000000 0.000000</row0>
+										<row1>0.000000 1.000000 0.000000</row1>
+										<row2>0.000000 0.000000 -1.000000</row2>
+										<row3>0.000000 -0.524024 0.000000</row3>
+									</transform>
+								</node>
+							</node>
+							<node>
+								<identifier>neck_BlendBone</identifier>
+								<transform>
+									<row0>1.000000 0.000000 0.000000</row0>
+									<row1>0.000000 1.000000 0.000000</row1>
+									<row2>0.000000 0.000000 -1.000000</row2>
+									<row3>0.000000 -0.406267 0.000000</row3>
+								</transform>
+							</node>
+						</node>
+						<node>
+							<identifier>body_BlendBone</identifier>
+							<transform>
+								<row0>1.000000 0.000000 0.000000</row0>
+								<row1>0.000000 1.000000 0.000000</row1>
+								<row2>0.000000 0.000000 -1.000000</row2>
+								<row3>0.000000 -0.270932 0.000000</row3>
+							</transform>
+						</node>
+					</node>
+					<node>
+						<identifier>spring_BlendBone</identifier>
+						<transform>
+							<row0>1.000000 0.000000 0.000000</row0>
+							<row1>0.000000 1.000000 0.000000</row1>
+							<row2>0.000000 0.000000 -1.000000</row2>
+							<row3>0.000000 -0.150000 0.000000</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>static_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>0.000000 0.000000 0.000000</row3>
+					</transform>
+				</node>
+			</node>
+		</node>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>door_L_BlendBone</node>
+		<node>door_R_BlendBone</node>
+		<node>body_BlendBone</node>
+		<node>neck_BlendBone</node>
+		<node>arm_R_BlendBone</node>
+		<node>arm_L_BlendBone</node>
+		<node>hat_L_BlendBone</node>
+		<node>hat_R_BlendBone</node>
+		<node>hat_B_BlendBone</node>
+		<node>head_BlendBone</node>
+		<node>static_BlendBone</node>
+		<node>spring_BlendBone</node>
+		<geometry>
+			<vertices>attachmentShape.vertices</vertices>
+			<primitive>attachmentShape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>Jack_in_the_box_mat_skinned</identifier>
+					<fx>shaders/std_effects/PBS_tank_skinned.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						diffuseMap
+						<Texture>content/3D_Customization/Cus_204_Jack_in_the_box/Cus_204_Jack_in_the_box_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/3D_Customization/Cus_204_Jack_in_the_box/Cus_204_Jack_in_the_box_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/3D_Customization/Cus_204_Jack_in_the_box/Cus_204_Jack_in_the_box_ANM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>content/3D_Customization/Cus_204_Jack_in_the_box/Cus_204_Jack_in_the_box_AO.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>0.000000 0.282344 0.015439</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<constraints/>
+	<boundingBox>
+		<min>-0.212399 -0.100000 -0.144000</min>
+		<max>0.212399 0.664688 0.113122</max>
+	</boundingBox>
+	<geometrySize>260880</geometrySize>
+</root>

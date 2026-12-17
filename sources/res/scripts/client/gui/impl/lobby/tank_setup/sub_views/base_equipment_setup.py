@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from functools import partial
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.tank_setup.sub_views.base_setup_model import BaseSetupModel

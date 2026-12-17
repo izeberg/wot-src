@@ -220,15 +220,6 @@ class Shop(object):
     def getPaidRemovalCost(self, callback):
         self.__getValue('paidRemovalCost', callback)
 
-    def getCamouflageCost(self, callback):
-        self.__getValue('camouflageCost', callback)
-
-    def getPlayerEmblemCost(self, callback):
-        self.__getValue('playerEmblemCost', callback)
-
-    def getPlayerInscriptionCost(self, callback):
-        self.__getValue('playerInscriptionCost', callback)
-
     def buy(self, itemTypeIdx, nationIdx, itemShopID, count, goldForCredits, callback):
         if self.__ignore:
             if callback is not None:

@@ -45,12 +45,6 @@ def getComp7FightBtnTooltipData(result, isInSquad):
     elif restriction == PRE_QUEUE_RESTRICTION.QUALIFICATION_RESULTS_PROCESSING:
         header = backport.text(resShortCut.comp7QualificationCalculation.header())
         body = backport.text(resShortCut.comp7QualificationCalculation.body())
-    elif restriction == PRE_QUEUE_RESTRICTION.MODE_NOT_SET:
-        header = backport.text(resShortCut.comp7NotSet.header())
-        body = backport.text(resShortCut.comp7NotSet.body())
-    elif restriction == PRE_QUEUE_RESTRICTION.MODE_NOT_AVAILABLE:
-        header = backport.text(resShortCut.comp7Disabled.header())
-        body = backport.text(resShortCut.comp7Disabled.body())
     elif restriction == PRE_QUEUE_RESTRICTION.MODE_OFFLINE:
         header = backport.text(resShortCut.comp7Offline.header())
         body = backport.text(resShortCut.comp7Offline.body())

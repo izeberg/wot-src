@@ -70,6 +70,22 @@ def showMetaIntroView(forceOpen=True, parent=None, lsController=None):
     wnd.load()
 
 
+@dependency.replace_none_kwargs(lsController=ILSController)
+def isWelcomeScreenPending(lsController=None):
+    return lsController.isWelcomeScreenEnabled() and not getSettings(AccountSettingsKeys.WELCOME_SCREEN_SHOWED)
+
+
+def showWelcomeScreenView(parent=None):
+    from last_stand.gui.impl.lobby.welcome_screen_view import WelcomeScreenWindow
+    layoutID = R.views.last_stand.mono.lobby.welcome_screen()
+    if not isWelcomeScreenPending():
+        return
+    if isViewLoaded(layoutID):
+        return
+    wnd = WelcomeScreenWindow(parent)
+    wnd.load()
+
+
 def showVehiclePreview(**kwargs):
     kwargs.update({'isHiddenMenu': True})
     from last_stand.gui.impl.lobby.states import LastStandVehiclePreviewState

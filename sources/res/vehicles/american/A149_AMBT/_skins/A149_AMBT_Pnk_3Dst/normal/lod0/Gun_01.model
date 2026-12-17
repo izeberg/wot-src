@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/american/A149_AMBT/_skins/A149_AMBT_Pnk_3Dst/normal/lod1/Gun_01</parent>
+	<extent>32.000000</extent>
+	<visibilityBox>
+		<min>-0.497818 -0.260846 -0.129770</min>
+		<max>0.505701 0.601053 4.715713</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/american/A149_AMBT/_skins/A149_AMBT_Pnk_3Dst/normal/lod0/Gun_01</nodefullVisual>
+</root>

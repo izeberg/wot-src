@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import viewitems
 from typing import Dict
 from frameworks.wulf import ViewSettings
 from gui.impl.dialogs.dialog_template_button import MonoButtonTemplate
@@ -58,14 +60,14 @@ class BaseDialog(FullScreenDialogBaseView):
         with self.viewModel.transaction() as (vm):
             content = vm.getContent()
             content.clear()
-            for key, value in self._contentParams.iteritems():
+            for key, value in viewitems(self._contentParams):
                 content.set(key, value)
 
     def _dumpResourcesParams(self):
         with self.viewModel.transaction() as (vm):
             resources = vm.getResources()
             resources.clear()
-            for key, value in self._resourcesParams.iteritems():
+            for key, value in viewitems(self._resourcesParams):
                 resources.set(key, value)
 
     def _setButtons(self):

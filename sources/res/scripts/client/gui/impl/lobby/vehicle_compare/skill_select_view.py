@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from copy import deepcopy
 import typing
 from constants import NEW_PERK_SYSTEM as NPS
@@ -19,6 +20,7 @@ from gui.shared.gui_items.Tankman import crewMemberRealSkillLevel
 from gui.shared.view_helpers.blur_manager import CachedBlur
 from helpers import dependency
 from items.components.skills_constants import COMMON_ROLE, SKILLS_BY_ROLES, COMMON_SKILLS
+from math_common import decimal_round
 from skeletons.gui.app_loader import IAppLoader
 from skeletons.gui.shared import IItemsCache
 from PlayerEvents import g_playerEvents
@@ -118,7 +120,7 @@ class SkillSelectView(ViewImpl):
             if tooltipId == TooltipConstants.SKILL:
                 skillName = str(event.getArgument('skillName'))
                 roleName = str(event.getArgument('roleName'))
-                level = round(crewMemberRealSkillLevel(self.__skillsManager.getVehicle(), skillName), 2)
+                level = decimal_round(crewMemberRealSkillLevel(self.__skillsManager.getVehicle(), skillName), 2)
                 args = [skillName, roleName, None, level]
                 self.__toolTipMgr.onCreateWulfTooltip(TOOLTIPS_CONSTANTS.CREW_PERK_GF, args, event.mouse.positionX, event.mouse.positionY, parent=self.getParentWindow())
                 return TOOLTIPS_CONSTANTS.CREW_PERK_GF

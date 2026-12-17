@@ -71,6 +71,10 @@
 						phaseMap
 						<Texture>particles/content_deferred/GFX_models/GFX_textures/Masks/wt_animation_02.dds</Texture>
 					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
 				</material>
 				<groupOrigin>-0.164702 3.034450 -0.328264</groupOrigin>
 			</primitiveGroup>

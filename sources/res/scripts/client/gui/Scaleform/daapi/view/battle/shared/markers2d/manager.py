@@ -24,6 +24,8 @@ from skeletons.gui.battle_session import IBattleSessionProvider
 from soft_exception import SoftException
 _logger = logging.getLogger(__name__)
 _STICKY_MARKER_RADIUS_SCALE = 0.7
+_NO_AIMED_MARKER = (
+ INVALID_MARKER_ID, MarkerType.INVALID_MARKER_TYPE, INVALID_MARKER_SUBTYPE)
 
 class MarkersManager(ExternalFlashComponent, VehicleMarkersManagerMeta, plugins.IMarkersManager, CallbackDelayer):
     MARKERS_MANAGER_SWF = 'battleVehicleMarkersApp.swf'
@@ -64,8 +66,12 @@ class MarkersManager(ExternalFlashComponent, VehicleMarkersManagerMeta, plugins.
 
     @property
     def _isMarkerHoveringEnabled(self):
+        return self.__isIBCEnabled and self._isMarkerAimingEnabled
+
+    @property
+    def _isMarkerAimingEnabled(self):
         sessionProvider = dependency.instance(IBattleSessionProvider)
-        return self.__isIBCEnabled and not sessionProvider.getCtx().isPlayerObserver()
+        return not sessionProvider.getCtx().isPlayerObserver()
 
     def setScaleProps(self, minScale=40, maxScale=100, defScale=100, speed=3.0):
         self.__canvas.scaleProperties = (
@@ -181,22 +187,9 @@ class MarkersManager(ExternalFlashComponent, VehicleMarkersManagerMeta, plugins.
         self.__removeCanvas()
 
     def getCurrentlyAimedAtMarkerIDAndType(self):
-        if not self._isMarkerHoveringEnabled:
-            return (INVALID_MARKER_ID, MarkerType.INVALID_MARKER_TYPE, INVALID_MARKER_SUBTYPE)
-        else:
-            aimedAtMarkerID = self.__canvas.getAimedAtMarker()
-            if aimedAtMarkerID is None:
-                return (INVALID_MARKER_ID, MarkerType.INVALID_MARKER_TYPE, INVALID_MARKER_SUBTYPE)
-            for pluginName in self.__plugins:
-                plugin = self.__plugins.getPlugin(pluginName)
-                if plugin is None:
-                    continue
-                targetID = plugin.getTargetIDFromMarkerID(aimedAtMarkerID)
-                if targetID > -1:
-                    return (targetID, plugin.getMarkerType(aimedAtMarkerID), plugin.getMarkerSubtype(targetID))
-
-            return (
-             INVALID_MARKER_ID, MarkerType.INVALID_MARKER_TYPE, INVALID_MARKER_SUBTYPE)
+        if not self.__isIBCEnabled:
+            return _NO_AIMED_MARKER
+        return self.__resolveAimedAtMarker()
 
     def createExternalComponent(self):
         super(MarkersManager, self).createExternalComponent()
@@ -275,9 +268,27 @@ class MarkersManager(ExternalFlashComponent, VehicleMarkersManagerMeta, plugins.
         self.delayCallback(0.0, self.__markerWasHovered, isHovered)
 
     def __markerWasHovered(self, isHovered):
-        targetID, _, _ = self.getCurrentlyAimedAtMarkerIDAndType()
+        targetID, markerType, markerSubtype = self.__resolveAimedAtMarker()
         if self.guiSessionProvider.shared.spectator:
-            self.guiSessionProvider.shared.spectator.markerWasHovered(isHovered, targetID)
+            self.guiSessionProvider.shared.spectator.markerWasHovered(isHovered, targetID if self.__isIBCEnabled else INVALID_MARKER_ID)
+        self.fireEvent(MarkersManagerEvent(MarkersManagerEvent.AIMED_AT_MARKER_CHANGED, self, (targetID, markerType, markerSubtype)), EVENT_BUS_SCOPE.BATTLE)
+
+    def __resolveAimedAtMarker(self):
+        if not self._isMarkerAimingEnabled or self.__canvas is None or self.__plugins is None:
+            return _NO_AIMED_MARKER
+        aimedAtMarkerID = self.__canvas.getAimedAtMarker()
+        if aimedAtMarkerID is None:
+            return _NO_AIMED_MARKER
+        else:
+            for pluginName in self.__plugins:
+                plugin = self.__plugins.getPlugin(pluginName)
+                if plugin is None:
+                    continue
+                targetID = plugin.getTargetIDFromMarkerID(aimedAtMarkerID)
+                if targetID > -1:
+                    return (targetID, plugin.getMarkerType(aimedAtMarkerID), plugin.getMarkerSubtype(targetID))
+
+            return _NO_AIMED_MARKER
 
     def __createPlugins(self, arenaVisitor):
         setup = self._setupPlugins(arenaVisitor)

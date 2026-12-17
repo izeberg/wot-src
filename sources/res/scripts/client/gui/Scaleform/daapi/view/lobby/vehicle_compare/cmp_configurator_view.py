@@ -389,6 +389,7 @@ class VehicleCompareConfiguratorView(VehicleCompareConfiguratorViewMeta):
 
 
 class VehicleCompareConfiguratorMain(LobbySubView, VehicleCompareConfiguratorMainMeta):
+    __background_alpha__ = 1.0
     itemsCache = dependency.descriptor(IItemsCache)
     comparisonBasket = dependency.descriptor(IVehicleComparisonBasket)
     uiLoader = dependency.descriptor(IGuiLoader)

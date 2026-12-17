@@ -55,6 +55,10 @@
 						destBlend
 						<Int>2</Int>
 					</property>
+					<property>
+						g_enableEnvMultiplier
+						<Bool>true</Bool>
+					</property>
 				</material>
 				<groupOrigin>-0.911302 2.597922 0.578107</groupOrigin>
 			</primitiveGroup>

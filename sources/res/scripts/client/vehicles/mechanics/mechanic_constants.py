@@ -16,13 +16,17 @@ VEHICLE_MECHANIC_DYN_COMPONENT_NAMES = {VehicleMechanic.ACCURACY_STACKS: 'accura
    VehicleMechanic.HEATING_ZONES_GUN: 'heatingZonesGunComponent', 
    VehicleMechanic.IMPROVED_RAMMING: 'improvedRammingController', 
    VehicleMechanic.LOW_CHARGE_SHOT: 'lowChargeShotController', 
+   VehicleMechanic.MOBILITY_RAMMING: 'mobilityRammingController', 
+   VehicleMechanic.MOBILITY_RAMMING_MARK: 'mobilityRammingMark', 
    VehicleMechanic.OVERHEAT_GUN: 'overheatGunComponent', 
    VehicleMechanic.OVERHEAT_STACKS: 'overheatStacksController', 
    VehicleMechanic.PILLBOX_SIEGE_MODE: 'pillboxSiegeComponent', 
    VehicleMechanic.POWER_MODE: 'powerModeController', 
    VehicleMechanic.PROPELLANT_GUN: 'propellantGunController', 
    VehicleMechanic.RECHARGEABLE_NITRO: 'rechargeableNitroController', 
+   VehicleMechanic.REPLACEABLE_STACKS: 'replaceableStacksController', 
    VehicleMechanic.ROCKET_ACCELERATION: 'rocketAccelerationController', 
+   VehicleMechanic.SELF_HP_RECOVERY: 'selfHPRecoveryController', 
    VehicleMechanic.SHELL_CALIBRATION: 'ShellCalibrationController', 
    VehicleMechanic.SHELL_PARAMS_SWITCHER: 'shellParamsSwitcherController', 
    VehicleMechanic.SIGHT_POINTER: 'sightPointerComponent', 
@@ -34,7 +38,8 @@ VEHICLE_MECHANIC_DYN_COMPONENT_NAMES = {VehicleMechanic.ACCURACY_STACKS: 'accura
    VehicleMechanic.TARGET_DESIGNATOR: 'targetDesignatorController', 
    VehicleMechanic.TEMPERATURE_GUN: 'temperatureGunController', 
    VehicleMechanic.TWIN_GUN: 'twinGunController', 
-   VehicleMechanic.WHEELED_DASH: 'wheeledDashController'}
+   VehicleMechanic.WHEELED_DASH: 'wheeledDashController', 
+   VehicleMechanic.MENACING_GAZE: 'menacingGazeController'}
 TRACKABLE_VEHICLE_MECHANICS = frozenset(m for m in ALL_VEHICLE_MECHANIC_KEYS if m.mechanic in VEHICLE_MECHANIC_DYN_COMPONENT_NAMES)
 VEHICLE_MECHANIC_TAGS = {VehicleMechanic.ROCKET_ACCELERATION: 'rocketAcceleration', 
    VehicleMechanic.DUAL_ACCURACY: 'dualAccuracy', 
@@ -63,6 +68,8 @@ VEHICLE_MECHANIC_USED_COMMANDS = {VehicleMechanicKeys.AUTORELOADER_SURGE: (
                                        VehicleMechanicCommand.ACTIVATE,), 
    VehicleMechanicKeys.CONCENTRATION_MODE: (
                                           VehicleMechanicCommand.ACTIVATE,), 
+   VehicleMechanicKeys.MOBILITY_RAMMING: (
+                                        VehicleMechanicCommand.ACTIVATE,), 
    VehicleMechanicKeys.PILLBOX_SIEGE_MODE: (
                                           VehicleMechanicCommand.PREPARING, VehicleMechanicCommand.CANCELLED,
                                           VehicleMechanicCommand.ACTIVATE, VehicleMechanicCommand.ALTERNATIVE_ACTIVATE), 
@@ -70,6 +77,9 @@ VEHICLE_MECHANIC_USED_COMMANDS = {VehicleMechanicKeys.AUTORELOADER_SURGE: (
                                       VehicleMechanicCommand.ACTIVATE,), 
    VehicleMechanicKeys.RECHARGEABLE_NITRO: (
                                           VehicleMechanicCommand.ACTIVATE, VehicleMechanicCommand.DEACTIVATE), 
+   VehicleMechanicKeys.SELF_HP_RECOVERY: (
+                                        VehicleMechanicCommand.ACTIVATE, VehicleMechanicCommand.PREPARING, VehicleMechanicCommand.CANCELLED,
+                                        VehicleMechanicCommand.DEACTIVATE), 
    VehicleMechanicKeys.SIGHT_POINTER: (
                                      VehicleMechanicCommand.ACTIVATE, VehicleMechanicCommand.DEACTIVATE), 
    VehicleMechanicKeys.SHELL_PARAMS_SWITCHER: (
@@ -85,4 +95,6 @@ VEHICLE_MECHANIC_USED_COMMANDS = {VehicleMechanicKeys.AUTORELOADER_SURGE: (
    VehicleMechanicKeys.TARGET_DESIGNATOR: (
                                          VehicleMechanicCommand.ACTIVATE,), 
    VehicleMechanicKeys.WHEELED_DASH: (
-                                    VehicleMechanicCommand.ACTIVATE,)}
+                                    VehicleMechanicCommand.ACTIVATE,), 
+   VehicleMechanicKeys.MENACING_GAZE: (
+                                     VehicleMechanicCommand.ACTIVATE,)}

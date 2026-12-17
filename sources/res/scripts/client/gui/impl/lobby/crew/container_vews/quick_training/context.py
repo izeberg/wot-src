@@ -1,3 +1,4 @@
+from __future__ import absolute_import, division
 import typing
 from gui.impl.auxiliary.crew_books_helper import crewBooksViewedCache
 from gui.impl.gen.view_models.views.lobby.crew.crew_constants import CrewConstants
@@ -15,6 +16,7 @@ from gui.shared.utils.requesters import REQ_CRITERIA
 from helpers import dependency
 from items.components.crew_books_constants import CREW_BOOK_RARITY
 from items.tankmen import MAX_SKILLS_EFFICIENCY, MAX_SKILL_LEVEL
+from math_common import round_py2_style_int
 from shared_utils import first
 from skeletons.gui.lobby_context import ILobbyContext
 if typing.TYPE_CHECKING:
@@ -170,7 +172,8 @@ class QuickTrainingViewContext(TankmanContext):
         if not self.tankman:
             return True
         aquiringPersonalXp, aquiringCommonXp = self._selectionData.getAllAquiringBooksXpValue()
-        return self.tankman.isMaxSkillEfficiency and not self.tankman.descriptor.isMaxSkillXp() and not (self._selectionData.freeXp == 0 and self.tankman.descriptor.isMaxSkillXp(aquiringPersonalXp + aquiringCommonXp))
+        tankmanDescr = self.tankman.descriptor
+        return self.tankman.isMaxSkillEfficiency and not tankmanDescr.isMaxSkillXp() and not (self._selectionData.freeXp == 0 and tankmanDescr.isMaxSkillXp(aquiringPersonalXp + aquiringCommonXp))
 
     @property
     def canCurrentTankmanUsePersonalBook(self):
@@ -247,7 +250,7 @@ class QuickTrainingViewContext(TankmanContext):
 
     @property
     def xpConversionDiscount(self):
-        return int(round(abs(1 - float(self.xpDefaultConversionRate) / self.xpDiscountConversionRate) * 100))
+        return round_py2_style_int(abs(1 - float(self.xpDefaultConversionRate) / self.xpDiscountConversionRate) * 100)
 
     @property
     def hiddenShopItems(self):
@@ -331,7 +334,7 @@ class QuickTrainingViewContext(TankmanContext):
 
     def __getCurrentVehicle(self):
         if self._vehicleID == NO_VEHICLE_ID or self.isSingleTankman:
-            self._vehicleID = self.tankman.vehicleNativeDescr.type.compactDescr
+            self._vehicleID = self.tankman.vehicleNativeVehType.compactDescr
             self._vehicle = self.itemsCache.items.getItemByCD(self._vehicleID)
         else:
             self._vehicle = self.itemsCache.items.getVehicle(self._vehicleID)

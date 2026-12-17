@@ -2,29 +2,37 @@ from __future__ import absolute_import, division
 import typing
 from builtins import map
 from collections import defaultdict
-from future.utils import iteritems, itervalues, viewkeys
+from enum import Enum
 from operator import itemgetter
+from future.utils import iteritems, itervalues, viewkeys
 from past.utils import old_div
 import BigWorld
+from gui.impl import backport
 from gui.shared.formatters import text_styles
 from gui.shared.gui_items import KPI
 from gui.shared.gui_items.Tankman import crewMemberRealSkillLevel
 from gui.shared.items_parameters import isTemperatureGun
 from gui.shared.items_parameters.params_constants import MODULES
 from helpers import dependency
-from items import utils, tankmen, getTypeOfCompactDescr
+from items import getTypeOfCompactDescr, tankmen, utils
 from items.attributes_helpers import AggregatedCollectorHelper
 from items.components.shared_components import LowChargeShotParams, ShellCalibrationParams
+from items.params_utils import convertModifiersList, extractModifier, getHeatedShotDispersion
 from items.vehicle_mechanics_types import VehicleMechanicKeys
 from items.vehicles import vehicleAttributeFactors
-from items.params_utils import getHeatedShotDispersion, convertModifiersList, extractModifier
+from math_common import round_py2_style_int
 from skeletons.gui.lobby_context import ILobbyContext
 from vehicles.mechanics.mechanic_helpers import getVehicleDescrMechanicParams
 if typing.TYPE_CHECKING:
     from gui.shared.gui_items.Vehicle import Vehicle
-    from items.components.shared_components import ShellSwitcherParams, BustleFeedParams
-    from items.vehicles import VehicleDescriptor, CompositeVehicleDescriptor
+    from items.components.shared_components import BustleFeedParams, ReplaceableStacksParams, ShellSwitcherParams
     from items.vehicle_items import Shell
+    from items.vehicles import CompositeVehicleDescriptor, VehicleDescriptor
+
+class ReplaceableStacksBonus(Enum):
+    DAMAGE = 'damage'
+    PENETRATION = 'penetration'
+
 
 class _KpiDict(object):
 
@@ -240,6 +248,17 @@ def formatCompatibles(name, collection):
     return (', ').join([ text_styles.neutral(c) if c == name else text_styles.main(c) for c in collection ])
 
 
+def makeReplaceableStacksBonusesText(vehDescr, bonusType):
+    mechanicParams = getVehicleDescrMechanicParams(vehDescr, VehicleMechanicKeys.REPLACEABLE_STACKS)
+    if mechanicParams is None or not mechanicParams.maxStacks:
+        return
+    bonusPerStack = mechanicParams.damageBonus if bonusType == ReplaceableStacksBonus.DAMAGE else mechanicParams.penetrationBonus
+    if not bonusPerStack:
+        return
+    else:
+        return '+%s' % ('/').join(backport.getIntegralFormat(round_py2_style_int((stack + 1) * bonusPerStack)) for stack in range(mechanicParams.maxStacks))
+
+
 def getInstalledModuleVehicle(vehicleDescr, itemDescr):
     curVehicle = None
     if vehicleDescr:
@@ -318,6 +337,14 @@ def getShellParamsSwitcherModifiedShells(vehDescr):
         return mechanicParams.modifiedShells
 
 
+def getReplaceableStacksShells(vehDescr):
+    mechanicParams = getVehicleDescrMechanicParams(vehDescr, VehicleMechanicKeys.REPLACEABLE_STACKS)
+    if mechanicParams is None:
+        return ()
+    else:
+        return tuple(shot.shell.compactDescr for shot in vehDescr.gun.shots)
+
+
 def getBustleFeedModifiedShells(vehDescr):
     params = getVehicleDescrMechanicParams(vehDescr, VehicleMechanicKeys.BUSTLE_FEED)
     if params:
@@ -333,6 +360,16 @@ def getBustleFeedDamage(vehDescr, shellDescr, baseDamage):
             shellIdx = shells.index(shellDescr.compactDescr)
             return baseDamage + params.getBustleShotDamageBonusShell(shellIdx)
     return baseDamage
+
+
+def getMenacingGazeStageDamages(vehDescr, baseDamage):
+    if baseDamage is None:
+        return
+    else:
+        params = getVehicleDescrMechanicParams(vehDescr, VehicleMechanicKeys.MENACING_GAZE)
+        if params is None or not params.stages:
+            return
+        return [ round_py2_style_int(baseDamage * stage.damageFactor) for stage in params.stages ]
 
 
 def getLowChargeReloadTime(vehDescr, baseReloadSpeed):

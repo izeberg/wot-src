@@ -1747,6 +1747,8 @@ package
       
       public static const DETAILS_DOSSIER_RANDOM_MAXXP:String = "#quests:details/dossier/random/maxXP";
       
+      public static const DETAILS_DOSSIER_RANDOM_BATTLESCOUNT:String = "#quests:details/dossier/random/battlesCount";
+      
       public static const DETAILS_DOSSIER_RANDOM_WINS:String = "#quests:details/dossier/random/wins";
       
       public static const DETAILS_DOSSIER_RANDOM_LOSSES:String = "#quests:details/dossier/random/losses";

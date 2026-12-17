@@ -1,8 +1,9 @@
+from __future__ import absolute_import
 import typing
-from frameworks.wulf import ViewSettings, Array
+from frameworks.wulf import ViewSettings
 from gui.impl.auxiliary.tankman_operations import packSingleRetrain
 from gui.impl.gen import R
-from gui.impl.gen.view_models.views.lobby.crew.dialogs.price_card_model import PriceCardModel, CardState
+from gui.impl.gen.view_models.views.lobby.crew.dialogs.price_card_model import CardState
 from gui.impl.gen.view_models.views.lobby.crew.dialogs.price_list_model import PriceListModel
 from gui.impl.lobby.crew.dialogs.price_cards_content.base_price_list import BasePriceList
 from gui.shared.gui_items.gui_item_economics import ItemPrice
@@ -12,6 +13,8 @@ from items.tankmen import TankmanDescr
 if typing.TYPE_CHECKING:
     from gui.shared.gui_items.Tankman import Tankman
     from gui.shared.gui_items.Vehicle import Vehicle
+    from gui.impl.gen.view_models.views.lobby.crew.dialogs.price_card_model import PriceCardModel
+    from frameworks.wulf import Array
     from skeletons.gui.shared.utils.requesters import IShopRequester
 _TOOLTIP_LOC = R.strings.tooltips.retrain.priceCard.disable
 

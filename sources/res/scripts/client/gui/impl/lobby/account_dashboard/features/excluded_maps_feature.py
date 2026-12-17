@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing, ArenaType
 from PlayerEvents import g_playerEvents
 from constants import PremiumConfigs, PREMIUM_TYPE, EMPTY_GEOMETRY_ID

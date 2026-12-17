@@ -272,7 +272,8 @@ package net.wg.gui.battle.random.views.stats.components.tabScreen
       
       public function updateStage() : void
       {
-         var _loc1_:int = this._stageWidth >> 1;
+         var _loc1_:int = 0;
+         _loc1_ = this._stageWidth >> 1;
          var _loc2_:int = 0;
          x = _loc1_;
          y = _loc2_;

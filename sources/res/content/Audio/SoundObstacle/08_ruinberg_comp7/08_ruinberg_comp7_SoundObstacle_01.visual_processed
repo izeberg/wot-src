@@ -22,13 +22,13 @@
 					<collisionFlags>255</collisionFlags>
 					<materialKind>0</materialKind>
 				</material>
-				<groupOrigin>0.735565 1.874977 42.969513</groupOrigin>
+				<groupOrigin>0.735580 1.874977 42.969498</groupOrigin>
 			</primitiveGroup>
 		</geometry>
 	</renderSet>
 	<boundingBox>
-		<min>-425.796448 -23.914928 -379.706940</min>
-		<max>427.267578 27.664883 465.645966</max>
+		<min>-425.796448 -23.914928 -379.706970</min>
+		<max>427.267609 27.664883 465.645966</max>
 	</boundingBox>
-	<geometrySize>18906</geometrySize>
+	<geometrySize>19062</geometrySize>
 </root>

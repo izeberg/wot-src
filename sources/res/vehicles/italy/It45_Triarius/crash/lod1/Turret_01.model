@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<nodefullVisual>vehicles/italy/It45_Triarius/crash/lod1/Turret_01</nodefullVisual>
+	<parent>vehicles/italy/It45_Triarius/crash/lod2/Turret_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-1.491972 -0.002095 -2.825611</min>
+		<max>1.521170 1.024065 1.270123</max>
+	</visibilityBox>
+</root>

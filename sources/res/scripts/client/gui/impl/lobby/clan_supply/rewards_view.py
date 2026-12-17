@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, SoundGroups
 from frameworks.wulf import ViewFlags, ViewSettings, WindowFlags
 from gui.impl import backport

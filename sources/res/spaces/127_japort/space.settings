@@ -145,4 +145,9 @@
 			<bitIndex>1</bitIndex>
 		</type>
 	</spaceVisibilityFlags>
+	<borderMaskOverrides>
+		<comp7>borderMask_Comp7.dds</comp7>
+	</borderMaskOverrides>
+	<isSimplifiedSHGridQualityOverridden>false</isSimplifiedSHGridQualityOverridden>
+	<overrideSimplifiedSHGridQuality>2</overrideSimplifiedSHGridQuality>
 </root>

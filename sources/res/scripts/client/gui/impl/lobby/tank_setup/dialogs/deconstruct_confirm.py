@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from itertools import chain
 from gui.impl import backport
 from gui.impl.dialogs.dialog_template import DialogTemplateView
@@ -43,7 +44,7 @@ class DeconstructMultConfirm(DialogTemplateView):
         totalCount = 0
         array.clear()
         tooltipItems = self.__tooltipCache.setdefault(ListTypes.STORAGE if isInventory else ListTypes.ON_VEHICLE, {})
-        itemsDict = dict()
+        itemsDict = {}
         for itemSpec in items:
             itemsList = itemsDict.setdefault(itemSpec.intCD, [])
             itemsList.append(itemSpec)

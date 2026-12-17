@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
+	<xmlns:xmlref>http://bwt/xmlref</xmlns:xmlref>
 	<ids>
 		<_75mm_KwK_37_L24>0</_75mm_KwK_37_L24>
 		<_50mm_KwK_39_L60>1</_50mm_KwK_39_L60>
@@ -215,8 +216,11 @@
 		<_75mm_PaK_39_L48_C>337</_75mm_PaK_39_L48_C>
 		<_7_5_cm_Stu_K_40_L_48_B>347</_7_5_cm_Stu_K_40_L_48_B>
 		<_105_mm_Rh_105_20_A>348</_105_mm_Rh_105_20_A>
+		<_150mm_KwK>349</_150mm_KwK>
 		<_88mm_KwK_36_L_56_45_01>600</_88mm_KwK_36_L_56_45_01>
 		<_76_2mm_KwK_L41_5>601</_76_2mm_KwK_L41_5>
+		<_155mm_Kanone_FH70_46>603</_155mm_Kanone_FH70_46>
+		<_10_5_cm_Waffe_1056>602</_10_5_cm_Waffe_1056>
 		<_150mm_s_I_G_33_L_11_Grille>2000</_150mm_s_I_G_33_L_11_Grille>
 		<_150mm_s_F_H_13_L_17_Grille>2001</_150mm_s_F_H_13_L_17_Grille>
 		<_150mm_s_F_H_18_L_29_5_Hummel>2002</_150mm_s_F_H_18_L_29_5_Hummel>
@@ -304,6 +308,7 @@
 		<_88mm_PaK_43_L71_StoryModeStealth>64046</_88mm_PaK_43_L71_StoryModeStealth>
 		<_88mm_PaK_43_L71_StoryModeStealth_1>64047</_88mm_PaK_43_L71_StoryModeStealth_1>
 		<_75mm_KwK45_L100_StoryModeStealth>64048</_75mm_KwK45_L100_StoryModeStealth>
+		<Gun_1_G203_E_55_id65116>65116</Gun_1_G203_E_55_id65116>
 	</ids>
 	<shared>
 		<_7.92mm_Mauser_EW_141>
@@ -20760,6 +20765,119 @@
 				</_10_5_cm_Sprgr_57>
 			</shots>
 		</_10_5_cm_Hochdruck_Panzerkanone_Muster_57_mit_Zusatzkammern>
+		<_10_5_cm_Waffe_1056>
+			<userString>#germany_vehicles:_10_5_cm_Waffe_1056</userString>
+			<shortUserString>#germany_vehicles:_10_5_cm_Waffe_1056_short</shortUserString>
+			<tags/>
+			<level>11</level>
+			<price>500000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.38
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.37
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_large</effects>
+			<reloadEffect>reload85_107</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -10 1.0 -10
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10 1.0 10
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>
+				0.96
+				<!--BW_String-->
+			</rotationSpeed>
+			<reloadTime>
+				62.58
+				<!--BW_String-->
+			</reloadTime>
+			<maxAmmo>42</maxAmmo>
+			<aimingTime>
+				10.43
+				<!--BW_String-->
+			</aimingTime>
+			<weight>100</weight>
+			<maxHealth>240</maxHealth>
+			<maxRegenHealth>120</maxRegenHealth>
+			<repairCost>11</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				1.04
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.07
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_10_5_cm_Pzgr_40_mit_Wolframkern>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1550</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>100</piercingPower>
+				</_10_5_cm_Pzgr_40_mit_Wolframkern>
+				<_10_5_cm_Gr_39_Hl_mit_Kupfereinlage>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1200</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>100</piercingPower>
+				</_10_5_cm_Gr_39_Hl_mit_Kupfereinlage>
+				<_10_5_cm_Sprgr_18_mit_Hexogenfullung>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1200</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>100</piercingPower>
+				</_10_5_cm_Sprgr_18_mit_Hexogenfullung>
+			</shots>
+		</_10_5_cm_Waffe_1056>
 		<_110mm_MGK>
 			<userString>#germany_vehicles:_110mm_MGK</userString>
 			<tags/>
@@ -26252,6 +26370,115 @@
 				</_150mm_Sprgr_G_45_E_100>
 			</shots>
 		</_150mm_KwK44_L38>
+		<_150mm_KwK>
+			<userString>#germany_vehicles:_150mm_KwK</userString>
+			<tags/>
+			<level>9</level>
+			<price>200000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.56
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.24
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>huge</recoilEffect>
+			</recoil>
+			<effects>shot_huge_mb</effects>
+			<reloadEffect>reload115_152</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -20.0 0.5 -20.0 1.0 -20.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 9.0 0.5 9.0 1.0 9.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>
+				23.625
+				<!--BW_String-->
+			</rotationSpeed>
+			<reloadTime>16</reloadTime>
+			<maxAmmo>30</maxAmmo>
+			<aimingTime>
+				2.6
+				<!--BW_String-->
+			</aimingTime>
+			<weight>3650</weight>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>100</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.42
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.12
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					4.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_150mm_Pzgr_42_B>
+					<defaultPortion>
+						0.7
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1150</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>255 235</piercingPower>
+				</_150mm_Pzgr_42_B>
+				<_150mm_Gr_39_Hl_C_B>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>770</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>320 320</piercingPower>
+				</_150mm_Gr_39_Hl_C_B>
+				<_150mm_Sprgr_45_B>
+					<defaultPortion>
+						0.3
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>770</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>85 85</piercingPower>
+				</_150mm_Sprgr_45_B>
+			</shots>
+		</_150mm_KwK>
 		<_150mm_Pak_L_44>
 			<userString>#germany_vehicles:_150mm_Pak_L_44</userString>
 			<tags/>
@@ -32542,5 +32769,215 @@
 				</_11_cm_Sprgr_67>
 			</shots>
 		</_11_cm_Hochdruck_Panzerkanone_Muster_67_mit_Zusatzkammern_Mundungsgeschwindigkeitsmessbasis_und_Zunderstellgerat>
+		<_155mm_Kanone_FH70_46>
+			<userString>#germany_vehicles:_155mm_Kanone_FH70_46</userString>
+			<tags/>
+			<level>10</level>
+			<price>300000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.56
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.4
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>huge</recoilEffect>
+			</recoil>
+			<effects>shot_huge_mb</effects>
+			<reloadEffect>reload155_170</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -20.0 1.0 -20.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10.0 1.0 10.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>
+				23.625
+				<!--BW_String-->
+			</rotationSpeed>
+			<reloadTime>
+				18.8571428571429
+				<!--BW_String-->
+			</reloadTime>
+			<maxAmmo>40</maxAmmo>
+			<aimingTime>
+				1.9
+				<!--BW_String-->
+			</aimingTime>
+			<weight>4000</weight>
+			<maxHealth>220</maxHealth>
+			<maxRegenHealth>110</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.422857142857143
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.12
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					4.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_15_5_cm_Pzgr_70_Hartkern>
+					<defaultPortion>
+						0.9
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1270</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>303 290</piercingPower>
+				</_15_5_cm_Pzgr_70_Hartkern>
+				<_15_5_cm_Hl_Gr_70>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>900</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>345 345</piercingPower>
+				</_15_5_cm_Hl_Gr_70>
+				<_15_5_cm_Sprgr_70>
+					<defaultPortion>
+						0.1
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>900</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>78 78</piercingPower>
+				</_15_5_cm_Sprgr_70>
+			</shots>
+		</_155mm_Kanone_FH70_46>
+		<Gun_1_G203_E_55_id65116>
+			<userString>Gun_1_G203_E_55_id65116</userString>
+			<description>TODO: gun Gun_1_G203_E_55_id65116 description</description>
+			<tags/>
+			<level>2</level>
+			<price>2750</price>
+			<models>
+				<undamaged>vehicles/german/G203_E_55/normal/lod0/Gun_01.model</undamaged>
+				<destroyed>vehicles/german/G203_E_55/crash/lod0/Gun_01.model</destroyed>
+				<exploded>vehicles/german/G203_E_55/crash/lod0/Gun_01.model</exploded>
+			</models>
+			<impulse>
+				0.12
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.14
+					<!--BW_String-->
+				</amplitude>
+				<backoffTime>
+					0.1
+					<!--BW_String-->
+				</backoffTime>
+				<returnTime>
+					0.1
+					<!--BW_String-->
+				</returnTime>
+			</recoil>
+			<effects>shot_large</effects>
+			<groundWave/>
+			<pitchLimits>
+				<minPitch>
+					0.0 -20.0 1.0 -20.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 5.0 1.0 5.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>
+				50.0
+				<!--BW_String-->
+			</rotationSpeed>
+			<reloadTime>
+				1.4
+				<!--BW_String-->
+			</reloadTime>
+			<maxAmmo>600</maxAmmo>
+			<aimingTime>
+				1.5
+				<!--BW_String-->
+			</aimingTime>
+			<weight>71</weight>
+			<maxHealth>30</maxHealth>
+			<maxRegenHealth>14</maxRegenHealth>
+			<repairCost>2</repairCost>
+			<invisibilityFactorAtShot>
+				0.33
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.47
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.08
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					1.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<Development_Shell>
+					<defaultPortion>
+						1.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>900</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>390</maxDistance>
+					<piercingPower>32 13</piercingPower>
+				</Development_Shell>
+			</shots>
+		</Gun_1_G203_E_55_id65116>
 	</shared>
 </root>

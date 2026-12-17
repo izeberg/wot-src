@@ -14,6 +14,7 @@ from comp7.gui.impl.lobby.comp7_helpers.comp7_shared import getRankById
 from comp7.gui.shared import event_dispatcher as comp7_events
 from comp7.helpers.comp7_server_settings import Comp7ServerSettings
 from comp7_common.comp7_constants import Configs
+from comp7_core_common.vehicle_copies import getOriginalVehicleName, makeOriginalVehicleCDs
 from comp7_common_const import Comp7QualificationState, SEASON_POINTS_ENTITLEMENTS, qualificationTokenBySeasonNumber, ratingEntNameBySeasonNumber, eliteRankEntNameBySeasonNumber, activityPointsEntNameBySeasonNumber, maxRankEntNameBySeasonNumber
 from constants import RESTRICTION_TYPE, COMP7_SCENE, ARENA_BONUS_TYPE, QUEUE_TYPE, ARENA_GUI_TYPE, ROLE_TYPE_TO_LABEL
 from disjoint_set import DisjointSet
@@ -75,6 +76,7 @@ class Comp7Controller(Notifiable, SeasonProvider, IComp7Controller, IGlobalListe
         self.__progressionDataProvider = _ProgressionDataProvider()
         self.__isHangarLoadedAfterLogin = False
         self.__vehicleCopiesInfo = DisjointSet()
+        self.__originalVehicleCDs = {}
         self.__eventsManager = em = EventManager()
         self.onStatusUpdated = Event.Event(em)
         self.onStatusTick = Event.Event(em)
@@ -361,7 +363,7 @@ class Comp7Controller(Notifiable, SeasonProvider, IComp7Controller, IGlobalListe
 
     def getRoleEquipmentKey(self, vehType):
         roleEquipmentsByVehicle = self.getModeSettings().roleEquipmentsByVehicle
-        vehName = vehType.name.split(':')[(-1)]
+        vehName = getOriginalVehicleName(vehType, self.__originalVehicleCDs)
         if vehName in roleEquipmentsByVehicle:
             return vehName
         return ROLE_TYPE_TO_LABEL[vehType.role]
@@ -551,12 +553,15 @@ class Comp7Controller(Notifiable, SeasonProvider, IComp7Controller, IGlobalListe
         return
 
     def __updateVehicleCopiesInfo(self):
+        vehicleCopiesInfo = self.__comp7Config.vehicleCopiesInfo
         dsu = self.__vehicleCopiesInfo = DisjointSet()
-        for baseCD, copiesCDs in viewitems(self.__comp7Config.vehicleCopiesInfo):
+        for baseCD, copiesCDs in viewitems(vehicleCopiesInfo):
             dsu.add(baseCD)
             for copyCD in copiesCDs:
                 dsu.add(copyCD)
                 dsu.union(baseCD, copyCD)
+
+        self.__originalVehicleCDs = makeOriginalVehicleCDs(vehicleCopiesInfo)
 
     def __clearEquipmentOverrides(self):
         for equipment, originalParams in viewitems(self.__equipmentCacheOverrides):
@@ -714,7 +719,7 @@ class _LeaderboardDataProvider(object):
     __MASTER_RANK_ID = 2
     __eventsController = dependency.descriptor(IEventBoardController)
     __comp7Controller = dependency.descriptor(IComp7Controller)
-    _OwnData = namedtuple('_OwnData', 'isSuccess, position, points, battlesCount')
+    _OwnData = namedtuple('_OwnData', 'isSuccess, position, points, battlesCount, dvsnID')
 
     def __init__(self):
         self.__lastUpdateTimestamp = 0
@@ -761,9 +766,9 @@ class _LeaderboardDataProvider(object):
                 yield self.__invalidateMetaData()
                 if position > self.__recordsCount:
                     position = None
-            callback(self._OwnData(True, position, myInfo.getP2(), myInfo.getBattlesCount()))
+            callback(self._OwnData(True, position, myInfo.getP2(), myInfo.getBattlesCount(), myInfo.getP1()))
         else:
-            callback(self._OwnData(False, None, None, None))
+            callback(self._OwnData(False, None, None, None, None))
         return
 
     @adisp.adisp_async

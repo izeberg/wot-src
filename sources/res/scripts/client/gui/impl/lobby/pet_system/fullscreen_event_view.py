@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.pet_system.fullscreen_event_view_model import FullscreenEventViewModel
 from gui.impl.lobby.pet_system.event_view import PetEvent

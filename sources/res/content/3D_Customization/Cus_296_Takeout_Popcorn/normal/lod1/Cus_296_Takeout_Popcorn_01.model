@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_296_Takeout_Popcorn/normal/lod2/Cus_296_Takeout_Popcorn_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.088892 -0.090151 -0.337210</min>
+		<max>0.109798 0.110260 0.338935</max>
+	</visibilityBox>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_296_Takeout_Popcorn/normal/lod1/Cus_296_Takeout_Popcorn_01</nodefullVisual>
+</root>

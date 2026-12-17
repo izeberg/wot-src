@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from constants import PREMIUM_TYPE
 from gui.ClientUpdateManager import g_clientUpdateManager
@@ -6,6 +7,7 @@ from gui.impl.lobby.account_dashboard.features.base import FeatureItem
 from gui.impl.wrappers.function_helpers import replaceNoneKwargsModel
 from gui.shared.event_dispatcher import showShop
 from helpers import dependency, time_utils
+from math_common import round_py2_style_int
 from skeletons.gui.game_control import IGameSessionController
 from skeletons.gui.lobby_context import ILobbyContext
 from skeletons.gui.shared import IItemsCache
@@ -88,7 +90,7 @@ class PremiumAccountFeature(FeatureItem):
 
     @staticmethod
     def __toPercents(value):
-        return int(round(value * 100))
+        return round_py2_style_int(value * 100)
 
     @staticmethod
     def __onClick():

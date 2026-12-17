@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import iteritems
 from frameworks.wulf import ViewFlags, ViewSettings, ViewStatus
 from gui.Scaleform.daapi.view.lobby.profile.sound_constants import ACHIEVEMENTS_SOUND_SPACE
 from gui.collection.account_settings import isCompletedCollectionShown, isIntroShown, isNewCollection, getLastShownCollectionBalance, resetCollectionsTabCounter, setCollectionsUpdatedEntrySeen, setLastShownCollectionBalance, setLastShownNewCollection, setShownCompletedCollection
@@ -89,7 +91,7 @@ class CollectionsMainView(ViewImpl):
     def __fillCollections(self, model=None):
         collections = model.getCollections()
         collections.clear()
-        for collectionID, collection in self.__collectionsSystem.getCollections(reverseSort=True).iteritems():
+        for collectionID, collection in iteritems(self.__collectionsSystem.getCollections(reverseSort=True)):
             if isNewCollection(collectionID, collectionsSystem=self.__collectionsSystem) and self.__isIntroViewOpen():
                 continue
             collectionModel = CollectionModel()

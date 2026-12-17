@@ -193,7 +193,7 @@ class AutoReturnValidator(SyncValidator):
             if tankman:
                 vehicle = self.itemsCache.items.getVehicle(tankman.vehicleInvID)
                 vehicleInBattle = vehicle and vehicle.isInBattle
-                curCrewData.extend([tankman.vehicleNativeDescr.type.compactDescr, tankman.role,
+                curCrewData.extend([tankman.vehicleNativeVehType.compactDescr, tankman.role,
                  tankman.isInTank, vehicleInBattle])
                 if tankman.role != crewRoles[slot][0] or vehicleInBattle:
                     hasSkipTmans = True

@@ -1,20 +1,14 @@
-import Event
+from events_containers.common.containers import ClientEventsContainer
 
-class _WGNCEvents(object):
-    __slots__ = ('__eManager', 'onItemShowByDefault', 'onItemShowByAction', 'onItemUpdatedByAction',
-                 'onProxyDataItemShowByDefault', 'onItemActionFired')
+class _WGNCEvents(ClientEventsContainer):
 
     def __init__(self):
         super(_WGNCEvents, self).__init__()
-        self.__eManager = Event.EventManager()
-        self.onItemShowByDefault = Event.Event(self.__eManager)
-        self.onItemShowByAction = Event.Event(self.__eManager)
-        self.onItemUpdatedByAction = Event.Event(self.__eManager)
-        self.onProxyDataItemShowByDefault = Event.Event(self.__eManager)
-        self.onItemActionFired = Event.Event(self.__eManager)
-
-    def clear(self):
-        self.__eManager.clear()
+        self.onItemShowByDefault = self._createEvent()
+        self.onItemShowByAction = self._createEvent()
+        self.onItemUpdatedByAction = self._createEvent()
+        self.onProxyDataItemShowByDefault = self._createEvent()
+        self.onItemActionFired = self._createEvent()
 
 
 g_wgncEvents = _WGNCEvents()

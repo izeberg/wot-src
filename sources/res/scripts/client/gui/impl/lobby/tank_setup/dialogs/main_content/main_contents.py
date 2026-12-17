@@ -1,8 +1,10 @@
+from __future__ import absolute_import
 import typing
+from future.utils import viewitems
 from gui.impl.gen.view_models.constants.fitting_types import FittingTypes
 from gui.impl.lobby.dialogs.auxiliary.confirmed_item_helpers import ConfirmedItemWarningTypes
 from gui.impl.lobby.dialogs.contents.multiple_items_content import MultipleItemsContent
-from gui.impl.lobby.tank_setup.dialogs.dialog_helpers.ammunition_buy_helper import modulesSortFunction
+from gui.impl.lobby.tank_setup.dialogs.dialog_helpers.ammunition_buy_helper import modulesSortKey
 from gui.impl.common.base_sub_model_view import BaseSubModelView
 if typing.TYPE_CHECKING:
     from gui.impl.gen.view_models.views.lobby.tank_setup.dialogs.main_content.ammunition_buy_content import AmmunitionBuyContent
@@ -28,7 +30,7 @@ class AmmunitionBuyMainContent(MultipleItemsContent):
 
     def _fillItems(self, array):
         array.clear()
-        for item in self._confirmedItemsPacker.packItems(items=self._items, filterFunc=self.__filterCriteria, sortFunction=modulesSortFunction if self._itemsType == FittingTypes.MODULE else None):
+        for item in self._confirmedItemsPacker.packItems(items=self._items, filterFunc=self.__filterCriteria, sortKeyFunction=modulesSortKey if self._itemsType == FittingTypes.MODULE else None):
             array.addViewModel(item.getCofirmedItemViewModel())
 
         array.invalidate()
@@ -37,7 +39,7 @@ class AmmunitionBuyMainContent(MultipleItemsContent):
     def __lacksItem(self, array):
         array.clear()
         for item in self._confirmedItemsPacker.packItems(items=self._items):
-            devicesName = [ name for warningType, warning in item.getWarnings().iteritems() for name in warning.getDevicesName() if warningType == ConfirmedItemWarningTypes.DEPENDS_ON_DEVICES
+            devicesName = [ name for warningType, warning in viewitems(item.getWarnings()) for name in warning.getDevicesName() if warningType == ConfirmedItemWarningTypes.DEPENDS_ON_DEVICES
                           ]
             for deviceName in devicesName:
                 array.addString(deviceName)

@@ -483,11 +483,11 @@
 		<shortDescriptionSpecial>#czech_vehicles:Cz41_Petra_short_special</shortDescriptionSpecial>
 		<longDescriptionSpecial>#czech_vehicles:Cz41_Petra_long_special</longDescriptionSpecial>
 		<price>
-			100
+			8400
 			<gold/>
 		</price>
 		<notInShop>true</notInShop>
-		<tags>heavyTank role_HT_assault HD siegeMode dualgun charger improvedVentilation_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user secret testTank regular_battles</tags>
+		<tags>heavyTank role_HT_assault HD siegeMode dualgun charger improvedVentilation_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user</tags>
 		<level>8</level>
 	</Cz41_Petra>
 	<Cz43_Ogar>
@@ -505,6 +505,21 @@
 		<tags>mediumTank role_MT_sniper HD mediumTank1 siegeMode turboshaftEngine tankRammer_class2_user improvedVentilation_class2_user aimingStabilizer_class1_user extraHealthReserve_class2_user antifragmentationLining_medium_user earn_crystals</tags>
 		<level>9</level>
 	</Cz43_Ogar>
+	<Cz42_Drak>
+		<id>30</id>
+		<userString>#czech_vehicles:Cz42_Drak</userString>
+		<description>#czech_vehicles:Cz42_Drak_descr</description>
+		<shortUserString>#czech_vehicles:Cz42_Drak_short</shortUserString>
+		<shortDescriptionSpecial>#czech_vehicles:Cz42_Drak_short_special</shortDescriptionSpecial>
+		<longDescriptionSpecial>#czech_vehicles:Cz42_Drak_long_special</longDescriptionSpecial>
+		<price>
+			100
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>heavyTank role_HT_universal HD improvedVentilation_class1_user tankRammer_class2_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user secret testTank regular_battles</tags>
+		<level>8</level>
+	</Cz42_Drak>
 	<Cz46_Vz_63P>
 		<id>31</id>
 		<userString>#czech_vehicles:Cz46_Vz_63P</userString>
@@ -515,4 +530,56 @@
 		<tags>heavyTank role_HT_break HD heavyTank2 improvedVentilation_class1_user aimingStabilizer_class1_user extraHealthReserve_class1_user antifragmentationLining_heavy_user earn_crystals</tags>
 		<level>11</level>
 	</Cz46_Vz_63P>
+	<Cz47_Vz_75>
+		<id>34</id>
+		<userString>#czech_vehicles:Cz47_Vz_75</userString>
+		<shortUserString>#czech_vehicles:Cz47_Vz_75_short</shortUserString>
+		<description>#czech_vehicles:Cz47_Vz_75_descr</description>
+		<longDescriptionSpecial>#czech_vehicles:Cz47_Vz_75_long_special</longDescriptionSpecial>
+		<price>7400000</price>
+		<tags>AT-SPG role_ATSPG_sniper HD tankRammer_class2_user improvedVentilation_class1_user mediumAT-SPG AT-SPG1 extraHealthReserve_class1_user antifragmentationLining_light_user earn_crystals</tags>
+		<level>11</level>
+	</Cz47_Vz_75>
+	<Cz48_STP_50>
+		<id>35</id>
+		<userString>#czech_vehicles:Cz48_STP_50</userString>
+		<description>#czech_vehicles:Cz48_STP_50_descr</description>
+		<shortUserString>#czech_vehicles:Cz48_STP_50_short</shortUserString>
+		<price>2600000</price>
+		<tags>AT-SPG role_ATSPG_sniper HD mediumAT-SPG AT-SPG1 improvedVentilation_class1_user tankRammer_class2_user extraHealthReserve_class1_user antifragmentationLining_light_user</tags>
+		<level>8</level>
+	</Cz48_STP_50>
+	<Cz50_STP_65>
+		<id>37</id>
+		<userString>#czech_vehicles:Cz50_STP_65</userString>
+		<description>#czech_vehicles:Cz50_STP_65_descr</description>
+		<shortUserString>#czech_vehicles:Cz50_STP_65_short</shortUserString>
+		<price>3600000</price>
+		<tags>AT-SPG role_ATSPG_sniper HD mediumAT-SPG AT-SPG1 improvedVentilation_class1_user tankRammer_class2_user extraHealthReserve_class1_user antifragmentationLining_medium_user</tags>
+		<level>9</level>
+	</Cz50_STP_65>
+	<Cz51_STP_85>
+		<id>36</id>
+		<userString>#czech_vehicles:Cz51_STP_85</userString>
+		<description>#czech_vehicles:Cz51_STP_85_descr</description>
+		<shortUserString>#czech_vehicles:Cz51_STP_85_short</shortUserString>
+		<price>6100000</price>
+		<tags>AT-SPG role_ATSPG_sniper HD mediumAT-SPG improvedVentilation_class1_user tankRammer_class2_user extraHealthReserve_class1_user antifragmentationLining_medium_user earn_crystals</tags>
+		<level>10</level>
+	</Cz51_STP_85>
+	<Cz49_PTK_100_Radar>
+		<id>256</id>
+		<userString>#czech_vehicles:Cz49_PTK_100_Radar</userString>
+		<description>#czech_vehicles:Cz49_PTK_100_Radar_descr</description>
+		<shortUserString>#czech_vehicles:Cz49_PTK_100_Radar_short</shortUserString>
+		<shortDescriptionSpecial>#czech_vehicles:Cz49_PTK_100_Radar_short_special</shortDescriptionSpecial>
+		<longDescriptionSpecial>#czech_vehicles:Cz49_PTK_100_Radar_long_special</longDescriptionSpecial>
+		<price>
+			100
+			<gold/>
+		</price>
+		<notInShop>true</notInShop>
+		<tags>AT-SPG role_ATSPG_sniper HD mediumAT-SPG improvedVentilation_class1_user tankRammer_class2_user extraHealthReserve_class1_user antifragmentationLining_light_user earn_crystals secret testTank regular_battles</tags>
+		<level>9</level>
+	</Cz49_PTK_100_Radar>
 </root>

@@ -55,6 +55,7 @@
 			<row>6</row>
 			<column>7</column>
 			<lines>
+				<Cz48_STP_50/>
 				<Cz18_TNH_105_1000/>
 			</lines>
 		</Cz19_Vz_44_1>
@@ -72,6 +73,13 @@
 				<Cz24_Vz_64_Blesk/>
 			</lines>
 		</Cz23_Skoda_T_17>
+		<Cz48_STP_50>
+			<row>4</row>
+			<column>8</column>
+			<lines>
+				<Cz50_STP_65/>
+			</lines>
+		</Cz48_STP_50>
 		<Cz18_TNH_105_1000>
 			<row>6</row>
 			<column>8</column>
@@ -93,6 +101,13 @@
 				<Cz28_LPT_67_Selma/>
 			</lines>
 		</Cz24_Vz_64_Blesk>
+		<Cz50_STP_65>
+			<row>4</row>
+			<column>9</column>
+			<lines>
+				<Cz51_STP_85/>
+			</lines>
+		</Cz50_STP_65>
 		<Cz16_TNH_T_vz51>
 			<row>6</row>
 			<column>9</column>
@@ -114,6 +129,13 @@
 				<Cz34_Vz_71_Tesak/>
 			</lines>
 		</Cz28_LPT_67_Selma>
+		<Cz51_STP_85>
+			<row>4</row>
+			<column>10</column>
+			<lines>
+				<Cz47_Vz_75/>
+			</lines>
+		</Cz51_STP_85>
 		<Cz17_Vz_55>
 			<row>6</row>
 			<column>10</column>
@@ -129,6 +151,10 @@
 			<row>9</row>
 			<column>10</column>
 		</Cz34_Vz_71_Tesak>
+		<Cz47_Vz_75>
+			<row>4</row>
+			<column>11</column>
+		</Cz47_Vz_75>
 		<Cz46_Vz_63P>
 			<row>6</row>
 			<column>11</column>

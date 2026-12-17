@@ -682,8 +682,8 @@
 			<price>60000</price>
 			<notInShop>true</notInShop>
 			<armor>
-				<leftTrack>5</leftTrack>
-				<rightTrack>5</rightTrack>
+				<leftTrack>10</leftTrack>
+				<rightTrack>10</rightTrack>
 			</armor>
 			<weight>5500</weight>
 			<terrainResistance>
@@ -2290,7 +2290,7 @@
 			<guns>
 				<_60mm_OTO_HVGS_Donnola>
 					shared
-					<maxAmmo>90</maxAmmo>
+					<maxAmmo>120</maxAmmo>
 					<armor>
 						<armor_1>
 							30
@@ -2347,14 +2347,17 @@
 							0.1
 							<!--BW_String-->
 						</turretRotation>
-						<afterShot>8</afterShot>
+						<afterShot>4</afterShot>
 						<whileGunDamaged>
 							2.0
 							<!--BW_String-->
 						</whileGunDamaged>
 						<afterShotInBurst>1</afterShotInBurst>
 					</shotDispersionFactors>
-					<aimingTime>2</aimingTime>
+					<aimingTime>
+						1.7
+						<!--BW_String-->
+					</aimingTime>
 					<pitchLimits>
 						<minPitch>0 -20 1 -20</minPitch>
 						<maxPitch>0 10 1 10</maxPitch>
@@ -3365,7 +3368,7 @@
 		<detailed>
 			<engines>
 				<MTU_8V183_TE_22_Donnola>
-					<smplEnginePower>650</smplEnginePower>
+					<smplEnginePower>750</smplEnginePower>
 					<smplFwMaxSpeed>70</smplFwMaxSpeed>
 				</MTU_8V183_TE_22_Donnola>
 			</engines>

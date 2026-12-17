@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<Properties>
+		<endTime>
+			<Type>FLOAT64</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</endTime>
+		<duration>
+			<Type>FLOAT32</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</duration>
+	</Properties>
+	<DefaultKeyName>mobilityRammingMark</DefaultKeyName>
+</root>

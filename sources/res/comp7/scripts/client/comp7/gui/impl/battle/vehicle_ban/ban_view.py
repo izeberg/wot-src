@@ -1,10 +1,10 @@
 from __future__ import absolute_import
-import typing, BattleReplay, SoundGroups
+import typing, BattleReplay, SoundGroups, VOIP
 from ReplayEvents import g_replayEvents
 from comp7.gui.battle_control.arena_info.arena_vos import Comp7Keys
 from comp7.gui.battle_control.arena_info.vos_collections import Comp7SortKey
 from comp7.gui.impl.battle.tooltips.ban_show_tooltip import BanShowTooltip
-from comp7.gui.impl.battle.vehicle_ban.ban_helpers import convertVehicleCD, fillComp7VehicleModel, fillBanProgressionModel, getOwnDatabaseID
+from comp7.gui.impl.battle.vehicle_ban.ban_helpers import convertVehicleCD, fillComp7VehicleModel, fillBanProgressionModel, getOwnVehicleID
 from comp7.gui.impl.gen.view_models.views.battle.ban_view_model import BanViewModel
 from comp7.gui.impl.gen.view_models.views.battle.comp7_vehicle_model import Comp7VehicleModel
 from comp7.gui.impl.gen.view_models.views.battle.constants import Constants
@@ -16,7 +16,7 @@ from comp7_core.gui.impl.lobby.comp7_core_helpers import comp7_core_model_helper
 from comp7_core_constants import ArenaPrebattlePhase
 from constants import REQUEST_COOLDOWN
 from frameworks.wulf import ViewSettings, WindowFlags, WindowLayer
-from gui import GUI_NATIONS
+from gui import GUI_NATIONS, GUI_SETTINGS
 from gui.Scaleform.managers.battle_input import BattleGUIKeyHandler
 from gui.app_loader.settings import APP_NAME_SPACE
 from gui.impl.gen import R
@@ -122,8 +122,11 @@ class BanView(ViewImpl, BattleGUIKeyHandler):
         if arena is not None:
             arena.onAvatarReady += self.__updateData
             arena.onVehicleUpdated += self.__updateData
-        g_messengerEvents.voip.onPlayerSpeaking += self.__onPlayerSpeaking
+        voipMgr = VOIP.getVOIPManager()
+        if voipMgr is not None:
+            voipMgr.onBattlePlayerSpeaking += self.__onPlayerSpeaking
         g_messengerEvents.users.onUserActionReceived += self.__onUserActionReceived
+        g_messengerEvents.users.onBattleUserActionReceived += self.__onBattleUserActionReceived
         if BattleReplay.g_replayCtrl.isPlaying:
             g_replayEvents.onTimeWarpStart += self.__onReplayTimeWarp
         return
@@ -143,8 +146,11 @@ class BanView(ViewImpl, BattleGUIKeyHandler):
         if arena is not None:
             arena.onAvatarReady -= self.__updateData
             arena.onVehicleUpdated -= self.__updateData
-        g_messengerEvents.voip.onPlayerSpeaking -= self.__onPlayerSpeaking
+        voipMgr = VOIP.getVOIPManager()
+        if voipMgr is not None:
+            voipMgr.onBattlePlayerSpeaking -= self.__onPlayerSpeaking
         g_messengerEvents.users.onUserActionReceived -= self.__onUserActionReceived
+        g_messengerEvents.users.onBattleUserActionReceived -= self.__onBattleUserActionReceived
         if BattleReplay.g_replayCtrl.isPlaying:
             g_replayEvents.onTimeWarpStart -= self.__onReplayTimeWarp
         return
@@ -189,7 +195,7 @@ class BanView(ViewImpl, BattleGUIKeyHandler):
         fillComp7VehicleModel(playerModel.vehicle, vehicleCD)
         playerModel.setSelectedVehicleToBan(vehicleCDToBan is not None)
         fillComp7VehicleModel(playerModel.vehicleToBan, vehicleCDToBan)
-        playerModel.setId(vehicleInfo.player.accountDBID)
+        playerModel.setId(vehicleInfo.vehicleID)
         playerModel.setUserName(vehicleInfo.player.name)
         playerModel.setClanTag(vehicleInfo.player.clanAbbrev)
         playerModel.setBadgeID(vehicleInfo.selectedBadge)
@@ -216,17 +222,16 @@ class BanView(ViewImpl, BattleGUIKeyHandler):
         if arenaDP is None:
             return
         else:
-            ownDatabaseID = getOwnDatabaseID()
-            viewModel.setOwnId(ownDatabaseID)
+            ownVehicleID = getOwnVehicleID()
+            viewModel.setOwnId(ownVehicleID)
             playersArray = viewModel.getPlayers()
             playersArray.clear()
             allyTeamVOs = sorted(arenaDP.getAllyVehiclesInfoIterator(), key=Comp7SortKey)
             for vehicleInfo in allyTeamVOs:
                 if vehicleInfo.isObserver():
                     continue
-                playerDatabaseID = vehicleInfo.player.accountDBID
-                vehicleCDToBan, isConfirmed = self.__getPlayerBanState(playerDatabaseID)
-                if playerDatabaseID == ownDatabaseID:
+                vehicleCDToBan, isConfirmed = self.__getPlayerBanState(vehicleInfo.vehicleID)
+                if vehicleInfo.vehicleID == ownVehicleID:
                     viewModel.setSelectedVehicleCD(convertVehicleCD(vehicleCDToBan))
                 playerModel = self.__fillPlayerModel(vehicleInfo, vehicleCDToBan, isConfirmed)
                 playersArray.addViewModel(playerModel)
@@ -234,21 +239,34 @@ class BanView(ViewImpl, BattleGUIKeyHandler):
             playersArray.invalidate()
             return
 
-    def __onPlayerSpeaking(self, accountDBID, isSpeaking):
+    def __onPlayerSpeaking(self, vehicleID, isSpeaking):
+        if not GUI_SETTINGS.voiceChat:
+            return
+        isSpeaking = bool(isSpeaking)
         for player in self.viewModel.getPlayers():
-            if player.getId() == accountDBID:
+            if player.getId() == vehicleID:
                 player.setIsVoiceActive(isSpeaking)
                 self.viewModel.getPlayers().invalidate()
                 return
 
     def __onUserActionReceived(self, actionID, user, shadowMode):
-        if actionID in self.__muteActions:
-            self.__onChatAction(user.getID(), user.isMuted(), user.isIgnored())
+        arenaDP = self.__sessionProvider.getArenaDP()
+        if actionID in self.__muteActions and arenaDP is not None:
+            self.__onChatAction(arenaDP.getVehIDByAccDBID(user.getID()), user.isMuted(), user.isIgnored())
+        return
 
-    def __onChatAction(self, playerDBID, isMuted, isIgnored):
+    def __onBattleUserActionReceived(self, actionID, user):
+        arenaDP = self.__sessionProvider.getArenaDP()
+        if actionID in self.__muteActions and arenaDP is not None:
+            self.__onChatAction(arenaDP.getVehIDBySessionID(user.getID()), user.isMuted(), user.isIgnored())
+        return
+
+    def __onChatAction(self, vehicleID, isMuted, isIgnored):
+        if not vehicleID:
+            return
         players = self.viewModel.getPlayers()
         for playerModel in players:
-            if playerModel.getId() == playerDBID:
+            if playerModel.getId() == vehicleID:
                 playerModel.setIsVoiceEnabled(not isMuted)
                 playerModel.setIsChatEnabled(not isIgnored)
                 players.invalidate()
@@ -310,11 +328,11 @@ class BanView(ViewImpl, BattleGUIKeyHandler):
     def __getVehicleBanCtrl(self):
         return self.__sessionProvider.dynamic.getControllerByID(BATTLE_CTRL_ID.COMP7_VEHICLE_BAN_CTRL)
 
-    def __getPlayerBanState(self, playerDatabaseID):
+    def __getPlayerBanState(self, vehicleID):
         vehicleCDToBan, isConfirmed = None, False
         vehicleBanCtrl = self.__getVehicleBanCtrl()
         if vehicleBanCtrl is not None:
-            vehicleCDToBan, isConfirmed = vehicleBanCtrl.getPlayerChoiceForBan(playerDatabaseID)
+            vehicleCDToBan, isConfirmed = vehicleBanCtrl.getPlayerChoiceForBan(vehicleID)
         return (
          vehicleCDToBan, isConfirmed)
 

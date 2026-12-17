@@ -591,27 +591,6 @@ class IShopCommonStats(object):
     def getGoodiesData(self):
         raise NotImplementedError
 
-    def getVehCamouflagePriceFactor(self, typeCompDescr):
-        raise NotImplementedError
-
-    def getEmblemsGroupPriceFactors(self):
-        raise NotImplementedError
-
-    def getEmblemsGroupHiddens(self):
-        raise NotImplementedError
-
-    def getInscriptionsGroupPriceFactors(self, nationID):
-        raise NotImplementedError
-
-    def getInscriptionsGroupHiddens(self, nationID):
-        raise NotImplementedError
-
-    def getCamouflagesPriceFactors(self, nationID):
-        raise NotImplementedError
-
-    def getCamouflagesHiddens(self, nationID):
-        raise NotImplementedError
-
     @property
     def premiumCost(self):
         raise NotImplementedError
@@ -653,27 +632,6 @@ class IShopCommonStats(object):
         raise NotImplementedError
 
     def getPremiumPacketCost(self, days):
-        raise NotImplementedError
-
-    @property
-    def camouflageCost(self):
-        raise NotImplementedError
-
-    def getCamouflageCost(self, days=0):
-        raise NotImplementedError
-
-    @property
-    def playerInscriptionCost(self):
-        raise NotImplementedError
-
-    def getInscriptionCost(self, days=0):
-        raise NotImplementedError
-
-    @property
-    def playerEmblemCost(self):
-        raise NotImplementedError
-
-    def getEmblemCost(self, days=0):
         raise NotImplementedError
 
 

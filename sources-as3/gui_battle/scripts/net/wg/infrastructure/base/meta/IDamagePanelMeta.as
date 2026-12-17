@@ -48,7 +48,7 @@ package net.wg.infrastructure.base.meta
       
       function as_setPlaybackSpeed(param1:Number) : void;
       
-      function as_showStatus(param1:int, param2:int, param3:Boolean) : void;
+      function as_showStatus(param1:int, param2:Number, param3:Boolean) : void;
       
       function as_hideStatus(param1:int, param2:Boolean) : void;
       
@@ -57,5 +57,9 @@ package net.wg.infrastructure.base.meta
       function as_setSpeedMode(param1:Boolean) : void;
       
       function as_setRepairTimesVisible(param1:Boolean) : void;
+      
+      function as_setHealthRestoreDelta(param1:int) : void;
+      
+      function as_setIsMovementBlocked(param1:Boolean) : void;
    }
 }

@@ -1,8 +1,9 @@
-import logging
+from __future__ import absolute_import
+import logging, typing
 from collections import OrderedDict, defaultdict
 from copy import deepcopy
+from future.utils import iteritems
 from enum import Enum
-import typing
 from blueprints.BlueprintTypes import BlueprintTypes
 from blueprints.FragmentTypes import getFragmentType
 from goodies.goodie_constants import GOODIE_VARIETY
@@ -47,7 +48,7 @@ def getDiscountFromGoody(goodyID, goodiesCache=None):
     if goodyData.variety == GOODIE_VARIETY.DISCOUNT:
         resource = goodyData.resource
         denominator = 1 if resource.isPercentage else 100
-        discount = resource.value / denominator
+        discount = resource.value // denominator
         currency = RESOURCES.get(resource.resourceType)
         if currency is None:
             _logger.error('Not supported discount type')
@@ -97,7 +98,7 @@ def getWinbackQuestsData(sortedQuests, dailyQuestTokensCount):
     from gui.impl.lobby.winback.winback_bonus_packer import getWinbackBonuses, cutWinbackTokens
     from gui.selectable_reward.common import WinbackSelectableRewardManager
     questsData = OrderedDict()
-    for questNumber, quest in sortedQuests.iteritems():
+    for questNumber, quest in iteritems(sortedQuests):
         bonusesData = None
         received = dailyQuestTokensCount >= questNumber
         questsData[questNumber] = {}

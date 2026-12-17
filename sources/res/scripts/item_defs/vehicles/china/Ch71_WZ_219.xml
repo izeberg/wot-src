@@ -3055,8 +3055,8 @@
 				<slot>
 					<slotType>attachment</slotType>
 					<slotId>38000</slotId>
-					<position>0.901867 0.714372 -0.124124</position>
-					<rotation>-0 -0 0</rotation>
+					<position>0.965816 0.738583 -0.124124</position>
+					<rotation>0 0 -0</rotation>
 					<scale>1 1 1</scale>
 					<applyType>turret</applyType>
 					<size>medium</size>
@@ -3174,21 +3174,21 @@
 					<angle>15</angle>
 					<vision_modifiers>
 						<mul>
-							<name>dynAttrs/inConeVision/circularVisionRadiusFactor</name>
+							<name>dynAttrs/inSectorVision/circularVisionRadiusFactor</name>
 							<value>
 								1.010
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskFoliageFactor</name>
+							<name>dynAttrs/inSectorVision/demaskFoliageFactor</name>
 							<value>
 								0.990
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskMovingFactor</name>
+							<name>dynAttrs/inSectorVision/demaskMovingFactor</name>
 							<value>
 								0.990
 								<!--BW_String-->
@@ -3217,21 +3217,21 @@
 					</angle>
 					<vision_modifiers>
 						<mul>
-							<name>dynAttrs/inConeVision/circularVisionRadiusFactor</name>
+							<name>dynAttrs/inSectorVision/circularVisionRadiusFactor</name>
 							<value>
 								1.020
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskFoliageFactor</name>
+							<name>dynAttrs/inSectorVision/demaskFoliageFactor</name>
 							<value>
 								0.980
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskMovingFactor</name>
+							<name>dynAttrs/inSectorVision/demaskMovingFactor</name>
 							<value>
 								0.980
 								<!--BW_String-->
@@ -3260,21 +3260,21 @@
 					</angle>
 					<vision_modifiers>
 						<mul>
-							<name>dynAttrs/inConeVision/circularVisionRadiusFactor</name>
+							<name>dynAttrs/inSectorVision/circularVisionRadiusFactor</name>
 							<value>
 								1.220
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskFoliageFactor</name>
+							<name>dynAttrs/inSectorVision/demaskFoliageFactor</name>
 							<value>
 								0.700
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskMovingFactor</name>
+							<name>dynAttrs/inSectorVision/demaskMovingFactor</name>
 							<value>
 								0.885
 								<!--BW_String-->
@@ -3303,21 +3303,21 @@
 					</angle>
 					<vision_modifiers>
 						<mul>
-							<name>dynAttrs/inConeVision/circularVisionRadiusFactor</name>
+							<name>dynAttrs/inSectorVision/circularVisionRadiusFactor</name>
 							<value>
 								1.240
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskFoliageFactor</name>
+							<name>dynAttrs/inSectorVision/demaskFoliageFactor</name>
 							<value>
 								0.675
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskMovingFactor</name>
+							<name>dynAttrs/inSectorVision/demaskMovingFactor</name>
 							<value>
 								0.870
 								<!--BW_String-->
@@ -3346,21 +3346,21 @@
 					</angle>
 					<vision_modifiers>
 						<mul>
-							<name>dynAttrs/inConeVision/circularVisionRadiusFactor</name>
+							<name>dynAttrs/inSectorVision/circularVisionRadiusFactor</name>
 							<value>
 								1.260
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskFoliageFactor</name>
+							<name>dynAttrs/inSectorVision/demaskFoliageFactor</name>
 							<value>
 								0.650
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskMovingFactor</name>
+							<name>dynAttrs/inSectorVision/demaskMovingFactor</name>
 							<value>
 								0.855
 								<!--BW_String-->
@@ -3389,21 +3389,21 @@
 					</angle>
 					<vision_modifiers>
 						<mul>
-							<name>dynAttrs/inConeVision/circularVisionRadiusFactor</name>
+							<name>dynAttrs/inSectorVision/circularVisionRadiusFactor</name>
 							<value>
 								1.280
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskFoliageFactor</name>
+							<name>dynAttrs/inSectorVision/demaskFoliageFactor</name>
 							<value>
 								0.625
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskMovingFactor</name>
+							<name>dynAttrs/inSectorVision/demaskMovingFactor</name>
 							<value>
 								0.840
 								<!--BW_String-->
@@ -3432,21 +3432,21 @@
 					</angle>
 					<vision_modifiers>
 						<mul>
-							<name>dynAttrs/inConeVision/circularVisionRadiusFactor</name>
+							<name>dynAttrs/inSectorVision/circularVisionRadiusFactor</name>
 							<value>
 								1.300
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskFoliageFactor</name>
+							<name>dynAttrs/inSectorVision/demaskFoliageFactor</name>
 							<value>
 								0.600
 								<!--BW_String-->
 							</value>
 						</mul>
 						<mul>
-							<name>dynAttrs/inConeVision/demaskMovingFactor</name>
+							<name>dynAttrs/inSectorVision/demaskMovingFactor</name>
 							<value>
 								0.825
 								<!--BW_String-->

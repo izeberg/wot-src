@@ -2,7 +2,7 @@ from __future__ import absolute_import
 import BigWorld, typing
 from functools import partial
 from collections import namedtuple, OrderedDict
-from future.utils import itervalues
+from future.utils import viewvalues
 from CurrentVehicle import g_currentPreviewVehicle
 from PlayerEvents import g_playerEvents
 from account_helpers import AccountSettings
@@ -24,6 +24,7 @@ from gui.impl.lobby.vehicle_hub.vehicle_hub_wallet_presenter import VehicleHubWa
 from gui.impl.wrappers.function_helpers import replaceNoneKwargsModel
 from gui.shared import g_eventBus, EVENT_BUS_SCOPE, events
 from gui.shared.gui_items.Vehicle import VEHICLE_TAGS
+from gui.shared.system_factory import collectDynamicVehicleHubPresenters
 from gui.hangar_cameras.hangar_camera_common import CameraRelatedEvents
 from gui.Scaleform.lobby_entry import getLobbyStateMachine
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
@@ -41,14 +42,15 @@ from renewable_subscription_common.settings_constants import RS_PDATA_KEY
 from skeletons.gui.game_control import IVehicleComparisonBasket, IRentalsController
 from skeletons.gui.shared import IItemsCache
 if typing.TYPE_CHECKING:
-    from typing import Dict
+    from typing import Dict, Union
 _REQUIRED_TAGS = [
  VEHICLE_TAGS.SPECIAL,
  VEHICLE_TAGS.PREMIUM,
  VEHICLE_TAGS.EARN_CRYSTALS,
  VEHICLE_TAGS.WOT_PLUS,
  CollectorVehicleConsts.COLLECTOR_VEHICLES_TAG]
-VehicleHubCtx = namedtuple('VehicleHubCtx', ('intCD', 'vehicleStrCD', 'style', 'outfit'))
+VehicleHubCtx = namedtuple('VehicleHubCtx', ('intCD', 'vehicleStrCD', 'style', 'outfit', 'featureCtx'))
+VehicleHubCtx.__new__.__defaults__ = (None,)
 
 class _VehicleHubStatesObserver(StateIdsObserver):
     __itemsCache = dependency.descriptor(IItemsCache)
@@ -105,6 +107,7 @@ class VehicleHubMainView(ViewComponent, IRoutableView):
         self.__lsmObserver = _VehicleHubStatesObserver(ctx)
         self.__researchPurchase = None
         self.__router = None
+        self.__featurePresenters = collectDynamicVehicleHubPresenters()
         super(VehicleHubMainView, self).__init__(R.views.mono.vehicle_hub.main(), VehicleHubViewModel)
         return
 
@@ -155,11 +158,14 @@ class VehicleHubMainView(ViewComponent, IRoutableView):
             self.__setCommonInfo()
             self.__updateComparisonInfo()
             self.__updateMenuItems()
+        self.__updateFeaturePresenters()
 
     def _getChildComponents(self):
         vehicleHub = R.aliases.vehicle_hub.default
-        return {vehicleHub.VehicleParams(): partial(VehicleHubCharacteristicsPresenter, self.__vhCtx.intCD), 
+        children = {vehicleHub.VehicleParams(): partial(VehicleHubCharacteristicsPresenter, self.__vhCtx.intCD), 
            vehicleHub.Wallet(): VehicleHubWalletPresenter}
+        children.update(self.__featurePresenters)
+        return children
 
     def _getEvents(self):
         eventsTuple = super(VehicleHubMainView, self)._getEvents()
@@ -211,6 +217,7 @@ class VehicleHubMainView(ViewComponent, IRoutableView):
         self.__clearAllSubPresenters()
         self.__activeTab = None
         self.__vhCtx = None
+        self.__featurePresenters = None
         self.__researchPurchase.finalize()
         self.__researchPurchase.clear()
         self.__researchPurchase = None
@@ -328,10 +335,29 @@ class VehicleHubMainView(ViewComponent, IRoutableView):
         self.__updateMenuItems()
         if self.__researchPurchase:
             self.__researchPurchase.setVehicleHubCtx(vhCtx)
+        self.__updateFeaturePresenters()
         uid = self._childrenUidByPosition.get(R.aliases.vehicle_hub.default.VehicleParams())
         vehicleParams = self._childrenByUid.get(uid, None)
         if isinstance(vehicleParams, VehicleHubCharacteristicsPresenter):
             vehicleParams.setVehicle(self.__vhCtx.intCD)
+        return
+
+    def __updateFeaturePresenters(self):
+        for posId in self.__featurePresenters:
+            featurePresenter = self.getChildByPosId(posId)
+            if featurePresenter is not None:
+                featurePresenter.setVehicleHubCtx(self.__vhCtx)
+
+        self.__updateFeaturePluginPath()
+        return
+
+    def __updateFeaturePluginPath(self):
+        for presenter in viewvalues(self.__featurePresenters):
+            if presenter.getOwnCtx(self.__vhCtx) is not None:
+                self.viewModel.setResearchPurchasePluginPath(presenter.PLUGIN_PATH)
+                return
+
+        self.viewModel.setResearchPurchasePluginPath('')
         return
 
     def __switchSubView(self, tabName, vhCtx=None):
@@ -349,7 +375,7 @@ class VehicleHubMainView(ViewComponent, IRoutableView):
 
     def __clearAllSubPresenters(self):
         self.currentPresenter.finalize()
-        for subModelInfo in itervalues(self.__contentPresentersMap):
+        for subModelInfo in viewvalues(self.__contentPresentersMap):
             subModelInfo.presenter.clear()
 
         self.__contentPresentersMap.clear()

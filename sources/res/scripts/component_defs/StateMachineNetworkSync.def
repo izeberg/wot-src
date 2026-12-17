@@ -8,6 +8,27 @@
 			<Type>INT32</Type>
 			<Flags>ALL_CLIENTS</Flags>
 		</replicableStateIndex>
+		<replicableTransitionsDebugText>
+			<Type>
+				ARRAY
+				<of>STRING</of>
+			</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</replicableTransitionsDebugText>
 	</Properties>
+	<CellMethods>
+		<setPaused>
+			<Exposed/>
+			<Args>
+				<isPaused>BOOL</isPaused>
+			</Args>
+		</setPaused>
+		<setStateByName>
+			<Exposed/>
+			<Args>
+				<stateName>STRING</stateName>
+			</Args>
+		</setStateByName>
+	</CellMethods>
 	<DefaultKeyName>stateMachineNetworkSync</DefaultKeyName>
 </root>

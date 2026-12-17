@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from wg_async import wg_async, await_callback
 from gui import shop

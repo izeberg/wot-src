@@ -7,6 +7,8 @@ from gui.shared.utils.scheduled_notifications import SimpleNotifier
 from helpers import dependency, time_utils
 from helpers.events_handler import EventsHandler
 from helpers.server_settings import serverSettingsChangeListener
+from items import parseIntCompactDescr
+from items.components.c11n_constants import CustomizationType
 from resource_well.gui.feature.constants import PurchaseMode, DEFAULT_SEASON_NUMBER
 from resource_well.gui.feature.number_requester import ResourceWellNumberRequester
 from resource_well.gui.feature.resource_well_helpers import getForbiddenAccountToken
@@ -139,12 +141,22 @@ class ResourceWellController(IResourceWellController, EventsHandler):
         else:
             return self.__itemsCache.items.getItemByCD(vehicleCD)
 
-    def getRewardStyleID(self, rewardID):
+    def getRewardSerialItemCD(self, rewardID):
         rewardConfig = self.config.getRewardConfig(rewardID)
-        if not rewardConfig.isSerial:
-            return None
+        if rewardConfig.isSerial:
+            return rewardConfig.serialItemCD
         else:
-            return first(itervalues(rewardConfig.bonus['vehicles']), {}).get('customization', {}).get('styleId')
+            return
+
+    def getRewardStyleID(self, rewardID):
+        serialItemCD = self.getRewardSerialItemCD(rewardID)
+        if serialItemCD is None:
+            return
+        else:
+            _, itemType, itemID = parseIntCompactDescr(serialItemCD)
+            if itemType == CustomizationType.STYLE:
+                return itemID
+            return
 
     def getRewardSequence(self, rewardID):
         rewardConfig = self.config.getRewardConfig(rewardID)

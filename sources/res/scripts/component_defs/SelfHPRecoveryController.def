@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<Properties>
+		<status>
+			<Type>SELF_HP_RECOVERY_STATUS</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</status>
+	</Properties>
+	<CellMethods>
+		<tryActivate>
+			<Exposed>OWN_CLIENT</Exposed>
+		</tryActivate>
+		<tryDeactivate>
+			<Exposed>OWN_CLIENT</Exposed>
+		</tryDeactivate>
+	</CellMethods>
+	<DefaultKeyName>selfHPRecoveryController</DefaultKeyName>
+</root>

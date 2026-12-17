@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import json
 from typing import TYPE_CHECKING, List, Dict
 import WWISE

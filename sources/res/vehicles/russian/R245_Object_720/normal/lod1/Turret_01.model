@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<visibilityBox>
+		<min>-1.382388 0.003867 -2.139031</min>
+		<max>1.331352 3.941972 1.573462</max>
+	</visibilityBox>
+	<parent>vehicles/russian/R245_Object_720/normal/lod2/Turret_01</parent>
+	<extent>64.000000</extent>
+	<tank>true</tank>
+	<nodefullVisual>vehicles/russian/R245_Object_720/normal/lod1/Turret_01</nodefullVisual>
+</root>

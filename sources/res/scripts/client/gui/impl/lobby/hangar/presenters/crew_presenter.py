@@ -147,7 +147,7 @@ class CrewPresenter(ViewComponent[CrewModel]):
                 else:
                     tankman = self.__itemsCache.items.getTankman(tankmanID)
                     role = tankman.role
-                    for idx, roles in enumerate(tankman.vehicleNativeDescr.type.crewRoles):
+                    for idx, roles in enumerate(tankman.vehicleNativeVehType.crewRoles):
                         if roles and role == roles[0]:
                             slotIdx = idx
                             break
@@ -231,9 +231,9 @@ class CrewPresenter(ViewComponent[CrewModel]):
         man.setCurrentVehicleSkillsEfficiency(tman.currentVehicleSkillsEfficiency)
         man.setLockedByVehicle(tman.isLockedByVehicle())
         man.nativeVehicle.setNation(AVAILABLE_NAMES[tman.nationID])
-        man.nativeVehicle.setShortName(tman.vehicleNativeDescr.type.shortUserString)
-        man.nativeVehicle.setType(tman.vehicleNativeDescr.type.classTag)
-        man.nativeVehicle.setTier(tman.vehicleNativeDescr.type.level)
+        man.nativeVehicle.setShortName(tman.vehicleNativeVehType.shortUserString)
+        man.nativeVehicle.setType(tman.vehicleNativeVehType.classTag)
+        man.nativeVehicle.setTier(tman.vehicleNativeVehType.level)
         man.vehicleBonus.setCommander(tman.vehicleBonuses.get('commander', 0))
         man.vehicleBonus.setEquipment(tman.vehicleBonuses.get('equipment', 0))
         man.vehicleBonus.setBrotherhood(tman.vehicleBonuses.get('brotherhood', 0))

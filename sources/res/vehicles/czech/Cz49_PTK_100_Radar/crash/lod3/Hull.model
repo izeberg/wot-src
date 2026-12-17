@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/czech/Cz49_PTK_100_Radar/crash/lod3/Hull</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/czech/Cz49_PTK_100_Radar/crash/lod4/Hull</parent>
+	<extent>192.000000</extent>
+	<visibilityBox>
+		<min>-1.644356 -0.893450 -3.769845</min>
+		<max>1.629150 0.581575 3.482041</max>
+	</visibilityBox>
+</root>

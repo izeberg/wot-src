@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from frameworks.wulf import ViewSettings, WindowFlags
 from gui.Scaleform.framework.entities.EventSystemEntity import EventSystemEntity

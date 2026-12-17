@@ -1,7 +1,7 @@
 from __future__ import absolute_import
 import typing
 from future.utils import viewitems
-from fun_random.gui.feature.fun_constants import PROGRESSION_COUNTER_TEMPLATE, PROGRESSION_TRIGGER_TEMPLATE, PROGRESSION_EXECUTOR_TEMPLATE, FEP_PROGRESSION_EXECUTOR_QUEST_ID, FunTimersShifts, PROGRESSION_UNLIMITED_TRIGGER_TEMPLATE, PROGRESSION_UNLIMITED_EXECUTOR_TEMPLATE, PROGRESSION_UNLIMITED_COUNTER_TEMPLATE
+from fun_random.gui.feature.fun_constants import PROGRESSION_COUNTER_TEMPLATE, PROGRESSION_TRIGGER_TEMPLATE, PROGRESSION_EXECUTOR_TEMPLATE, FEP_PROGRESSION_EXECUTOR_QUEST_ID, FunTimersShifts, PROGRESSION_UNLIMITED_TRIGGER_TEMPLATE, PROGRESSION_UNLIMITED_EXECUTOR_TEMPLATE, PROGRESSION_UNLIMITED_COUNTER_TEMPLATE, FEP_PROGRESSION_UNLIMITED_EXECUTOR_QUEST_ID
 from fun_random.gui.feature.models.progressions import FunProgression
 from fun_random.gui.shared.events import FunEventType
 from fun_random.helpers.server_settings import FunMetaProgressionConfig, FunProgressionConfig
@@ -41,6 +41,9 @@ class FunProgressions(IFunRandomController.IFunProgressions, Notifiable):
 
     def isProgressionExecutor(self, questID):
         return questID.startswith(FEP_PROGRESSION_EXECUTOR_QUEST_ID)
+
+    def isProgressionUnlimitedExecutor(self, questID):
+        return questID.startswith(FEP_PROGRESSION_UNLIMITED_EXECUTOR_QUEST_ID)
 
     def getActiveProgression(self):
         return self.__activeProgression

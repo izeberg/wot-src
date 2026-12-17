@@ -731,14 +731,13 @@ class _EquipmentSetupLayout(object):
 
     def getIntCDs(self, setupIdx=None, default=ZERO_COMP_DESCR):
         if setupIdx is None:
-            return [ self._getIntCD(itemData) if itemData != EMPTY_ITEM else default for itemData in chain.from_iterable(viewvalues(self.__setups))
-                   ]
+            return [ intCD for setup in viewvalues(self.__setups) for intCD in setup.getIntCDs(default) ]
+        setup = self.setupByIndex(setupIdx)
+        if setup is not None:
+            return setup.getIntCDs(default)
         else:
-            setup = self.setupByIndex(setupIdx)
-            if setup is not None:
-                return [ self._getIntCD(itemData) if itemData != EMPTY_ITEM else default for itemData in setup
-                       ]
-            return [default] * self.__slotsCapacity
+            return [
+             default] * self.__slotsCapacity
 
     def containsIntCD(self, intCD, setupIdx=None, slotIdx=None):
         if setupIdx is None:

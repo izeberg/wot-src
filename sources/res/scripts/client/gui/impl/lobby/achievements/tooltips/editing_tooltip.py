@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewSettings
 from gui.impl.pub import ViewImpl
 from gui.impl.gen import R
@@ -31,9 +32,11 @@ class EditingTooltip(ViewImpl):
     def __getTooltipType(self):
         if TooltipType.NOT_ENOUGH_ACHIEVEMENTS.value == self.__tooltipType:
             return TooltipType.NOT_ENOUGH_ACHIEVEMENTS
-        if TooltipType.DISABLED.value == self.__tooltipType:
-            return TooltipType.DISABLED
-        if TooltipType.DISABLED_LAYOUT.value == self.__tooltipType:
-            return TooltipType.DISABLED_LAYOUT
-        if TooltipType.OTHER_PLAYER.value == self.__tooltipType:
-            return TooltipType.OTHER_PLAYER
+        else:
+            if TooltipType.DISABLED.value == self.__tooltipType:
+                return TooltipType.DISABLED
+            if TooltipType.DISABLED_LAYOUT.value == self.__tooltipType:
+                return TooltipType.DISABLED_LAYOUT
+            if TooltipType.OTHER_PLAYER.value == self.__tooltipType:
+                return TooltipType.OTHER_PLAYER
+            return

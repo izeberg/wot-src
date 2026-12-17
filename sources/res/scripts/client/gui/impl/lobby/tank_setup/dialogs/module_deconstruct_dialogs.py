@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from adisp import adisp_process
 import logging
 from gui.ClientUpdateManager import g_clientUpdateManager

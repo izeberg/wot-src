@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import SoundGroups
 from PlayerEvents import g_playerEvents
 from frameworks.wulf import ViewFlags, ViewSettings, WindowFlags, WindowLayer
@@ -9,7 +10,7 @@ from gui.impl.lobby.crew.utils import packCompensationData
 from gui.impl.pub import WindowImpl
 from helpers import dependency
 from skeletons.gui.shared import IItemsCache
-from crew_sounds import SOUNDS
+from gui.impl.lobby.crew.crew_sounds import SOUNDS
 
 class ConversionAwardsView(BaseCrewSubView):
     itemsCache = dependency.descriptor(IItemsCache)

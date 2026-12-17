@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import viewvalues
 from constants import CURRENT_REALM
 from dossiers2.ui.achievements import BADGES_BLOCK
 from frameworks.wulf import WindowFlags, ViewSettings
@@ -14,8 +16,8 @@ from skeletons.gui.shared import IItemsCache
 from skeletons.gui.lobby_context import ILobbyContext
 
 def _extractReward(rewardsData):
-    for block in rewardsData.get('dossier', {}).itervalues():
-        for record in block.iterkeys():
+    for block in viewvalues(rewardsData.get('dossier', {})):
+        for record in block:
             block, name = record
             if block == BADGES_BLOCK:
                 return name

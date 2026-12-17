@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from PlayerEvents import g_playerEvents
 from gui.impl.lobby.account_completion.curtain.curtain_base_sub_view import CurtainBaseSubView

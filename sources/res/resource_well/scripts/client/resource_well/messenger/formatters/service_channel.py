@@ -9,6 +9,8 @@ from messenger.formatters import TimeFormatter
 from messenger.formatters.service_channel import WaitItemsSyncFormatter
 from messenger.formatters.service_channel_helpers import MessageData
 from resource_well.gui.feature.constants import PurchaseMode
+from resource_well.gui.feature.resource_well_helpers import getRewardProductType
+from resource_well.gui.impl.gen.view_models.views.lobby.enums import ProductType
 from resource_well.notification.decorators import ResourceWellLockButtonDecorator
 from skeletons.gui.resource_well import IResourceWellController
 
@@ -36,13 +38,18 @@ class ResourceWellRewardFormatter(WaitItemsSyncFormatter):
         additionalText = ''
         if serialNumber:
             text = backport.text(self.__R_MESSAGES.serialVehicle.text(), vehicle=text_styles.crystal(vehicleName))
-            additionalText = backport.text(R.strings.messenger.serviceChannelMessages.resourceWell.breakLine()) + backport.text(self.__R_MESSAGES.serialVehicle.additionalText(), serialNumber=serialNumber)
+            additionalText = backport.text(R.strings.messenger.serviceChannelMessages.resourceWell.breakLine()) + backport.text(self.__getSerialNumberTextResID(rewardID), serialNumber=serialNumber)
         else:
             text = backport.text(self.__R_MESSAGES.vehicle.text(), vehicle=text_styles.crystal(vehicleName))
         formatted = g_settings.msgTemplates.format(self.__TEMPLATE, ctx={'title': backport.text(self.__R_MESSAGES.title(), vehicle=vehicleName), 
            'text': text, 
            'additionalText': additionalText})
         return MessageData(formatted, self._getGuiSettings(message, self.__TEMPLATE))
+
+    def __getSerialNumberTextResID(self, rewardID):
+        if getRewardProductType(rewardID, resourceWell=self.__resourceWell) is ProductType.ATTACHMENT:
+            return self.__R_MESSAGES.serialAttachmentVehicle.additionalText()
+        return self.__R_MESSAGES.serialVehicle.additionalText()
 
     def __getAdditionalMessage(self, rewardID, message):
         rewardConfig = self.__resourceWell.config.getRewardConfig(rewardID)

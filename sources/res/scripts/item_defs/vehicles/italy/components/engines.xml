@@ -52,6 +52,7 @@
 		<Continental_AV_1790_5B>49</Continental_AV_1790_5B>
 		<MTU_870_B>50</MTU_870_B>
 		<OM_Fiat_V12_TCA>51</OM_Fiat_V12_TCA>
+		<MB833_Ka_500_Daimler_Benz>53</MB833_Ka_500_Daimler_Benz>
 		<V_2_34_modificato_ter>2000</V_2_34_modificato_ter>
 		<SPA_15T_M41_S>2001</SPA_15T_M41_S>
 		<SPA_15TB_M41_S>2002</SPA_15TB_M41_S>
@@ -1136,7 +1137,7 @@
 			<notInShop>true</notInShop>
 			<wwsoundPC>eng_mtu_mb_838_PC</wwsoundPC>
 			<wwsoundNPC>eng_mtu_mb_838_NPC</wwsoundNPC>
-			<power>650</power>
+			<power>750</power>
 			<weight>1800</weight>
 			<maxHealth>310</maxHealth>
 			<maxRegenHealth>155</maxRegenHealth>
@@ -1145,9 +1146,29 @@
 				0.15
 				<!--BW_String-->
 			</fireStartingChance>
-			<rpm_min>325</rpm_min>
-			<rpm_max>2225</rpm_max>
+			<rpm_min>275</rpm_min>
+			<rpm_max>2375</rpm_max>
 		</MTU_8V183_TE_22_Donnola>
+		<MB833_Ka_500_Daimler_Benz>
+			<userString>#italy_vehicles:MB833_Ka_500_Daimler_Benz</userString>
+			<tags>diesel</tags>
+			<level>9</level>
+			<price>90000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_mtu_mb_838_PC</wwsoundPC>
+			<wwsoundNPC>eng_mtu_mb_838_NPC</wwsoundNPC>
+			<power>750</power>
+			<weight>500</weight>
+			<maxHealth>310</maxHealth>
+			<maxRegenHealth>155</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>275</rpm_min>
+			<rpm_max>2375</rpm_max>
+		</MB833_Ka_500_Daimler_Benz>
 		<Continental_AV_1790_5B>
 			<userString>#italy_vehicles:Continental_AV_1790_5B</userString>
 			<shortUserString>#italy_vehicles:Continental_AV_1790_5B_short</shortUserString>

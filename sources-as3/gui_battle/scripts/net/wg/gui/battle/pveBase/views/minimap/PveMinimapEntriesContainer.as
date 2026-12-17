@@ -183,6 +183,7 @@ package net.wg.gui.battle.pveBase.views.minimap
       private function updateSize() : void
       {
          var _loc1_:DisplayObject = null;
+         var _loc3_:Number = NaN;
          var _loc4_:* = undefined;
          var _loc5_:Point = null;
          this._backgroundLoader.width = this._width * this._zoom;
@@ -190,7 +191,7 @@ package net.wg.gui.battle.pveBase.views.minimap
          this._container.scaleX = this._width / this._minimalSize;
          this._container.scaleY = this._height / this._minimalSize;
          var _loc2_:Number = this._width * this._zoom / this._minimalSize / this._container.scaleX;
-         var _loc3_:Number = this._height * this._zoom / this._minimalSize / this._container.scaleY;
+         _loc3_ = this._height * this._zoom / this._minimalSize / this._container.scaleY;
          for each(_loc1_ in this._layersWithSameScaleAsBackground)
          {
             _loc1_.scaleX = _loc2_;

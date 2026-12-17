@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewFlags
 from gui.clans.clan_helpers import getStrongholdClanCardUrl
 from helpers.dependency import replace_none_kwargs

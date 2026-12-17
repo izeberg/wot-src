@@ -39,8 +39,11 @@ class ChallengesMissionCompletedNotification(NotificationBase):
         data = self._getPayload()
         with self.viewModel as (tx):
             tx.setIsPopUp(self._isPopUp)
+            challenge = data.get('challenge')
+            tx.setChallengeID(challenge.challengeID if challenge is not None else 0)
             tx.setMissionID(data.get('missionID', ''))
             self.__setRewards(data.get('rewards', ''), tx)
+        return
 
     def __onClick(self):
         showChallenges()

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from helpers import dependency
 from skeletons.connection_mgr import IConnectionManager
@@ -35,9 +36,7 @@ class TeamStatisticsSubPresenter(BattleResultsSubPresenter):
         return
 
     def _getEvents(self):
-        return (
-         (
-          self.getViewModel().onStatsSorted, self.__onTeamStatsSorted),)
+        return ((self.getViewModel().onStatsSorted, self.__onTeamStatsSorted),)
 
     def __getContextMenuArgs(self, databaseID, vehicleCD):
         reusable = self.getBattleResults().reusable

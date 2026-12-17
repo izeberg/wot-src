@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<nodefullVisual>vehicles/czech/Cz48_STP_50/crash/lod1/Turret_01</nodefullVisual>
+	<parent>vehicles/czech/Cz48_STP_50/crash/lod2/Turret_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-1.225053 -0.010145 -2.324802</min>
+		<max>1.269430 1.406021 1.594527</max>
+	</visibilityBox>
+</root>

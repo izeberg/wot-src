@@ -18,6 +18,7 @@ class HintPriority(object):
     RADAR = 8
     SIEGE = 9
     PILLBOX = 10
+    SELF_HP_RECOVERY = 11
 
 
 class HelpHintContext(object):

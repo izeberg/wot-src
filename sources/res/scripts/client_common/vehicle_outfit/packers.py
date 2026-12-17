@@ -336,7 +336,7 @@ class AttachmentPacker(CustomizationPacker):
     def pack(slot, component):
         for _, intCD, subcomp in slot.items():
             item = getItemByCompactDescr(intCD)
-            component.attachments.append(AttachmentComponent(id=item.id, slotId=subcomp.slotId, scaleFactorId=subcomp.scaleFactorId, rotated=subcomp.rotated))
+            component.attachments.append(AttachmentComponent(id=item.id, slotId=subcomp.slotId, scaleFactorId=subcomp.scaleFactorId, rotated=subcomp.rotated, serialNumber=subcomp.serialNumber))
 
     @classmethod
     def unpack(cls, slot, component):

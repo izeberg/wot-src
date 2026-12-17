@@ -71,6 +71,15 @@ package net.wg.gui.battle.eventBattle.views.radialMenu
          super.configUI();
       }
       
+      override protected function showWithName(param1:String, param2:Array, param3:Array, param4:String) : void
+      {
+      }
+      
+      override protected function onDispose() : void
+      {
+         super.onDispose();
+      }
+      
       protected function getButtons() : Vector.<RadialButton>
       {
          return null;
@@ -81,17 +90,8 @@ package net.wg.gui.battle.eventBattle.views.radialMenu
          return null;
       }
       
-      override protected function showWithName(param1:String, param2:Array, param3:Array, param4:String) : void
-      {
-      }
-      
       protected function configBG() : void
       {
-      }
-      
-      override protected function onDispose() : void
-      {
-         super.onDispose();
       }
       
       protected function updateData() : void

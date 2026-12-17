@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from constants import NEW_PERK_SYSTEM as NPS
 from gui.impl.lobby.crew.container_vews.common.base_personal_case_context import BasePersonalCaseContext
 from gui.impl.lobby.crew.crew_helpers.skill_helpers import getTmanNewSkillCount

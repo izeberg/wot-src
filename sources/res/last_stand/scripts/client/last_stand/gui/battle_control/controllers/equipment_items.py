@@ -1,5 +1,5 @@
 from __future__ import absolute_import, division
-import BigWorld, time
+import BigWorld
 from math import ceil
 from math_common import decimal_round
 from future.utils import viewitems
@@ -135,7 +135,7 @@ class _AbilityWithDuration(LSEquipmentItem):
 
 
 class LSDamageShield(_AbilityWithDuration):
-    _BLOCKED_COMPONENT = ('LS_obeliskShield', )
+    _BLOCKED_COMPONENT = ('LS_obeliskShield', 'LS_passive_fatal_block_shield')
 
     def canActivate(self, entityName=None, avatar=None):
         avatar = avatar or BigWorld.player()
@@ -153,11 +153,9 @@ class _NitroEquipmentItemBase(LSEquipmentItemBase, DynComponentsGroupItem):
         if inCritical:
             return (inCritical, error)
         else:
-            if avatar.fireInVehicle:
-                return (True, _ActivationError('LS_vehicleIsOnFire', {'name': self._descriptor.userString}))
             vehicle = BigWorld.entities[avatar.playerVehicleID]
-            if 'lsFire' in vehicle.dynamicComponents:
-                return (True, _ActivationError('LS_vehicleIsOnLSFire', {'name': self._descriptor.userString}))
+            if avatar.fireInVehicle or 'lsFire' in vehicle.dynamicComponents:
+                return (True, _ActivationError('LS_vehicleIsOnFire', {'name': self._descriptor.userString}))
             if avatar.isVehicleOverturned:
                 return (True, _ActivationError('LS_vehicleIsOverturned', {'name': self._descriptor.userString}))
             return (False, None)
@@ -247,20 +245,25 @@ class _FastReload(_AbilityWithDuration):
 
 
 class _LSInstantShot(LSEquipmentItem):
-    _COOLDOWN = SERVER_TICK_LENGTH * 0.5
+    _SERVER_ANSWER_TIMEOUT = 2.0
+    _SHOOTING_COOLDOWN = SERVER_TICK_LENGTH * 2.0
 
     def __init__(self, *args, **kwargs):
         super(_LSInstantShot, self).__init__(*args, **kwargs)
-        self._lastTimeActive = None
+        self._lockedUntil = None
         return
 
     def activate(self, entityName=None, avatar=None):
-        if self.isInCooldown(time.time()):
+        if self._lockedUntil is not None and BigWorld.time() < self._lockedUntil:
             return
-        BigWorld.player().startWaitingForShot(SERVER_TICK_LENGTH * 2.0)
-        super(_LSInstantShot, self).activate(entityName, avatar)
+        else:
+            self._lockedUntil = BigWorld.time() + self._SERVER_ANSWER_TIMEOUT
+            BigWorld.player().startWaitingForShot(self._SHOOTING_COOLDOWN)
+            super(_LSInstantShot, self).activate(entityName, avatar)
+            return
 
-    def isInCooldown(self, now):
-        isCooldown = self._lastTimeActive is not None and now - self._lastTimeActive < self._COOLDOWN
-        self._lastTimeActive = now
-        return isCooldown
+    def update(self, quantity, stage, timeRemaining, totalTime):
+        super(_LSInstantShot, self).update(quantity, stage, timeRemaining, totalTime)
+        if stage != EQUIPMENT_STAGES.READY:
+            self._lockedUntil = None
+        return

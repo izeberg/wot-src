@@ -8,7 +8,7 @@ from battle_modifiers_ext.modification_cache.modification_cache import Modificat
 from constants import IS_CELLAPP, IS_CLIENT, SHELL_TYPES, SHELL_MECHANICS_TYPE, VEHICLE_MODE
 from math import tan, atan, cos, acos
 from items.components.chassis_components import TrackPair
-from items.components.component_constants import DEFAULT_GUN_CLIP, DEFAULT_GUN_BURST, DEFAULT_GUN_AUTORELOAD, DEFAULT_GUN_DUALGUN, KMH_TO_MS, MS_TO_KMH, DEFAULT_GUN_AUTOSHOOT, DynamicShotEffect, ZERO_FLOAT, DEFAULT_GUN_TWINGUN, INVALID_EFFECT_INDEX, DEFAULT_GUN_DUAL_ACCURACY
+from items.components.component_constants import DEFAULT_GUN_CLIP, DEFAULT_GUN_BURST, DEFAULT_GUN_AUTORELOAD, DEFAULT_GUN_DUALGUN, KMH_TO_MS, MS_TO_KMH, DEFAULT_GUN_AUTOSHOOT, DynamicShotEffect, ZERO_FLOAT, DEFAULT_GUN_TWINGUN, INVALID_EFFECT_INDEX, DEFAULT_GUN_DUAL_ACCURACY, HP_TO_WATTS
 from items.components.shell_components import createShellType
 from typing import TYPE_CHECKING, Optional, Type, Dict, Tuple, List
 from Math import Vector2
@@ -43,6 +43,10 @@ class VehicleModifier(object):
             vehType.invisibility = (
              modifiers(BattleParams.INVISIBILITY_ON_MOVE, invisibility[0]),
              modifiers(BattleParams.INVISIBILITY_ON_STILL, invisibility[1]))
+            speedLimits = vehType.speedLimits
+            vehType.speedLimits = (
+             modifiers(BattleParams.FW_MAX_SPEED, speedLimits[0]),
+             modifiers(BattleParams.BK_MAX_SPEED, speedLimits[1]))
             damageByStaticsChances = vehType.damageByStaticsChances
             vehType.damageByStaticsChances = {'tankman': modifiers(BattleParams.ENV_TANKMAN_DAMAGE_CHANCE, damageByStaticsChances['tankman']), 
                'module': modifiers(BattleParams.ENV_MODULE_DAMAGE_CHANCE, damageByStaticsChances['module'])}
@@ -302,6 +306,7 @@ class VehicleModifier(object):
         if DEBUG_MODIFIERS:
             LOG_DEBUG(("[BattleModifiers][Debug] Modify engine '{}'").format(engine.name))
         engine = copy.copy(engine)
+        engine.power = modifiers(BattleParams.ENGINE_POWER, engine.power / HP_TO_WATTS) * HP_TO_WATTS
         engine.fireStartingChance = modifiers(BattleParams.ENGINE_FIRE_FACTOR, engine.fireStartingChance)
         engine.healthParams = copy.copy(engine.healthParams)
         engine.healthParams.maxHealth = modifiers(BattleParams.ENGINE_HEALTH, engine.healthParams.maxHealth)

@@ -1,5 +1,8 @@
-import BigWorld, typing
+from __future__ import absolute_import
+import typing
+from future.utils import iteritems, lfilter
 from itertools import chain
+import BigWorld
 from constants import NEW_PERK_SYSTEM as NPS
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.impl.backport.backport_tooltip import createAndLoadBackportTooltipWindow
@@ -54,10 +57,12 @@ class SkillMatrixComponent(ComponentBase):
     def createToolTipContent(self, event, contentID):
         if contentID == R.views.lobby.crew.tooltips.QualificationTooltip():
             return QualificationTooltip(event.getArgument('index'), event.getArgument('role'), event.getArgument('isBonusQualification'), self.context.tankman.isFemale)
-        if contentID == R.views.lobby.crew.tooltips.BonusPerksTooltip():
-            return BonusPerksTooltip()
-        if contentID == R.views.lobby.crew.tooltips.EmptySkillTooltip():
-            return EmptySkillTooltip(self.context.tankman, int(event.getArgument('skillIndex')))
+        else:
+            if contentID == R.views.lobby.crew.tooltips.BonusPerksTooltip():
+                return BonusPerksTooltip()
+            if contentID == R.views.lobby.crew.tooltips.EmptySkillTooltip():
+                return EmptySkillTooltip(self.context.tankman, int(event.getArgument('skillIndex')))
+            return
 
     def _getViewModel(self, vm):
         return vm.skills
@@ -78,18 +83,19 @@ class SkillMatrixComponent(ComponentBase):
         if self.context.skillAnimationsSkipped or tankmanSkillModel.getIsLocked() or tankmanSkillModel.getIsIrrelevant():
             return animationType
         currentAnimationType = tankmanSkillModel.getAnimationType()
-        if currentAnimationType == AnimationType.SELECTED or currentAnimationType == AnimationType.UNLOCKED:
+        if currentAnimationType in (AnimationType.SELECTED, AnimationType.UNLOCKED):
             return
-        skillName = tankmanSkillModel.getName()
-        crewAccountController = BigWorld.player().crewAccountController
-        unlockIndexBefore = crewAccountController.indexSkillsUnlockAnimation(self.context.tankman.invID)
-        hasLearnedSkillAnimation = crewAccountController.hasLearnedSkillAnimation(self.context.tankman.invID, skillName)
-        if skillName and hasLearnedSkillAnimation:
-            animationType = AnimationType.SELECTED
-        elif unlockIndexBefore is not None:
-            index = index * 2 if isBonus else index
-            animationType = AnimationType.UNLOCKED if unlockIndexBefore <= index else animationType
-        return animationType
+        else:
+            skillName = tankmanSkillModel.getName()
+            crewAccountController = BigWorld.player().crewAccountController
+            unlockIndexBefore = crewAccountController.indexSkillsUnlockAnimation(self.context.tankman.invID)
+            hasLearnedSkillAnimation = crewAccountController.hasLearnedSkillAnimation(self.context.tankman.invID, skillName)
+            if skillName and hasLearnedSkillAnimation:
+                animationType = AnimationType.SELECTED
+            elif unlockIndexBefore is not None:
+                index = index * 2 if isBonus else index
+                animationType = AnimationType.UNLOCKED if unlockIndexBefore <= index else animationType
+            return animationType
 
     def _fillViewModel(self, vm):
         perksResetGracePeriod = getPerksResetGracePeriod()
@@ -117,7 +123,7 @@ class SkillMatrixComponent(ComponentBase):
     def _fillBonusSkills(self, vm):
         bonusSkills = vm.getBonusSkills()
         bonusSkills.clear()
-        for role, skills in self.context.tankman.bonusSkills.iteritems():
+        for role, skills in iteritems(self.context.tankman.bonusSkills):
             gm = TankmanSkillsGroupModel()
             self._fillSkillsGroupModel(role, skills, gm, self.context.tankman.bonusSlotsLevels)
             bonusSkills.addViewModel(gm)
@@ -126,7 +132,7 @@ class SkillMatrixComponent(ComponentBase):
 
     def _fillSkillsGroupModel(self, role, skills, gm, skillsLevels):
         gm.setRole(role)
-        gm.setSelectedSkillsCount(len(filter(None, skills)))
+        gm.setSelectedSkillsCount(len(lfilter(None, skills)))
         gm.setDirectiveId(0)
         gm.setDirectiveName('')
         isMajor = role == self.context.tankman.role

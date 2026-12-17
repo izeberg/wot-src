@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewSettings
 from gui.impl import backport
 from gui.impl.auxiliary.vehicle_helper import fillVehicleInfo
@@ -16,6 +17,7 @@ from helpers import time_utils
 from items.components.tankmen_components import SPECIAL_CREW_TAG
 from items.special_crew import isWitchesCrew
 from items.tankmen import getSpecialVoiceTag, tankmenGroupHasRole, getTankmenWithTag
+from math_common import decimal_round
 from skeletons.gui.game_control import ISpecialSoundCtrl
 from skeletons.gui.shared import IItemsCache
 
@@ -43,7 +45,7 @@ class TankmanTooltip(ViewImpl):
         tankman = self.itemsCache.items.getTankman(self.tankmanID)
         with self.viewModel.transaction() as (vm):
             vehicle = self.itemsCache.items.getVehicle(tankman.vehicleInvID)
-            nativeVehicle = self.itemsCache.items.getItemByCD(tankman.vehicleNativeDescr.type.compactDescr)
+            nativeVehicle = self.itemsCache.items.getItemByCD(tankman.vehicleNativeVehType.compactDescr)
             vm.setRole(tankman.role)
             vm.setFullName(tankman.getFullUserNameWithSkin())
             vm.setRankUserName(tankman.rankUserName)
@@ -143,12 +145,12 @@ class TankmanTooltip(ViewImpl):
                         finalEffVal += battleBoosterBonus
                     self.__addModifier(vm.getConsumables(), battleBoosterBonus, R.images.gui.maps.icons.vehParams.tooltips.bonuses.dyn(booster.name)(), booster.shortUserName)
 
-        vm.setFinalEfficiencyValue(round(finalEffVal, 2))
+        vm.setFinalEfficiencyValue(decimal_round(finalEffVal, 2))
 
     @staticmethod
     def __addModifier(modifierViewList, value, icon, title, description=''):
         modifierModel = TankmanTooltipModifierModel()
-        modifierModel.setValue(round(value, 2))
+        modifierModel.setValue(decimal_round(value, 2))
         modifierModel.setIcon(icon)
         modifierModel.setTitle(title)
         modifierModel.setDescription(description)

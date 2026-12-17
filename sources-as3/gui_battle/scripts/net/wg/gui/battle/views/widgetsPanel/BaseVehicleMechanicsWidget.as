@@ -171,9 +171,9 @@ package net.wg.gui.battle.views.widgetsPanel
          this._hotKeyMgr.onKeyPress(param1,param2);
       }
       
-      protected final function onActivateKey(param1:String, param2:Number) : void
+      protected final function onActivateKey(param1:String, param2:Number, param3:Boolean = false) : void
       {
-         this._hotKeyMgr.activateKey(param1,param2);
+         this._hotKeyMgr.activateKey(param1,param2,param3);
       }
       
       protected final function onKeyRelease(param1:String) : void

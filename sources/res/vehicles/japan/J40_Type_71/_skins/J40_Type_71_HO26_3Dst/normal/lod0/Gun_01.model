@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-0.655771 -0.348033 -0.377112</min>
+		<max>0.655771 0.520715 5.765353</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/normal/lod0/Gun_01</nodefullVisual>
+	<parent>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/normal/lod1/Gun_01</parent>
+	<extent>32.000000</extent>
+</root>

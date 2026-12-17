@@ -32,7 +32,7 @@ def _updateVehicleConfigHint(settingsCore=None):
 
 
 class VehicleCompareView(LobbySubView, VehicleCompareViewMeta):
-    __background_alpha__ = 0.0
+    __background_alpha__ = 1.0
     itemsCache = dependency.descriptor(IItemsCache)
     comparisonBasket = dependency.descriptor(IVehicleComparisonBasket)
 

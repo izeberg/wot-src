@@ -142,6 +142,7 @@ class BattleSessionProvider(IBattleSessionProvider):
                 vehicle.set_inspired()
             if vehicle.healing:
                 vehicle.set_healing()
+            vehicle.events.onUpdateVehicleEffects()
         return
 
     def getArenaDP(self):

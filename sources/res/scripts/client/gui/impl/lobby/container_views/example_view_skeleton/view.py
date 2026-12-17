@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from frameworks.wulf import ViewModel
 from gui.impl.lobby.container_views.base.components import ContainerBase

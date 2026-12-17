@@ -15,6 +15,7 @@ class BATTLE_NOTIFICATIONS_TIMER_TYPES(object):
     HALF_OVERTURNED = 'halfOverturned'
     EVENT_WARNING = 'eventWarning'
     STUN = 'stun'
+    MOBILITY_RAMMING_MARK = 'mobilityRammingMark'
     CAPTURE_BLOCK = 'captureLock'
     SMOKE = 'smoke'
     DAMAGING_SMOKE = 'damagingSmoke'

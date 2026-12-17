@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import logging
+from future.utils import viewitems
 from frameworks.wulf import ViewFlags, ViewSettings, Array, ViewEvent, ViewModel
 from goodies.goodie_constants import BoosterCategory
 from gui.Scaleform.daapi.view.lobby.store.browser.shop_helpers import getBuyPersonalReservesUrl
@@ -67,7 +69,7 @@ class ReservesActivationView(ViewImpl, EventSystemEntity):
     def getClanBoostersByType(self):
         activeBoosters = self._goodiesCache.getClanReserves()
         clanBoostersByType = {}
-        for resourceType, fortOrderTypeIds in GOODIES_TYPE_TO_CLAN_BOOSTERS.iteritems():
+        for resourceType, fortOrderTypeIds in viewitems(GOODIES_TYPE_TO_CLAN_BOOSTERS):
             for fortOrderTypeId in fortOrderTypeIds:
                 activeClanBooster = activeBoosters.get(fortOrderTypeId)
                 if activeClanBooster:
@@ -101,7 +103,7 @@ class ReservesActivationView(ViewImpl, EventSystemEntity):
         group = ReservesGroupModel()
         group.setCategory(GroupCategory.CLAN)
         boostersGroup = group.getReserves()
-        for resourceType, booster in self.getClanBoostersByType().iteritems():
+        for resourceType, booster in viewitems(self.getClanBoostersByType()):
             addBoosterModel(boostersGroup, resourceType, BoosterCategory.CLAN, booster, booster.count)
 
         groupsArray.addViewModel(group)

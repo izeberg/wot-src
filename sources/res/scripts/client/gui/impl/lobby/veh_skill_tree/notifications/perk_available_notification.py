@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from account_helpers import AccountSettings
 from account_helpers.AccountSettings import VEH_SKILL_TREE_POPUP_SHOWN
 from helpers import dependency

@@ -107,7 +107,7 @@
 						<Bool>true</Bool>
 					</property>
 				</material>
-				<groupOrigin>1.413834 0.689736 -0.182820</groupOrigin>
+				<groupOrigin>1.413834 0.672936 -0.182820</groupOrigin>
 			</primitiveGroup>
 		</geometry>
 	</renderSet>
@@ -155,14 +155,14 @@
 						<Bool>true</Bool>
 					</property>
 				</material>
-				<groupOrigin>-1.414177 0.725571 -0.505912</groupOrigin>
+				<groupOrigin>-1.414177 0.708271 -0.505912</groupOrigin>
 			</primitiveGroup>
 		</geometry>
 	</renderSet>
 	<constraints/>
 	<boundingBox>
-		<min>-1.769903 -0.001018 -3.366740</min>
-		<max>1.769709 1.435776 3.732380</max>
+		<min>-1.769903 -0.001933 -3.366740</min>
+		<max>1.769709 1.418476 3.732380</max>
 	</boundingBox>
 	<geometrySize>11544</geometrySize>
 </root>

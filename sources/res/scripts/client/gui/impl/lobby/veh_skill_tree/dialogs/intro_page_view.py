@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewFlags, ViewSettings, WindowFlags, WindowLayer
 from gui import GUI_SETTINGS
 from gui.impl import backport

@@ -52,6 +52,7 @@ class EntryPointPresenter(TooltipPositionerMixin, Comp7OverlapCtrlMixin, ViewCom
             vm.setIsEnabled(not self.__comp7Controller.isOffline)
             vm.setSeasonName(getSeasonNameEnum(self.__comp7Controller, SeasonName))
             vm.setIsEntryPointAnimationSeen(account_settings.getUmgEntryPointSeen())
+            vm.setState(comp7_shared.getEntryBannerState())
             self.__updateQualificationData(vm)
             self.__updateProgressionData(vm)
 

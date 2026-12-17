@@ -19,6 +19,10 @@
 		<_150mm_KwK44_L38_LS_BOT_v2>6008</_150mm_KwK44_L38_LS_BOT_v2>
 		<Gun_G00_K_bomber_Boss_LS25_bot>6015</Gun_G00_K_bomber_Boss_LS25_bot>
 		<_132mm_Kw_K_L_66_G187_Taschenratte_LS_BOT>6016</_132mm_Kw_K_L_66_G187_Taschenratte_LS_BOT>
+		<_105mm_L7A1_G91_Pro_Ag_A_LS_BOT>6017</_105mm_L7A1_G91_Pro_Ag_A_LS_BOT>
+		<_128mm_Kw_K_L_61_G134_PzKpfw_VII_LS_BOT>6018</_128mm_Kw_K_L_61_G134_PzKpfw_VII_LS_BOT>
+		<_105mm_Kw_K_L_73_G143_E75_TS_LS_BOT>6019</_105mm_Kw_K_L_73_G143_E75_TS_LS_BOT>
+		<_128mm_KwK44_L55_N_G55_E-75_LS_PLAYER>6003</_128mm_KwK44_L55_N_G55_E-75_LS_PLAYER>
 	</ids>
 	<shared>
 		<_88mm_KwK_L100_LS_BOT>
@@ -350,7 +354,7 @@
 						<!--BW_String-->
 					</gravity>
 					<maxDistance>720</maxDistance>
-					<piercingPower>65 65</piercingPower>
+					<piercingPower>130 130</piercingPower>
 				</_128mm_SprG19_LS_BOT>
 			</shots>
 		</_128mm_K44_2_L61_LS_BOT>
@@ -1981,5 +1985,444 @@
 				</_132mm_Gr_G187_Taschenratte_LS_BOT>
 			</shots>
 		</_132mm_Kw_K_L_66_G187_Taschenratte_LS_BOT>
+		<_105mm_L7A1_G91_Pro_Ag_A_LS_BOT>
+			<userString>#germany_vehicles:_105mm_L7A1</userString>
+			<tags/>
+			<level>9</level>
+			<price>290000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.48
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.24
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_large</effects>
+			<reloadEffect>reload85_107</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -20.0 1.0 -20.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10.0 1.0 10.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>
+				35.0
+				<!--BW_String-->
+			</rotationSpeed>
+			<reloadTime>
+				7.5
+				<!--BW_String-->
+			</reloadTime>
+			<maxAmmo>72</maxAmmo>
+			<aimingTime>
+				2.28571428571429
+				<!--BW_String-->
+			</aimingTime>
+			<weight>1282</weight>
+			<maxHealth>208</maxHealth>
+			<maxRegenHealth>104</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.422857142857143
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.05
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					4.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_105mm_DM13_A_G91_Pro_Ag_A_LS_BOT>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1480</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>278 269</piercingPower>
+				</_105mm_DM13_A_G91_Pro_Ag_A_LS_BOT>
+				<_105mm_DM23_A_G91_Pro_Ag_A_LS_BOT>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1613</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>323 315</piercingPower>
+				</_105mm_DM23_A_G91_Pro_Ag_A_LS_BOT>
+				<_105mm_DM11_A_G91_Pro_Ag_A_LS_BOT>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1173</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>105 105</piercingPower>
+				</_105mm_DM11_A_G91_Pro_Ag_A_LS_BOT>
+			</shots>
+		</_105mm_L7A1_G91_Pro_Ag_A_LS_BOT>
+		<_128mm_Kw_K_L_61_G134_PzKpfw_VII_LS_BOT>
+			<userString>#germany_vehicles:_128mm_Kw_K_L_61</userString>
+			<tags/>
+			<level>10</level>
+			<price>340000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.56
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.66
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>large</recoilEffect>
+			</recoil>
+			<effects>shot_largeext</effects>
+			<reloadEffect>reload115_152</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -24.0 1.0 -24.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 8.0 1.0 8.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>
+				26.25
+				<!--BW_String-->
+			</rotationSpeed>
+			<reloadTime>12</reloadTime>
+			<maxAmmo>62</maxAmmo>
+			<aimingTime>
+				2.85714285714286
+				<!--BW_String-->
+			</aimingTime>
+			<weight>3680</weight>
+			<maxHealth>240</maxHealth>
+			<maxRegenHealth>120</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.331428571428571
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.08
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_128mm_Pzgr_39_L_VII_G134_PzKpfw_VII_LS_BOT>
+					<defaultPortion>
+						0.85
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1100</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>276 254</piercingPower>
+				</_128mm_Pzgr_39_L_VII_G134_PzKpfw_VII_LS_BOT>
+				<_128mm_Pzgr_43_VII_G134_PzKpfw_VII_LS_BOT>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1350</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>325 280</piercingPower>
+				</_128mm_Pzgr_43_VII_G134_PzKpfw_VII_LS_BOT>
+				<_128mm_Sprgr_19_VII_G134_PzKpfw_VII_LS_BOT>
+					<defaultPortion>
+						0.15
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1100</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>65 65</piercingPower>
+				</_128mm_Sprgr_19_VII_G134_PzKpfw_VII_LS_BOT>
+			</shots>
+		</_128mm_Kw_K_L_61_G134_PzKpfw_VII_LS_BOT>
+		<_105mm_Kw_K_L_73_G143_E75_TS_LS_BOT>
+			<userString>#germany_vehicles:_105mm_Kw_K_L_73</userString>
+			<tags/>
+			<level>9</level>
+			<price>180000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.38
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.25
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_large_mb</effects>
+			<reloadEffect>reload85_107</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -17.0 1.0 -17.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 8.0 1.0 8.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>
+				21.875
+				<!--BW_String-->
+			</rotationSpeed>
+			<reloadTime>10</reloadTime>
+			<maxAmmo>36</maxAmmo>
+			<aimingTime>3</aimingTime>
+			<weight>3800</weight>
+			<maxHealth>190</maxHealth>
+			<maxRegenHealth>95</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.4
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.08
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_105mm_Pzgr_39_45_G143_E75_TS_LS_BOT>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1100</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>227 193</piercingPower>
+				</_105mm_Pzgr_39_45_G143_E75_TS_LS_BOT>
+				<_105mm_Pzgr_40_45_G143_E75_TS_LS_BOT>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1375</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>282 246</piercingPower>
+				</_105mm_Pzgr_40_45_G143_E75_TS_LS_BOT>
+				<_105mm_Sprgr_45_G143_E75_TS_LS_BOT>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1100</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>60 60</piercingPower>
+				</_105mm_Sprgr_45_G143_E75_TS_LS_BOT>
+			</shots>
+		</_105mm_Kw_K_L_73_G143_E75_TS_LS_BOT>
+		<_128mm_KwK44_L55_N_G55_E-75_LS_PLAYER>
+			<userString>#germany_vehicles:_128mm_KwK44_L55_N</userString>
+			<tags/>
+			<level>9</level>
+			<price>310000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.56
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.46
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>large</recoilEffect>
+			</recoil>
+			<effects>shot_largeext</effects>
+			<reloadEffect>reload115_152</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -24.0 1.0 -24.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 8.0 1.0 8.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>
+				26.25
+				<!--BW_String-->
+			</rotationSpeed>
+			<reloadTime>
+				14.77714285714290
+				<!--BW_String-->
+			</reloadTime>
+			<maxAmmo>62</maxAmmo>
+			<aimingTime>
+				2.85714285714286
+				<!--BW_String-->
+			</aimingTime>
+			<weight>3480</weight>
+			<maxHealth>220</maxHealth>
+			<maxRegenHealth>110</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.377142857142857
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.08
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_128mm_PzGr39_n_G55_E-75_LS_PLAYER>
+					<defaultPortion>
+						0.85
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>920</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>246 241</piercingPower>
+				</_128mm_PzGr39_n_G55_E-75_LS_PLAYER>
+				<_128mm_PzGr40_n_G55_E-75_LS_PLAYER>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1150</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>311 263</piercingPower>
+				</_128mm_PzGr40_n_G55_E-75_LS_PLAYER>
+				<_128mm_SprG18_n_G55_E-75_LS_PLAYER>
+					<defaultPortion>
+						0.15
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>920</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>65 65</piercingPower>
+				</_128mm_SprG18_n_G55_E-75_LS_PLAYER>
+			</shots>
+		</_128mm_KwK44_L55_N_G55_E-75_LS_PLAYER>
 	</shared>
 </root>

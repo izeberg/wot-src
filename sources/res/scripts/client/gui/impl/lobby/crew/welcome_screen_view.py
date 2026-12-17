@@ -1,5 +1,6 @@
+from __future__ import absolute_import
 from PlayerEvents import g_playerEvents
-from base_crew_view import BaseCrewSubView
+from gui.impl.lobby.crew.base_crew_view import BaseCrewSubView
 from frameworks.wulf import ViewFlags, ViewSettings, WindowFlags, WindowLayer
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.crew.welcome_screen_view_model import WelcomeScreenViewModel

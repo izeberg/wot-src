@@ -8,6 +8,7 @@ from cgf_components.mechanic_components.cyclic_rocket.accelerator_status_tracker
 from cgf_components.mechanic_components.cyclic_rocket.nozzle_controller import NozzleController, NozzleActivationSyncComponent, NozzleControllerComponentSystem
 from cgf_components.mechanic_components.cyclic_rocket.staged_jet_boosters import StagedJetBoostersComponentSystem
 from cgf_components.mechanic_components.bustle_feed import BustleFeedVariableStorageCachingSystem
+from cgf_components.mechanic_components.menacing_gaze_mark import MenacingGazeMarkBlink, MenacingGazeMarkHighlightSystem
 from constants import IS_EDITOR, IS_CGF_DUMP
 from arena_bonus_type_caps import ARENA_BONUS_TYPE_CAPS
 from cgf_components.client_worlds_helpers import clientWorldsPredicate, ClientWorld
@@ -36,7 +37,7 @@ from cgf_components.rechargeable_nitro_components import RechargeableNitroMechan
 from cgf_components.rocket_acceleration_component import RocketAccelerationStateListener, RocketAccelerationSystem, RocketAccelerationTerrainEffect
 from cgf_components.rtpc_component_manager import RTPCComponentSystem
 from cgf_components.sequence_components import PrefabSpawnerSystem
-from cgf_components.serial_number_component import SerialNumberComponent, SerialNumberComponentSystem, SerialNumberSwitcher
+from cgf_components.serial_number_component import SerialNumberAttachmentSwitcher, SerialNumberComponent, SerialNumberComponentSystem, SerialNumberSwitcher
 from cgf_components.shot_color_transmission_component import ShotColorTransmissionComponent
 from cgf_components.stats_display_components import StatisticDisplayComponent, TrackedStatisticComponentSystem
 from cgf_components.target_designator_manager import TargetDesignatorSoundSystem
@@ -50,6 +51,7 @@ from cgf_components.crest_moving_effects_component import CrestMovingEffectsComp
 from gui.pet_system.cgf_components.pet_place_component import PetPlaceComponent, PetPrefabSystem
 from vehicle_systems.components.vehicle_to_camera_alignment_components import VehicleToCameraAlignmentSystem, VehicleToCameraAlignmentComponent
 from DeathComponent import DeathComponentSystem
+from MenacingGazeController import MenacingGazeController
 from SequenceNetworkSync import SequenceNetworkSyncSystem
 from StateMachineNetworkSync import StateMachineNetworkSyncSystem
 from ShotsReceiver import ShotReceiverSystem, ShotsReceiver
@@ -85,6 +87,7 @@ class ClientCommonModule(object):
     systems = [
      CGF.RegisterSystem(VehicleHealthObserverSystem, domain=CGF.Domain.Client, updateBefore=(
       GenericComponents.StateSwitcherSystem,)),
+     CGF.RegisterSystem(AvatarAttachedVehicleWatcherSystem, domain=CGF.Domain.Client, predicate=clientWorldsPredicate(ClientWorld.BATTLE)),
      CGF.RegisterSystem(TriggerVisualScriptComponentsSystem, domain=CGF.Domain.ClientEditor),
      CGF.RegisterSystem(TargetDesignatorSoundSystem, domain=CGF.Domain.Client),
      CGF.RegisterSystem(TrackedStatisticComponentSystem, domain=CGF.Domain.ClientEditor, updateAfter=(
@@ -166,6 +169,7 @@ class ClientCommonModule(object):
      OpenBrowserOnClickComponent,
      SerialNumberComponent,
      SerialNumberSwitcher,
+     SerialNumberAttachmentSwitcher,
      ShotColorTransmissionComponent,
      RocketAccelerationStateListener,
      RocketAccelerationTerrainEffect,
@@ -179,7 +183,9 @@ class ClientCommonModule(object):
      ShotsReceiver,
      NozzleController,
      NozzleActivationSyncComponent,
-     CrestMovingEffectsComponent]
+     CrestMovingEffectsComponent,
+     MenacingGazeController,
+     MenacingGazeMarkBlink]
 
 
 @registerModule
@@ -326,6 +332,8 @@ class VehicleAppearanceModule(object):
      CGF.RegisterSystem(VehicleShadowSystem, domain=CGF.Domain.ClientEditor),
      CGF.RegisterSystem(CustomEffectManagerSystem, domain=CGF.Domain.ClientEditor, predicate=clientWorldsPredicate(ClientWorld.BATTLE | ClientWorld.EDITOR)),
      CGF.RegisterSystem(HighlighterSystem, domain=CGF.Domain.Client, updateAfter=(
+      CommonTankAppearanceActivateSystem,)),
+     CGF.RegisterSystem(MenacingGazeMarkHighlightSystem, domain=CGF.Domain.Client, predicate=clientWorldsPredicate(ClientWorld.BATTLE), updateAfter=(
       CommonTankAppearanceActivateSystem,))]
     components = [
      VehicleAppearanceComponent,
@@ -343,7 +351,6 @@ class ClientVehicleAbilitiesModule(object):
     desc = 'Client vehicle abilities mechanics'
     group = 'Vehicle abilities'
     systems = [
-     CGF.RegisterSystem(AvatarAttachedVehicleWatcherSystem, domain=CGF.Domain.Client, predicate=clientWorldsPredicate(ClientWorld.BATTLE)),
      CGF.RegisterSystem(VehicleNitroExhaustEffectComponentSystem, domain=CGF.Domain.Client, predicate=clientWorldsPredicate(ClientWorld.BATTLE))]
     components = [
      AvatarAttachedVehicleWatcherComponent,

@@ -1,0 +1,7 @@
+from __future__ import absolute_import
+from fun_random.gui.shared.fun_system_factory import registerBattleResultsMessageSubFormatter
+from fun_random.messenger.formatters.battle_results_formatters import FunRandomBattleResultsSubFormatter
+from hot_n_cold_constants import ARENA_GUI_TYPE
+
+def registerHotNColdFormatters():
+    registerBattleResultsMessageSubFormatter(ARENA_GUI_TYPE.HOT_N_COLD, FunRandomBattleResultsSubFormatter)

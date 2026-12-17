@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.impl.auxiliary.crew_books_helper import crewBooksViewedCache
 from gui.impl.gen import R
@@ -21,6 +22,8 @@ class PostProgressionWidgetComponent(ComponentBase):
     def createToolTipContent(self, event, contentID):
         if contentID == R.views.lobby.crew.tooltips.PostProgressionTooltip():
             return PostProgressionTooltip(self.context.tankmanID)
+        else:
+            return
 
     def _getViewModel(self, vm):
         return vm.postProgression

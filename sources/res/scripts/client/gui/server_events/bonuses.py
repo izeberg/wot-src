@@ -14,6 +14,7 @@ from shared_utils import CONST_CONTAINER, first, makeTupleByDict, findFirst
 from battle_pass_common import BATTLE_PASS_OFFER_TOKEN_PREFIX, BATTLE_PASS_Q_CHAIN_BONUS_NAME, BATTLE_PASS_Q_CHAIN_TOKEN_PREFIX, BATTLE_PASS_RANDOM_QUEST_BONUS_NAME, BATTLE_PASS_RANDOM_QUEST_TOKEN_PREFIX, BATTLE_PASS_SELECT_BONUS_NAME, BATTLE_PASS_STYLE_PROGRESS_BONUS_NAME, BATTLE_PASS_TOKEN_3D_STYLE, BATTLE_PASS_TOKEN_PREFIX
 from blueprints.BlueprintTypes import BlueprintTypes
 from blueprints.FragmentTypes import getFragmentType
+from challenges_common import ChallengeTokenPrefixes
 from constants import CURRENCY_TOKEN_PREFIX, DOSSIER_TYPE, EVENT_TYPE as _ET, LOOTBOX_TOKEN_PREFIX, PREMIUM_ENTITLEMENTS, RESOURCE_TOKEN_PREFIX, RentType, CUSTOMIZATION_PROGRESS_PREFIX, WoTPlusBonusType, STYLE_3D_PROGRESS_PREFIX, ATTACHMENTS_SET_TOKEN_PREFIX
 from debug_utils import LOG_CURRENT_EXCEPTION, LOG_ERROR
 from dog_tags_common.components_config import componentConfigAdapter as dogTagComponentConfig
@@ -933,7 +934,7 @@ class X5BattleTokensBonus(TokensBonus):
         super(TokensBonus, self).__init__('tokens', value, isCompensation, ctx)
 
     def _format(self, styleSubset):
-        return makeHtmlString(('html_templates:lobby/quests/bonuses').format(styleSubset), BATTLE_BONUS_X5_TOKEN, {'value': self.formatValue()})
+        return makeHtmlString('html_templates:lobby/quests/bonuses', BATTLE_BONUS_X5_TOKEN, {'value': self.formatValue()})
 
     def formatValue(self):
         return self.getValue()[BATTLE_BONUS_X5_TOKEN]['count']
@@ -1351,6 +1352,8 @@ def tokensFactory(name, value, isCompensation=False, ctx=None):
             result.append(LootboxCompensationTokenBonus(name, {tID: tValue}, isCompensation, ctx))
         elif tID.startswith(ATTACHMENTS_SET_TOKEN_PREFIX):
             result.append(AttachmentsSetTokenBonus({tID: tValue}, isCompensation, ctx))
+        elif tID.startswith(ChallengeTokenPrefixes.ACCESS):
+            result.append(ChallengeAccessTokenBonus({tID: tValue}, isCompensation, ctx))
         else:
             appropriateTokenFound = False
             for checker, classBonus in collectBonusTokens():
@@ -3195,6 +3198,16 @@ class AttachmentsSetTokenBonus(TokensBonus):
 
     def __init__(self, value, isCompensation=False, ctx=None):
         super(AttachmentsSetTokenBonus, self).__init__(self.NAME, value, isCompensation, ctx)
+
+    def isShowInGUI(self):
+        return True
+
+
+class ChallengeAccessTokenBonus(TokensBonus):
+    NAME = 'challengeAccessToken'
+
+    def __init__(self, value, isCompensation=False, ctx=None):
+        super(ChallengeAccessTokenBonus, self).__init__(self.NAME, value, isCompensation, ctx)
 
     def isShowInGUI(self):
         return True

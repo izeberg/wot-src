@@ -61,7 +61,8 @@ registerLifecycleHandledSubViews([
 class _LobbySubViewsLifecycleHandler(IViewLifecycleHandler):
     __WAITING_LBL = 'loadPage'
     __DYNAMIC_VIEWS = (
-     R.views.lobby.dog_tags.AnimatedDogTagsView(),)
+     R.views.lobby.dog_tags.AnimatedDogTagsView(),
+     R.views.mono.maps_training.maps_training_page())
 
     def __init__(self):
         super(_LobbySubViewsLifecycleHandler, self).__init__([ ViewKey(alias) for alias in collectLifecycleHandledSubViews() + collectViewsForMonitoring() ] + [ ViewKeyDynamic(alias) for alias in list(self.__DYNAMIC_VIEWS) + collectDynamicViewsForMonitoring() ])

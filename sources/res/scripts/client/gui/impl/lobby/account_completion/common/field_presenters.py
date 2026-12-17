@@ -1,6 +1,5 @@
-import re
-from abc import ABCMeta, abstractmethod
-import typing
+from __future__ import absolute_import
+import re, typing
 from Event import Event
 from gui.impl import backport
 from gui.impl.gen import R
@@ -11,7 +10,6 @@ if typing.TYPE_CHECKING:
 _EMAIL_PATTERN = re.compile('^[a-z0-9_-]+(\\.[a-z0-9_-]+)*@([a-z0-9]([a-z0-9-]*[a-z0-9])?\\.)+[a-z]{2,4}$', re.I)
 
 class BaseFieldPresenter(object):
-    __metaclass__ = ABCMeta
     __slots__ = ('_value', '_viewModel', 'onValueChanged', 'onFocusLost')
 
     def __init__(self, viewModel):
@@ -55,11 +53,9 @@ class BaseFieldPresenter(object):
             self._validateValueWhenFocusChanged()
         return self.isValid
 
-    @abstractmethod
     def _validateChangedValue(self):
         raise NotImplementedError
 
-    @abstractmethod
     def _validateValueWhenFocusChanged(self):
         raise NotImplementedError
 

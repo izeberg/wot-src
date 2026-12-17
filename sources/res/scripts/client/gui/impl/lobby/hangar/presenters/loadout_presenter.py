@@ -270,6 +270,9 @@ class LoadoutPresenter(ViewComponent[AmmunitionPanelModel]):
                     vehEquip.setLayout(*curVehEquip.layout)
                     vehEquip.setupLayouts.setLayoutIndex(newIdx)
 
+                if groupID == TankSetupGroupsId.OPTIONAL_DEVICES_AND_BOOSTERS:
+                    vehicle.descriptor.installOptDevsSequence(vehicle.optDevices.layout.getIntCDs())
+
         vehicle.setupLayouts.setGroups(currentVehicle.setupLayouts.groups.copy())
 
     def _getEquipmentsPairs(self, groupID):

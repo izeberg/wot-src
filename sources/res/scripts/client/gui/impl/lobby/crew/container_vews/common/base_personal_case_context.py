@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from gui.impl.lobby.container_views.base.context import TankmanContext
 from gui.shared.gui_items.gui_item_economics import ItemPrice
@@ -39,7 +40,7 @@ class BasePersonalCaseContext(TankmanContext):
     def update(self, tankmanID):
         super(BasePersonalCaseContext, self).update(tankmanID)
         self._tankmanCurrentVehicle = self.itemsCache.items.getVehicle(self._tankman.vehicleInvID)
-        self._tankmanNativeVehicle = self.itemsCache.items.getItemByCD(self._tankman.vehicleNativeDescr.type.compactDescr)
+        self._tankmanNativeVehicle = self.itemsCache.items.getItemByCD(self._tankman.vehicleNativeVehType.compactDescr)
         self._retrainPrice = self._getRetrainPrice()
         self._voiceoverParams = self._getUniqueVoiceoverParams()
 

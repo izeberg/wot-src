@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from weakref import ref
 from Event import Event

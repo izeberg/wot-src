@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import SoundGroups, WWISE
 from gui.impl.gen.view_models.views.lobby.tank_setup.sub_views.base_setup_model import BaseSetupModel
 from gui.impl.gen.view_models.views.lobby.tank_setup.tank_setup_constants import TankSetupConstants
@@ -60,13 +61,13 @@ def playSectionSelectSound():
 
 
 def playSlotActionSound(setupName, *args, **kwargs):
-    if setupName == TankSetupConstants.CONSUMABLES or setupName == TankSetupConstants.BATTLE_ABILITIES:
+    if setupName in (TankSetupConstants.CONSUMABLES, TankSetupConstants.BATTLE_ABILITIES):
         ConsumableActionSoundHelper.playActionSound(*args, **kwargs)
     elif setupName == TankSetupConstants.BATTLE_BOOSTERS:
         BattleBoostersActionSoundHelper.playActionSound(*args, **kwargs)
+    elif setupName == TankSetupConstants.OPT_DEVICES:
+        OptDeviceActionSound.playActionSound(*args, **kwargs)
     else:
-        if setupName == TankSetupConstants.OPT_DEVICES:
-            return OptDeviceActionSound.playActionSound(*args, **kwargs)
         ActionSoundHelper.playActionSound(*args, **kwargs)
 
 

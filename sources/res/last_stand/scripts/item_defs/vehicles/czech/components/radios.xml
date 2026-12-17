@@ -2,6 +2,8 @@
 <root>
 	<ids>
 		<Radiostanice_R_123T_LS_BOT>5999</Radiostanice_R_123T_LS_BOT>
+		<Radiostanice_9RM_LS_BOT>6000</Radiostanice_9RM_LS_BOT>
+		<Radiostanice_R_123_LS_BOT>6001</Radiostanice_R_123_LS_BOT>
 	</ids>
 	<shared>
 		<Radiostanice_R_123T_LS_BOT>
@@ -16,5 +18,32 @@
 			<maxRegenHealth>150</maxRegenHealth>
 			<repairCost>3</repairCost>
 		</Radiostanice_R_123T_LS_BOT>
+		<Radiostanice_9RM_LS_BOT>
+			<userString>#czech_vehicles:Radiostanice_9RM</userString>
+			<tags/>
+			<level>8</level>
+			<price>24240</price>
+			<notInShop>true</notInShop>
+			<weight>100</weight>
+			<distance>700</distance>
+			<maxHealth>120</maxHealth>
+			<maxRegenHealth>60</maxRegenHealth>
+			<repairCost>
+				1.5
+				<!--BW_String-->
+			</repairCost>
+		</Radiostanice_9RM_LS_BOT>
+		<Radiostanice_R_123_LS_BOT>
+			<userString>#czech_vehicles:Radiostanice_R_123</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>700</distance>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>150</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</Radiostanice_R_123_LS_BOT>
 	</shared>
 </root>

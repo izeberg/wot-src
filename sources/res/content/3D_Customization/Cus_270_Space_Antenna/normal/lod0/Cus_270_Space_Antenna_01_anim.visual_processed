@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+		<node>
+			<identifier>root</identifier>
+			<transform>
+				<row0>0.000000 0.999984 0.005714</row0>
+				<row1>-0.000000 0.005714 -0.999984</row1>
+				<row2>-1.000000 -0.000000 0.000000</row2>
+				<row3>0.000000 -0.003659 0.000086</row3>
+			</transform>
+			<node>
+				<identifier>rotate_joint</identifier>
+				<transform>
+					<row0>0.000000 0.000000 -1.000000</row0>
+					<row1>0.999984 0.005714 0.000000</row1>
+					<row2>0.005714 -0.999984 0.000000</row2>
+					<row3>0.213798 -0.000000 0.000000</row3>
+				</transform>
+				<node>
+					<identifier>rotate_joint_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 -0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 -0.000000 -1.000000</row2>
+						<row3>-0.000000 -0.210136 -0.001308</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>root_BlendBone</identifier>
+				<transform>
+					<row0>-0.000000 -0.000000 -1.000000</row0>
+					<row1>0.999984 0.005714 -0.000000</row1>
+					<row2>-0.005714 0.999984 -0.000000</row2>
+					<row3>0.003658 0.000107 -0.000000</row3>
+				</transform>
+			</node>
+		</node>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>root_BlendBone</node>
+		<node>rotate_joint_BlendBone</node>
+		<geometry>
+			<vertices>s0Shape1.vertices</vertices>
+			<primitive>s0Shape1.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_tank_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/3D_Customization/Cus_270_Space_Antenna/Cus_270_Space_Antenna_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/3D_Customization/Cus_270_Space_Antenna/Cus_270_Space_Antenna_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/3D_Customization/Cus_270_Space_Antenna/Cus_270_Space_Antenna_ANM.dds</Texture>
+					</property>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>content/3D_Customization/Cus_270_Space_Antenna/Cus_270_Space_Antenna_AO.dds</Texture>
+					</property>
+					<property>
+						g_defaultDetail
+						<Bool>false</Bool>
+					</property>
+					<property>
+						g_detailMetallicCutoff
+						<Float>0.590000</Float>
+					</property>
+					<property>
+						g_detailParams
+						<matrix>
+							<element>132978852</element>
+							<element>689897472</element>
+							<element>298785659</element>
+							<element>947601022</element>
+							<element>266212577</element>
+							<element>977092580</element>
+							<element>191776010</element>
+							<element>16477</element>
+							<element>218050386</element>
+							<element>915341312</element>
+							<element>616824832</element>
+							<element>15028</element>
+							<element>284171131</element>
+							<element>1114389713</element>
+							<element>4261412864</element>
+							<element>0</element>
+						</matrix>
+					</property>
+					<property>
+						g_dirtLevel
+						<Float>0.630000</Float>
+					</property>
+					<property>
+						g_glossMax
+						<Float>0.760517</Float>
+					</property>
+					<property>
+						g_glossMin
+						<Float>0.288192</Float>
+					</property>
+					<property>
+						g_tilingRatio
+						<Vector2>1.000000 0.500000</Vector2>
+					</property>
+				</material>
+				<groupOrigin>-0.000012 0.355891 -0.120952</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>rotate_joint_BlendBone</node>
+		<geometry>
+			<vertices>s1Shape.vertices</vertices>
+			<primitive>s1Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd1_skinned</identifier>
+					<fx>shaders/std_effects/PBS_tank_skinned.fx</fx>
+					<property>
+						diffuseMap
+						<Texture>content/3D_Customization/Cus_270_Space_Antenna/Cus_270_Space_Antenna_Net_AM.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/3D_Customization/Cus_270_Space_Antenna/Cus_270_Space_Antenna_Net_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/3D_Customization/Cus_270_Space_Antenna/Cus_270_Space_Antenna_Net_ANM.dds</Texture>
+					</property>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						alphaReference
+						<Int>98</Int>
+					</property>
+					<property>
+						alphaTestEnable
+						<Bool>true</Bool>
+					</property>
+					<property>
+						doubleSided
+						<Bool>true</Bool>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>content/3D_Customization/Cus_270_Space_Antenna/Cus_270_Space_Antenna_Net_AO.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>-0.000373 0.460940 -0.233166</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<constraints/>
+	<boundingBox>
+		<min>-0.413758 -0.068360 -0.366138</min>
+		<max>0.411631 0.780141 0.608148</max>
+	</boundingBox>
+	<geometrySize>430664</geometrySize>
+</root>

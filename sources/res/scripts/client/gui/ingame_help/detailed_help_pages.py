@@ -440,7 +440,11 @@ class MechanicsPagesBuilder(DetailedHelpPagesBuilder):
        VehicleMechanicKeys.TWIN_GUN.uniqueName: (
                                                CommandMapping.CMD_CM_VEHICLE_SWITCH_AUTOROTATION,), 
        VehicleMechanicKeys.WHEELED_DASH.uniqueName: (
-                                                   CommandMapping.CMD_CM_VEHICLE_SWITCH_AUTOROTATION, None)}
+                                                   CommandMapping.CMD_CM_VEHICLE_SWITCH_AUTOROTATION, None), 
+       VehicleMechanicKeys.MENACING_GAZE.uniqueName: (
+                                                    CommandMapping.CMD_CM_SPECIAL_ABILITY,), 
+       VehicleMechanicKeys.MOBILITY_RAMMING.uniqueName: (
+                                                       CommandMapping.CMD_CM_SPECIAL_ABILITY,)}
     _VEHICLE_MECHANIC_PRIORITIES = (
      (
       (

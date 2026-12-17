@@ -1,6 +1,5 @@
 from __future__ import absolute_import
 import functools, logging
-from future.utils import listvalues
 from typing import TYPE_CHECKING
 import CGF, BigWorld, GenericComponents, Math
 from CGF import HierarchyComponent
@@ -8,12 +7,13 @@ from script_component.DynamicScriptComponent import DynamicScriptComponent
 from BeamRibbonComponent import BeamRibbonComponent
 from gui.shared.utils.TimeInterval import TimeInterval
 from helpers.CallbackDelayer import CallbackDelayer
-from ls_dyn_object_cache import LSPrefabs, getPrefabPath
+from ls_dyn_object_cache import LSPrefabs, getSeasonalPrefabPath
 if TYPE_CHECKING:
     from typing import Dict, List, Optional, Set, Tuple
 _logger = logging.getLogger(__name__)
 _BEAM_NAME_TO_PREFAB_KEY = {'idle': LSPrefabs.BEAM_IDLE, 
    'damage': LSPrefabs.BEAM_DAMAGE}
+_ENHANCED_DMG_BEAM_TO_PREFAB_KEY = {'damage': LSPrefabs.BEAM_DAMAGE_ENHANCED}
 
 class BeamParam(object):
 
@@ -142,23 +142,26 @@ class LSBeamTargetComponent(DynamicScriptComponent):
         _logger.debug('removeEffects: END beams_keys=%s dmg_keys=%s active=%s pending=%s sourceVehId=%s targetVehIds=%s', list(self._beams.keys()), list(self._dmgBeams.keys()), list(self._activeBeams), list(self._pendingBeams.keys()), self._sourceVehId, self._targetVehIds)
         return
 
-    def showDamage(self, entityId):
-        _logger.debug('showDamage: entityId=%s in_dmgBeams=%s in_beams=%s', entityId, entityId in self._dmgBeams, entityId in self._beams)
-        if entityId not in self._dmgBeams and entityId in self._beams:
-            self._dmgBeams.setdefault(entityId, {})
-            for beamName in self._beams[entityId]:
-                loadKey = (
-                 entityId, beamName)
-                if loadKey in self._loadingDmgBeams:
-                    _logger.debug('showDamage: SKIP dup in-flight dmg load entId=%s beamName=%s', entityId, beamName)
-                    continue
-                dmgBeamName = self._dmgBeamName[beamName]
-                prefabPath = getPrefabPath(_BEAM_NAME_TO_PREFAB_KEY.get(dmgBeamName))
-                if not prefabPath:
-                    _logger.warning('showDamage: no prefab registered for dmgBeamName=%s', dmgBeamName)
-                    continue
-                self._loadingDmgBeams.add(loadKey)
-                CGF.loadAndCreatePrefab(prefabPath, self.spaceID, self._dmgSourcePosition, functools.partial(self._onDmgGameObjectLoaded, entityId, beamName))
+    def showDamage(self, entityId, isEnhanced):
+        _logger.debug('showDamage: entityId=%s isEnhanced=%s in_dmgBeams=%s in_beams=%s', entityId, isEnhanced, entityId in self._dmgBeams, entityId in self._beams)
+        if entityId not in self._beams:
+            return
+        dmgBeams = self._dmgBeams.get(entityId) or {}
+        for beamName in self._beams[entityId]:
+            beamKey = (
+             beamName, isEnhanced)
+            loadKey = (entityId, beamKey)
+            if beamKey in dmgBeams or loadKey in self._loadingDmgBeams:
+                _logger.debug('showDamage: SKIP live or in-flight dmg beam entId=%s beamKey=%s', entityId, beamKey)
+                continue
+            dmgBeamName = self._dmgBeamName[beamName]
+            prefabPath = self._dmgPrefabPath(dmgBeamName, isEnhanced)
+            if not prefabPath:
+                _logger.warning('showDamage: no prefab registered for dmgBeamName=%s', dmgBeamName)
+                continue
+            _logger.debug('showDamage: REQUEST entId=%s isEnhanced=%s prefab=%s', entityId, isEnhanced, prefabPath)
+            self._loadingDmgBeams.add(loadKey)
+            CGF.loadAndCreatePrefab(prefabPath, self.spaceID, self._dmgSourcePosition, functools.partial(self._onDmgGameObjectLoaded, entityId, beamKey))
 
     def _onGameObjectLoaded(self, entity, beamName, objects, queue):
         entId = entity.id
@@ -185,8 +188,9 @@ class LSBeamTargetComponent(DynamicScriptComponent):
                     self._activeBeams.remove(entity.id)
             return True
 
-    def _onDmgGameObjectLoaded(self, entityId, beamName, objects, queue):
-        self._loadingDmgBeams.discard((entityId, beamName))
+    def _onDmgGameObjectLoaded(self, entityId, beamKey, objects, queue):
+        self._loadingDmgBeams.discard((entityId, beamKey))
+        beamName = beamKey[0]
         root = objects[0]
         dmgBeamComponent = queue.component(root, BeamRibbonComponent)
         beamComponent = None
@@ -195,25 +199,35 @@ class LSBeamTargetComponent(DynamicScriptComponent):
         if beamComponent and dmgBeamComponent is not None:
             dmgBeamComponent.target = self._dmgTargets[entityId].uuid
             newDmgBeam = queue.gameObject(root)
-            self._dmgBeams[entityId][beamName] = newDmgBeam
+            self._dmgBeams.setdefault(entityId, {})[beamKey] = newDmgBeam
             dmgBeamComponent.prevUpdateTime = beamComponent.prevUpdateTime
-            _logger.debug('_onDmgGameObjectLoaded: STORED entId=%s beamName=%s lifetime=%s', entityId, beamName, dmgBeamComponent.lifetime)
-            self._callbackDelayer.delayCallback(dmgBeamComponent.lifetime, functools.partial(self._removeDMGEffect, entityId, beamName))
+            _logger.debug('_onDmgGameObjectLoaded: STORED entId=%s beamKey=%s lifetime=%s', entityId, beamKey, dmgBeamComponent.lifetime)
+            self._callbackDelayer.delayCallback(dmgBeamComponent.lifetime, functools.partial(self._removeDMGEffect, entityId, beamKey, newDmgBeam))
             return True
         else:
-            _logger.debug('_onDmgGameObjectLoaded: SKIPPED entId=%s beamName=%s -> return False', entityId, beamName)
+            _logger.debug('_onDmgGameObjectLoaded: SKIPPED entId=%s beamKey=%s -> return False', entityId, beamKey)
             return False
 
-    def _removeDMGEffect(self, entityId, beamName):
-        _logger.debug('_removeDMGEffect: entId=%s beamName=%s in_dmgBeams=%s', entityId, beamName, entityId in self._dmgBeams)
-        queue = CGF.CommandQueue(self.spaceID)
-        if entityId in self._dmgBeams:
-            for beam in listvalues(self._dmgBeams[entityId]):
-                self._safeRemove(queue, beam)
-                del self._dmgBeams[entityId][beamName]
+    def _removeDMGEffect(self, entityId, beamKey, newDmgBeam):
+        _logger.debug('_removeDMGEffect: entId=%s beamKey=%s in_dmgBeams=%s', entityId, beamKey, entityId in self._dmgBeams)
+        dmgBeams = self._dmgBeams.get(entityId)
+        if not dmgBeams or dmgBeams.get(beamKey) is not newDmgBeam:
+            return
+        beam = dmgBeams.pop(beamKey, None)
+        if beam is not None:
+            queue = CGF.CommandQueue(self.spaceID)
+            self._safeRemove(queue, beam)
+        if not dmgBeams:
+            del self._dmgBeams[entityId]
+        return
 
-            if not self._dmgBeams[entityId]:
-                del self._dmgBeams[entityId]
+    @staticmethod
+    def _dmgPrefabPath(dmgBeamName, isEnhanced):
+        if isEnhanced:
+            prefabPath = getSeasonalPrefabPath(_ENHANCED_DMG_BEAM_TO_PREFAB_KEY.get(dmgBeamName))
+            if prefabPath:
+                return prefabPath
+        return getSeasonalPrefabPath(_BEAM_NAME_TO_PREFAB_KEY.get(dmgBeamName))
 
     def _beamVisibilityUpdate(self):
         queue = CGF.CommandQueue(self.spaceID)
@@ -281,10 +295,11 @@ class LSBeamTargetComponent(DynamicScriptComponent):
                 self._dmgTargets[entityId] = beamDmgTarget
             if entityId not in self._targetVehIds:
                 self._targetVehIds[entityId] = beamParam.targetVehId
-            prefabPath = getPrefabPath(_BEAM_NAME_TO_PREFAB_KEY.get(beamParam.beamName))
+            prefabPath = getSeasonalPrefabPath(_BEAM_NAME_TO_PREFAB_KEY.get(beamParam.beamName))
             if not prefabPath:
                 _logger.warning('_applyEffect: no prefab registered for beamName=%s', beamParam.beamName)
                 return False
+            _logger.debug('_applyEffect: REQUEST entId=%s beamName=%s prefab=%s', entityId, beamParam.beamName, prefabPath)
             self._beams.setdefault(entityId, {})
             self._loadingBeams.add(loadKey)
             CGF.loadAndCreatePrefab(prefabPath, self.spaceID, beamParam.sourcePosition, functools.partial(self._onGameObjectLoaded, entity, beamParam.beamName))

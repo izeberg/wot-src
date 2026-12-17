@@ -6,6 +6,10 @@ from math_common import round_py2_style_int
 if typing.TYPE_CHECKING:
     from gui.shared.gui_items.dossier.stats import _DossierStats
 _logger = logging.getLogger(__name__)
+_ARCHIVE_STATS_KEY_PREFIX = 'Archive'
+_SEASON_STATS_KEY_PREFIX = 'Season'
+_SUPER_PLATOON_ARCHIVE_NAMES = ('Griffin', 'Pegasus', 'Manticore', 'Dragon')
+_SUPER_PLATOON_STATS_KEYS = frozenset(('{}{}').format(_ARCHIVE_STATS_KEY_PREFIX, name) for name in _SUPER_PLATOON_ARCHIVE_NAMES)
 
 def getComp7DossierStats(stats, archive=None, season=None):
     if isinstance(stats, AccountDossierStats):
@@ -16,10 +20,10 @@ def getComp7DossierStats(stats, archive=None, season=None):
         _logger.warning('invalid dossier stats parameter')
         return
     if archive:
-        return clazz(stats._getDossierItem(), ('Archive{}').format(archive))
+        return clazz(stats._getDossierItem(), ('{}{}').format(_ARCHIVE_STATS_KEY_PREFIX, archive))
     else:
         if season:
-            return clazz(stats._getDossierItem(), ('Season{}').format(season))
+            return clazz(stats._getDossierItem(), ('{}{}').format(_SEASON_STATS_KEY_PREFIX, season))
         _logger.warning('comp7 season or archive number must be specified!')
         return
 
@@ -31,6 +35,9 @@ class Comp7StatsBlock(_BattleStatsBlock, _Battle2StatsBlock, _MaxStatsBlock):
         _BattleStatsBlock.__init__(self, dossier)
         _Battle2StatsBlock.__init__(self, dossier)
         _MaxStatsBlock.__init__(self, dossier)
+
+    def hasSuperPlatoonStats(self):
+        return self._statsKey in _SUPER_PLATOON_STATS_KEYS
 
     def getBattlesCountVer2(self):
         return self.getBattlesCount()

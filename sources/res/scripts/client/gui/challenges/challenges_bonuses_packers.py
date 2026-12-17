@@ -2,9 +2,9 @@ from __future__ import absolute_import
 import copy, logging, typing
 from future.utils import viewitems
 from battle_pass_common import CurrencyBP
-from challenges_common import ChallengeMainRewardTypes
 from constants import PREMIUM_ENTITLEMENTS
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
+from gui.challenges.challenges_helpers import ChallengeBonusTypes, getChallengeAccessTokenRewardText
 from gui.customization.shared import getSingleVehicleForCustomization
 from gui.impl import backport
 from gui.impl.backport import TooltipData
@@ -13,7 +13,7 @@ from gui.impl.gen.view_models.common.missions.bonuses.token_bonus_model import T
 from gui.impl.gen.view_models.views.lobby.challenges.bonus_model import BonusModel, VehicleType
 from gui.impl.gen.view_models.views.lobby.challenges.skill_model import SkillModel
 from gui.server_events.awards_formatters import AWARDS_SIZES, BATTLE_BONUS_X5_TOKEN, CREW_BONUS_X3_TOKEN
-from gui.server_events.bonuses import _BONUSES, AttachmentsSetTokenBonus, BlueprintsBonusSubtypes, VehiclesBonus
+from gui.server_events.bonuses import _BONUSES, AttachmentsSetTokenBonus, BlueprintsBonusSubtypes, ChallengeAccessTokenBonus, VehiclesBonus
 from gui.server_events.recruit_helper import getRecruitInfo
 from gui.shared.gui_items import GUI_ITEM_TYPE, GUI_ITEM_TYPE_NAMES
 from gui.shared.gui_items.Vehicle import getIconResourceName, getUnicName
@@ -45,7 +45,8 @@ def getChallengesPostBattleBonusPacker():
        'tmanToken': ChallengesPostBattleTmanTemplateBonusUIPacker(), 
        'lootBox': ChallengesPostBattleLootBoxBonusUIPacker(), 
        PREMIUM_ENTITLEMENTS.PLUS: ChallengesPostBattlePremiumBonusUIPacker(), 
-       Currency.BPCOIN: ChallengesBPCoinBonusUIPacker()})
+       Currency.BPCOIN: ChallengesBPCoinBonusUIPacker(), 
+       ChallengeAccessTokenBonus.NAME: ChallengesTokenBonusUIPacker()})
     return BonusUIPacker(mapping)
 
 
@@ -72,7 +73,8 @@ def getChallengesBonusPacker():
        Currency.CRYSTAL: currencyPacker, 
        Currency.BPCOIN: ChallengesBPCoinBonusUIPacker(), 
        PREMIUM_ENTITLEMENTS.PLUS: ChallengesPremiumBonusUIPacker(), 
-       AttachmentsSetTokenBonus.NAME: ChallengesAttachmentsSetTokenBonusPacker()})
+       AttachmentsSetTokenBonus.NAME: ChallengesAttachmentsSetTokenBonusPacker(), 
+       ChallengeAccessTokenBonus.NAME: ChallengesTokenBonusUIPacker()})
     return BonusUIPacker(mapping)
 
 
@@ -107,7 +109,7 @@ class ChallengesCurrencyBonusUIPacker(BaseBonusUIPacker):
         model.setValue(str(bonus.getValue()))
         model.setLabel(str(bonus.getValue()))
         model.setDescription(getLocalizedBonusName(bonusName))
-        if ChallengeMainRewardTypes.hasValue(bonusName):
+        if ChallengeBonusTypes.hasValue(bonusName):
             model.setBonusType(bonusName)
         return model
 
@@ -134,7 +136,7 @@ class ChallengesVehiclesBonusUIPacker(VehiclesBonusUIPacker):
     def _packVehicleBonusModel(cls, bonus, vehInfo, isRent, vehicle):
         model = BonusModel()
         model.setName(bonus.getName())
-        model.setBonusType(ChallengeMainRewardTypes.VEHICLE.value)
+        model.setBonusType(ChallengeBonusTypes.VEHICLE.value)
         styleID = vehInfo.get('customization', {}).get('styleId')
         if styleID is not None and vehicle.isOutfitLocked:
             style = cls.__customizationService.getItemByID(GUI_ITEM_TYPE.STYLE, styleID)
@@ -248,7 +250,7 @@ class ChallengesCustomizationsBonusUIPacker(BaseBonusUIPacker):
     def _pack(cls, bonus):
         result = []
         for item, data in zip(bonus.getCustomizations(), bonus.getList()):
-            if item is None or cls.__isLockedStyle(bonus, item):
+            if cls.__isSkipped(bonus, item):
                 continue
             compensation = cls.__getCompensation(bonus)
             if compensation:
@@ -280,9 +282,9 @@ class ChallengesCustomizationsBonusUIPacker(BaseBonusUIPacker):
                 if custItem.is3D:
                     itemName = 'style_3d'
                     model.setIsCompensation(bool(cls.__getCompensation(bonus)))
-                    model.setBonusType(ChallengeMainRewardTypes.STYLE_3D.value)
+                    model.setBonusType(ChallengeBonusTypes.STYLE_3D.value)
                 else:
-                    model.setBonusType(ChallengeMainRewardTypes.STYLE_2D.value)
+                    model.setBonusType(ChallengeBonusTypes.STYLE_2D.value)
                 description = backport.text(R.strings.challenges.bonuses.description.dyn(itemName)())
             model.setIcon(itemName)
         model.setId(custItem.id)
@@ -295,7 +297,7 @@ class ChallengesCustomizationsBonusUIPacker(BaseBonusUIPacker):
     def _getToolTip(cls, bonus):
         tooltipData = []
         for item, _ in zip(bonus.getCustomizations(), bonus.getList()):
-            if item is None:
+            if cls.__isSkipped(bonus, item):
                 continue
             itemCustomization = bonus.getC11nItem(item)
             specialAlias = TOOLTIPS_CONSTANTS.TECH_CUSTOMIZATION_ITEM_AWARD
@@ -314,10 +316,14 @@ class ChallengesCustomizationsBonusUIPacker(BaseBonusUIPacker):
     def _getContentId(cls, bonus):
         result = []
         for item, _ in zip(bonus.getCustomizations(), bonus.getList()):
-            if item is not None:
+            if not cls.__isSkipped(bonus, item):
                 result.append(BACKPORT_TOOLTIP_CONTENT_ID)
 
         return result
+
+    @classmethod
+    def __isSkipped(cls, bonus, item):
+        return item is None or cls.__isLockedStyle(bonus, item)
 
     @classmethod
     def __isLockedStyle(cls, bonus, item):
@@ -405,7 +411,7 @@ class ChallengesItemBonusUIPacker(ItemBonusUIPacker):
         model.setLabel(item.userName)
         model.setDescription(cls.__getDescription(item))
         if item.itemTypeID == GUI_ITEM_TYPE.OPTIONALDEVICE and item.isDeluxe:
-            model.setBonusType(ChallengeMainRewardTypes.IMPROVED_EQUIPMENT.value)
+            model.setBonusType(ChallengeBonusTypes.IMPROVED_EQUIPMENT.value)
         return model
 
     @classmethod
@@ -473,13 +479,15 @@ class ChallengesTokenBonusUIPacker(TokenBonusUIPacker):
     @classmethod
     def _getTokenBonusPackers(cls):
         return {BATTLE_BONUS_X5_TOKEN: cls.__packBattleBonusX5Token, 
-           CREW_BONUS_X3_TOKEN: cls.__packCrewBonusX3Token}
+           CREW_BONUS_X3_TOKEN: cls.__packCrewBonusX3Token, 
+           ChallengeAccessTokenBonus.NAME: cls.__packChallengeAccessToken}
 
     @classmethod
     def _getTooltipsPackers(cls):
         packers = super(ChallengesTokenBonusUIPacker, cls)._getTooltipsPackers()
         return {BATTLE_BONUS_X5_TOKEN: packers[BATTLE_BONUS_X5_TOKEN], 
-           CREW_BONUS_X3_TOKEN: packers[CREW_BONUS_X3_TOKEN]}
+           CREW_BONUS_X3_TOKEN: packers[CREW_BONUS_X3_TOKEN], 
+           ChallengeAccessTokenBonus.NAME: packers[ChallengeAccessTokenBonus.NAME]}
 
     @classmethod
     def __packBattleBonusX5Token(cls, model, bonus, *args):
@@ -493,6 +501,12 @@ class ChallengesTokenBonusUIPacker(TokenBonusUIPacker):
         model.setCount(bonus.getCount())
         model.setLabel(backport.text(R.strings.challenges.bonuses.crewBonusX3()))
         model.setIcon(CREW_BONUS_X3_TOKEN)
+        return model
+
+    @classmethod
+    def __packChallengeAccessToken(cls, model, bonus, _, token):
+        model.setLabel(getChallengeAccessTokenRewardText(token.id))
+        model.setIcon(bonus.getName())
         return model
 
 
@@ -568,7 +582,7 @@ class ChallengesTmanTemplateBonusUIPacker(SimpleBonusUIPacker):
                 label = recruit.getFullUserName()
                 model.setDescription(backport.text(R.strings.challenges.bonuses.uniqueCrewMember()))
             model.setLabel(label)
-            model.setBonusType(ChallengeMainRewardTypes.CREW_MEMBER.value)
+            model.setBonusType(ChallengeBonusTypes.CREW_MEMBER.value)
             model.setValue('' if groupName in ('men1', 'women1') else groupName)
             cls.__packTmanSkills(model.getSkills(), recruit)
             return model
@@ -576,19 +590,22 @@ class ChallengesTmanTemplateBonusUIPacker(SimpleBonusUIPacker):
     @classmethod
     def _getToolTip(cls, bonus):
         tooltipData = []
-        for tokenID in bonus.getTokens():
-            if tokenID.startswith(RECRUIT_TMAN_TOKEN_PREFIX):
-                tooltipData.append(TooltipData(tooltip=None, isSpecial=True, specialAlias=TOOLTIPS_CONSTANTS.TANKMAN_NOT_RECRUITED, specialArgs=[
-                 tokenID]))
+        for tokenID in cls.__getPackedTokens(bonus):
+            tooltipData.append(TooltipData(tooltip=None, isSpecial=True, specialAlias=TOOLTIPS_CONSTANTS.TANKMAN_NOT_RECRUITED, specialArgs=[
+             tokenID]))
 
         return tooltipData
 
     @classmethod
     def _getContentId(cls, bonus):
+        return [BACKPORT_TOOLTIP_CONTENT_ID] * len(cls.__getPackedTokens(bonus))
+
+    @classmethod
+    def __getPackedTokens(cls, bonus):
         result = []
         for tokenID in bonus.getTokens():
-            if tokenID.startswith(RECRUIT_TMAN_TOKEN_PREFIX):
-                result.append(BACKPORT_TOOLTIP_CONTENT_ID)
+            if tokenID.startswith(RECRUIT_TMAN_TOKEN_PREFIX) and getRecruitInfo(tokenID) is not None:
+                result.append(tokenID)
 
         return result
 
@@ -620,7 +637,7 @@ class ChallengesAttachmentsSetTokenBonusPacker(AttachmentsSetTokenBonusPacker):
     def _packSingleBonus(cls, tokenID, token, bonus):
         model = super(ChallengesAttachmentsSetTokenBonusPacker, cls)._packSingleBonus(tokenID, token, bonus)
         model.setCount(token.count)
-        model.setBonusType(ChallengeMainRewardTypes.ATTACHMENTS_SET.value)
+        model.setBonusType(ChallengeBonusTypes.ATTACHMENTS_SET.value)
         model.setValue(tokenID)
         model.setDescription(backport.text(R.strings.challenges.bonuses.description.attachments_set()))
         return model

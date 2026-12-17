@@ -2,7 +2,7 @@ from __future__ import absolute_import
 import typing
 from typing import Optional, Set
 import BigWorld
-from account_helpers.AccountSettings import AccountSettings, IS_BATTLE_PASS_START_ANIMATION_SEEN
+from account_helpers.AccountSettings import AccountSettings, BATTLE_PASS_START_ANIMATION_SEEN_CHAPTERS
 from battle_pass_common import getPresentLevel
 from gui.battle_pass.battle_pass_helpers import getTimeExpirations
 from gui.impl.gen import R
@@ -14,7 +14,7 @@ from gui.impl.lobby.battle_pass.tooltips.battle_pass_in_progress_tooltip_view im
 from gui.impl.lobby.battle_pass.tooltips.battle_pass_no_chapter_tooltip_view import BattlePassNoChapterTooltipView
 from gui.impl.lobby.user_missions.hangar_widget.overlap_ctrl import OverlapCtrlMixin
 from gui.impl.lobby.user_missions.hangar_widget.presenters.base_child_presenter import UserMissionChildPresenter
-from gui.impl.lobby.user_missions.hangar_widget.presenters.constants import UserMissionGroups
+from gui.impl.lobby.user_missions.hangar_widget.presenters.constants import READY_FOR_ANIMATIONS_DELAY, UserMissionGroups
 from gui.impl.lobby.user_missions.hangar_widget.services import IBattlePassService
 from gui.impl.lobby.user_missions.hangar_widget.tooltip_positioner import TooltipPositionerMixin
 from gui.impl.pub.view_component import ViewComponent
@@ -56,7 +56,6 @@ class _LastEntryState(object):
         return self.rewardsHash + 1
 
 
-_SPACE_CREATED_UPDATE_DELAY = 0.7
 _g_entryLastState = _LastEntryState()
 
 class BattlePassPresenter(UserMissionChildPresenter, TooltipPositionerMixin, OverlapCtrlMixin, ViewComponent[BattlePassModel], BaseBattlePassEntryPointView):
@@ -85,22 +84,22 @@ class BattlePassPresenter(UserMissionChildPresenter, TooltipPositionerMixin, Ove
             return BattlePassCompletedTooltipView()
         return self._createInProgressTooltipView()
 
-    @property
-    def hasDeferModelUpdate(self):
-        isDeferUpdate = super(BattlePassPresenter, self).hasDeferModelUpdate
-        isSpaceInited = self.__hangarSpace.spaceInited
-        return isDeferUpdate or not isSpaceInited
-
     def _createInProgressTooltipView(self):
         return BattlePassInProgressTooltipView()
 
-    @staticmethod
-    def _onIntroAnimationPlayed():
-        AccountSettings.setSettings(IS_BATTLE_PASS_START_ANIMATION_SEEN, True)
+    def _onIntroAnimationPlayed(self):
+        seen = self._getIntroSeenChapterIDs()
+        AccountSettings.setSettings(BATTLE_PASS_START_ANIMATION_SEEN_CHAPTERS, seen | self._getIntroChapterIDs())
+
+    def _isIntroAnimationPlayed(self):
+        return self._getIntroChapterIDs() <= self._getIntroSeenChapterIDs()
+
+    def _getIntroChapterIDs(self):
+        return set(self.__battlePass.getMainChapterIDs())
 
     @staticmethod
-    def _isIntroAnimationPlayed():
-        return AccountSettings.getSettings(IS_BATTLE_PASS_START_ANIMATION_SEEN)
+    def _getIntroSeenChapterIDs():
+        return AccountSettings.getSettings(BATTLE_PASS_START_ANIMATION_SEEN_CHAPTERS)
 
     def _getEvents(self):
         return super(BattlePassPresenter, self)._getEvents() + (
@@ -151,13 +150,12 @@ class BattlePassPresenter(UserMissionChildPresenter, TooltipPositionerMixin, Ove
         if self._isFinalized:
             return
         self._readyForAnimations = True
-        self._preInitModel()
         self._updateData()
 
     def _onSpaceCreate(self):
         if self._isFinalized:
             return
-        BigWorld.callback(_SPACE_CREATED_UPDATE_DELAY, self._delayedUpdateAfterSpaceCreated)
+        BigWorld.callback(READY_FOR_ANIMATIONS_DELAY, self._delayedUpdateAfterSpaceCreated)
 
     def _finalize(self):
         self._stop()
@@ -184,16 +182,6 @@ class BattlePassPresenter(UserMissionChildPresenter, TooltipPositionerMixin, Ove
     def _updateViewModel(self):
         self.queueUpdate()
 
-    def _preInitModel(self):
-        points, limit = self.__battlePass.getLevelProgression(self.chapterID)
-        _g_entryLastState.update(level=self.level, pointsEarned=points, chapterID=self.chapterID)
-        chapterID = self.chapterID
-        level = getPresentLevel(self.level)
-        with self.viewModel.transaction() as (tx):
-            self._fillModel(tx, chapterID, points, limit, level, 0)
-            tx.lastSeenState.setPointsEarned(points)
-            tx.lastSeenState.setLevel(level)
-
     def _fillViewModel(self, tx):
         self._firstUpdatePerformed = True
         chapterID = self.chapterID
@@ -218,7 +206,7 @@ class BattlePassPresenter(UserMissionChildPresenter, TooltipPositionerMixin, Ove
         tx.setIsPaused(self.isPaused)
         tx.setIsExtraChapter(self.__battlePass.isExtraChapter(chapterID))
         tx.setIsHoliday(self.isHoliday)
-        tx.setRewardsHash(rewardsHash)
+        tx.setRewardsHash(rewardsHash if self._readyForAnimations else 0)
         tx.setHasExtraChapter(self._hasExtraChapter())
         tx.setIsExtraChapterHighlighted(self._needToShowExtraIntro(isBattlePassExtraChapterSeen))
         tx.setAppearAnimationState(self._getAppearAnimationState())

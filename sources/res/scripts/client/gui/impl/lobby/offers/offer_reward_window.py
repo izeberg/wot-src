@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, shared_utils
 from PlayerEvents import g_playerEvents
 from gui.impl.auxiliary.rewards_helper import getRewardsBonuses

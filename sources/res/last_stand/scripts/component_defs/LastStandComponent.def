@@ -6,6 +6,9 @@
 				<config>PYTHON</config>
 			</Args>
 		</setupArena>
+		<setVehiclesExtraData>
+			<Arg>PYTHON</Arg>
+		</setVehiclesExtraData>
 	</CellMethods>
 	<BaseMethods/>
 	<ofEntity>

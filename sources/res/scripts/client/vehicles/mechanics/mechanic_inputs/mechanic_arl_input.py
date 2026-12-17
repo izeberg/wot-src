@@ -1,6 +1,7 @@
 from __future__ import absolute_import
 from typing import TYPE_CHECKING
 import BigWorld
+from Input import TriggerEvent
 from aih_constants import CTRL_MODE_NAME
 from events_handler import eventHandler
 from gui.battle_control import avatar_getter
@@ -28,8 +29,8 @@ class AuxiliaryRocketLauncherInput(BaseMechanicInput, IMechanicStatesListenerLog
     def __init__(self, component, switchModeProfileName, switchModeActionName, activateProfileName, activateActionName, switchModeCallback, activateCallback):
         super(AuxiliaryRocketLauncherInput, self).__init__()
         vehicle = component.entity
-        self._register(MechanicInputProfile(vehicle, switchModeProfileName, switchModeActionName, switchModeCallback))
-        self.__activateProfile = self._register(MechanicInputProfile(vehicle, activateProfileName, activateActionName, activateCallback, predicateFactory=AuxiliaryRocketLauncherInputPredicate, activateOnAttach=False))
+        self._register(MechanicInputProfile(vehicle, switchModeProfileName, switchModeActionName, {TriggerEvent.Triggered: switchModeCallback}))
+        self.__activateProfile = self._register(MechanicInputProfile(vehicle, activateProfileName, activateActionName, {TriggerEvent.Triggered: activateCallback}, predicateFactory=AuxiliaryRocketLauncherInputPredicate, activateOnAttach=False))
 
     @eventHandler
     def onStatePrepared(self, state):

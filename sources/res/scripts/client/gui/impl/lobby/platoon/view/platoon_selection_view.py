@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging
 from helpers import dependency
 from frameworks.wulf import WindowFlags, WindowLayer, ViewFlags

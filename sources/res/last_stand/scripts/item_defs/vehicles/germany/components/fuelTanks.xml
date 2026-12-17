@@ -5,6 +5,7 @@
 		<Large_LS_BOT>6001</Large_LS_BOT>
 		<Medium_LS_BOT>6004</Medium_LS_BOT>
 		<Small_LS_BOT>6005</Small_LS_BOT>
+		<Large_G55_E-75_LS_PLAYER>6002</Large_G55_E-75_LS_PLAYER>
 	</ids>
 	<shared>
 		<Heavy_LS_BOT>
@@ -55,5 +56,17 @@
 				<!--BW_String-->
 			</repairCost>
 		</Small_LS_BOT>
+		<Large_G55_E-75_LS_PLAYER>
+			<tags/>
+			<price>100</price>
+			<notInShop>true</notInShop>
+			<weight>300</weight>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>70</maxRegenHealth>
+			<repairCost>
+				1.0
+				<!--BW_String-->
+			</repairCost>
+		</Large_G55_E-75_LS_PLAYER>
 	</shared>
 </root>

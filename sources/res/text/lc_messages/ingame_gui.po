@@ -537,7 +537,7 @@ msgid "devMaps/hint/press"
 msgstr "Нажмите"
 
 msgid "devMaps/mapInfo/info"
-msgstr "На этой карте могут произойти случайные события."
+msgstr "На карте могут происходить случайные события."
 
 msgid "devMaps/mapInfo/text"
 msgstr "Карта со случайными событиями"
@@ -743,6 +743,9 @@ msgstr "Нанесённый урон"
 msgid "efficiencyRibbons/healthAdded"
 msgstr "Машина отремонтирована"
 
+msgid "efficiencyRibbons/healthSelfRecovered"
+msgstr "Прочность восстановлена"
+
 msgid "efficiencyRibbons/kill"
 msgstr "Уничтожил"
 
@@ -899,6 +902,15 @@ msgstr "ПЕРЕЗАРЯДКА..."
 msgid "grille/status/speedlimit"
 msgstr "МАКСИМАЛЬНАЯ СКОРОСТЬ"
 
+msgid "healthSelfRecovered/hint/description"
+msgstr "для начала ремонта."
+
+msgid "healthSelfRecovered/hint/noBinding"
+msgstr "Ключевые клавиши не назначены"
+
+msgid "healthSelfRecovered/hint/press"
+msgstr "Удерживайте"
+
 msgid "helpScreen/hint/description"
 msgstr "для знакомства с особенностями машины"
 
@@ -965,6 +977,9 @@ msgstr "МАКСИМАЛЬНЫЙ УРОВЕНЬ МАШИНЫ"
 msgid "marker/meters"
 msgstr "м"
 
+msgid "mobilityRammingMark/indicator"
+msgstr "Мобильность и скорость перезарядки снижены"
+
 msgid "optDeviceResurrection/ammoBay"
 msgstr "Подрыв боеукладки предотвращён оборудованием «%(device)s»"
 
@@ -1030,6 +1045,9 @@ msgstr "Зарядка завершена."
 
 msgid "player_errors/cant_shoot/no_ammo"
 msgstr "Стрельба невозможна: нет снарядов."
+
+msgid "player_errors/cant_shoot/self_hp_recovery_blocking"
+msgstr "Стрельба невозможна: выполняется ремонт"
 
 msgid "player_errors/cant_shoot/vehicle_destroyed"
 msgstr "Стрельба невозможна: машина уничтожена."
@@ -2237,23 +2255,6 @@ msgstr ""
 msgid "rewardWindow/lootbox/winHeaderText"
 msgstr "Время вскрывать посылки!"
 
-msgid "rewardWindow/piggyBank/btnLabel"
-msgstr "Так точно!"
-
-msgid "rewardWindow/piggyBank/descText"
-msgstr ""
-"Накопление кредитов приостановлено. Продлите премиум аккаунт, чтобы "
-"продолжить пополнение хранилища кредитов."
-
-msgid "rewardWindow/piggyBank/headerText"
-msgstr "Кредиты получены"
-
-msgid "rewardWindow/piggyBank/subHeaderText"
-msgstr "Хранилище кредитов открыто"
-
-msgid "rewardWindow/piggyBank/winHeaderText"
-msgstr "Поздравляем!"
-
 msgid "rewardWindow/twitch0/btnLabel"
 msgstr "Так точно!"
 
@@ -2903,6 +2904,9 @@ msgstr "Стандартный / модифицированный:"
 msgid "shells_kinds/params/header/lowChargeShot"
 msgstr "Полный / одиночный заряд:"
 
+msgid "shells_kinds/params/header/menacingGaze"
+msgstr "Базовая: / Улучшенная:"
+
 msgid "shells_kinds/params/header/shellCalibration"
 msgstr "Базовый / Отрегулированный:"
 
@@ -2944,6 +2948,11 @@ msgstr "для возврата в походный режим"
 
 msgid "siegeMode/hint/forMode/3"
 msgstr "?empty?"
+
+msgid "siegeMode/hint/menacingGaze"
+msgstr ""
+"при наведении прицела на противника, чтобы активировать «Систему "
+"сопровождения цели»"
 
 msgid "siegeMode/hint/noBinding"
 msgstr "Ключевые клавиши не назначены"

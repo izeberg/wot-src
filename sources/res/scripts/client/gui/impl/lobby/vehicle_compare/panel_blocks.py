@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import Array
 from frameworks.wulf.view.array import fillViewModelsArray
 from gui.Scaleform.daapi.view.lobby.vehicle_compare import cmp_helpers

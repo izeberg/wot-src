@@ -55,7 +55,7 @@ class StorageDecorator(object):
         for storage in viewvalues(_STORAGE):
             storage.switch(scope)
 
-    def clear(self):
+    def fini(self):
         if self.__storageCache:
             for name, storage in viewitems(_STORAGE):
                 record = storage.makeRecordInCache()
@@ -67,7 +67,7 @@ class StorageDecorator(object):
             self.__storageCache.onRead -= self.__onRead
             self.__storageCache = None
         for storage in viewvalues(_STORAGE):
-            storage.clear()
+            storage.fini()
 
         return
 

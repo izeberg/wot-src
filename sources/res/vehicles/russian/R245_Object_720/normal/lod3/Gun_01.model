@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/russian/R245_Object_720/normal/lod4/Gun_01</parent>
+	<extent>192.000000</extent>
+	<visibilityBox>
+		<min>-0.360000 -0.301457 0.064201</min>
+		<max>0.792429 0.373808 5.752624</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/russian/R245_Object_720/normal/lod3/Gun_01</nodefullVisual>
+</root>

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import json, typing
 from constants import Configs
 from frameworks.wulf import ViewSettings, WindowFlags, WindowLayer

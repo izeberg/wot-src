@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, SoundGroups, wg_async as future_async
 from PlayerEvents import g_playerEvents
 from account_helpers.settings_core.ServerSettingsManager import UI_STORAGE_KEYS
@@ -74,13 +75,13 @@ class EditView(ViewImpl):
     def createToolTipContent(self, event, contentID):
         if contentID == R.views.lobby.achievements.tooltips.EditingTooltip():
             return EditingTooltip(str(event.getArgument('tooltipType')))
-        if contentID == R.views.lobby.achievements.tooltips.AutoSettingTooltip():
-            return AutoSettingTooltip(event.getArgument('isSwitchedOn'))
+        else:
+            if contentID == R.views.lobby.achievements.tooltips.AutoSettingTooltip():
+                return AutoSettingTooltip(event.getArgument('isSwitchedOn'))
+            return
 
     def _getEvents(self):
-        return (
-         (
-          self.viewModel.onChangeAutoSelect, self.__onChangeAutoSelect),
+        return ((self.viewModel.onChangeAutoSelect, self.__onChangeAutoSelect),
          (
           self.viewModel.onReplaceAchievement, self.__onReplaceAchievement),
          (
@@ -230,6 +231,8 @@ class EditView(ViewImpl):
             for achievement in section:
                 if achievement.getName() == name:
                     return achievement
+
+        return
 
     def __fillSelectedAchievement(self):
         with self.viewModel.transaction() as (model):

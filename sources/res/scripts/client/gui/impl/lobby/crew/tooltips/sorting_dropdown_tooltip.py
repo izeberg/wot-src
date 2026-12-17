@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewSettings
 from gui.impl.gen.view_models.views.lobby.crew.tooltips import sorting_dropdown_tooltip_model as tt_model
 from gui.impl.pub import ViewImpl

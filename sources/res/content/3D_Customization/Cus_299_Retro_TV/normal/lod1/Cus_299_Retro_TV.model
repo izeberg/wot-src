@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_299_Retro_TV/normal/lod2/Cus_299_Retro_TV</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.181427 -0.068744 -0.167552</min>
+		<max>0.183248 0.706246 0.243899</max>
+	</visibilityBox>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_299_Retro_TV/normal/lod1/Cus_299_Retro_TV</nodefullVisual>
+</root>

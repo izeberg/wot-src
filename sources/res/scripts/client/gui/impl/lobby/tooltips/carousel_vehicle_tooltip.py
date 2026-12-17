@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, math, typing
 from dossiers2.ui.achievements import MARK_ON_GUN_RECORD
 from frameworks.wulf.view.array import fillIntsArray
@@ -6,9 +7,10 @@ from gui.impl import backport
 from gui.impl.auxiliary.tooltips.simple_tooltip import createSimpleTooltip
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.tooltips.carousel_vehicle_tooltip_model import CarouselVehicleTooltipModel
-from gui.impl.lobby.common.vehicle_model_helpers import fillVehicleMechanicsArray
-from gui.impl.lobby.hangar.presenters.crew_presenter import setCrewSlots
 from gui.impl.lobby.common.presenters.dynamic_economics_presenter import DynamicEconomicsPresenter
+from gui.impl.lobby.common.vehicle_model_helpers import fillVehicleMechanicsArray
+from gui.impl.lobby.currency_reserves.helpers import isFreeXpReserveLimitReached
+from gui.impl.lobby.hangar.presenters.crew_presenter import setCrewSlots
 from gui.impl.pub.view_component import ViewComponent
 from gui.prb_control import prbEntityProperty
 from gui.prb_control.settings import PRE_QUEUE_RESTRICTION
@@ -64,8 +66,8 @@ class CarouselVehicleTooltipView(ViewComponent[CarouselVehicleTooltipModel]):
                 fillVehicleMechanicsArray(model.getMechanics(), vehicle)
             return
 
-    def _getVehicleStatus(self, vehicle):
-        vState, vStateLevel = vehicle.getState()
+    def _getVehicleStatus(self, vehicle, checkPrebattle=True):
+        vState, vStateLevel = vehicle.getState(checkPrebattle=checkPrebattle)
         return (vState, vStateLevel)
 
     def _getDailyXPFactor(self, vehicle):
@@ -116,6 +118,8 @@ class CarouselVehicleTooltipView(ViewComponent[CarouselVehicleTooltipModel]):
         earningsModel.setCrystalEarning(vehicle.isEarnCrystals)
         numberOfCrystalEarned = earningsModel.getNumberOfCrystalEarned()
         fillIntsArray(vehicle.getCrystalsEarnedInfo(), numberOfCrystalEarned)
+        earningsModel.setFreeXpReserve(vehicle.isFreeXpReserve)
+        earningsModel.setIsFreeXpLimitReached(isFreeXpReserveLimitReached())
 
     def __setServiceRecords(self, serviceRecordsModel, vehicle):
         vehDossier = self._itemsCache.items.getVehicleDossier(vehicle.intCD)

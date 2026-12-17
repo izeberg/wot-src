@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
+	<xmlns:xmlref>http://bwt/xmlref</xmlns:xmlref>
 	<ids>
 		<_88mm_Vz_37N_A>0</_88mm_Vz_37N_A>
 		<_37mm_Pechotni_delo_Skoda_L_27>1</_37mm_Pechotni_delo_Skoda_L_27>
@@ -57,8 +58,16 @@
 		<_100_mm_S_3>61</_100_mm_S_3>
 		<_105mm_dvojkanon_vz_40N>62</_105mm_dvojkanon_vz_40N>
 		<_107mm_vz_63>63</_107mm_vz_63>
+		<_115mm_Vz_62_Drak>65</_115mm_Vz_62_Drak>
 		<_122mm_Vz_122_2_L52_Petra>66</_122mm_Vz_122_2_L52_Petra>
 		<_130mm_vz_63_s_ANZ>67</_130mm_vz_63_s_ANZ>
+		<_100_mm_kanon_vz_75_se_zlepsenou_balistikou_podperou_hlavne_a_radiolokacnim_sledovanim_cile>68</_100_mm_kanon_vz_75_se_zlepsenou_balistikou_podperou_hlavne_a_radiolokacnim_sledovanim_cile>
+		<_85_mm_kanon_vz_49_s_ustovou_brzdou>69</_85_mm_kanon_vz_49_s_ustovou_brzdou>
+		<_85_mm_kanon_vz_50_s_prodlouzenou_hlavni>70</_85_mm_kanon_vz_50_s_prodlouzenou_hlavni>
+		<_90_mm_kanon_vz_68_se_zlepsenou_balistikou_a_radiolokacnim_zamerovacem>71</_90_mm_kanon_vz_68_se_zlepsenou_balistikou_a_radiolokacnim_zamerovacem>
+		<_85_mm_kanon_vz_77_se_zlepsenou_balistikou_a_vysuvnym_radiolokacnim_zamerovacem>73</_85_mm_kanon_vz_77_se_zlepsenou_balistikou_a_vysuvnym_radiolokacnim_zamerovacem>
+		<_85_mm_kanon_vz_65_s_radiolokacnim_dalkomerem>74</_85_mm_kanon_vz_65_s_radiolokacnim_dalkomerem>
+		<_57_mm_rychlopalny_kanon_vz_63>75</_57_mm_rychlopalny_kanon_vz_63>
 		<_100mm_AK1_50_51>2000</_100mm_AK1_50_51>
 		<_75mm_Skoda_A18_24>2001</_75mm_Skoda_A18_24>
 		<_105mm_vz_40N_1000>2002</_105mm_vz_40N_1000>
@@ -1751,6 +1760,109 @@
 				</_57_JF_AMDvK_535S>
 			</shots>
 		</_57_mm_automaticky_dvojkanon_535S>
+		<_57_mm_rychlopalny_kanon_vz_63>
+			<userString>#czech_vehicles:_57_mm_rychlopalny_kanon_vz_63</userString>
+			<shortUserString>#czech_vehicles:_57_mm_rychlopalny_kanon_vz_63_short</shortUserString>
+			<tags/>
+			<level>8</level>
+			<price>100000</price>
+			<impulse>
+				0.24
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.38
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>medium</recoilEffect>
+			</recoil>
+			<effects>shot_medium</effects>
+			<reloadEffect>reload50_75</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -20.0 1.0 -20.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10.0 1.0 10.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>38</rotationSpeed>
+			<reloadTime>3</reloadTime>
+			<maxAmmo>80</maxAmmo>
+			<aimingTime>2</aimingTime>
+			<weight>1200</weight>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>90</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<invisibilityFactorAtShot>
+				0.266
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.38
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.16
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_57_mm_Prurazny_vz_63_s_jadrem>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1650</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>275 255</piercingPower>
+				</_57_mm_Prurazny_vz_63_s_jadrem>
+				<_57_mm_Prurazny_vz_63>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1100</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>320 310</piercingPower>
+				</_57_mm_Prurazny_vz_63>
+				<_57_mm_Narazovy_vz_63>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>992</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>29 29</piercingPower>
+				</_57_mm_Narazovy_vz_63>
+			</shots>
+		</_57_mm_rychlopalny_kanon_vz_63>
 		<_6_6_cm_Pak_5_800>
 			<userString>#czech_vehicles:_6_6_cm_Pak_5_800</userString>
 			<tags/>
@@ -2711,6 +2823,422 @@
 				</_85mm_UOF_372F>
 			</shots>
 		</_85mm_D_58J>
+		<_85_mm_kanon_vz_49_s_ustovou_brzdou>
+			<userString>#czech_vehicles:_85_mm_kanon_vz_49_s_ustovou_brzdou</userString>
+			<shortUserString>#czech_vehicles:_85_mm_kanon_vz_49_s_ustovou_brzdou_short</shortUserString>
+			<tags/>
+			<level>7</level>
+			<price>80000</price>
+			<impulse>
+				0.38
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.4
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_main_mb</effects>
+			<reloadEffect>reload85_107</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -20.0 1.0 -20.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10.0 1.0 10.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>30</rotationSpeed>
+			<reloadTime>4</reloadTime>
+			<maxAmmo>66</maxAmmo>
+			<aimingTime>2</aimingTime>
+			<weight>1700</weight>
+			<maxHealth>160</maxHealth>
+			<maxRegenHealth>80</maxRegenHealth>
+			<repairCost>7</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.4
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.08
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_85_mm_Prurazny_vz_45_s_jadrem>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1350</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>255 235</piercingPower>
+				</_85_mm_Prurazny_vz_45_s_jadrem>
+				<_85_mm_Prurazny_vz_45>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>900</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>290 280</piercingPower>
+				</_85_mm_Prurazny_vz_45>
+				<_85_mm_Narazovy_vz_45>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>800</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>43 43</piercingPower>
+				</_85_mm_Narazovy_vz_45>
+			</shots>
+		</_85_mm_kanon_vz_49_s_ustovou_brzdou>
+		<_85_mm_kanon_vz_50_s_prodlouzenou_hlavni>
+			<userString>#czech_vehicles:_85_mm_kanon_vz_50_s_prodlouzenou_hlavni</userString>
+			<shortUserString>#czech_vehicles:_85_mm_kanon_vz_50_s_prodlouzenou_hlavni_short</shortUserString>
+			<tags/>
+			<level>8</level>
+			<price>100000</price>
+			<impulse>
+				0.38
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.4
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_main_mb</effects>
+			<reloadEffect>reload85_107</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -20.0 1.0 -20.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10.0 1.0 10.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>30</rotationSpeed>
+			<reloadTime>4</reloadTime>
+			<maxAmmo>66</maxAmmo>
+			<aimingTime>2</aimingTime>
+			<weight>1700</weight>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>90</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.4
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.08
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_85_mm_Prurazny_vz_46_s_jadrem>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1400</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>260 240</piercingPower>
+				</_85_mm_Prurazny_vz_46_s_jadrem>
+				<_85_mm_Prurazny_vz_46>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>900</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>300 290</piercingPower>
+				</_85_mm_Prurazny_vz_46>
+				<_85_mm_Narazovy_vz_46>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>800</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>43 43</piercingPower>
+				</_85_mm_Narazovy_vz_46>
+			</shots>
+		</_85_mm_kanon_vz_50_s_prodlouzenou_hlavni>
+		<_85_mm_kanon_vz_65_s_radiolokacnim_dalkomerem>
+			<userString>#czech_vehicles:_85_mm_kanon_vz_65_s_radiolokacnim_dalkomerem</userString>
+			<shortUserString>#czech_vehicles:_85_mm_kanon_vz_65_s_radiolokacnim_dalkomerem_short</shortUserString>
+			<tags/>
+			<level>9</level>
+			<price>200000</price>
+			<impulse>
+				0.38
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.4
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_main_mb</effects>
+			<reloadEffect>reload85_107</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -20.0 1.0 -20.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10.0 1.0 10.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>38</rotationSpeed>
+			<reloadTime>3</reloadTime>
+			<maxAmmo>80</maxAmmo>
+			<aimingTime>2</aimingTime>
+			<weight>1850</weight>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>100</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<invisibilityFactorAtShot>
+				0.225
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.4
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.08
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_85_mm_Prurazny_vz_65_s_jadrem>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1500</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>270 250</piercingPower>
+				</_85_mm_Prurazny_vz_65_s_jadrem>
+				<_85_mm_Prurazny_vz_65>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1000</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>315 305</piercingPower>
+				</_85_mm_Prurazny_vz_65>
+				<_85_mm_Narazovy_vz_65>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>850</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>43 43</piercingPower>
+				</_85_mm_Narazovy_vz_65>
+			</shots>
+		</_85_mm_kanon_vz_65_s_radiolokacnim_dalkomerem>
+		<_85_mm_kanon_vz_77_se_zlepsenou_balistikou_a_vysuvnym_radiolokacnim_zamerovacem>
+			<userString>#czech_vehicles:_85_mm_kanon_vz_77_se_zlepsenou_balistikou_a_vysuvnym_radiolokacnim_zamerovacem</userString>
+			<shortUserString>#czech_vehicles:_85_mm_kanon_vz_77_se_zlepsenou_balistikou_a_vysuvnym_radiolokacnim_zamerovacem_short</shortUserString>
+			<tags/>
+			<level>10</level>
+			<price>300000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.38
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.4
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_main_mb</effects>
+			<reloadEffect>reload85_107</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -20.0 1.0 -20.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10.0 1.0 10.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>30</rotationSpeed>
+			<reloadTime>4</reloadTime>
+			<maxAmmo>66</maxAmmo>
+			<aimingTime>
+				1.8
+				<!--BW_String-->
+			</aimingTime>
+			<weight>2870</weight>
+			<maxHealth>220</maxHealth>
+			<maxRegenHealth>110</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.4
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.08
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_85_mm_Prurazny_vz_77_s_jadrem>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1600</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>285 265</piercingPower>
+				</_85_mm_Prurazny_vz_77_s_jadrem>
+				<_85_mm_Prurazny_vz_77>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1100</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>330 320</piercingPower>
+				</_85_mm_Prurazny_vz_77>
+				<_85_mm_Narazovy_vz_77>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>892</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>43 43</piercingPower>
+				</_85_mm_Narazovy_vz_77>
+			</shots>
+		</_85_mm_kanon_vz_77_se_zlepsenou_balistikou_a_vysuvnym_radiolokacnim_zamerovacem>
 		<_88mm_Skoda_vz_36N>
 			<userString>#czech_vehicles:_88mm_Skoda_vz_36N</userString>
 			<tags/>
@@ -3366,6 +3894,116 @@
 				</_88mm_Narazovy>
 			</shots>
 		</_88mm_vz_41N_A>
+		<_90_mm_kanon_vz_68_se_zlepsenou_balistikou_a_radiolokacnim_zamerovacem>
+			<userString>#czech_vehicles:_90_mm_kanon_vz_68_se_zlepsenou_balistikou_a_radiolokacnim_zamerovacem</userString>
+			<shortUserString>#czech_vehicles:_90_mm_kanon_vz_68_se_zlepsenou_balistikou_a_radiolokacnim_zamerovacem_short</shortUserString>
+			<tags/>
+			<level>9</level>
+			<price>200000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.38
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.4
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_main_mb</effects>
+			<reloadEffect>reload85_107</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -20.0 1.0 -20.0
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10.0 1.0 10.0
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>30</rotationSpeed>
+			<reloadTime>
+				5.5
+				<!--BW_String-->
+			</reloadTime>
+			<maxAmmo>57</maxAmmo>
+			<aimingTime>
+				1.6
+				<!--BW_String-->
+			</aimingTime>
+			<weight>4250</weight>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>100</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<invisibilityFactorAtShot>
+				0.225
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.4
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.08
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					3.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_90_mm_Prurazny_vz_68_s_jadrem>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1500</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>275 255</piercingPower>
+				</_90_mm_Prurazny_vz_68_s_jadrem>
+				<_90_mm_Prurazny_vz_68>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1000</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>320 310</piercingPower>
+				</_90_mm_Prurazny_vz_68>
+				<_90_mm_Narazovy_vz_68>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>850</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>45 45</piercingPower>
+				</_90_mm_Narazovy_vz_68>
+			</shots>
+		</_90_mm_kanon_vz_68_se_zlepsenou_balistikou_a_radiolokacnim_zamerovacem>
 		<_100mm_vz_44S>
 			<userString>#czech_vehicles:_100mm_vz_44S</userString>
 			<tags/>
@@ -4106,6 +4744,119 @@
 				</_100mm_Narazovy_vz_50>
 			</shots>
 		</_100mm_BS_3>
+		<_100_mm_kanon_vz_75_se_zlepsenou_balistikou_podperou_hlavne_a_radiolokacnim_sledovanim_cile>
+			<userString>#czech_vehicles:_100_mm_kanon_vz_75_se_zlepsenou_balistikou_podperou_hlavne_a_radiolokacnim_sledovanim_cile</userString>
+			<shortUserString>#czech_vehicles:_100_mm_kanon_vz_75_se_zlepsenou_balistikou_podperou_hlavne_a_radiolokacnim_sledovanim_cile_short</shortUserString>
+			<tags/>
+			<level>11</level>
+			<price>500000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.44
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.22
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_mainext_mb</effects>
+			<reloadEffect>reload85_107</reloadEffect>
+			<pitchLimits>
+				<minPitch>
+					0.0 -10 1.0 -10
+					<!--BW_String-->
+				</minPitch>
+				<maxPitch>
+					0.0 10 1.0 10
+					<!--BW_String-->
+				</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>
+				0.96
+				<!--BW_String-->
+			</rotationSpeed>
+			<reloadTime>
+				62.58
+				<!--BW_String-->
+			</reloadTime>
+			<maxAmmo>50</maxAmmo>
+			<aimingTime>
+				10.43
+				<!--BW_String-->
+			</aimingTime>
+			<weight>100</weight>
+			<maxHealth>240</maxHealth>
+			<maxRegenHealth>120</maxRegenHealth>
+			<repairCost>11</repairCost>
+			<invisibilityFactorAtShot>
+				0.1
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				1.04
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.16
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					4.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_100_mm_Prurazny_vz_75_s_jadrem>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1650</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>100</piercingPower>
+				</_100_mm_Prurazny_vz_75_s_jadrem>
+				<_100_mm_Prurazny_vz_75>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1150</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>100</piercingPower>
+				</_100_mm_Prurazny_vz_75>
+				<_100_mm_Narazovy_vz_75>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1150</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>100</piercingPower>
+				</_100_mm_Narazovy_vz_75>
+			</shots>
+		</_100_mm_kanon_vz_75_se_zlepsenou_balistikou_podperou_hlavne_a_radiolokacnim_sledovanim_cile>
 		<_105mm_vz_39N>
 			<userString>#czech_vehicles:_105mm_vz_39N</userString>
 			<tags/>
@@ -5297,6 +6048,103 @@
 				</Narazovy_vz_57>
 			</shots>
 		</_105mm_dvojkanon_vz_40N>
+		<_115mm_Vz_62_Drak>
+			<userString>#czech_vehicles:_115mm_Vz_62_Drak</userString>
+			<tags/>
+			<level>8</level>
+			<price>100000</price>
+			<notInShop>true</notInShop>
+			<impulse>
+				0.68
+				<!--BW_String-->
+			</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>
+					0.24
+					<!--BW_String-->
+				</amplitude>
+				<recoilEffect>large</recoilEffect>
+			</recoil>
+			<effects>shot_large_mb</effects>
+			<reloadEffect>reload115_152</reloadEffect>
+			<pitchLimits>
+				<minPitch>0 -15 1 -15</minPitch>
+				<maxPitch>0 9 1 9</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>20</rotationSpeed>
+			<reloadTime>10</reloadTime>
+			<maxAmmo>44</maxAmmo>
+			<aimingTime>2</aimingTime>
+			<weight>2580</weight>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>90</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<invisibilityFactorAtShot>
+				0.18
+				<!--BW_String-->
+			</invisibilityFactorAtShot>
+			<shotDispersionRadius>
+				0.34
+				<!--BW_String-->
+			</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>
+					0.14
+					<!--BW_String-->
+				</turretRotation>
+				<afterShot>
+					4.0
+					<!--BW_String-->
+				</afterShot>
+				<whileGunDamaged>
+					2.0
+					<!--BW_String-->
+				</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_115mm_Prurazny_vz_62_66_s_wolf_jadrem_Drak>
+					<defaultPortion>
+						0.95
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>1341</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>227 206</piercingPower>
+				</_115mm_Prurazny_vz_62_66_s_wolf_jadrem_Drak>
+				<_115mm_Prupalny_vz_62_66_Drak>
+					<defaultPortion>
+						0.0
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>998</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>280 280</piercingPower>
+				</_115mm_Prupalny_vz_62_66_Drak>
+				<_115mm_Narazovy_vz_62_66_Drak>
+					<defaultPortion>
+						0.05
+						<!--BW_String-->
+					</defaultPortion>
+					<speed>898</speed>
+					<gravity>
+						9.81
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>58 58</piercingPower>
+				</_115mm_Narazovy_vz_62_66_Drak>
+			</shots>
+		</_115mm_Vz_62_Drak>
 		<_122mm_vz_44_51_2A>
 			<userString>#czech_vehicles:_122mm_vz_44_51_2A</userString>
 			<tags/>

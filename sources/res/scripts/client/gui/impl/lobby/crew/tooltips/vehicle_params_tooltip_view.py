@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import collections
 from functools import partial
 from typing import TYPE_CHECKING
@@ -27,7 +28,8 @@ if TYPE_CHECKING:
     from typing import Optional
     from gui.shared.gui_items import Vehicle
     from gui.shared.tooltips.contexts import HangarParamContext
-_BONUS_TYPES_ORDER = {constants.BonusTypes.EXTRA: 6, constants.BonusTypes.SKILL: 5, 
+_BONUS_TYPES_ORDER = {constants.BonusTypes.EXTRA: 6, 
+   constants.BonusTypes.SKILL: 5, 
    constants.BonusTypes.ROLE: 5, 
    constants.BonusTypes.PERK: 5, 
    constants.BonusTypes.OPTIONAL_DEVICE: 4, 
@@ -96,27 +98,26 @@ BonusCreationParams = collections.namedtuple('BonusCreationParams', ('bnsType', 
                                                                      'isSituational',
                                                                      'vehPostProgressionBonusLevels'))
 
-def _optDeviceCmp(x, y):
-
-    def _getTypePriority(itemName):
-        item = vehicles.g_cache.getOptionalDeviceByName(itemName)
-        if item.isDeluxe:
-            return 1
-        if item.isTrophy:
-            return 2
-        if item.isModernized:
-            return 3
-        return 0
-
-    return cmp(_getTypePriority(x), _getTypePriority(y))
+def _geOptDeviceTypePriority(itemName):
+    item = vehicles.g_cache.getOptionalDeviceByName(itemName)
+    if item.isDeluxe:
+        return 1
+    if item.isTrophy:
+        return 2
+    if item.isModernized:
+        return 3
+    return 0
 
 
-_TYPE_ITEMS_COMPARATORS = {constants.BonusTypes.OPTIONAL_DEVICE: _optDeviceCmp}
-
-def _bonusCmp(x, y):
-    if x[1] == constants.BonusTypes.SKILL and y[1] == constants.BonusTypes.SKILL:
-        return 0
-    return cmp(_BONUS_TYPES_ORDER.get(y[1], 0), _BONUS_TYPES_ORDER.get(x[1], 0)) or cmp(x[1], y[1]) or _TYPE_ITEMS_COMPARATORS.get(x[1], lambda _, __: 0)(x[0], y[0]) or cmp(x[0], y[0])
+def _bonusSortKey(item):
+    bonusId, bonusType = item[0], item[1]
+    isOptDevice = bonusType == constants.BonusTypes.OPTIONAL_DEVICE
+    isSkill = bonusType == constants.BonusTypes.SKILL
+    return (
+     -_BONUS_TYPES_ORDER.get(bonusType, 0),
+     bonusType,
+     _geOptDeviceTypePriority(bonusId) if isOptDevice else 0,
+     bonusId if not isSkill else '')
 
 
 def _getBonusID(bnsType, bnsId):
@@ -329,7 +330,7 @@ class VehicleAdvancedParamsTooltipView(BaseVehicleAdvancedParamsTooltipView):
          partial(self._formatValueText, ValueStyleEnum.WHITESPANISH),
          partial(self._formatValueText, ValueStyleEnum.GREENBRIGHT))
         vehPostProgressionBonusLevels = {step.action.getTechName():step.getLevel() for step in vehicle.postProgression.iterUnorderedSteps() if step.action.actionType == ACTION_TYPES.MODIFICATION if step.action.actionType == ACTION_TYPES.MODIFICATION}
-        bonuses = sorted(self._extendedData.bonuses, cmp=_bonusCmp)
+        bonuses = sorted(self._extendedData.bonuses, key=_bonusSortKey)
         bonusExtractor = self._context.getBonusExtractor(vehicle, bonuses, self._paramName)
         hasSituational = False
         appliedOptDeviceBonuses = []
@@ -367,7 +368,7 @@ class VehicleAdvancedParamsTooltipView(BaseVehicleAdvancedParamsTooltipView):
             itemModel = VehicleParamsItem()
             self._fillActiveVehicleParamItem(itemModel, combinedParams)
             result[tooltipSection].append(itemModel)
-        for bnsId, bnsType in sorted(self._extendedData.possibleBonuses, cmp=_bonusCmp):
+        for bnsId, bnsType in sorted(self._extendedData.possibleBonuses, key=_bonusSortKey):
             if bnsType == constants.BonusTypes.PERK and not self._hasPerksBonuses:
                 continue
             if bnsType == constants.BonusTypes.EQUIPMENT:
@@ -383,7 +384,7 @@ class VehicleAdvancedParamsTooltipView(BaseVehicleAdvancedParamsTooltipView):
                 if device.isModernized or device.isTrophy:
                     if device.downgradeInfo is not None or device.isUpgraded:
                         continue
-                    elif _isUpgradedInstanceOfInstalled(appliedOptDeviceBonuses, device) or _isDowngradedInstanceOfInstalled(appliedOptDeviceBonuses, device):
+                    if _isUpgradedInstanceOfInstalled(appliedOptDeviceBonuses, device) or _isDowngradedInstanceOfInstalled(appliedOptDeviceBonuses, device):
                         continue
             if bnsType == constants.BonusTypes.BASE_MODIFICATION and isVehSkillTree:
                 if vehSkillTreeInactiveBonusShown or vehSkillTreeActiveBonusParams is not None:

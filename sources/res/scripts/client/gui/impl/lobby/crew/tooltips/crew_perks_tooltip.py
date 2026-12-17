@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import copy, typing
+from future.utils import iteritems
 from frameworks.wulf import ViewSettings
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.crew.tooltips.crew_perks_tooltip_booster_model import CrewPerksTooltipBoosterModel
@@ -92,7 +94,7 @@ class CrewPerksTooltip(ViewImpl):
             return not self._skill.isEnable or role and not self._skill.isRelevant
 
     def _getBonusRole(self):
-        for bonusRole, bonusSkills in self._tankman.bonusSkills.iteritems():
+        for bonusRole, bonusSkills in iteritems(self._tankman.bonusSkills):
             for bonusSkill in bonusSkills:
                 if bonusSkill and self._skill.name == bonusSkill.name:
                     return bonusRole
@@ -111,6 +113,8 @@ class CrewPerksTooltip(ViewImpl):
                     rolesHasSkillCount += 1
                     if rolesHasSkillCount > 1:
                         return True
+
+        return False
 
     def _isGroupSkillHasLowEff(self):
         if not self._tankmanVehicle:
@@ -231,6 +235,7 @@ class CrewPerksTooltip(ViewImpl):
             self._isFakeSkillLvl = realSkillLevel <= 0
             self._skillLevel = realSkillLevel if realSkillLevel > 0 else MAX_SKILL_LEVEL
             return True
+        return False
 
     def __handleHoverLearnedSkill(self, skillBooster):
         realSkillLevel = 0

@@ -6,6 +6,9 @@
 		<R_123P_LS_BOT>6503</R_123P_LS_BOT>
 		<RKB_C_LS_BOT>6502</RKB_C_LS_BOT>
 		<R_123P_LS_BOT_v2>6504</R_123P_LS_BOT_v2>
+		<R_113_Pl15_60TP_Lewandowskiego_LS_BOT>6000</R_113_Pl15_60TP_Lewandowskiego_LS_BOT>
+		<R_123_1_Pl22_CS_59_LS_BOT>6001</R_123_1_Pl22_CS_59_LS_BOT>
+		<R_113_GC_Pl36_Wz_64GC_Bzyg_LS_BOT>6002</R_113_GC_Pl36_Wz_64GC_Bzyg_LS_BOT>
 	</ids>
 	<shared>
 		<RKD_LS_BOT>
@@ -71,5 +74,49 @@
 			<maxRegenHealth>150</maxRegenHealth>
 			<repairCost>3</repairCost>
 		</R_123P_LS_BOT_v2>
+		<R_113_Pl15_60TP_Lewandowskiego_LS_BOT>
+			<userString>#poland_vehicles:R_113</userString>
+			<tags/>
+			<level>10</level>
+			<price>52000</price>
+			<notInShop>true</notInShop>
+			<weight>110</weight>
+			<distance>700</distance>
+			<maxHealth>250</maxHealth>
+			<maxRegenHealth>75</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</R_113_Pl15_60TP_Lewandowskiego_LS_BOT>
+		<R_123_1_Pl22_CS_59_LS_BOT>
+			<userString>#poland_vehicles:R_123_1</userString>
+			<tags/>
+			<level>10</level>
+			<price>52000</price>
+			<weight>100</weight>
+			<distance>700</distance>
+			<maxHealth>250</maxHealth>
+			<maxRegenHealth>75</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</R_123_1_Pl22_CS_59_LS_BOT>
+		<R_113_GC_Pl36_Wz_64GC_Bzyg_LS_BOT>
+			<userString>#poland_vehicles:R_113_GC</userString>
+			<tags/>
+			<level>10</level>
+			<price>55000</price>
+			<notInShop>true</notInShop>
+			<weight>100</weight>
+			<distance>700</distance>
+			<maxHealth>230</maxHealth>
+			<maxRegenHealth>115</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</R_113_GC_Pl36_Wz_64GC_Bzyg_LS_BOT>
 	</shared>
 </root>

@@ -244,6 +244,7 @@ _RIBBONS_FMTS = {_BET.CAPTURE: _baseRibbonFormatter,
    _BET.DEALT_DMG_BY_THUNDER_STRIKE: _singleVehRibbonFormatter, 
    _BET.RECEIVED_BY_THUNDER_STRIKE: _singleVehRibbonFormatter, 
    _BET.VEHICLE_HEALTH_ADDED: _healthAddedFormatter, 
+   _BET.VEHICLE_HEALTH_SELF_RECOVERED: _healthAddedFormatter, 
    _BET.PERK: _perkRibbonFormatter, 
    _BET.DAMAGE_BY_BATTLESHIP: _singleVehRibbonFormatter, 
    _BET.DAMAGE_BY_DESTROYER: _singleVehRibbonFormatter, 
@@ -589,6 +590,9 @@ class BattleRibbonsPanel(RibbonsPanelMeta, IArenaVehiclesController):
          [
           _BET.VEHICLE_HEALTH_ADDED,
           backport.text(R.strings.ingame_gui.efficiencyRibbons.healthAdded())],
+         [
+          _BET.VEHICLE_HEALTH_SELF_RECOVERED,
+          backport.text(R.strings.ingame_gui.efficiencyRibbons.healthSelfRecovered())],
          [
           _BET.DAMAGE_BY_BATTLESHIP,
           backport.text(R.strings.ingame_gui.efficiencyRibbons.damageByBattleship())],

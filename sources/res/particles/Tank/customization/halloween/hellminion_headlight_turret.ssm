@@ -11,18 +11,6 @@
 		<type>sleep</type>
 		<time>1.000000 1.000000</time>
 		<transition>
-			<to>turret_fwd</to>
-			<blendDuration>0.000000</blendDuration>
-			<allowRootMotion>false</allowRootMotion>
-			<conditions>
-				<condition>
-					<type>bool</type>
-					<name>isDeferred</name>
-					<checked>false</checked>
-				</condition>
-			</conditions>
-		</transition>
-		<transition>
 			<to>turret</to>
 			<blendDuration>0.000000</blendDuration>
 			<allowRootMotion>false</allowRootMotion>
@@ -35,14 +23,6 @@
 			</conditions>
 		</transition>
 		<uiPosition>3.000000 -43.000000 0.000000</uiPosition>
-	</node>
-	<node>
-		<name>turret_fwd</name>
-		<type>sequence</type>
-		<resource>particles/Tank/customization/halloween/hellminion_headlight_turret_fwd.seq</resource>
-		<isLoop>true</isLoop>
-		<loop>1</loop>
-		<uiPosition>-353.000000 -42.000000 0.000000</uiPosition>
 	</node>
 	<node>
 		<name>turret</name>

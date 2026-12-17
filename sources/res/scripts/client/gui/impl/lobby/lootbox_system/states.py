@@ -186,6 +186,9 @@ class LootBoxMainState(_LootBoxBaseState):
 
         return self.VIEW_KEY
 
+    def compareParams(self, params, otherParams):
+        return self.__getEventName(params) == self.__getEventName(otherParams)
+
     def registerTransitions(self):
         super(LootBoxMainState, self).registerTransitions()
         from gui.Scaleform.daapi.view.lobby.store.browser.states import ShopState
@@ -195,6 +198,10 @@ class LootBoxMainState(_LootBoxBaseState):
         self.addNavigationTransition(self, transitionType=TransitionType.EXTERNAL)
         self.addNavigationTransition(info, record=True)
         self.addNavigationTransition(shop, record=True)
+
+    @staticmethod
+    def __getEventName(params):
+        return (params or {}).get('ctx', {}).get('eventName')
 
 
 @LootBoxState.parentOf

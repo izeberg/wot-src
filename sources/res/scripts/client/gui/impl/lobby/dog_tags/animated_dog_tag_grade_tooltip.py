@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewSettings
 from advanced_achievements_client.items import SteppedAchievement
 from dog_tags_common.components_config import componentConfigAdapter as componentConfig

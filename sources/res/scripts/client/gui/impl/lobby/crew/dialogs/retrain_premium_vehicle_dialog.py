@@ -1,5 +1,5 @@
+from __future__ import absolute_import
 from typing import TYPE_CHECKING
-from base_crew_dialog_template_view import BaseCrewDialogTemplateView
 from gui.impl.auxiliary.vehicle_helper import fillVehicleInfo
 from gui.impl.dialogs.dialog_template_button import CancelButton, ConfirmButton
 from gui.impl.dialogs.sub_views.icon.icon_set import IconSet
@@ -7,6 +7,7 @@ from gui.impl.dialogs.sub_views.top_right.money_balance import MoneyBalance
 from gui.impl.gen.resources import R
 from gui.impl.gen.view_models.views.dialogs.default_dialog_place_holders import DefaultDialogPlaceHolders
 from gui.impl.gen.view_models.views.lobby.crew.dialogs.retrain_premium_vehicle_dialog_model import RetrainPremiumVehicleDialogModel
+from gui.impl.lobby.crew.dialogs.base_crew_dialog_template_view import BaseCrewDialogTemplateView
 from gui.shared.gui_items.Vehicle import VEHICLE_TAGS
 from helpers import dependency
 from skeletons.gui.app_loader import IAppLoader

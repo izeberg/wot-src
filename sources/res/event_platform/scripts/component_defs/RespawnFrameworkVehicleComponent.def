@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<Parent>VehicleRespawnComponent</Parent>
+	<CellMethods>
+		<applySelectedLoadout>
+			<Exposed/>
+			<Arg>INT32</Arg>
+			<Arg>UINT8</Arg>
+			<Arg>UINT8</Arg>
+		</applySelectedLoadout>
+	</CellMethods>
+	<Properties>
+		<respawnVehicles>
+			<Type>PYTHON</Type>
+			<Flags>ALL_CLIENTS</Flags>
+			<DetailLevel>MY_VEHICLE</DetailLevel>
+			<AllowUnsafeData>true</AllowUnsafeData>
+		</respawnVehicles>
+		<selectedRespawnVehicleCD>
+			<Type>INT32</Type>
+			<Flags>ALL_CLIENTS</Flags>
+			<DetailLevel>MY_VEHICLE</DetailLevel>
+		</selectedRespawnVehicleCD>
+	</Properties>
+	<ofEntity>
+		<Vehicle/>
+	</ofEntity>
+	<DefaultKeyName>VehicleRespawnComponent</DefaultKeyName>
+</root>

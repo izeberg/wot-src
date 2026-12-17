@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.lobby.tank_setup.array_providers.opt_device import SimpleOptDeviceProvider, DeluxeOptDeviceProvider, TrophyOptDeviceProvider, ModernisedOptDeviceProvider
 from gui.impl.lobby.tank_setup.configurations.opt_device import OptDeviceTabsController, OptDeviceTabs, OptDeviceSelectedFilters, getOptDeviceTabByItem
 from gui.impl.lobby.vehicle_compare.base_sub_view import CompareBaseSetupSubView

@@ -1,4 +1,4 @@
-
+from __future__ import absolute_import
 
 def initItemInfo(viewModel, device, currency):
     with viewModel.transaction() as (model):

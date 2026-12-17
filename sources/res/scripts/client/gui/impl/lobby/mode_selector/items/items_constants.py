@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from enum import Enum
 from gui.impl.gen.view_models.views.lobby.mode_selector.mode_selector_columns import ModeSelectorColumns

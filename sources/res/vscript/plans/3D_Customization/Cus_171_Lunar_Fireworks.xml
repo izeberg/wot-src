@@ -490,24 +490,6 @@
 				<id>DeactivateGameObject_4</id>
 			</block>
 			<block>
-				<class>SetVariable</class>
-				<id>SetVariable_12</id>
-				<buddy>Variable_11</buddy>
-				<params>
-					<param>
-						BoolT
-						<name>Variable Type</name>
-						<type>TypeT</type>
-					</param>
-				</params>
-				<slots>
-					<slot>
-						<name>value</name>
-						<const>\false\</const>
-					</slot>
-				</slots>
-			</block>
-			<block>
 				<class>ContextGetSelf</class>
 				<id>ContextGetSelf_1</id>
 				<params>
@@ -576,6 +558,35 @@
 						CustomizationVehicleEvents
 						<name>Macro Name</name>
 						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>SetVariable</class>
+				<id>SetVariable_12</id>
+				<buddy>Variable_11</buddy>
+				<params>
+					<param>
+						BoolT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+				<slots>
+					<slot>
+						<name>value</name>
+						<const>\false\</const>
+					</slot>
+				</slots>
+			</block>
+			<block>
+				<class>Sequence</class>
+				<id>Sequence_1</id>
+				<params>
+					<param>
+						2
+						<name>Output Count</name>
+						<type>IntT</type>
 					</param>
 				</params>
 			</block>
@@ -822,6 +833,12 @@
 				<output>onKillStreak</output>
 			</connection>
 			<connection>
+				<from>Macro_2</from>
+				<input>input</input>
+				<to>If_24</to>
+				<output>PrebattleHighlightStart</output>
+			</connection>
+			<connection>
 				<from>GetVariable_13</from>
 				<input>value</input>
 				<to>If_24</to>
@@ -852,22 +869,40 @@
 				<output>value</output>
 			</connection>
 			<connection>
-				<from>Delay_2</from>
-				<input>input</input>
-				<to>SetVariable_12</to>
-				<output>out</output>
-			</connection>
-			<connection>
 				<from>ActivateGameObject_3</from>
 				<input>input</input>
 				<to>Delay_2</to>
 				<output>out</output>
 			</connection>
 			<connection>
+				<from>Sequence_1</from>
+				<input>cancel</input>
+				<to>Delay_2</to>
+				<output>o0</output>
+			</connection>
+			<connection>
 				<from>GameObjectToVehicle_2</from>
 				<input>vehicle</input>
 				<to>Macro_2</to>
 				<output>vehicle</output>
+			</connection>
+			<connection>
+				<from>Delay_2</from>
+				<input>input</input>
+				<to>SetVariable_12</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>Sequence_1</from>
+				<input>input</input>
+				<to>SetVariable_12</to>
+				<output>o1</output>
+			</connection>
+			<connection>
+				<from>Macro_2</from>
+				<input>input</input>
+				<to>Sequence_1</to>
+				<output>PrebattleHighlightEnd</output>
 			</connection>
 		</connections>
 		<macros/>

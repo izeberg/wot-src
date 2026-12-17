@@ -1,0 +1,217 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: World Of Tanks\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-27 12:00+0300\n"
+"PO-Revision-Date: 2026-04-27 12:00+0300\n"
+"Last-Translator: WoT Translator <noreply@wargaming.net>\n"
+"Language-Team: WoT Team <noreply@wargaming.net>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr ""
+"nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && "
+"(n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "role_passive/battle/LS_passive_agility_boost/description"
+msgstr ""
+"Увеличивает скорость поворота ходовой и даёт +%(forwardSpeedBonus)s км/ч к "
+"максимальной скорости и +%(engineBonus)s л.с. к мощности двигателя, когда "
+"противник находится в радиусе %(radius)s м."
+
+msgid "role_passive/battle/LS_passive_agility_boost/name"
+msgstr "Защита манёвром"
+
+msgid "role_passive/battle/LS_passive_fatal_block/description"
+msgstr ""
+"Даёт неуязвимость к урону, который бы уничтожил машину, тушит пожар и "
+"активирует щит на %(duration)s с, %(count)s&nbsp;раз за волну."
+
+msgid "role_passive/battle/LS_passive_fatal_block/name"
+msgstr "Экстренный протокол"
+
+msgid "role_passive/battle/LS_passive_long_range_damage/description"
+msgstr ""
+"Увеличивает урон, наносимый противнику на дистанции: от "
+"+%(minDamageFactor)s%% на %(minDistance)s м до +%(maxDamageFactor)s%% на "
+"%(maxDistance)s м."
+
+msgid "role_passive/battle/LS_passive_long_range_damage/name"
+msgstr "Дальний выстрел"
+
+msgid "role_passive/battle/LS_passive_mirium_conversion/description"
+msgstr "%(conversionPercent)s%% получаемого урона конвертируется в мириум."
+
+msgid "role_passive/battle/LS_passive_mirium_conversion/name"
+msgstr "Конвертер урона"
+
+msgid "role_passive/battle/LS_passive_mirium_power/description"
+msgstr ""
+"+%(damageFactor)s%% к наносимому урону за каждые %(miriumPortion)s ед. "
+"накопленного мириума."
+
+msgid "role_passive/battle/LS_passive_mirium_power/name"
+msgstr "Впрыск мириума"
+
+msgid "role_passive/battle/LS_passive_mirium_regeneration/description"
+msgstr ""
+"Использование тактического устройства восстанавливает %(hpPerMirium)s ед. "
+"прочности за каждую единицу мириума в его базовой стоимости активации."
+
+msgid "role_passive/battle/LS_passive_mirium_regeneration/name"
+msgstr "Мириумный ремонт"
+
+msgid "role_passive/battle/LS_passive_mirium_reward/description"
+msgstr ""
+"+%(miriumGain)s к мириуму, получаемому после отражения волны, если машина не"
+" была уничтожена."
+
+msgid "role_passive/battle/LS_passive_mirium_reward/name"
+msgstr "Возврат мириума"
+
+msgid "role_passive/battle/LS_passive_obelisk_damage_transfer/description"
+msgstr ""
+"+%(percent)s%% к урону, передающемуся от обелисков технике противника."
+
+msgid "role_passive/battle/LS_passive_obelisk_damage_transfer/name"
+msgstr "Усиленная передача"
+
+msgid "role_passive/battle/LS_passive_precision_reward/description"
+msgstr ""
+"Первый выстрел после полного сведения преобразует %(miriumPerDamage)s%% "
+"нанесённого урона в мириум."
+
+msgid "role_passive/battle/LS_passive_precision_reward/name"
+msgstr "Награда за точность"
+
+msgid "role_passive/battle/LS_passive_reflective_armor/description"
+msgstr "%(percent)s%% заблокированного урона возвращается атакующему."
+
+msgid "role_passive/battle/LS_passive_reflective_armor/name"
+msgstr "Зеркальная броня"
+
+msgid "role_passive/battle/LS_passive_reload_boost/description"
+msgstr ""
+"–%(percent)s%% от времени перезарядки после нанесения урона противнику."
+
+msgid "role_passive/battle/LS_passive_reload_boost/name"
+msgstr "Повторный выстрел"
+
+msgid "role_passive/battle/LS_passive_support_repair/description"
+msgstr ""
+"Использование тактического устройства восстанавливает %(healAmount)s ед. "
+"прочности всей союзной технике в радиусе %(radius)s м, а также чинит её "
+"повреждённые модули и тушит пожар."
+
+msgid "role_passive/battle/LS_passive_support_repair/name"
+msgstr "Импульсное восстановление"
+
+msgid "role_passive/lobby/LS_passive_agility_boost/description"
+msgstr ""
+"Увеличивает скорость поворота ходовой, а также увеличивает {{@ style (color "
+"#FFE4C0)}}максимальную скорость на %(forwardSpeedBonus)s км/ч{{/}} и {{@ "
+"style (color #FFE4C0)}}максимальную мощность двигателя на %(engineBonus)s "
+"л.с.{{/}}, если противник находится в радиусе {{@ style (color "
+"#FFE4C0)}}%(radius)s м{{/}}."
+
+msgid "role_passive/lobby/LS_passive_agility_boost/name"
+msgstr "Защита манёвром"
+
+msgid "role_passive/lobby/LS_passive_fatal_block/description"
+msgstr ""
+"Даёт неуязвимость к урону, который бы уничтожил машину, тушит пожар и "
+"создаёт щит на {{@ style (color #FFE4C0)}}%(duration)s с{{/}}, {{@ style "
+"(color #FFE4C0)}}%(count)s раз{{/}} за волну."
+
+msgid "role_passive/lobby/LS_passive_fatal_block/name"
+msgstr "Экстренный протокол"
+
+msgid "role_passive/lobby/LS_passive_long_range_damage/description"
+msgstr ""
+"Увеличивает урон, наносимый противнику на дистанции: от {{@ style (color "
+"#FFE4C0)}}+%(minDamageFactor)s%%{{/}} на расстоянии {{@ style (color "
+"#FFE4C0)}}%(minDistance)s м{{/}} до {{@ style (color "
+"#FFE4C0)}}+%(maxDamageFactor)s%%{{/}} на расстоянии {{@ style (color "
+"#FFE4C0)}}%(maxDistance)s м{{/}}."
+
+msgid "role_passive/lobby/LS_passive_long_range_damage/name"
+msgstr "Дальний выстрел"
+
+msgid "role_passive/lobby/LS_passive_mirium_conversion/description"
+msgstr ""
+"{{@ style (color #FFE4C0)}}%(conversionPercent)s%%{{/}} получаемого урона "
+"конвертируется в мириум."
+
+msgid "role_passive/lobby/LS_passive_mirium_conversion/name"
+msgstr "Конвертер урона"
+
+msgid "role_passive/lobby/LS_passive_mirium_power/description"
+msgstr ""
+"+{{@ style (color #FFE4C0)}}%(damageFactor)s%%{{/}} к наносимому урону за "
+"каждые {{@ style (color #FFE4C0)}}%(miriumPortion)s{{/}} ед. накопленного "
+"мириума."
+
+msgid "role_passive/lobby/LS_passive_mirium_power/name"
+msgstr "Впрыск мириума"
+
+msgid "role_passive/lobby/LS_passive_mirium_regeneration/description"
+msgstr ""
+"Использование тактического устройства восстанавливает {{@ style (color "
+"#FFE4C0)}}%(hpPerMirium)s ед. прочности{{/}} за каждую единицу мириума в его"
+" базовой стоимости активации."
+
+msgid "role_passive/lobby/LS_passive_mirium_regeneration/name"
+msgstr "Мириумный ремонт"
+
+msgid "role_passive/lobby/LS_passive_mirium_reward/description"
+msgstr ""
+"{{@ style (color #FFE4C0)}}+%(miriumGain)s{{/}} к мириуму, получаемому после"
+" отражения волны, если машина не была уничтожена."
+
+msgid "role_passive/lobby/LS_passive_mirium_reward/name"
+msgstr "Возврат мириума"
+
+msgid "role_passive/lobby/LS_passive_obelisk_damage_transfer/description"
+msgstr ""
+"{{@ style (color #FFE4C0)}}+%(percent)s%%{{/}} к урону, передающемуся от "
+"обелисков технике противника."
+
+msgid "role_passive/lobby/LS_passive_obelisk_damage_transfer/name"
+msgstr "Усиленная передача"
+
+msgid "role_passive/lobby/LS_passive_precision_reward/description"
+msgstr ""
+"Первый выстрел после полного сведения преобразует {{@ style (color "
+"#FFE4C0)}}%(miriumPerDamage)s%%{{/}} нанесённого урона в мириум."
+
+msgid "role_passive/lobby/LS_passive_precision_reward/name"
+msgstr "Награда за точность"
+
+msgid "role_passive/lobby/LS_passive_reflective_armor/description"
+msgstr ""
+"{{@ style (color #FFE4C0)}}%(percent)s%%{{/}} заблокированного урона "
+"возвращается атакующему."
+
+msgid "role_passive/lobby/LS_passive_reflective_armor/name"
+msgstr "Зеркальная броня"
+
+msgid "role_passive/lobby/LS_passive_reload_boost/description"
+msgstr ""
+"{{@ style (color #FFE4C0)}}-%(percent)s%%{{/}} от времени перезарядки после "
+"нанесения урона противнику."
+
+msgid "role_passive/lobby/LS_passive_reload_boost/name"
+msgstr "Повторный выстрел"
+
+msgid "role_passive/lobby/LS_passive_support_repair/description"
+msgstr ""
+"Использование тактического устройства восстанавливает {{@ style (color "
+"#FFE4C0)}}%(healAmount)s ед. прочности{{/}} всей союзной технике в радиусе "
+"{{@ style (color #FFE4C0)}}%(radius)s м{{/}}, а также чинит её повреждённые "
+"модули и тушит пожар."
+
+msgid "role_passive/lobby/LS_passive_support_repair/name"
+msgstr "Импульсное восстановление"

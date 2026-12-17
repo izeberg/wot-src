@@ -9,22 +9,12 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-
-msgid "awardViews/footer/backButton"
-msgstr "Назад к Коробкам"
 
 msgid "common/boxCategory/lowerCase/stPatrick"
 msgstr "Изумрудная коробка"
 
 msgid "common/boxCategory/upperCase/stPatrick"
 msgstr "ИЗУМРУДНАЯ КОРОБКА"
-
-msgid "common/getButton/lowerCase"
-msgstr "Получить коробки"
-
-msgid "common/getButton/upperCase"
-msgstr "ПОЛУЧИТЬ КОРОБКИ"
 
 msgid "common/loader"
 msgstr "Открываем коробку..."
@@ -35,9 +25,6 @@ msgstr "Открывайте коробки, чтобы просмотреть �
 msgid "common/statistics/header"
 msgstr "Открыто коробок: %(count)"
 
-msgid "confirmResetLootBoxStatistics/description"
-msgstr "Вся информация об открытых коробках будет удалена."
-
 msgid "entryPoint/boxes"
 msgstr "К КОРОБКАМ"
 
@@ -46,22 +33,11 @@ msgstr ""
 "Это особые коробки, в которых вы можете найти премиум технику, 3D-объекты, кредиты и другие ценности.\n"
 "Вы можете купить их во внутриигровом Магазине."
 
-msgid "entryPoint/tooltip/warningDescription"
-msgstr ""
-"В данный момент коробки невозможно открыть или купить по техническим "
-"причинам. Приносим извинения за временные неудобства."
-
-msgid "entryPoint/tooltip/warningTitle"
-msgstr "Коробки временно недоступны"
-
 msgid "eventName/lowerCase"
 msgstr "Зелёная роскошь"
 
 msgid "eventName/upperCase"
 msgstr "ЗЕЛЁНАЯ РОСКОШЬ"
-
-msgid "guaranteedTitle/nextBox"
-msgstr "Гарантированная награда в следующей коробке!"
 
 msgid "guaranteedTitle/text"
 msgstr "Максимум коробок до гарантированной награды: %(count)"
@@ -84,14 +60,6 @@ msgstr ""
 "%(guaranteed0)s&zwnbsp;-й коробке вы обязательно найдёте машину VIII–IX "
 "уровня, которой у вас ещё нет. После выпадения техники счётчик сбрасывается."
 
-msgid "infoPage/header/description"
-msgstr ""
-"Откройте коробку, в которой могут быть ценные внутриигровые предметы! "
-"Узнайте подробности ниже."
-
-msgid "multipleRewardView/header/subTitle"
-msgstr "Из %(name) (открыто %(boxesCount) Коробок)"
-
 msgid "noBoxesView/description"
 msgstr ""
 "У вас нет Коробок.\n"
@@ -100,25 +68,5 @@ msgstr ""
 msgid "preview/backLabel"
 msgstr "К КОРОБКАМ"
 
-msgid "quantityTitle/boxesAvailable"
-msgstr "Коробок в наличии: %(boxesCount)"
-
 msgid "quantityTitle/noBoxes"
 msgstr "Коробки закончились"
-
-msgid "singleRewardView/tooltip/description"
-msgstr ""
-"Если у вас уже есть вся техника из списка возможных наград, каждая "
-"последующая машина, которую вы получите из Коробок, будет компенсирована "
-"золотом."
-
-msgid "singleRewardView/tooltip/remainingCount"
-msgid_plural "plural/singleRewardView/tooltip/remainingCount"
-msgstr[0] "%(remainingCount) коробку"
-msgstr[1] "%(remainingCount) коробки"
-msgstr[2] "%(remainingCount) коробок"
-
-msgid "singleRewardView/tooltip/subtitle"
-msgstr ""
-"Гарантированная награда — машина из списка возможных наград.\n"
-"Если вы откроете %(remainingCount) Коробок и не получите такую технику, она выпадет при открытии %(count)-й Коробки. При выпадении такой машины счётчик сбрасывается."

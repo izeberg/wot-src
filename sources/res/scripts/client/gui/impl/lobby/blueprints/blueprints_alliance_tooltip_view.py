@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import nations
+from future.utils import iteritems
 from frameworks.wulf import ViewSettings, Array
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.blueprints.blueprint_price import BlueprintPrice
@@ -32,7 +34,7 @@ class BlueprintsAllianceTooltipView(ViewImpl):
     def __setPriceOptions(self, arrayModel):
         arrayModel.clear()
         options = self.__itemsCache.items.blueprints.getNationalRequiredOptions(self.__vehicleIntCD, self.__vehicleLevel)
-        for nId, cost in options.iteritems():
+        for nId, cost in iteritems(options):
             price = BlueprintPrice()
             price.setNationName(nations.MAP[nId])
             price.setValue(int(cost))

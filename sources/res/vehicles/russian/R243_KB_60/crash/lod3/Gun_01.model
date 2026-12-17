@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-0.566349 -0.218283 -0.029295</min>
+		<max>1.075366 0.304131 5.808082</max>
+	</visibilityBox>
+	<parent>vehicles/russian/R243_KB_60/crash/lod4/Gun_01</parent>
+	<extent>192.000000</extent>
+	<nodefullVisual>vehicles/russian/R243_KB_60/crash/lod3/Gun_01</nodefullVisual>
+</root>

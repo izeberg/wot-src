@@ -4,7 +4,7 @@ from gui.impl.gen.view_models.common.missions.challenge_mission_model import Cha
 class ChallengesBannerTooltipModel(ViewModel):
     __slots__ = ()
 
-    def __init__(self, properties=6, commands=0):
+    def __init__(self, properties=8, commands=0):
         super(ChallengesBannerTooltipModel, self).__init__(properties=properties, commands=commands)
 
     @property
@@ -15,39 +15,53 @@ class ChallengesBannerTooltipModel(ViewModel):
     def getMissionType():
         return ChallengeMissionModel
 
-    def getTime(self):
+    def getChallengeID(self):
         return self._getNumber(1)
 
-    def setTime(self, value):
+    def setChallengeID(self, value):
         self._setNumber(1, value)
 
-    def getChallengeName(self):
-        return self._getString(2)
+    def getIsActive(self):
+        return self._getBool(2)
 
-    def setChallengeName(self, value):
-        self._setString(2, value)
+    def setIsActive(self, value):
+        self._setBool(2, value)
 
-    def getCompletedMissions(self):
+    def getTime(self):
         return self._getNumber(3)
 
-    def setCompletedMissions(self, value):
+    def setTime(self, value):
         self._setNumber(3, value)
 
-    def getTotalMissions(self):
-        return self._getNumber(4)
+    def getChallengeName(self):
+        return self._getString(4)
 
-    def setTotalMissions(self, value):
-        self._setNumber(4, value)
+    def setChallengeName(self, value):
+        self._setString(4, value)
 
-    def getRemainingAttempts(self):
+    def getCompletedMissions(self):
         return self._getNumber(5)
 
-    def setRemainingAttempts(self, value):
+    def setCompletedMissions(self, value):
         self._setNumber(5, value)
+
+    def getTotalMissions(self):
+        return self._getNumber(6)
+
+    def setTotalMissions(self, value):
+        self._setNumber(6, value)
+
+    def getRemainingAttempts(self):
+        return self._getNumber(7)
+
+    def setRemainingAttempts(self, value):
+        self._setNumber(7, value)
 
     def _initialize(self):
         super(ChallengesBannerTooltipModel, self)._initialize()
         self._addViewModelProperty('mission', ChallengeMissionModel())
+        self._addNumberProperty('challengeID', 0)
+        self._addBoolProperty('isActive', False)
         self._addNumberProperty('time', 0)
         self._addStringProperty('challengeName', '')
         self._addNumberProperty('completedMissions', 0)

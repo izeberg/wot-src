@@ -186,9 +186,10 @@ package net.wg.gui.battle.views.widgetsPanel
       
       private function updateButtonsPositions() : void
       {
+         var _loc3_:Number = NaN;
          var _loc1_:Boolean = crosshairType == CROSSHAIR_VIEW_ID.ARCADE;
          var _loc2_:Number = !!_loc1_ ? Number(ARCADE_BUTTONS_X) : Number(SNIPER_BUTTONS_X);
-         var _loc3_:Number = !!_loc1_ ? Number(ARCADE_BUTTONS_Y) : Number(SNIPER_BUTTONS_Y);
+         _loc3_ = !!_loc1_ ? Number(ARCADE_BUTTONS_Y) : Number(SNIPER_BUTTONS_Y);
          hotKeysContainer.x = _loc2_;
          hotKeysContainer.y = _loc3_;
       }

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.gen.view_models.views.lobby.tank_setup.main_tank_setup_model import MainTankSetupModel
 from gui.impl.lobby.vehicle_compare.battle_booster import CompareBattleBoosterSetupSubView
 from gui.impl.lobby.vehicle_compare.consumable import CompareConsumableSetupSubView

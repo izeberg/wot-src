@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, time
 from gui.impl.gen.view_models.windows.pop_over_window_model import PopOverWindowModel
 from gui.prb_control import prb_getters

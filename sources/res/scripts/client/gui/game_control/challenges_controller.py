@@ -1,7 +1,7 @@
 from __future__ import absolute_import
 from adisp import adisp_process
 from future.utils import viewvalues
-from challenges_common import ChallengeTokenPrefixes, ChallengeTokenType, isChallengeToken, CHALLENGES_PDATA_KEY
+from challenges_common import CHALLENGES_PDATA_KEY, ChallengeTokenPrefixes, ChallengeTokenType, ChallengeTypes, isChallengeQuest, isChallengeToken
 from constants import Configs
 from Event import Event, EventManager
 from helpers import dependency, time_utils
@@ -18,11 +18,13 @@ from gui.SystemMessages import pushMessagesFromResult
 from shared_utils import findFirst
 from skeletons.gui.lobby_context import ILobbyContext
 from skeletons.gui.challenges import IChallengesController
+from skeletons.gui.server_events import IEventsCache
 from skeletons.gui.shared import IItemsCache
 
 class ChallengesController(IChallengesController, Notifiable, EventsHandler):
     __lobbyContext = dependency.descriptor(ILobbyContext)
     __itemsCache = dependency.descriptor(IItemsCache)
+    __eventsCache = dependency.descriptor(IEventsCache)
 
     def __init__(self):
         super(ChallengesController, self).__init__()
@@ -128,6 +130,16 @@ class ChallengesController(IChallengesController, Notifiable, EventsHandler):
     def getSoonEndingChallengesForCompletions(self):
         return [ ch for ch in self.getSoonEndingChallenges() if not self.isChallengeCompleted(ch) ]
 
+    def getHangarChallenge(self):
+        activeChallenge = self.getChallenge(self.__activeChallengeID) if self.__activeChallengeID else None
+        if activeChallenge is not None:
+            return activeChallenge
+        else:
+            specialChallenges = [ ch for ch in self.challengesAvailableForCompletions() if ch.challengeType == ChallengeTypes.SPECIAL ]
+            if specialChallenges:
+                return max(specialChallenges, key=lambda ch: ch.startTime)
+            return
+
     def getChallengeProgress(self, challengeID):
         return self.__challengesProgress.get(challengeID) or {}
 
@@ -153,7 +165,9 @@ class ChallengesController(IChallengesController, Notifiable, EventsHandler):
     def _getEvents(self):
         return (
          (
-          self.__lobbyContext.getServerSettings().onServerSettingsChange, self.__onServerSettingsChanged),)
+          self.__lobbyContext.getServerSettings().onServerSettingsChange, self.__onServerSettingsChanged),
+         (
+          self.__eventsCache.onSyncCompleted, self.__onEventsCacheSyncCompleted))
 
     def _getCallbacks(self):
         return (
@@ -180,6 +194,10 @@ class ChallengesController(IChallengesController, Notifiable, EventsHandler):
             self.__updateChallengesProgress(diff)
             self.onActiveChallengeChanged()
             return
+        if any(token.startswith(ChallengeTokenPrefixes.ACCESS) for token in diff):
+            self.__updateChallengesProgress(diff)
+            self.onChallengesSettingsChanged()
+            return
         token = findFirst(isChallengeToken, diff)
         if token:
             challengeID = int(token.split(':')[(-1)])
@@ -188,6 +206,10 @@ class ChallengesController(IChallengesController, Notifiable, EventsHandler):
 
     def __onChallengesClientUpdated(self, _):
         self.onChallengesClientUpdated()
+
+    def __onEventsCacheSyncCompleted(self):
+        if self.__eventsCache.getHiddenQuests(lambda q: isChallengeQuest(q.getID()), makeRelations=False):
+            self.onChallengesSettingsChanged()
 
     def __challengesStartUpdate(self):
         self.__updateChallengesProgress(self.__itemsCache.items.tokens.getTokens())

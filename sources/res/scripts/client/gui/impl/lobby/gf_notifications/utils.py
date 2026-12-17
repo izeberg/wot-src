@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, uuid
 from gui.impl.lobby.gf_notifications.cache import getCache
 from messenger.m_constants import SCH_CLIENT_MSG_TYPE
@@ -12,4 +13,4 @@ def pushGFNotification(gfTemplate, data, notificationGuiSettings=None, systemMes
     getCache().setPayload(gfDataID, data)
     systemMessages.proto.serviceChannel.pushClientMessage({'data': {'gfDataID': gfDataID}, 
        'template': gfTemplate, 
-       'notificationGuiSettings': notificationGuiSettings if notificationGuiSettings else dict()}, msgType=SCH_CLIENT_MSG_TYPE.GF_SM_TYPE)
+       'notificationGuiSettings': notificationGuiSettings if notificationGuiSettings else {}}, msgType=SCH_CLIENT_MSG_TYPE.GF_SM_TYPE)

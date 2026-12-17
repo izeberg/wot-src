@@ -9,7 +9,7 @@ from last_stand.gui.scaleform.genConsts.LS_BATTLEDAMAGELOG_IMAGES import LS_BATT
 from last_stand_common.last_stand_constants import ATTACK_REASON
 from helpers import dependency
 from skeletons.gui.battle_session import IBattleSessionProvider
-from last_stand.gui.ls_vehicle_role_helper import getVehicleRole
+from last_stand_common.ls_utils.ls_vehicle_role_helper import getVehicleRole
 _LS_VEHICLE_CLASS_TAGS_ICONS = {'sentry': _LS_IMAGES.LS_DAMAGELOG_SENTRY_16X16, 
    'hunter': _LS_IMAGES.LS_DAMAGELOG_HUNTER_16X16, 
    'runner': _LS_IMAGES.LS_DAMAGELOG_RUNNER_16X16, 
@@ -116,9 +116,3 @@ class LSDamageLogPanel(DamageLogPanel):
         super(LSDamageLogPanel, self).__init__()
         self._topLog = _LSLogViewComponent()
         self._bottomLog = _LSLogViewComponent()
-        self.__vehStateCtrl = self.sessionProvider.shared.vehicleState
-
-    def _onVehicleControlling(self, vehicle):
-        if not self.__vehStateCtrl.isInPostmortem:
-            self._invalidatePanelVisibility()
-        self._invalidateTotalDamages()

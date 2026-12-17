@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<nodelessVisual>vehicles/american/A149_AMBT/_skins/A149_AMBT_Pnk_3Dst/crash/lod2/Gun_01</nodelessVisual>
+	<parent>vehicles/american/A149_AMBT/_skins/A149_AMBT_Pnk_3Dst/crash/lod3/Gun_01</parent>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-0.498615 -0.272503 -1.981344</min>
+		<max>0.494977 0.251400 4.728071</max>
+	</visibilityBox>
+</root>

@@ -19,6 +19,9 @@
 	<item>shaders/std_effects/PBS_tank.fx</item>
 	<item>shaders/std_effects/PBS_tank_crash.fx</item>
 	<item>shaders/std_effects/PBS_tank_skinned_ao.fx</item>
+	<item>shaders/std_effects/PBS_tank_custom_emission.fx</item>
+	<item>shaders/std_effects/PBS_tank_skinned_custom_emission.fx</item>
+	<item>shaders/std_effects/PBS_wheel_skinned_custom_emission.fx</item>
 	<item>shaders/std_effects/shimmer_sprite_particle.fx</item>
 	<item>shaders/std_effects/sprite_particle.fx</item>
 	<item>shaders/environment/sun_and_moon.fx</item>
@@ -33,7 +36,6 @@
 	<item>shaders/gpu_particles/emissive_r.fx</item>
 	<item>particles/tank/customization/a174_t57_58_rush_ep1/a174_flame.eff</item>
 	<item>particles/content_deferred/pfx/tank/customization/a174_t57_58_rush_ep1/a174_flame.vfx</item>
-	<item>particles/content_forward/pfx/tank/customization/a174_t57_58_rush_ep1/a174_flame.vfx</item>
 	<item>particles/Tank_2.0/Sparks_p_Imposters.eff</item>
 	<item>particles/Tank_2.0/AP_non_p_shell_explosion.eff</item>
 	<item>particles/Tank_2.0/HE_non_p_sparks.eff</item>

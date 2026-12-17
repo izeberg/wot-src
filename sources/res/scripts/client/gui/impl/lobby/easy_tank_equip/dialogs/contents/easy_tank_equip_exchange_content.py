@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from typing import TYPE_CHECKING
 from gui.impl.gen.view_models.views.lobby.exchange.currency_model import CurrencyType
 from gui.impl.lobby.dialogs.contents.exchange_content import ExchangeContent

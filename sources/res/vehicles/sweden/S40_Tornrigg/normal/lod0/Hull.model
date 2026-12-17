@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<nodefullVisual>vehicles/sweden/S40_Tornrigg/normal/lod0/Hull</nodefullVisual>
+	<visibilityBox>
+		<min>-1.573432 -0.455326 -3.211773</min>
+		<max>1.597216 0.865342 3.175927</max>
+	</visibilityBox>
+	<parent>vehicles/sweden/S40_Tornrigg/normal/lod1/Hull</parent>
+	<extent>32.000000</extent>
+</root>

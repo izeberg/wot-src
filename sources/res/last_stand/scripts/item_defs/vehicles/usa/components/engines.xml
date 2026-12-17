@@ -10,6 +10,11 @@
 		<Continental_AV-1790-7C_LS_BOT_v2>6510</Continental_AV-1790-7C_LS_BOT_v2>
 		<Continental_AV-1790-3_LS_PLAYER>6513</Continental_AV-1790-3_LS_PLAYER>
 		<Wright_Continental_R_975_C4_858_LS_BOT>6000</Wright_Continental_R_975_C4_858_LS_BOT>
+		<General_Motors_6V53T_A116_XM551_LS_BOT>6001</General_Motors_6V53T_A116_XM551_LS_BOT>
+		<Continental_AVDS_1790_2D_A120_M48A5_LS_BOT>6002</Continental_AVDS_1790_2D_A120_M48A5_LS_BOT>
+		<Continental_AV_1790_7_12B_A152_M47_Patton_Improved_LS_BOT>6003</Continental_AV_1790_7_12B_A152_M47_Patton_Improved_LS_BOT>
+		<Continental_AVCR_1100_2_A182_T803_LS_BOT>6004</Continental_AVCR_1100_2_A182_T803_LS_BOT>
+		<Continental_AV_1790_7_A63_M46_Patton_LS_PLAYER>6005</Continental_AV_1790_7_A63_M46_Patton_LS_PLAYER>
 	</ids>
 	<shared>
 		<Continental_AOSI-895-5B_LS_BOT>
@@ -194,5 +199,110 @@
 			<rpm_min>337</rpm_min>
 			<rpm_max>2721</rpm_max>
 		</Wright_Continental_R_975_C4_858_LS_BOT>
+		<General_Motors_6V53T_A116_XM551_LS_BOT>
+			<userString>#usa_vehicles:General_Motors_6V53T</userString>
+			<shortUserString>#usa_vehicles:General_Motors_6V53T_short</shortUserString>
+			<tags>diesel</tags>
+			<level>10</level>
+			<price>100000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>650</power>
+			<weight>495</weight>
+			<maxHealth>285</maxHealth>
+			<maxRegenHealth>142</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<fireStartingChance>
+				0.12
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>346</rpm_min>
+			<rpm_max>2160</rpm_max>
+		</General_Motors_6V53T_A116_XM551_LS_BOT>
+		<Continental_AVDS_1790_2D_A120_M48A5_LS_BOT>
+			<userString>#usa_vehicles:Continental_AVDS_1790_2D</userString>
+			<shortUserString>#usa_vehicles:Continental_AVDS_1790_2D_short</shortUserString>
+			<tags>gasoline</tags>
+			<level>10</level>
+			<price>100000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_ContinentalR_pc</wwsoundPC>
+			<wwsoundNPC>eng_ContinentalR_npc</wwsoundNPC>
+			<power>960</power>
+			<weight>1171</weight>
+			<maxHealth>285</maxHealth>
+			<maxRegenHealth>142</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<fireStartingChance>
+				0.12
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>471</rpm_min>
+			<rpm_max>2089</rpm_max>
+		</Continental_AVDS_1790_2D_A120_M48A5_LS_BOT>
+		<Continental_AV_1790_7_12B_A152_M47_Patton_Improved_LS_BOT>
+			<userString>#usa_vehicles:Continental_AV_1790_7_12B</userString>
+			<shortUserString>#usa_vehicles:Continental_AV_1790_7_12B_short</shortUserString>
+			<tags>gasoline</tags>
+			<level>8</level>
+			<price>59000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_Ford_GAA_pc</wwsoundPC>
+			<wwsoundNPC>eng_Ford_GAA_npc</wwsoundNPC>
+			<power>800</power>
+			<weight>1136</weight>
+			<maxHealth>260</maxHealth>
+			<maxRegenHealth>130</maxRegenHealth>
+			<repairCost>6</repairCost>
+			<fireStartingChance>
+				0.2
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>429</rpm_min>
+			<rpm_max>2817</rpm_max>
+		</Continental_AV_1790_7_12B_A152_M47_Patton_Improved_LS_BOT>
+		<Continental_AVCR_1100_2_A182_T803_LS_BOT>
+			<userString>#usa_vehicles:Continental_AVCR_1100_2</userString>
+			<shortUserString>#usa_vehicles:Continental_AVCR_1100_2_short</shortUserString>
+			<tags>diesel</tags>
+			<level>11</level>
+			<price>150000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>1030</power>
+			<weight>2100</weight>
+			<maxHealth>380</maxHealth>
+			<maxRegenHealth>190</maxRegenHealth>
+			<repairCost>11</repairCost>
+			<fireStartingChance>
+				0.2
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>245</rpm_min>
+			<rpm_max>2464</rpm_max>
+		</Continental_AVCR_1100_2_A182_T803_LS_BOT>
+		<Continental_AV_1790_7_A63_M46_Patton_LS_PLAYER>
+			<userString>#usa_vehicles:Continental_AV_1790_7</userString>
+			<shortUserString>#usa_vehicles:Continental_AV_1790_7_short</shortUserString>
+			<tags>gasoline</tags>
+			<level>9</level>
+			<price>99000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_ContinentalR_pc</wwsoundPC>
+			<wwsoundNPC>eng_ContinentalR_npc</wwsoundNPC>
+			<power>900</power>
+			<weight>569</weight>
+			<maxHealth>260</maxHealth>
+			<maxRegenHealth>130</maxRegenHealth>
+			<repairCost>5</repairCost>
+			<fireStartingChance>
+				0.2
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>488</rpm_min>
+			<rpm_max>2035</rpm_max>
+		</Continental_AV_1790_7_A63_M46_Patton_LS_PLAYER>
 	</shared>
 </root>

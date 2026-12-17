@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import typing
+from future.utils import viewitems
 from battle_pass_common import BattlePassConsts, NON_CHAPTER_ID, isPostProgressionChapter
 from gui.battle_pass.battle_pass_bonuses_packers import packBonusModelAndTooltipData
 from gui.battle_pass.battle_pass_decorators import createBackportTooltipDecorator, createTooltipContentDecorator
@@ -53,6 +55,8 @@ class BattlePassProgressPresenter(ViewComponent[BattlePassProgressModel], IProgr
             model = AdditionalRewardsTooltipModel().getBonus()
             packBonusModelAndTooltipData(awards, model)
             return AdditionalBattlePassRewardsTooltip(model[int(showFromIndex):])
+        else:
+            return
 
     def getTooltipData(self, event):
         tooltipId = event.getArgument('tooltipId')
@@ -148,11 +152,11 @@ class BattlePassProgressPresenter(ViewComponent[BattlePassProgressModel], IProgr
             model.setNavigationEnabled(not self.__battlePassController.isDisabled())
             model.setHolidayBattlePass(isHoliday)
             if maxLevelPoints != 0:
-                numberOfLevels = self.__battlePassController.getLevelsConfig(currentChapter)[(-1)] / maxLevelPoints
+                numberOfLevels = self.__battlePassController.getLevelsConfig(currentChapter)[(-1)] // maxLevelPoints
             else:
                 numberOfLevels = 0
             if previousMaxLevelPoints:
-                model.setLevelsInPreviousChapter(self.__battlePassController.getLevelsConfig(previousChapter)[(-1)] / previousMaxLevelPoints)
+                model.setLevelsInPreviousChapter(self.__battlePassController.getLevelsConfig(previousChapter)[(-1)] // previousMaxLevelPoints)
             model.setLevelsInPostProgression(numberOfLevels)
 
     def __packExternalPoints(self, model):
@@ -161,7 +165,7 @@ class BattlePassProgressPresenter(ViewComponent[BattlePassProgressModel], IProgr
         if isWotPlusBattlePassAvailableForAnyTier():
             externalPoints = self.__progress.bpTopExternalPoints
             extPointsList.reserve(len(externalPoints))
-            for extSource, extData in externalPoints.iteritems():
+            for extSource, extData in viewitems(externalPoints):
                 isAcquired = extData.get('acquired', False)
                 pointModel = model.getBpTopExternalPointsType()()
                 pointModel.setPoints(extData.get('points', 0))
@@ -193,13 +197,13 @@ class BattlePassProgressPresenter(ViewComponent[BattlePassProgressModel], IProgr
                 previousAwardsModel = getPrevModel
                 previousAwardsModel.clear()
                 if progress.currentChapterID != progress.previousChapterID:
-                    for lvl in xrange(progress.getPreviousLevel(progress.previousChapterID), progress.getCurrentLevel(progress.previousChapterID)):
+                    for lvl in range(progress.getPreviousLevel(progress.previousChapterID), progress.getCurrentLevel(progress.previousChapterID)):
                         previousAwards = progress.getLevelAwardsByType(progress.previousChapterID, lvl + 1, rewardType)
                         previousAwardModel = UserListModel()
                         packBonusModelAndTooltipData(previousAwards, previousAwardModel, self.__tooltipItems)
                         previousAwardsModel.addViewModel(previousAwardModel)
 
-                for lvl in xrange(progress.getPreviousLevel(currentChapter), progress.getCurrentLevel(currentChapter)):
+                for lvl in range(progress.getPreviousLevel(currentChapter), progress.getCurrentLevel(currentChapter)):
                     previousAwards = progress.getLevelAwardsByType(currentChapter, lvl + 1, rewardType)
                     previousAwardModel = UserListModel()
                     packBonusModelAndTooltipData(previousAwards, previousAwardModel, self.__tooltipItems)

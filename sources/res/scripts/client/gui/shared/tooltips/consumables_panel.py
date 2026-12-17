@@ -9,7 +9,7 @@ from gui.impl import backport
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.tank_setup.tank_setup_constants import TankSetupConstants
 from gui.shared.formatters import text_styles
-from gui.shared.items_parameters.functions import getBustleFeedModifiedShells, getShellCalibrationShells, getShellParamsSwitcherModifiedShells
+from gui.shared.items_parameters.functions import getBustleFeedModifiedShells, getMenacingGazeStageDamages, getShellCalibrationShells, getShellParamsSwitcherModifiedShells, makeReplaceableStacksBonusesText, ReplaceableStacksBonus
 from gui.shared.items_parameters import getShellDescriptors, NO_DATA
 from gui.shared.items_parameters.shell_params import ShellParams
 from gui.shared.items_parameters.formatters import CRITICAL_HIT_CHANCE_TYPE_DYN_PATH
@@ -25,7 +25,7 @@ from skeletons.gui.battle_session import IBattleSessionProvider
 from skeletons.gui.lobby_context import ILobbyContext
 from vehicles.mechanics.mechanic_helpers import hasVehicleDescrMechanic
 if TYPE_CHECKING:
-    from typing import Tuple, Optional, Type
+    from typing import Any, Callable, Tuple, Optional, Type
     from items.vehicle_items import Shell
     from items.vehicle_mechanics_types import VehicleMechanicKey
     from items.vehicles import VehicleDescriptor
@@ -33,6 +33,7 @@ if TYPE_CHECKING:
     from gui.battle_control.arena_info.interfaces import IPrebattleSetupsController
     from battle_modifiers_common import BattleModifiers
 ASTERISK = '*'
+_MECHANICS_TEXT_ROOT = R.strings.tooltips.shell.mechanics
 TOOLTIP_FORMAT = '{{HEADER}}{0:>s}{{/HEADER}}\n/{{BODY}}{1:>s}{{/BODY}}'
 TOOLTIP_NO_BODY_FORMAT = '{{HEADER}}{0:>s}{{/HEADER}}'
 BULLET = backport.text(R.strings.common.common.bullet())
@@ -106,8 +107,14 @@ def applyBoundFactors(value, sessionProvider=None):
         return value
 
 
-def getShellTooltipsParamBuilder(shellMode):
-    return _PARAM_BUILDERS.get(shellMode, _StandardShellParamsBuilder)
+def getShellTooltipsParamBuilder(shellMode, shellDescr=None, vDescr=None):
+    builder = _PARAM_BUILDERS.get(shellMode)
+    if builder is not None:
+        return builder
+    else:
+        if shellDescr is None or vDescr is None:
+            return _StandardShellParamsBuilder
+        return getShellTooltipsParamBuilderByMechanic(_getShellMechanic(shellDescr, vDescr))
 
 
 def getShellTooltipsParamBuilderByMechanic(mechanic):
@@ -214,8 +221,9 @@ class _ComplexMechanicParamsBuilder(IShellParamsBuilder):
         params = []
         basicShellParams = ShellParams(shellDescr, basicVDescr)
         specShellParams = ShellParams(shellDescr, specVDescr)
-        damage = _formatPairOfValues(applyBoundFactors(basicShellParams.avgDamage), applyBoundFactors(specShellParams.avgDamage), backport.getIntegralFormat)
-        params.append(LIST_PREFIX + backport.text(R.strings.ingame_gui.shells_kinds.params.damage(), value=damage))
+        damage = self._getDamage(basicShellParams, specShellParams, specVDescr)
+        note = self._getDamageNote(footnotes)
+        params.append(LIST_PREFIX + backport.text(R.strings.ingame_gui.shells_kinds.params.damage(), value=damage) + note)
         piercingPowerTable = specShellParams.piercingPowerTable
         if piercingPowerTable is not None and piercingPowerTable != NO_DATA:
             basicPiercing = DASH.join((
@@ -224,22 +232,31 @@ class _ComplexMechanicParamsBuilder(IShellParamsBuilder):
             specPiercing = DASH.join((
              backport.getIntegralFormat(applyBoundFactors(piercingPowerTable[0][1])),
              backport.getIntegralFormat(applyBoundFactors(piercingPowerTable[(-1)][1]))))
-            piercing = '%s / %s' % (basicPiercing, specPiercing)
+            piercing = self._formatPair(basicPiercing, specPiercing)
             note = footnotes.addDistanceNote(minDist=backport.getIntegralFormat(piercingPowerTable[0][0]), maxDist=backport.getIntegralFormat(piercingPowerTable[(-1)][0]))
             params.append(LIST_PREFIX + backport.text(R.strings.ingame_gui.shells_kinds.params.piercingPower(), value=piercing) + note)
         elif specShellParams.avgPiercingPower:
-            piercing = _formatPairOfValues(applyBoundFactors(basicShellParams.avgPiercingPower), applyBoundFactors(specShellParams.avgPiercingPower), backport.getIntegralFormat)
+            piercing = self._formatPair(applyBoundFactors(basicShellParams.avgPiercingPower), applyBoundFactors(specShellParams.avgPiercingPower), backport.getIntegralFormat)
             note = footnotes.addNoDistanceNote()
             params.append(LIST_PREFIX + backport.text(R.strings.ingame_gui.shells_kinds.params.piercingPower(), value=piercing) + note)
         vehAttrs = self._sessionProvider.shared.feedback.getVehicleAttrs()
         basicShotSpeed, _ = getVehicleShotSpeedByFactors(vehAttrs, basicShellParams.shotSpeed)
         specShotSpeed, _ = getVehicleShotSpeedByFactors(vehAttrs, specShellParams.shotSpeed)
-        shotSpeed = _formatPairOfValues(round_py2_style_int(basicShotSpeed), round_py2_style_int(specShotSpeed), backport.getIntegralFormat)
+        shotSpeed = self._formatPair(round_py2_style_int(basicShotSpeed), round_py2_style_int(specShotSpeed), backport.getIntegralFormat)
         params.append(LIST_PREFIX + backport.text(R.strings.ingame_gui.shells_kinds.params.shotSpeed(), value=shotSpeed))
         if specShellParams.explosionRadius:
-            explosionRadius = _formatPairOfValues(basicShellParams.explosionRadius, specShellParams.explosionRadius)
+            explosionRadius = self._formatPair(basicShellParams.explosionRadius, specShellParams.explosionRadius, backport.getNiceNumberFormat)
             params.append(LIST_PREFIX + backport.text(R.strings.ingame_gui.shells_kinds.params.explosionRadius(), value=explosionRadius))
         return params
+
+    def _formatPair(self, basicValue, specValue, formattingFunc=None):
+        return _formatPairOfValues(basicValue, specValue, formattingFunc)
+
+    def _getDamage(self, basicShellParams, specShellParams, vDescr):
+        return self._formatPair(applyBoundFactors(basicShellParams.avgDamage), applyBoundFactors(specShellParams.avgDamage), backport.getIntegralFormat)
+
+    def _getDamageNote(self, footnotes):
+        return ''
 
     def _getExtendedParams(self, shellDescr, basicVDescr, specVDescr):
         return []
@@ -300,14 +317,86 @@ class _BustleFeedParamsBuilder(_ComplexMechanicParamsBuilder):
          getVehicleDescriptorWithoutMechanic(vDescr, self._mechanic), vDescr)
 
 
+class _MenacingGazeParamsBuilder(_ComplexMechanicParamsBuilder):
+    _mechanic = VehicleMechanicKeys.MENACING_GAZE
+
+    def _formatPair(self, basicValue, specValue, formattingFunc=None):
+        if formattingFunc is not None:
+            basicValue, specValue = formattingFunc(basicValue), formattingFunc(specValue)
+        if basicValue == specValue:
+            return basicValue
+        else:
+            return super(_MenacingGazeParamsBuilder, self)._formatPair(basicValue, specValue)
+
+    def _getDamage(self, basicShellParams, specShellParams, vDescr):
+        stages = [ backport.getIntegralFormat(applyBoundFactors(damage)) for damage in getMenacingGazeStageDamages(vDescr, specShellParams.avgDamage)
+                 ]
+        return super(_MenacingGazeParamsBuilder, self)._formatPair(backport.getIntegralFormat(applyBoundFactors(basicShellParams.avgDamage)), ('/').join(stages))
+
+    def _getDamageNote(self, footnotes):
+        footnoteRoot = _MECHANICS_TEXT_ROOT.dyn(self._mechanic.uniqueName).footnote
+        return footnotes.addNote(backport.text(footnoteRoot.abilityStage()))
+
+
+class _ReplaceableStacksParamsBuilder(_StandardShellParamsBuilder):
+
+    def __init__(self):
+        self.__vehicleDescriptor = None
+        return
+
+    def build(self, shellDescr, vDescr, gunSettings):
+        self.__vehicleDescriptor = vDescr
+        return super(_ReplaceableStacksParamsBuilder, self).build(shellDescr, vDescr, gunSettings)
+
+    def _appendDamage(self, params, shellDescr, vDescr, shellParams, footnotes):
+        stacksBonuses = makeReplaceableStacksBonusesText(vDescr, ReplaceableStacksBonus.DAMAGE)
+        if not stacksBonuses or shellDescr.isDamageMutable:
+            super(_ReplaceableStacksParamsBuilder, self)._appendDamage(params, shellDescr, vDescr, shellParams, footnotes)
+            return
+        damageValue = '%s (%s)' % (backport.getIntegralFormat(applyBoundFactors(shellParams.avgDamage)), stacksBonuses)
+        note = self.__addStackBonusNote(footnotes)
+        params.append(backport.text(R.strings.ingame_gui.shells_kinds.params.damage(), value=damageValue) + note)
+
+    def _appendPiercingPower(self, params, shellDescr, gunSettings, shellParams, footnotes):
+        stacksBonuses = makeReplaceableStacksBonusesText(self.__vehicleDescriptor, ReplaceableStacksBonus.PENETRATION)
+        if not stacksBonuses:
+            super(_ReplaceableStacksParamsBuilder, self)._appendPiercingPower(params, shellDescr, gunSettings, shellParams, footnotes)
+            return
+        else:
+            piercingPower = gunSettings.getPiercingPower(shellDescr.compactDescr)
+            if not piercingPower:
+                return
+            footnoteRoot = R.strings.tooltips.shell.mechanics.replaceableStacks.footnote
+            piercingPowerTable = shellParams.piercingPowerTable
+            if piercingPowerTable is not None and piercingPowerTable != NO_DATA:
+                value = '%s-%s' % (
+                 backport.getIntegralFormat(applyBoundFactors(piercingPowerTable[0][1])),
+                 backport.getIntegralFormat(applyBoundFactors(piercingPowerTable[(-1)][1])))
+                note = footnotes.addNote(backport.text(footnoteRoot.boostLevelDistance(), minDist=backport.getIntegralFormat(piercingPowerTable[0][0]), maxDist=backport.getIntegralFormat(piercingPowerTable[(-1)][0])))
+            else:
+                value = backport.getNiceNumberFormat(applyBoundFactors(piercingPower))
+                note = self.__addStackBonusNote(footnotes) if shellDescr.isDamageMutable else ASTERISK
+                footnotes.addUnmarkedNote(backport.text(R.strings.menu.moduleInfo.params.piercingPower()) + backport.text(R.strings.menu.moduleInfo.params.footnote.noPiercingDistance()))
+            value = '%s (%s)' % (value, stacksBonuses)
+            params.append(backport.text(R.strings.ingame_gui.shells_kinds.params.piercingPower(), value=value) + note)
+            return
+
+    @staticmethod
+    def __addStackBonusNote(footnotes):
+        return footnotes.addNote(backport.text(R.strings.tooltips.shell.mechanics.replaceableStacks.footnote.boostLevel()))
+
+
 _PARAM_BUILDERS = {ShellMode.LOW_CHARGE_SHOT: _LowChargeShotParamsBuilder, 
+   ShellMode.REPLACEABLE_STACKS: _ReplaceableStacksParamsBuilder, 
    ShellMode.SHELL_PARAMS_SWITCHER: _ShellParamsSwitcherParamsBuilder, 
    ShellMode.SHELL_CALIBRATION: _ShellCalibrationParamsBuilder, 
    ShellMode.BUSTLE_FEED: _BustleFeedParamsBuilder}
 _PARAM_BUILDERS_BY_MECHANIC = {VehicleMechanicKeys.LOW_CHARGE_SHOT: _LowChargeShotParamsBuilder, 
+   VehicleMechanicKeys.REPLACEABLE_STACKS: _ReplaceableStacksParamsBuilder, 
    VehicleMechanicKeys.SHELL_PARAMS_SWITCHER: _ShellParamsSwitcherParamsBuilder, 
    VehicleMechanicKeys.SHELL_CALIBRATION: _ShellCalibrationParamsBuilder, 
-   VehicleMechanicKeys.BUSTLE_FEED: _BustleFeedParamsBuilder}
+   VehicleMechanicKeys.BUSTLE_FEED: _BustleFeedParamsBuilder, 
+   VehicleMechanicKeys.MENACING_GAZE: _MenacingGazeParamsBuilder}
 
 class _FootnoteCollector(object):
 
@@ -318,8 +407,11 @@ class _FootnoteCollector(object):
 
     def addNote(self, text):
         marker = ASTERISK * (len(self.__notes) + 1)
-        self.__notes.append('\n' + marker + text)
+        self.__notes.append(marker + text)
         return marker
+
+    def addUnmarkedNote(self, text):
+        self.__notes.append('\n' + text)
 
     def addDistanceNote(self, minDist, maxDist):
         if self.__distanceNoteMarker is not None:
@@ -333,24 +425,32 @@ class _FootnoteCollector(object):
         return self.addNote(backport.text(R.strings.menu.moduleInfo.params.footnote.noPiercingDistance()))
 
     def collectNotes(self):
-        return self.__notes
+        if self.__notes:
+            return [''] + self.__notes
+        return []
 
 
 def _getShellMechanic(descriptor, vehicleDescriptor):
     if hasVehicleDescrMechanic(vehicleDescriptor, VehicleMechanicKeys.LOW_CHARGE_SHOT):
         return VehicleMechanicKeys.LOW_CHARGE_SHOT
     else:
+        if hasVehicleDescrMechanic(vehicleDescriptor, VehicleMechanicKeys.REPLACEABLE_STACKS):
+            return VehicleMechanicKeys.REPLACEABLE_STACKS
         if descriptor.compactDescr in getShellCalibrationShells(vehicleDescriptor):
             return VehicleMechanicKeys.SHELL_CALIBRATION
         if descriptor.compactDescr in getShellParamsSwitcherModifiedShells(vehicleDescriptor):
             return VehicleMechanicKeys.SHELL_PARAMS_SWITCHER
         if descriptor.compactDescr in getBustleFeedModifiedShells(vehicleDescriptor):
             return VehicleMechanicKeys.BUSTLE_FEED
+        if hasVehicleDescrMechanic(vehicleDescriptor, VehicleMechanicKeys.MENACING_GAZE):
+            return VehicleMechanicKeys.MENACING_GAZE
         return
 
 
-def _formatPairOfValues(value1, value2, formattingFunc=backport.getNiceNumberFormat):
-    return '%s / %s' % (formattingFunc(value1), formattingFunc(value2))
+def _formatPairOfValues(value1, value2, formattingFunc=None):
+    if formattingFunc is not None:
+        value1, value2 = formattingFunc(value1), formattingFunc(value2)
+    return '%s / %s' % (value1, value2)
 
 
 def _formatPairOfValuesByTemplate(value1, value2, template, formattingFunc=backport.getNiceNumberFormat):

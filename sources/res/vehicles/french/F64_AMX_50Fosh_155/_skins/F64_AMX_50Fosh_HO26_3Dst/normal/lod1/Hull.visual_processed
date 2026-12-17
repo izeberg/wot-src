@@ -1,0 +1,1057 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+		<node>
+			<identifier>lod0</identifier>
+			<transform>
+				<row0>1.000000 0.000000 0.000000</row0>
+				<row1>0.000000 1.000000 0.000000</row1>
+				<row2>0.000000 0.000000 1.000000</row2>
+				<row3>0.000000 0.000000 0.000000</row3>
+			</transform>
+			<node>
+				<identifier>hull</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.000000 0.000000 0.000000</row3>
+				</transform>
+			</node>
+		</node>
+		<node>
+			<identifier>nodes_01</identifier>
+			<transform>
+				<row0>1.000000 0.000000 0.000000</row0>
+				<row1>0.000000 1.000000 0.000000</row1>
+				<row2>0.000000 0.000000 1.000000</row2>
+				<row3>0.000000 0.000000 0.000000</row3>
+			</transform>
+			<node>
+				<identifier>HP_F64_Attachment</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.000000 0.000000 0.000000</row3>
+				</transform>
+			</node>
+			<node>
+				<identifier>HP_Fire_1</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-0.479088 0.367218 -2.280567</row3>
+				</transform>
+			</node>
+			<node>
+				<identifier>HP_Fire_2</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-0.437082 0.390872 0.542546</row3>
+				</transform>
+			</node>
+			<node>
+				<identifier>HP_TrackUp_LFront</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 0.116991 0.993133</row1>
+					<row2>0.000000 -0.993133 0.116991</row2>
+					<row3>-1.331977 -0.193823 3.432967</row3>
+				</transform>
+			</node>
+			<node>
+				<identifier>HP_TrackUp_LRear</identifier>
+				<transform>
+					<row0>-1.000000 0.000000 -0.000000</row0>
+					<row1>0.000000 0.760523 -0.649311</row1>
+					<row2>-0.000000 -0.649311 -0.760523</row2>
+					<row3>-1.331977 -0.051805 -3.403054</row3>
+				</transform>
+			</node>
+			<node>
+				<identifier>HP_TrackUp_RFront</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 0.116991 0.993133</row1>
+					<row2>0.000000 -0.993133 0.116991</row2>
+					<row3>1.331977 -0.193823 3.432968</row3>
+				</transform>
+			</node>
+			<node>
+				<identifier>HP_TrackUp_RRear</identifier>
+				<transform>
+					<row0>-1.000000 0.000000 -0.000000</row0>
+					<row1>0.000000 0.760523 -0.649311</row1>
+					<row2>-0.000000 -0.649311 -0.760523</row2>
+					<row3>1.331977 -0.051805 -3.403053</row3>
+				</transform>
+			</node>
+			<node>
+				<identifier>HP_Track_Exhaus_1</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 -0.856886 0.515506</row1>
+					<row2>0.000000 -0.515506 -0.856886</row2>
+					<row3>-1.244216 0.160010 -3.679021</row3>
+				</transform>
+			</node>
+			<node>
+				<identifier>HP_Track_Exhaus_2</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 -0.856886 0.515506</row1>
+					<row2>0.000000 -0.515506 -0.856886</row2>
+					<row3>1.248562 0.160010 -3.679021</row3>
+				</transform>
+			</node>
+			<node>
+				<identifier>HP_turretJoint</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-0.004400 0.527810 2.162380</row3>
+				</transform>
+			</node>
+			<node>
+				<identifier>arrow_front_left</identifier>
+				<transform>
+					<row0>-0.965928 0.258812 0.000014</row0>
+					<row1>0.129413 0.482944 0.866036</row1>
+					<row2>0.224133 0.836530 -0.499982</row2>
+					<row3>-1.572367 0.708180 -0.849207</row3>
+				</transform>
+				<node>
+					<identifier>arrow_front_left_BlendBone</identifier>
+					<transform>
+						<row0>-0.965928 0.129413 0.224133</row0>
+						<row1>0.258812 0.482944 0.836530</row1>
+						<row2>-0.000014 -0.866036 0.499982</row2>
+						<row3>-1.702066 0.596917 -0.664582</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>arrow_front_right</identifier>
+				<transform>
+					<row0>0.965931 0.258800 0.000021</row0>
+					<row1>-0.129412 0.482939 0.866039</row1>
+					<row2>0.224120 -0.836536 0.499977</row2>
+					<row3>1.575026 0.708180 -0.849207</row3>
+				</transform>
+				<node>
+					<identifier>arrow_front_right_BlendBone</identifier>
+					<transform>
+						<row0>0.965931 -0.129412 0.224120</row0>
+						<row1>0.258800 0.482939 -0.836536</row1>
+						<row2>-0.000021 -0.866038 -0.499977</row2>
+						<row3>-1.704625 0.597265 0.664006</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>arrow_rear</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.296248 0.666577 -4.058342</row3>
+				</transform>
+				<node>
+					<identifier>arrow_rear_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-0.296248 -0.666577 4.058342</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_front</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.001329 0.601746 2.021131</row3>
+				</transform>
+				<node>
+					<identifier>gear_front_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-0.001329 -0.601746 -2.021131</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_mid_01</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.001329 0.648150 -2.395133</row3>
+				</transform>
+				<node>
+					<identifier>gear_mid_01_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-0.001329 -0.648150 2.395133</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_mid_02</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.001329 0.352802 -2.877626</row3>
+				</transform>
+				<node>
+					<identifier>gear_mid_02_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-0.001329 -0.352802 2.877626</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_mid_03</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.000000 0.395610 -2.287400</row3>
+				</transform>
+				<node>
+					<identifier>gear_mid_03_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>0.000000 -0.395610 2.287400</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_mid_04</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.001329 0.400260 -2.076674</row3>
+				</transform>
+				<node>
+					<identifier>gear_mid_04_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-0.001329 -0.400260 2.076674</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_mid_05</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-1.324562 0.510453 -3.256181</row3>
+				</transform>
+				<node>
+					<identifier>gear_mid_05_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>1.324562 -0.510453 3.256181</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_mid_06</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>1.327221 0.510453 -3.256181</row3>
+				</transform>
+				<node>
+					<identifier>gear_mid_06_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-1.327221 -0.510453 3.256181</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_mid_07</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-1.334229 0.803265 -3.248144</row3>
+				</transform>
+				<node>
+					<identifier>gear_mid_07_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>1.334229 -0.803265 3.248144</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_mid_08</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>1.336888 0.803265 -3.248144</row3>
+				</transform>
+				<node>
+					<identifier>gear_mid_08_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-1.336888 -0.803265 3.248144</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_mid_09</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-1.312037 0.932047 -3.320594</row3>
+				</transform>
+				<node>
+					<identifier>gear_mid_09_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>1.312037 -0.932047 3.320594</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_mid_10</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>1.314696 0.932047 -3.320594</row3>
+				</transform>
+				<node>
+					<identifier>gear_mid_10_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-1.314696 -0.932047 3.320594</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_mid_11</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.001329 0.635453 -2.836821</row3>
+				</transform>
+				<node>
+					<identifier>gear_mid_11_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-0.001329 -0.635453 2.836821</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_rear_01</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-1.033102 0.413003 -3.793173</row3>
+				</transform>
+				<node>
+					<identifier>gear_rear_01_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>1.033102 -0.413003 3.793173</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_rear_02</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-0.913821 0.555203 -3.824466</row3>
+				</transform>
+				<node>
+					<identifier>gear_rear_02_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>0.913821 -0.555203 3.824466</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_rear_03</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-0.187389 0.483493 -3.961450</row3>
+				</transform>
+				<node>
+					<identifier>gear_rear_03_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>0.187389 -0.483493 3.961450</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_rear_04</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.639077 0.969829 -3.893312</row3>
+				</transform>
+				<node>
+					<identifier>gear_rear_04_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-0.639077 -0.969829 3.893312</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_rear_05</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>1.220410 0.656698 -3.855273</row3>
+				</transform>
+				<node>
+					<identifier>gear_rear_05_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-1.220410 -0.656698 3.855273</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_rear_06</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-1.051101 0.824659 -3.973164</row3>
+				</transform>
+				<node>
+					<identifier>gear_rear_06_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>1.051101 -0.824659 3.973164</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_rear_07</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-0.532560 0.683296 -3.905549</row3>
+				</transform>
+				<node>
+					<identifier>gear_rear_07_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>0.532560 -0.683296 3.905549</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_rear_08</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.054134 0.732968 -3.939769</row3>
+				</transform>
+				<node>
+					<identifier>gear_rear_08_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-0.054134 -0.732968 3.939769</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_rear_09</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>1.053761 0.824658 -3.981683</row3>
+				</transform>
+				<node>
+					<identifier>gear_rear_09_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-1.053761 -0.824658 3.981683</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_rear_10</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.668526 0.566243 -4.007143</row3>
+				</transform>
+				<node>
+					<identifier>gear_rear_10_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-0.668526 -0.566243 4.007143</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_rear_11</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>1.108878 0.423154 -3.851413</row3>
+				</transform>
+				<node>
+					<identifier>gear_rear_11_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-1.108878 -0.423154 3.851413</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_top_01</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-0.835229 1.058998 -2.384343</row3>
+				</transform>
+				<node>
+					<identifier>gear_top_01_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>0.835229 -1.058998 2.384343</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>gear_top_02</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.837888 1.058998 -2.384343</row3>
+				</transform>
+				<node>
+					<identifier>gear_top_02_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-0.837888 -1.058998 2.384343</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>hammers_front</identifier>
+				<transform>
+					<row0>-0.950736 -0.058491 -0.304435</row0>
+					<row1>-0.186381 -0.676878 0.712108</row1>
+					<row2>-0.247717 0.733768 0.632630</row2>
+					<row3>0.594058 1.679240 0.483676</row3>
+				</transform>
+				<node>
+					<identifier>hammers_front_BlendBone</identifier>
+					<transform>
+						<row0>-0.950736 -0.186381 -0.247717</row0>
+						<row1>-0.058491 -0.676878 0.733768</row1>
+						<row2>0.304435 -0.712108 -0.632630</row2>
+						<row3>0.810260 0.902932 -1.391003</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>hammers_rear</identifier>
+				<transform>
+					<row0>0.909326 0.000000 0.416084</row0>
+					<row1>-0.016990 0.999166 0.037131</row1>
+					<row2>-0.415737 -0.040833 0.908568</row2>
+					<row3>0.741889 1.671427 0.327101</row3>
+				</transform>
+				<node>
+					<identifier>hammers_rear_BlendBone</identifier>
+					<transform>
+						<row0>0.909326 -0.016990 -0.415737</row0>
+						<row1>0.000000 0.999166 -0.040833</row1>
+						<row2>-0.416084 -0.037131 -0.908568</row2>
+						<row3>-0.810721 -1.669573 0.079487</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>trumpeters_front_left</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-1.479569 0.302546 0.074634</row3>
+				</transform>
+				<node>
+					<identifier>trumpeters_front_left_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>1.479569 -0.302546 -0.074634</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>trumpeters_front_right</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>1.482228 0.302546 0.074634</row3>
+				</transform>
+				<node>
+					<identifier>trumpeters_front_right_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-1.482228 -0.302546 -0.074634</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>trumpeters_rear_left</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>-1.479569 0.302547 -1.776129</row3>
+				</transform>
+				<node>
+					<identifier>trumpeters_rear_left_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>1.479569 -0.302547 1.776129</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>trumpeters_rear_right</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>1.482228 0.302546 -1.776129</row3>
+				</transform>
+				<node>
+					<identifier>trumpeters_rear_right_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>-1.482228 -0.302546 1.776129</row3>
+					</transform>
+				</node>
+			</node>
+		</node>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>gear_front_BlendBone</node>
+		<node>gear_mid_11_BlendBone</node>
+		<node>gear_rear_06_BlendBone</node>
+		<node>gear_rear_09_BlendBone</node>
+		<node>gear_rear_07_BlendBone</node>
+		<node>gear_rear_08_BlendBone</node>
+		<node>gear_rear_10_BlendBone</node>
+		<node>gear_rear_11_BlendBone</node>
+		<node>gear_mid_01_BlendBone</node>
+		<node>gear_mid_02_BlendBone</node>
+		<node>gear_mid_03_BlendBone</node>
+		<node>gear_mid_04_BlendBone</node>
+		<node>gear_mid_05_BlendBone</node>
+		<node>gear_mid_06_BlendBone</node>
+		<node>gear_mid_07_BlendBone</node>
+		<node>gear_mid_08_BlendBone</node>
+		<node>gear_mid_09_BlendBone</node>
+		<node>gear_mid_10_BlendBone</node>
+		<node>gear_rear_01_BlendBone</node>
+		<node>gear_rear_02_BlendBone</node>
+		<node>gear_rear_03_BlendBone</node>
+		<node>gear_rear_04_BlendBone</node>
+		<node>gear_rear_05_BlendBone</node>
+		<node>gear_top_01_BlendBone</node>
+		<node>gear_top_02_BlendBone</node>
+		<node>trumpeters_front_left_BlendBone</node>
+		<node>trumpeters_rear_left_BlendBone</node>
+		<node>trumpeters_front_right_BlendBone</node>
+		<node>trumpeters_rear_right_BlendBone</node>
+		<node>arrow_front_left_BlendBone</node>
+		<node>arrow_front_right_BlendBone</node>
+		<node>arrow_rear_BlendBone</node>
+		<node>hammers_front_BlendBone</node>
+		<node>hammers_rear_BlendBone</node>
+		<geometry>
+			<vertices>h_animatedShape.vertices</vertices>
+			<primitive>h_animatedShape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>tank_hull_equipment_01_skinned</identifier>
+					<property>
+						g_detailUVTiling
+						<Vector4>8.416441 8.416441 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_detailPowerGloss
+						<Float>
+							0.35
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_detailPowerAlbedo
+						<Float>
+							0.11
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_maskBias
+						<Float>
+							0.18
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_detailPower
+						<Float>5</Float>
+					</property>
+					<property>
+						metallicDetailMap
+						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
+					</property>
+					<property>
+						g_useDetailMetallic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_equipment_01_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_equipment_01_ANM.dds</Texture>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_equipment_01_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_equipment_01_AO.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>0</materialKind>
+					<fx>shaders/std_effects/PBS_tank_skinned.fx</fx>
+				</material>
+				<groupOrigin>-0.000003 1.093381 0.870392</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				1
+				<material>
+					<identifier>tank_hull_01_skinned</identifier>
+					<fx>shaders/std_effects/PBS_tank_skinned.fx</fx>
+					<property>
+						g_detailPowerGloss
+						<Float>
+							0.35
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_detailPowerAlbedo
+						<Float>
+							0.11
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_maskBias
+						<Float>
+							0.18
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_detailPower
+						<Float>5</Float>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>0</materialKind>
+					<fx>shaders/std_effects/PBS_tank.fx</fx>
+					<property>
+						metallicGlossMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_hull_01_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_hull_01_ANM.dds</Texture>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_hull_01_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_hull_01_AO.dds</Texture>
+					</property>
+					<property>
+						colorIdMap
+						<Texture>vehicles/russian/common/common_ID.dds</Texture>
+					</property>
+					<property>
+						g_useDetailMetallic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicDetailMap
+						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
+					</property>
+					<property>
+						g_detailUVTiling
+						<Vector4>8.416441 8.416441 0.000000 0.000000</Vector4>
+					</property>
+				</material>
+				<groupOrigin>0.668630 0.566143 3.909646</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<renderSet>
+		<treatAsWorldSpaceObject>false</treatAsWorldSpaceObject>
+		<node>hull</node>
+		<geometry>
+			<vertices>hull_Shape.vertices</vertices>
+			<primitive>hull_Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>tank_hull_01</identifier>
+					<property>
+						g_detailPowerGloss
+						<Float>
+							0.35
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_detailPowerAlbedo
+						<Float>
+							0.11
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_maskBias
+						<Float>
+							0.18
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_detailPower
+						<Float>5</Float>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>0</materialKind>
+					<fx>shaders/std_effects/PBS_tank.fx</fx>
+					<property>
+						metallicGlossMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_hull_01_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_hull_01_ANM.dds</Texture>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_hull_01_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_hull_01_AO.dds</Texture>
+					</property>
+					<property>
+						colorIdMap
+						<Texture>vehicles/russian/common/common_ID.dds</Texture>
+					</property>
+					<property>
+						g_useDetailMetallic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicDetailMap
+						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
+					</property>
+					<property>
+						g_detailUVTiling
+						<Vector4>8.416441 8.416441 0.000000 0.000000</Vector4>
+					</property>
+				</material>
+				<groupOrigin>0.000604 0.387998 -0.251463</groupOrigin>
+			</primitiveGroup>
+			<primitiveGroup>
+				1
+				<material>
+					<identifier>tank_hull_equipment_01</identifier>
+					<property>
+						g_detailUVTiling
+						<Vector4>8.416441 8.416441 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_detailPowerGloss
+						<Float>
+							0.35
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_detailPowerAlbedo
+						<Float>
+							0.11
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_maskBias
+						<Float>
+							0.18
+							<!--BW_String-->
+						</Float>
+					</property>
+					<property>
+						g_detailPower
+						<Float>5</Float>
+					</property>
+					<property>
+						metallicDetailMap
+						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
+					</property>
+					<property>
+						g_useDetailMetallic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_equipment_01_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_equipment_01_ANM.dds</Texture>
+					</property>
+					<property>
+						diffuseMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_equipment_01_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>vehicles/french/F64_AMX_50Fosh_155/_skins/F64_AMX_50Fosh_HO26_3Dst/AMX_50Fosh_HO26_3Dst_equipment_01_AO.dds</Texture>
+					</property>
+					<collisionFlags>0</collisionFlags>
+					<materialKind>0</materialKind>
+					<fx>shaders/std_effects/PBS_tank.fx</fx>
+				</material>
+				<groupOrigin>0.000000 1.140611 -0.893868</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<constraints/>
+	<boundingBox>
+		<min>-1.818256 -0.742644 -4.269655</min>
+		<max>1.819463 2.147040 3.547956</max>
+	</boundingBox>
+	<geometrySize>1808812</geometrySize>
+</root>

@@ -1,27 +1,35 @@
 from __future__ import absolute_import
 import logging, typing
-from future.utils import iteritems
+from future.utils import iteritems, itervalues
 from account_helpers import AccountSettings
 from account_helpers.AccountSettings import ResourceWell
+from gui.impl.auxiliary.vehicle_helper import fillVehicleInfo
 from gui.shared.gui_items import GUI_ITEM_TYPE
 from helpers import dependency, time_utils
+from items import parseIntCompactDescr
+from items.components.c11n_constants import CustomizationType
+from items.customizations import AttachmentComponent, CustomizationOutfit
 from resource_well.gui.feature.constants import CHANNEL_NAME_PREFIX, PurchaseMode
-from resource_well.gui.impl.gen.view_models.views.lobby.enums import EventMode
+from resource_well.gui.impl.gen.view_models.views.lobby.enums import EventMode, ProductType
 from resource_well.gui.impl.gen.view_models.views.lobby.vehicle_counter_model import VehicleCounterModel
 from resource_well_common.feature_constants import RESOURCE_WELL_FORBIDDEN_TOKEN
-from shared_utils import findFirst
+from shared_utils import findFirst, first
 from skeletons.gui.customization import ICustomizationService
 from skeletons.gui.resource_well import IResourceWellController
 from skeletons.gui.shared import IItemsCache
+from skeletons.gui.shared.gui_items import IGuiItemsFactory
 if typing.TYPE_CHECKING:
-    from typing import Optional, List
-    from gui.shared.gui_items.customization.c11n_items import Style
+    from typing import Dict, Optional, List
+    from gui.shared.gui_items.customization.c11n_items import Customization, Style
     from gui.shared.gui_items.Vehicle import Vehicle
-    from resource_well.helpers.server_settings import RewardConfig
+    from resource_well.gui.impl.gen.view_models.views.lobby.well_panel_model import WellPanelModel
+    from vehicle_outfit.outfit import Outfit
 _logger = logging.getLogger(__name__)
 _PurchaseModeToEventModeMap = {PurchaseMode.ONE_SERIAL_PRODUCT: EventMode.ONE_SERIAL_PRODUCT, 
    PurchaseMode.SEQUENTIAL_PRODUCT: EventMode.SEQUENTIAL_PRODUCT, 
    PurchaseMode.TWO_PARALLEL_PRODUCTS: EventMode.TWO_PARALLEL_PRODUCTS}
+_CustomizationTypeToProductTypeMap = {CustomizationType.STYLE: ProductType.STYLE, 
+   CustomizationType.ATTACHMENT: ProductType.ATTACHMENT}
 
 def convertPurchaseToEventMode(mode):
     return _PurchaseModeToEventModeMap.get(mode, EventMode.ONE_SERIAL_PRODUCT)
@@ -37,12 +45,31 @@ def getForbiddenAccountToken(resourceWell=None):
     return RESOURCE_WELL_FORBIDDEN_TOKEN.format(resourceWell.config.season)
 
 
+@dependency.replace_none_kwargs(resourceWell=IResourceWellController)
+def getRewardProductType(rewardID, resourceWell=None):
+    serialItemCD = resourceWell.getRewardSerialItemCD(rewardID)
+    if serialItemCD is None:
+        return ProductType.NONE
+    else:
+        _, itemType, _ = parseIntCompactDescr(serialItemCD)
+        return _CustomizationTypeToProductTypeMap.get(itemType, ProductType.NONE)
+
+
+@dependency.replace_none_kwargs(resourceWell=IResourceWellController, c11nService=ICustomizationService)
+def getRewardSerialItem(rewardID, resourceWell=None, c11nService=None):
+    serialItemCD = resourceWell.getRewardSerialItemCD(rewardID)
+    if serialItemCD is not None:
+        return c11nService.getItemByCD(serialItemCD)
+    else:
+        return
+
+
 @dependency.replace_none_kwargs(resourceWell=IResourceWellController, itemsCache=IItemsCache)
-def getSerialNumber(rewardID, resourceWell=None, itemsCache=IItemsCache):
-    style = getRewardStyle(rewardID, resourceWell=resourceWell)
+def getSerialNumber(rewardID, resourceWell=None, itemsCache=None):
+    serialItemCD = resourceWell.getRewardSerialItemCD(rewardID)
     serialNumber = None
-    if style is not None:
-        serialNumber = itemsCache.items.inventory.getC11nSerialNumber(itemCD=style.intCD)
+    if serialItemCD is not None:
+        serialNumber = itemsCache.items.inventory.getC11nSerialNumber(itemCD=serialItemCD)
     return serialNumber or ''
 
 
@@ -68,15 +95,40 @@ def getRewardStyle(rewardID, resourceWell=None, c11nService=None):
 
 
 @dependency.replace_none_kwargs(resourceWell=IResourceWellController)
-def hasRequiredStyle(rewardID, rewardConfig=None, resourceWell=None):
-    if rewardConfig is None:
-        rewardConfig = resourceWell.config.getRewardConfig(rewardID)
-    if not rewardConfig.isSerial:
+def getRewardVehicleCustomization(rewardID, resourceWell=None):
+    rewardConfig = resourceWell.config.getRewardConfig(rewardID)
+    vehicle = first(itervalues(rewardConfig.bonus.get('vehicles') or {}), {})
+    return vehicle.get('customization') or {}
+
+
+@dependency.replace_none_kwargs(resourceWell=IResourceWellController)
+def getRewardAttachments(rewardID, resourceWell=None):
+    customization = getRewardVehicleCustomization(rewardID, resourceWell=resourceWell)
+    return [ AttachmentComponent(id=attachment['id'], slotId=attachment['slotId'], scaleFactorId=attachment.get('scaleFactorId', 0)) for attachment in customization.get('attachments', ())
+           ]
+
+
+@dependency.replace_none_kwargs(c11nService=ICustomizationService, itemsFactory=IGuiItemsFactory)
+def getRewardPreviewOutfit(rewardID, vehicle, c11nService=None, itemsFactory=None):
+    vehicleCD = vehicle.descriptor.makeCompactDescr()
+    styleID = getRewardVehicleCustomization(rewardID).get('styleId')
+    style = c11nService.getItemByID(GUI_ITEM_TYPE.STYLE, styleID) if styleID else None
+    if style is not None:
+        component = style.getOutfit(first(style.seasons), vehicleCD=vehicleCD).pack()
+    else:
+        component = CustomizationOutfit()
+    component.attachments.extend(getRewardAttachments(rewardID))
+    return itemsFactory.createOutfit(component=component, vehicleCD=vehicleCD)
+
+
+@dependency.replace_none_kwargs(resourceWell=IResourceWellController)
+def hasRequiredSerialItem(rewardID, resourceWell=None):
+    if not resourceWell.config.getRewardConfig(rewardID).isSerial:
         return True
     else:
-        style = getRewardStyle(rewardID, resourceWell=resourceWell)
-        if style is not None:
-            return style.fullCount() > 0
+        serialItem = getRewardSerialItem(rewardID, resourceWell=resourceWell)
+        if serialItem is not None:
+            return serialItem.fullCount() > 0
         return False
 
 
@@ -91,6 +143,47 @@ def fillVehicleCounter(rewardID, vehicleCounterModel, resourceWell=None):
     vehicleCounterModel.setVehicleCount(resourceWell.getRewardLeftCount(rewardID))
     vehicleCounterModel.setIsSerial(rewardConfig.isSerial)
     vehicleCounterModel.setIsVehicleCountAvailable(resourceWell.isRewardCountAvailable(rewardID))
+
+
+@dependency.replace_none_kwargs(resourceWell=IResourceWellController)
+def fillWellPanelModel(model, rewardID, vehicle=None, resourceWell=None):
+    mode = resourceWell.getPurchaseMode()
+    isVisible = resourceWell.isActive() and not resourceWell.isForbiddenAccount()
+    if mode == PurchaseMode.SEQUENTIAL_PRODUCT:
+        isVisible &= not resourceWell.isRewardsOver()
+    else:
+        isVisible &= resourceWell.isRewardAvailable(rewardID)
+    if mode == PurchaseMode.TWO_PARALLEL_PRODUCTS:
+        currentRewardID = resourceWell.getCurrentRewardID()
+        isVisible &= not currentRewardID or currentRewardID == rewardID
+    vehicle = vehicle or resourceWell.getRewardVehicle(rewardID)
+    if vehicle is not None:
+        fillVehicleInfo(model.vehicleInfo, vehicle)
+    model.setIsVisible(isVisible)
+    model.setEventMode(convertPurchaseToEventMode(mode))
+    for configRewardID, rewardConfig in iteritems(resourceWell.config.rewards):
+        if rewardConfig.isSerial:
+            model.setTopRewardsCount(rewardConfig.limit)
+            model.setProductType(getRewardProductType(configRewardID, resourceWell=resourceWell))
+        else:
+            model.setRegularRewardsCount(rewardConfig.limit)
+
+    return
+
+
+@dependency.replace_none_kwargs(resourceWell=IResourceWellController)
+def getResourcesLoadingRewardID(rewardID, resourceWell=None):
+    if resourceWell.getPurchaseMode() is not PurchaseMode.SEQUENTIAL_PRODUCT:
+        return rewardID
+    else:
+        if resourceWell.isParentRewardAvailable(rewardID):
+            return resourceWell.config.getRewardConfig(rewardID).availableAfter
+        if resourceWell.isRewardAvailable(rewardID):
+            return rewardID
+        otherReward = findFirst(lambda item: item[0] != rewardID, resourceWell.config.getSortedRewardsByOrder())
+        if otherReward is not None:
+            return otherReward[0]
+        return 'None'
 
 
 @dependency.replace_none_kwargs(resourceWell=IResourceWellController)

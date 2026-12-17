@@ -1,7 +1,9 @@
 from __future__ import absolute_import
 import typing
+from gui.periodic_battles.models import PeriodType
 from gui.shared.utils.requesters import REQ_CRITERIA
 from shared_utils import findFirst
+from comp7.gui.impl.gen.view_models.views.lobby.base_event_state_model import State
 from comp7.gui.impl.gen.view_models.views.lobby.enums import Division, Rank
 from helpers import dependency
 from skeletons.gui.game_control import IComp7Controller
@@ -93,6 +95,22 @@ def getRankByName(rankName, comp7Controller=None):
 def getRankOrder(rank, comp7Controller=None):
     config = comp7Controller.getRanksConfig()
     return config.ranksOrder.index(rank.value) + 1
+
+
+@dependency.replace_none_kwargs(comp7Controller=IComp7Controller)
+def isSeasonEnd(comp7Controller=None):
+    periodType = comp7Controller.getPeriodInfo().periodType
+    return periodType in (PeriodType.AFTER_SEASON, PeriodType.AFTER_CYCLE, PeriodType.BETWEEN_SEASONS,
+     PeriodType.ALL_NOT_AVAILABLE_END, PeriodType.STANDALONE_NOT_AVAILABLE_END)
+
+
+@dependency.replace_none_kwargs(comp7Controller=IComp7Controller)
+def getEntryBannerState(comp7Controller=None):
+    if isSeasonEnd(comp7Controller=comp7Controller):
+        return State.SEASONEND
+    if comp7Controller.isQualificationActive():
+        return State.QUALIFICATION
+    return State.NONE
 
 
 def getComp7Criteria():

@@ -6,7 +6,7 @@ from last_stand.gui.scaleform.daapi.view.battle import ribbons_aggregator
 from gui.Scaleform.daapi.view.battle.shared.ribbons_aggregator import DAMAGE_SOURCE
 from gui.Scaleform.daapi.view.battle.shared.ribbons_panel import BattleRibbonsPanel
 from last_stand.gui.scaleform.genConsts.LS_BATTLE_EFFICIENCY_TYPES import LS_BATTLE_EFFICIENCY_TYPES
-from last_stand.gui.ls_vehicle_role_helper import getVehicleRole
+from last_stand_common.ls_utils.ls_vehicle_role_helper import getVehicleRole
 from gui.impl import backport
 from gui.impl.gen import R
 from helpers.CallbackDelayer import CallbackDelayer
@@ -123,7 +123,10 @@ class LSBattleRibbonsPanel(BattleRibbonsPanel):
           backport.text(R.strings.last_stand_battle.efficiencyRibbons.healSituational())],
          [
           LS_BATTLE_EFFICIENCY_TYPES.LS_EXTRA_DAMAGE_SITUATIONAL,
-          backport.text(R.strings.last_stand_battle.efficiencyRibbons.extraDamageSituational())]])
+          backport.text(R.strings.last_stand_battle.efficiencyRibbons.extraDamageSituational())],
+         [
+          LS_BATTLE_EFFICIENCY_TYPES.LS_PASSIVE_REFLECT,
+          backport.text(R.strings.last_stand_battle.efficiencyRibbons.passiveReflect())]])
         return result
 
     def _getRibbonFormatter(self, ribbon):

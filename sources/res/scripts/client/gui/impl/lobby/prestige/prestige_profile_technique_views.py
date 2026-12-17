@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing
 from constants import Configs
 from frameworks.wulf import ViewFlags, ViewSettings, ViewStatus

@@ -98,6 +98,7 @@ package net.wg.gui.lobby.vehPostProgression.components
       {
          this.playHideTween();
          this._isPanelShown = false;
+         invalidateData();
       }
       
       public function setDemountAllButtonLabel(param1:String) : void

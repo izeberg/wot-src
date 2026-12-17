@@ -8,11 +8,11 @@ from shared_utils import makeTupleByDict
 _logger = logging.getLogger(__name__)
 
 class RewardConfig(namedtuple('RewardConfig', ('bonus', 'limit', 'isSerial', 'sequence', 'resources',
-                            'availableAfter', 'points', 'order'))):
+                            'availableAfter', 'points', 'order', 'serialItemCD'))):
     __slots__ = ()
 
     def __new__(cls, **kwargs):
-        defaults = dict(bonus={}, limit=0, isSerial=False, sequence='', resources={}, availableAfter='', points=0, order=0)
+        defaults = dict(bonus={}, limit=0, isSerial=False, sequence='', resources={}, availableAfter='', points=0, order=0, serialItemCD=None)
         defaults.update(kwargs)
         cls.__packResourceConfigs(defaults)
         return super(RewardConfig, cls).__new__(cls, **defaults)

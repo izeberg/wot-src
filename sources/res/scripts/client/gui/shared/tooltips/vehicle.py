@@ -15,6 +15,7 @@ from gui.Scaleform.locale.RES_ICONS import RES_ICONS
 from gui.Scaleform.locale.TOOLTIPS import TOOLTIPS
 from gui.impl import backport
 from gui.impl.gen import R
+from gui.impl.lobby.currency_reserves.helpers import isFreeXpReserveLimitReached
 from gui.shared.formatters import getItemUnlockPricesVO, getItemRestorePricesVO, getItemSellPricesVO
 from gui.shared.gui_items.gui_item_economics import getMinRentItemPrice, ItemPrice
 from gui.shared.formatters import text_styles, moneyWithIcon, getItemPricesVO
@@ -32,6 +33,7 @@ from gui.shared.money import Currency
 from gui.shared.tooltips import formatters, ToolTipBaseData
 from gui.shared.tooltips import getComplexStatus, getUnlockPrice, TOOLTIP_TYPE
 from gui.shared.tooltips.common import BlocksTooltipData, makeCompoundPriceBlock, CURRENCY_SETTINGS
+from gui.shared.tooltips.contexts import InventoryVehicleParamContext
 from gui.shared.utils import MAX_STEERING_LOCK_ANGLE, WHEELED_SWITCH_TIME, WHEELED_SPEED_MODE_SPEED, SHOT_DISPERSION_ANGLE, DUAL_GUN_CHARGE_TIME, TURBOSHAFT_SPEED_MODE_SPEED, ROCKET_ACCELERATION_SPEED_LIMITS, DUAL_ACCURACY_COOLING_DELAY, TWIN_GUN_SWITCH_FIRE_MODE_TIME, RELOAD_TIME_SECS_PROP_NAME, TWIN_GUN_RELOAD_TIME
 from gui.impl.lobby.crew.tooltips.vehicle_params_tooltip_view import BaseVehicleParamsTooltipView, BaseVehicleAdvancedParamsTooltipView, VehicleAdvancedParamsTooltipView, VehicleAvgParamsTooltipView
 from gui.shared.utils.role_presenter_helper import getRoleUserName
@@ -118,7 +120,11 @@ class VehicleInfoTooltipData(BlocksTooltipData):
         if vehicle.isEarnCrystals and statsConfig.showEarnCrystals:
             crystalBlock, linkage = CrystalBlockConstructor(vehicle, statsConfig, leftPadding, rightPadding).construct()
             if crystalBlock:
-                items.append(formatters.packBuildUpBlockData(crystalBlock, linkage=linkage, padding=formatters.packPadding(left=leftPadding, right=rightPadding, top=-3, bottom=-3)))
+                items.append(formatters.packBuildUpBlockData(crystalBlock, linkage=linkage, padding=formatters.packPadding(left=leftPadding, right=rightPadding, top=-6, bottom=-6)))
+        if vehicle.isFreeXpReserve and statsConfig.showFreeXpReserve:
+            freeXpReserveBlock, linkage = FreeXpReserveBlockConstructor(vehicle, statsConfig, leftPadding, rightPadding).construct()
+            if freeXpReserveBlock:
+                items.append(formatters.packBuildUpBlockData(freeXpReserveBlock, linkage=linkage, padding=formatters.packPadding(left=leftPadding, right=rightPadding, top=-6, bottom=-6)))
         simplifiedStatsBlock = SimplifiedStatsBlockConstructor(vehicle, paramsConfig, leftPadding, rightPadding).construct()
         if simplifiedStatsBlock:
             items.append(formatters.packBuildUpBlockData(simplifiedStatsBlock, gap=-4, linkage=BLOCKS_TOOLTIP_TYPES.TOOLTIP_BUILDUP_BLOCK_WHITE_BG_LINKAGE, padding=leftRightPadding))
@@ -258,7 +264,8 @@ class BaseVehicleParametersTooltipData(ToolTipBaseData):
 
     def getDisplayableData(self, paramName, *args, **kwargs):
         tooltipView = self.getTooltipView()
-        return DecoratedTooltipWindow(tooltipView(paramName, self.context, self.readyForAdvanced(paramName)), useDecorator=False, parent=kwargs.get('parent'))
+        context = args[0] if args and isinstance(args[0], InventoryVehicleParamContext) else self.context
+        return DecoratedTooltipWindow(tooltipView(paramName, context, self.readyForAdvanced(paramName)), useDecorator=False, parent=kwargs.get('parent'))
 
     @staticmethod
     def readyForAdvanced(*args, **_):
@@ -300,7 +307,7 @@ class DefaultCrewMemberTooltipData(BlocksTooltipData):
             roles = list(self.context.getVehicle().descriptor.type.crewRoles[slotIdx])
         else:
             tman = self.__itemsCache.items.getTankman(tankmanID)
-            roles = list(tman.roles() if tman.isInTank else tman.vehicleNativeDescr.type.crewRoles[slotIdx])
+            roles = list(tman.roles() if tman.isInTank else tman.vehicleNativeVehType.crewRoles[slotIdx])
         mainRole = roles[0]
         bodyStr = ('{}/{}').format(TOOLTIPS.VEHICLEPREVIEW_CREW, mainRole)
         crewParams = {k:text_styles.neutral(v) for k, v in viewitems(_CREW_TOOLTIP_PARAMS[mainRole])}
@@ -460,8 +467,7 @@ class CrystalBlockConstructor(VehicleTooltipBlockConstructor):
         current, limit = self.vehicle.getCrystalsEarnedInfo()
         icon = backport.image(R.images.gui.maps.icons.library.crystal_23x22())
         linkage = BLOCKS_TOOLTIP_TYPES.TOOLTIP_BUILD_BLOCK_VIOLET_LINKAGE
-        imgPaddingLeft = -4
-        imgPaddingTop = 0
+        imgPaddingLeft, imgPaddingTop, imgPaddingRight = (-4, 0, 6)
         if current == 0:
             limitStatus = backport.text(R.strings.tooltips.vehicleCrystal.limitStatus.common.description(), max=text_styles.stats(limit))
         elif current >= limit:
@@ -471,11 +477,28 @@ class CrystalBlockConstructor(VehicleTooltipBlockConstructor):
             limitStatus = backport.text(R.strings.tooltips.vehicleCrystal.limitStatus.limitReached.description(), timeLeft=text_styles.neutral(timeLeftStr))
             icon = backport.image(R.images.gui.maps.icons.library.time_icon())
             linkage = BLOCKS_TOOLTIP_TYPES.TOOLTIP_BUILD_BLOCK_GRAY_LINKAGE
-            imgPaddingLeft = 4
-            imgPaddingTop = 4
+            imgPaddingLeft, imgPaddingTop, imgPaddingRight = (-1, 4, 10)
         else:
             limitStatus = backport.text(R.strings.tooltips.vehicleCrystal.limitStatus.progress.description(), current=text_styles.stats(current), max=limit)
-        block.append(formatters.packImageTextBlockData(img=icon, desc=text_styles.main(limitStatus), imgPadding=formatters.packPadding(left=imgPaddingLeft, top=imgPaddingTop, right=6), padding=formatters.packPadding(left=54, top=2, bottom=2), titleAtMiddle=True))
+        block.append(formatters.packImageTextBlockData(img=icon, desc=text_styles.main(limitStatus), imgPadding=formatters.packPadding(left=imgPaddingLeft, top=imgPaddingTop, right=imgPaddingRight), padding=formatters.packPadding(left=54, top=0, bottom=0), titleAtMiddle=True))
+        return (
+         block, linkage)
+
+
+class FreeXpReserveBlockConstructor(VehicleTooltipBlockConstructor):
+
+    def construct(self):
+        block = []
+        icon = backport.image(R.images.gui.maps.icons.library.freeXpIcon_23x22())
+        linkage = BLOCKS_TOOLTIP_TYPES.TOOLTIP_BUILD_BLOCK_GOLD_LINKAGE
+        description = backport.text(R.strings.tooltips.vehicleFreeXpReserve.description())
+        imgPaddingLeft, imgPaddingTop, imgPaddingRight = (-4, 0, 6)
+        if isFreeXpReserveLimitReached():
+            linkage = BLOCKS_TOOLTIP_TYPES.TOOLTIP_BUILD_BLOCK_GRAY_LINKAGE
+            icon = backport.image(R.images.gui.maps.icons.library.time_icon())
+            description = backport.text(R.strings.tooltips.vehicleFreeXpReserve.limitReached())
+            imgPaddingLeft, imgPaddingTop, imgPaddingRight = (-1, 4, 10)
+        block.append(formatters.packImageTextBlockData(img=icon, desc=text_styles.main(description), imgPadding=formatters.packPadding(left=imgPaddingLeft, top=imgPaddingTop, right=imgPaddingRight), padding=formatters.packPadding(left=54, top=0, bottom=0), titleAtMiddle=True))
         return (
          block, linkage)
 

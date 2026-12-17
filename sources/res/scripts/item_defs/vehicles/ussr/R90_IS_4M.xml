@@ -3136,6 +3136,12 @@
 				<_122mm_M62_T2>
 					shared
 					<maxAmmo>40</maxAmmo>
+					<unlocks>
+						<vehicle>
+							R245_Object_720
+							<cost>325000</cost>
+						</vehicle>
+					</unlocks>
 					<armor>
 						<armor_1>
 							300

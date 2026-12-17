@@ -27,6 +27,7 @@ class LSStatusNotificationTimerPanel(StatusNotificationTimerPanel):
         items = [
          _LSHighPriorityGroup,
          _LS_SW_ITEMS.ShieldBuffSN,
+         _LS_SW_ITEMS.FatalBlockBuffSN,
          _LS_SW_ITEMS.LSPersonalDeathZoneSN,
          sn_items.StunSN]
         return items

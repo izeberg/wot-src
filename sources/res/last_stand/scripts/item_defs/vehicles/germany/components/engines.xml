@@ -18,6 +18,10 @@
 		<Maybach_HL_234_LS_BOT_v3>6007</Maybach_HL_234_LS_BOT_v3>
 		<Engine_G00_K_bomber_Boss_LS25_bot>6008</Engine_G00_K_bomber_Boss_LS25_bot>
 		<MB_517_Spezialausfuehrung_G187_Taschenratte_LS_BOT>6009</MB_517_Spezialausfuehrung_G187_Taschenratte_LS_BOT>
+		<MTU_MB_838_CaM_500_G91_Pro_Ag_A_LS_BOT>6010</MTU_MB_838_CaM_500_G91_Pro_Ag_A_LS_BOT>
+		<MB_517_G134_PzKpfw_VII_LS_BOT>6011</MB_517_G134_PzKpfw_VII_LS_BOT>
+		<GT_101_G143_E75_TS_LS_BOT>6012</GT_101_G143_E75_TS_LS_BOT>
+		<Maybach_HL_234_TRM_P45_G55_E-75_LS_PLAYER>6005</Maybach_HL_234_TRM_P45_G55_E-75_LS_PLAYER>
 	</ids>
 	<shared>
 		<Maybach_HL_234_LS_BOT>
@@ -360,5 +364,87 @@
 			<rpm_min>350</rpm_min>
 			<rpm_max>2480</rpm_max>
 		</MB_517_Spezialausfuehrung_G187_Taschenratte_LS_BOT>
+		<MTU_MB_838_CaM_500_G91_Pro_Ag_A_LS_BOT>
+			<userString>#germany_vehicles:MTU_MB_838_CaM_500</userString>
+			<shortUserString>#germany_vehicles:MTU_MB_838_CaM_500_short</shortUserString>
+			<tags>diesel</tags>
+			<level>9</level>
+			<price>95000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_mtu_mb_838_PC</wwsoundPC>
+			<wwsoundNPC>eng_mtu_mb_838_NPC</wwsoundNPC>
+			<power>800</power>
+			<weight>1700</weight>
+			<maxHealth>360</maxHealth>
+			<maxRegenHealth>170</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<fireStartingChance>
+				0.1
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>250</rpm_min>
+			<rpm_max>2450</rpm_max>
+		</MTU_MB_838_CaM_500_G91_Pro_Ag_A_LS_BOT>
+		<MB_517_G134_PzKpfw_VII_LS_BOT>
+			<userString>#germany_vehicles:MB_517</userString>
+			<tags>diesel</tags>
+			<level>10</level>
+			<notInShop>true</notInShop>
+			<price>132000</price>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>1350</power>
+			<weight>920</weight>
+			<maxHealth>360</maxHealth>
+			<maxRegenHealth>160</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<fireStartingChance>
+				0.12
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>200</rpm_min>
+			<rpm_max>2600</rpm_max>
+		</MB_517_G134_PzKpfw_VII_LS_BOT>
+		<GT_101_G143_E75_TS_LS_BOT>
+			<userString>#germany_vehicles:GT_101</userString>
+			<tags>gasoline</tags>
+			<level>8</level>
+			<price>60000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_ContinentalR_pc</wwsoundPC>
+			<wwsoundNPC>eng_ContinentalR_npc</wwsoundNPC>
+			<power>1700</power>
+			<weight>450</weight>
+			<maxHealth>260</maxHealth>
+			<maxRegenHealth>129</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<fireStartingChance>
+				0.2
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>382</rpm_min>
+			<rpm_max>2377</rpm_max>
+		</GT_101_G143_E75_TS_LS_BOT>
+		<Maybach_HL_234_TRM_P45_G55_E-75_LS_PLAYER>
+			<userString>#germany_vehicles:Maybach_HL_234_TRM_P45</userString>
+			<shortUserString>#germany_vehicles:Maybach_HL_234_TRM_P45_short</shortUserString>
+			<tags>gasoline</tags>
+			<level>9</level>
+			<price>92000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_ContinentalR_pc</wwsoundPC>
+			<wwsoundNPC>eng_ContinentalR_npc</wwsoundNPC>
+			<power>1000</power>
+			<weight>1300</weight>
+			<maxHealth>320</maxHealth>
+			<maxRegenHealth>160</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<fireStartingChance>
+				0.2
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>460</rpm_min>
+			<rpm_max>2125</rpm_max>
+		</Maybach_HL_234_TRM_P45_G55_E-75_LS_PLAYER>
 	</shared>
 </root>

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.common.buy_and_exchange_bottom_content_type import BuyAndExchangeBottomContentType

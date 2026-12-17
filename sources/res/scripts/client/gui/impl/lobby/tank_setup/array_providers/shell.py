@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from itertools import chain
 from gui.impl.gen.view_models.views.lobby.tank_setup.sub_views.shell_slot_model import ShellSlotModel
 from gui.impl.lobby.tank_setup.array_providers.base import VehicleBaseArrayProvider

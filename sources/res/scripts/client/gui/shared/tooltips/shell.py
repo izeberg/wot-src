@@ -7,7 +7,8 @@ from gui.impl.backport import image
 from gui.impl.gen import R
 from gui.shared.formatters import text_styles
 from gui.shared.gui_items.gui_item_economics import isItemBuyPriceAvailable
-from gui.shared.items_parameters.functions import getShellParamsSwitcherModifiedShells
+from gui.shared.items_parameters.comparator import rateParameterState
+from gui.shared.items_parameters.functions import getShellParamsSwitcherModifiedShells, makeReplaceableStacksBonusesText, ReplaceableStacksBonus
 from gui.shared.items_parameters.shell_params import SHELL_MECHANIC_ADDITIONAL_PARAMETERS
 from gui.shared.items_parameters import params_helper, formatters as params_formatters
 from gui.shared.tooltips import formatters, TOOLTIP_TYPE
@@ -19,7 +20,7 @@ from helpers.i18n import makeString as _ms
 from items.utils import getVehicleDescriptorWithoutMechanic
 from items.vehicle_mechanics_types import VehicleMechanicKeys
 from skeletons.gui.shared import IItemsCache
-from vehicles.mechanics.mechanic_helpers import hasVehicleDescrMechanic
+from vehicles.mechanics.mechanic_helpers import getVehicleDescrMechanicParams
 from gui.impl.gen.view_models.common.vehicle_mechanic_model import MechanicsRank
 _logger = logging.getLogger(__name__)
 _DASH = backport.text(R.strings.menu.moduleInfo.paramsSeparator.dash())
@@ -28,18 +29,26 @@ _SHELL_TOOLTIP_FORMAT_SETTINGS.update({'avgDamage': {'rounder': backport.getInte
 _ASTERISK = '*'
 _TOOLTIP_MIN_WIDTH = 380
 _TOOLTIP_NORMAL_WIDTH = 420
+_TOOLTIP_LARGE_WIDTH = 480
 _TWO_COLUMNS_TOOLTIP_WIDTH = 500
 _MECHANICS_TEXT_ROOT = R.strings.tooltips.shell.mechanics
 _MECHANICS_IMAGE_ROOT = R.images.gui.maps.icons.tooltip.mechanics
 _SUPPORTED_MECHANICS = (
  VehicleMechanicKeys.LOW_CHARGE_SHOT,
+ VehicleMechanicKeys.REPLACEABLE_STACKS,
  VehicleMechanicKeys.SHELL_PARAMS_SWITCHER,
  VehicleMechanicKeys.SHELL_CALIBRATION,
- VehicleMechanicKeys.BUSTLE_FEED)
+ VehicleMechanicKeys.BUSTLE_FEED,
+ VehicleMechanicKeys.MENACING_GAZE)
 _MECHANIC_PARAMS_WIDTH = {VehicleMechanicKeys.LOW_CHARGE_SHOT: _TWO_COLUMNS_TOOLTIP_WIDTH, 
+   VehicleMechanicKeys.REPLACEABLE_STACKS: _TOOLTIP_LARGE_WIDTH, 
    VehicleMechanicKeys.SHELL_PARAMS_SWITCHER: _TWO_COLUMNS_TOOLTIP_WIDTH, 
    VehicleMechanicKeys.SHELL_CALIBRATION: _TOOLTIP_NORMAL_WIDTH, 
-   VehicleMechanicKeys.BUSTLE_FEED: _TWO_COLUMNS_TOOLTIP_WIDTH}
+   VehicleMechanicKeys.BUSTLE_FEED: _TWO_COLUMNS_TOOLTIP_WIDTH, 
+   VehicleMechanicKeys.MENACING_GAZE: _TWO_COLUMNS_TOOLTIP_WIDTH}
+_BASIC_IS_USED_IN_CALCULATIONS_MECHANICS = (
+ VehicleMechanicKeys.LOW_CHARGE_SHOT,
+ VehicleMechanicKeys.REPLACEABLE_STACKS)
 _PARAM_VISIBILITY = {ModuleTooltipBlockConstructor.CALIBER: lambda cfg, shell, value: False, 
    'avgDamage': lambda cfg, shell, value: not shell.isDamageMutable(), 
    NORMALIZATION_ANGLE: lambda cfg, shell, value: cfg.showNormalizationAngle and (value != 0 or _isEmptyNormalizationAngleValid(cfg, shell)), 
@@ -47,6 +56,13 @@ _PARAM_VISIBILITY = {ModuleTooltipBlockConstructor.CALIBER: lambda cfg, shell, v
    PENETRATION_LOSS: lambda cfg, shell, value: cfg.showPenetrationLoss, 
    'screensArmorMultiplier': lambda cfg, shell, value: cfg.showScreensArmorMultiplier}
 _MECHANIC_ONLY_PARAMS = {paramName for mechanicParams in SHELL_MECHANIC_ADDITIONAL_PARAMETERS.values() for paramName in mechanicParams} - set(_PARAM_VISIBILITY)
+
+def _getFootNoteOrder(note):
+    asterisksCount = len(note) - len(note.lstrip(_ASTERISK))
+    if asterisksCount:
+        return asterisksCount
+    return float('inf')
+
 
 def _isEmptyNormalizationAngleValid(cfg, shell):
     vehicle = cfg.vehicle
@@ -105,7 +121,7 @@ class ShellBlockToolTipData(BlocksTooltipData):
             compatibleBlocks.append(formatters.packTextBlockData(text=text_styles.stats(backport.text(R.strings.menu.moduleInfo.additionalInfo()))))
             if compatibleBlocks:
                 items.append(formatters.packBuildUpBlockData(compatibleBlocks, padding=formatters.packPadding(right=rightPadding, left=leftPadding, bottom=8)))
-        basicIsUsedInCalculationsInfoBlock = self.__getBasicIsUsedInCalculationsInfoBlock()
+        basicIsUsedInCalculationsInfoBlock = self.__getBasicIsUsedInCalculationsInfoBlock(shellMechanic)
         if basicIsUsedInCalculationsInfoBlock is not None:
             items.append(basicIsUsedInCalculationsInfoBlock)
         if params.get('isBasic') and paramsConfig.showBasic:
@@ -148,17 +164,16 @@ class ShellBlockToolTipData(BlocksTooltipData):
         return formatters.packBuildUpBlockData([
          formatters.packTitleDescParameterWithIconBlockData(title=text_styles.main(backport.text(text)), icon=backport.image(mechanicIcon()), padding=formatters.packPadding(), titleWidth=380, titlePadding=formatters.packPadding(top=6, left=10), iconPadding=formatters.packPadding(top=3, left=-10), verticalAlignment='center')], padding=formatters.packPadding(left=15), linkage=BLOCKS_TOOLTIP_TYPES.TOOLTIP_BUILDUP_BLOCK_WHITE_BG_LINKAGE)
 
-    def __getBasicIsUsedInCalculationsInfoBlock(self):
+    def __getBasicIsUsedInCalculationsInfoBlock(self, mechanicItem):
+        if mechanicItem is None or mechanicItem.mechanic not in _BASIC_IS_USED_IN_CALCULATIONS_MECHANICS:
+            return
         paramsConfig = self.context.getParamsConfiguration(self.item)
-        vehicle = paramsConfig.vehicle
-        if vehicle is None:
+        if not paramsConfig.showBasicIsUsedinCalculations:
             return
         else:
-            if paramsConfig.showBasicIsUsedinCalculations and hasVehicleDescrMechanic(vehicle.descriptor, VehicleMechanicKeys.LOW_CHARGE_SHOT):
-                basicIsUsedForCalculationsText = text_styles.main(backport.text(_MECHANICS_TEXT_ROOT.lowChargeShot.infoBlock()))
-                return formatters.packBuildUpBlockData([
-                 formatters.packTitleDescParameterWithIconBlockData(title=basicIsUsedForCalculationsText, icon=backport.image(_MECHANICS_IMAGE_ROOT.info()), iconPadding=formatters.packPadding(top=2), titlePadding=formatters.packPadding(left=6))])
-            return
+            basicIsUsedForCalculationsText = text_styles.main(backport.text(_MECHANICS_TEXT_ROOT.dyn(mechanicItem.guiName.value).infoBlock()))
+            return formatters.packBuildUpBlockData([
+             formatters.packTitleDescParameterWithIconBlockData(title=basicIsUsedForCalculationsText, icon=backport.image(_MECHANICS_IMAGE_ROOT.info()), iconPadding=formatters.packPadding(top=2), titlePadding=formatters.packPadding(left=6))])
 
 
 class ShellTooltipBlockConstructor(object):
@@ -341,9 +356,16 @@ class CommonStatsBlockConstructor(ShellTooltipBlockConstructor):
 
     @staticmethod
     def _packFootNotes(footNotes):
+        plain, marked = [], []
+        for note in footNotes:
+            if note.startswith(_ASTERISK):
+                marked.append(note)
+            else:
+                plain.append(note)
+
         blocks = []
         padding = formatters.packPadding(top=8, right=12)
-        for note in footNotes:
+        for note in marked + plain:
             blocks.append(formatters.packTitleDescBlock(title=text_styles.standard(note), padding=padding))
             padding = formatters.packPadding(top=-4, right=12)
 
@@ -442,11 +464,28 @@ class _ShellParamsBustleFeedCompareStrategy(ICompareStrategy):
         return (leftComparator, rightComparator)
 
 
+class _MenacingGazeCompareStrategy(ICompareStrategy):
+
+    @staticmethod
+    def resolveDescriptors(vDescr):
+        basicDescr = getVehicleDescriptorWithoutMechanic(vDescr, VehicleMechanicKeys.MENACING_GAZE)
+        return (basicDescr, vDescr)
+
+    @staticmethod
+    def buildComparators(shell, vDescr):
+        basicDescr, modifiedDescr = _MenacingGazeCompareStrategy.resolveDescriptors(vDescr)
+        descrs = (vDescr, basicDescr, modifiedDescr)
+        leftComparator = params_helper.shellModesComparator(shell, descrs, isBase=True)
+        rightComparator = params_helper.shellModesComparator(shell, descrs)
+        return (leftComparator, rightComparator)
+
+
 class TwoColumnsStatsBlockConstructor(CommonStatsBlockConstructor):
     _MECHANIC_DESCRIPTOR_RESOLVERS = {VehicleMechanicKeys.LOW_CHARGE_SHOT: _LowChargeShotCompareStrategy, 
        VehicleMechanicKeys.SHELL_PARAMS_SWITCHER: _ShellParamsSwitcherCompareStrategy, 
        VehicleMechanicKeys.SHELL_CALIBRATION: _ShellCalibrationCompareStrategy, 
-       VehicleMechanicKeys.BUSTLE_FEED: _ShellParamsBustleFeedCompareStrategy}
+       VehicleMechanicKeys.BUSTLE_FEED: _ShellParamsBustleFeedCompareStrategy, 
+       VehicleMechanicKeys.MENACING_GAZE: _MenacingGazeCompareStrategy}
 
     def __init__(self, shell, configuration, valueWidth, mechanic, params=None):
         super(TwoColumnsStatsBlockConstructor, self).__init__(shell, configuration, valueWidth, mechanic, params)
@@ -523,7 +562,113 @@ class ShellCalibrationStatsBlockConstructor(TwoColumnsStatsBlockConstructor):
         return formatters.packTextParameterBlockData(name=text_styles.concatStylesWithSpace(text_styles.main(name), text_styles.standard(units)), value=value, valueWidth=self._valueWidth, padding=formatters.packPadding(left=50))
 
 
+class MenacingGazeStatsBlockConstructor(TwoColumnsStatsBlockConstructor):
+    _FOOTNOTE_MARKERS = {'avgDamage': _ASTERISK, 
+       'avgPiercingPower': _ASTERISK * 2, 
+       'screensArmorMultiplier': _ASTERISK * 3}
+
+    def _getValueBlock(self, paramName, comparator, piercingPowerTable, colorScheme):
+        value = super(MenacingGazeStatsBlockConstructor, self)._getValueBlock(paramName, comparator, piercingPowerTable, colorScheme)
+        if paramName != 'avgDamage' or value is None:
+            return value
+        stageValues = self.__packStageValues(colorScheme)
+        if stageValues is None:
+            return value
+        else:
+            return (
+             value[0], stageValues)
+
+    def _applyParamMeta(self, paramName, tableData, footNotes):
+        marker = self._FOOTNOTE_MARKERS.get(paramName)
+        if marker is None:
+            return super(MenacingGazeStatsBlockConstructor, self)._applyParamMeta(paramName, tableData, footNotes)
+        else:
+            self._addFootNote(footNotes, marker + self.__getFootNoteText(paramName, tableData))
+            return _ms(params_formatters.measureUnitsForParameter(paramName)) + marker
+
+    def __getFootNoteText(self, paramName, tableData):
+        if paramName == 'avgDamage':
+            mechanicRoot = _MECHANICS_TEXT_ROOT.dyn(self._mechanic.guiName.value)
+            return backport.text(mechanicRoot.footnote.abilityStage())
+        footnoteRoot = R.strings.menu.moduleInfo.params.footnote
+        if paramName == 'avgPiercingPower':
+            if tableData:
+                return backport.text(footnoteRoot.piercingDistance(), minDist=tableData[0][0], maxDist=tableData[(-1)][0])
+            return backport.text(footnoteRoot.noPiercingDistance())
+        return backport.text(footnoteRoot.dyn(paramName)())
+
+    def __packStageValues(self, colorScheme):
+        stageDamages = self._params.get('menacingGazeStageDamages')
+        if not stageDamages:
+            return None
+        else:
+            baseDamage = self._params.get('avgDamage')
+            states = rateParameterState('avgDamage', stageDamages, [baseDamage] * len(stageDamages))
+            values = [ params_formatters.formatParameter('avgDamage', value, valueState, colorScheme, formatSettings=_SHELL_TOOLTIP_FORMAT_SETTINGS) for value, valueState in zip(stageDamages, states)
+                     ]
+            joined = (' / ').join(values)
+            if self.configuration.colorless:
+                return joined
+            return text_styles.main(joined)
+
+
+class ReplaceableStacksStatsBlockConstructor(CommonStatsBlockConstructor):
+    _AVG_DAMAGE_PARAM_NAME = 'avgDamage'
+    _AVG_PENETRATION_PARAM_NAME = 'avgPiercingPower'
+    _STACKS_BONUS_TYPES = {_AVG_DAMAGE_PARAM_NAME: ReplaceableStacksBonus.DAMAGE, 
+       _AVG_PENETRATION_PARAM_NAME: ReplaceableStacksBonus.PENETRATION}
+
+    def __init__(self, shell, configuration, valueWidth, mechanic, params=None):
+        super(ReplaceableStacksStatsBlockConstructor, self).__init__(shell, configuration, valueWidth, mechanic, params)
+        self._mechanic = mechanic
+        self.__mechanicParams = getVehicleDescrMechanicParams(configuration.vehicle.descriptor, VehicleMechanicKeys.REPLACEABLE_STACKS)
+
+    @staticmethod
+    def _packFootNotes(footNotes):
+        orderedFootNotes = sorted(footNotes, key=_getFootNoteOrder)
+        return CommonStatsBlockConstructor._packFootNotes(orderedFootNotes)
+
+    def _getValueBlock(self, paramName, comparator, piercingPowerTable, colorScheme):
+        value = super(ReplaceableStacksStatsBlockConstructor, self)._getValueBlock(paramName, comparator, piercingPowerTable, colorScheme)
+        bonusType = self._STACKS_BONUS_TYPES.get(paramName)
+        if bonusType is not None and value is not None:
+            stacksBonuses = makeReplaceableStacksBonusesText(self.configuration.vehicle.descriptor, bonusType)
+            if stacksBonuses is not None:
+                return (value, stacksBonuses)
+        return value
+
+    def _packParamBlock(self, name, value, units):
+        styledName = text_styles.concatStylesWithSpace(text_styles.main(name), text_styles.standard(units))
+        if isinstance(value, tuple):
+            iconPath = _MECHANICS_IMAGE_ROOT.dyn(self._mechanic.guiName.value).modified
+            img = formatters.getImage(image(iconPath()), vspace=-2)
+            styledValue = text_styles.concatStylesWithSpace(text_styles.stats('%s (%s)' % value), img)
+        else:
+            styledValue = text_styles.stats(value)
+        return formatters.packTextParameterBlockData(name=styledName, value=styledValue, valueWidth=self._valueWidth + 80, gap=20, padding=formatters.packPadding(left=-5))
+
+    def _applyParamMeta(self, paramName, tableData, footNotes):
+        if self.__mechanicParams is None:
+            return super(ReplaceableStacksStatsBlockConstructor, self)._applyParamMeta(paramName, tableData, footNotes)
+        else:
+            footnoteRoot = _MECHANICS_TEXT_ROOT.replaceableStacks.footnote
+            if paramName == self._AVG_DAMAGE_PARAM_NAME and self.__mechanicParams.damageBonus:
+                self._addFootNote(footNotes, _ASTERISK + backport.text(footnoteRoot.boostLevel()))
+                return _ms(params_formatters.measureUnitsForParameter(paramName)) + _ASTERISK
+            if paramName == self._AVG_PENETRATION_PARAM_NAME and self.__mechanicParams.penetrationBonus:
+                units = _ms(params_formatters.measureUnitsForParameter(paramName))
+                if tableData:
+                    self._addFootNote(footNotes, _ASTERISK * 2 + backport.text(footnoteRoot.boostLevelDistance(), minDist=tableData[0][0], maxDist=tableData[(-1)][0]))
+                    return units + _ASTERISK * 2
+                self._addFootNote(footNotes, _ASTERISK + backport.text(footnoteRoot.boostLevel()))
+                self._addFootNote(footNotes, backport.text(R.strings.menu.moduleInfo.params.piercingPower()) + backport.text(R.strings.menu.moduleInfo.params.footnote.noPiercingDistance()))
+                return units + _ASTERISK
+            return super(ReplaceableStacksStatsBlockConstructor, self)._applyParamMeta(paramName, tableData, footNotes)
+
+
 _MECHANIC_PARAMS_CONSTRUCTOR = {VehicleMechanicKeys.LOW_CHARGE_SHOT: TwoColumnsStatsBlockConstructor, 
+   VehicleMechanicKeys.REPLACEABLE_STACKS: ReplaceableStacksStatsBlockConstructor, 
    VehicleMechanicKeys.SHELL_PARAMS_SWITCHER: TwoColumnsStatsBlockConstructor, 
    VehicleMechanicKeys.SHELL_CALIBRATION: ShellCalibrationStatsBlockConstructor, 
-   VehicleMechanicKeys.BUSTLE_FEED: TwoColumnsStatsBlockConstructor}
+   VehicleMechanicKeys.BUSTLE_FEED: TwoColumnsStatsBlockConstructor, 
+   VehicleMechanicKeys.MENACING_GAZE: MenacingGazeStatsBlockConstructor}

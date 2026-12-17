@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.pub import ViewImpl
 from PlayerEvents import g_playerEvents
 from frameworks.wulf import ViewFlags, ViewSettings

@@ -1,0 +1,2881 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<xmlns:xmlref>http://bwt/xmlref</xmlns:xmlref>
+	<crew>
+		<commander>radioman</commander>
+		<gunner/>
+		<driver/>
+		<loader/>
+	</crew>
+	<supplySlots>2 1 1 6 6 6 7 8 8 8</supplySlots>
+	<postProgressionTree>role_MT_sniper</postProgressionTree>
+	<customRoleSlotOptions>3 5</customRoleSlotOptions>
+	<speedLimits>
+		<forward>65</forward>
+		<backward>20</backward>
+	</speedLimits>
+	<invisibility>
+		<moving>
+			0.191
+			<!--BW_String-->
+		</moving>
+		<still>
+			0.255
+			<!--BW_String-->
+		</still>
+		<camouflageBonus>
+			0.03
+			<!--BW_String-->
+		</camouflageBonus>
+		<firePenalty>
+			0.383
+			<!--BW_String-->
+		</firePenalty>
+	</invisibility>
+	<optDevsOverrides>
+		<camouflageNet>
+			<invisibilityBonus>
+				0.1 0.125
+				<!--BW_String-->
+			</invisibilityBonus>
+		</camouflageNet>
+		<deluxeCamouflageNet>
+			<invisibilityBonus>
+				0.125
+				<!--BW_String-->
+			</invisibilityBonus>
+		</deluxeCamouflageNet>
+		<additionalInvisibilityDevice>
+			<invisibilityBonus>
+				0.06 0.08
+				<!--BW_String-->
+			</invisibilityBonus>
+		</additionalInvisibilityDevice>
+		<trophyBasicAdditionalInvisibilityDevice>
+			<invisibilityBonus>
+				0.06
+				<!--BW_String-->
+			</invisibilityBonus>
+		</trophyBasicAdditionalInvisibilityDevice>
+		<trophyUpgradedAdditionalInvisibilityDevice>
+			<invisibilityBonus>
+				0.09
+				<!--BW_String-->
+			</invisibilityBonus>
+		</trophyUpgradedAdditionalInvisibilityDevice>
+		<deluxeAdditionalInvisibilityDevice>
+			<invisibilityBonus>
+				0.1
+				<!--BW_String-->
+			</invisibilityBonus>
+		</deluxeAdditionalInvisibilityDevice>
+	</optDevsOverrides>
+	<repairCost>
+		9.4
+		<!--BW_String-->
+	</repairCost>
+	<crewXpFactor>
+		1.0
+		<!--BW_String-->
+	</crewXpFactor>
+	<camouflage>
+		<priceFactor>
+			1.8
+			<!--BW_String-->
+		</priceFactor>
+		<density>
+			1.04 1.04
+			<!--BW_String-->
+		</density>
+	</camouflage>
+	<hull>
+		<armor>
+			<armor_1>70</armor_1>
+			<armor_2>50</armor_2>
+			<armor_3>35</armor_3>
+			<armor_4>25</armor_4>
+			<armor_5>25</armor_5>
+			<armor_6>20</armor_6>
+			<armor_7>50</armor_7>
+			<armor_8>0</armor_8>
+			<armor_9>30</armor_9>
+			<armor_10>20</armor_10>
+			<armor_11>30</armor_11>
+			<armor_12>20</armor_12>
+			<armor_13>40</armor_13>
+			<armor_14>10</armor_14>
+			<armor_15>30</armor_15>
+			<armor_16>10</armor_16>
+		</armor>
+		<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
+		<weight>18620</weight>
+		<maxHealth>1360</maxHealth>
+		<ammoBayHealth>
+			<maxHealth>220</maxHealth>
+			<maxRegenHealth>150</maxRegenHealth>
+			<repairCost>
+				1.0
+				<!--BW_String-->
+			</repairCost>
+		</ammoBayHealth>
+		<models>
+			<undamaged>vehicles/german/G91_Pro_Ag_A/normal/lod0/Hull.model</undamaged>
+			<destroyed>vehicles/german/G91_Pro_Ag_A/crash/lod0/Hull.model</destroyed>
+			<exploded>vehicles/german/G91_Pro_Ag_A/crash/lod0/Hull.model</exploded>
+		</models>
+		<swinging>
+			<lodDist>FAR</lodDist>
+			<pitchParams>
+				0.24 34 0.4 1 0.05 0.3
+				<!--BW_String-->
+			</pitchParams>
+			<rollParams>
+				1 0.24 34 0.4 1 0.05 0.3
+				<!--BW_String-->
+			</rollParams>
+			<sensitivityToImpulse>
+				0.2
+				<!--BW_String-->
+			</sensitivityToImpulse>
+		</swinging>
+		<exhaust>
+			<pixie>diesel_large</pixie>
+			<nodes>HP_Track_Exhaus_1 HP_Track_Exhaus_2</nodes>
+		</exhaust>
+		<turretPositions>
+			<turret>
+				-0.0043 0.515965 0.564963
+				<!--BW_String-->
+			</turret>
+		</turretPositions>
+		<hitTester>
+			<collisionModelServer>vehicles/german/G91_Pro_Ag_A/collision/Hull.model</collisionModelServer>
+			<collisionModelClient>vehicles/german/G91_Pro_Ag_A/collision_client/Hull.model</collisionModelClient>
+		</hitTester>
+		<hangarShadowTexture>vehicles/german/G91_Pro_Ag_A/Pro_Ag_A_HangarShadowMap.dds</hangarShadowTexture>
+		<customizationSlots>
+			<slot>
+				<slotType>clan</slotType>
+				<slotId>10000</slotId>
+				<rayStart>
+					-0.76655 0.498122 2.90056
+					<!--BW_String-->
+				</rayStart>
+				<rayEnd>
+					-0.763196 0.144806 2.71306
+					<!--BW_String-->
+				</rayEnd>
+				<rayUp>0 0 -1</rayUp>
+				<size>
+					0.32
+					<!--BW_String-->
+				</size>
+			</slot>
+			<slot>
+				<slotType>paint</slotType>
+				<slotId>11000</slotId>
+				<anchorPosition>
+					0 0.762037 -2.27957
+					<!--BW_String-->
+				</anchorPosition>
+				<anchorDirection>
+					0 0.317044 -0.948411
+					<!--BW_String-->
+				</anchorDirection>
+			</slot>
+			<slot>
+				<slotType>camouflage</slotType>
+				<slotId>12000</slotId>
+				<anchorPosition>
+					0 0.762037 -2.27957
+					<!--BW_String-->
+				</anchorPosition>
+				<anchorDirection>
+					0 0.317044 -0.948411
+					<!--BW_String-->
+				</anchorDirection>
+			</slot>
+		</customizationSlots>
+		<customization>
+			<customizableVehicleAreas>
+				<paint>HULL</paint>
+				<camouflage>HULL</camouflage>
+			</customizableVehicleAreas>
+		</customization>
+		<camouflage>
+			<density>
+				114.066 114.143
+				<!--BW_String-->
+			</density>
+			<aoTextureSize>1024 1024</aoTextureSize>
+		</camouflage>
+	</hull>
+	<chassis>
+		<Chassis_G91_Pro_Ag_A_LS_BOT_2>
+			<notInShop>True</notInShop>
+			<userString>#germany_vehicles:Chassis_G91_Pro_Ag_A_2</userString>
+			<tags/>
+			<level>9</level>
+			<price>61750</price>
+			<armor>
+				<leftTrack>20</leftTrack>
+				<rightTrack>20</rightTrack>
+			</armor>
+			<weight>10000</weight>
+			<terrainResistance>
+				1 1.1 2.2
+				<!--BW_String-->
+			</terrainResistance>
+			<brakeForce>43000</brakeForce>
+			<rotationIsAroundCenter>true</rotationIsAroundCenter>
+			<rotationSpeed>44</rotationSpeed>
+			<shotDispersionFactors>
+				<vehicleMovement>
+					0.2
+					<!--BW_String-->
+				</vehicleMovement>
+				<vehicleRotation>
+					0.2
+					<!--BW_String-->
+				</vehicleRotation>
+			</shotDispersionFactors>
+			<bulkHealthFactor>
+				3.0
+				<!--BW_String-->
+			</bulkHealthFactor>
+			<maxHealth>240</maxHealth>
+			<maxRegenHealth>180</maxRegenHealth>
+			<repairCost>
+				5.0
+				<!--BW_String-->
+			</repairCost>
+			<models>
+				<undamaged>vehicles/german/G91_Pro_Ag_A/normal/lod0/Chassis.model</undamaged>
+				<destroyed>vehicles/german/G91_Pro_Ag_A/crash/lod0/Chassis.model</destroyed>
+				<exploded>vehicles/german/G91_Pro_Ag_A/crash/lod0/Chassis.model</exploded>
+			</models>
+			<traces>
+				<lodDist>FAR</lodDist>
+				<bufferPrefs>largeTank</bufferPrefs>
+				<textureSet>usa_01</textureSet>
+				<size>
+					0.48 0.6
+					<!--BW_String-->
+				</size>
+			</traces>
+			<tracks>
+				<lodDist>MEDIUM_TRACK</lodDist>
+				<trackPair>
+					<trackPairIdx>0</trackPairIdx>
+					<leftMaterial>track_mat_L_skinned</leftMaterial>
+					<rightMaterial>track_mat_R_skinned</rightMaterial>
+					<textureScale>
+						-1.7
+						<!--BW_String-->
+					</textureScale>
+					<trackDebris>
+						<isLeft>true</isLeft>
+						<destructionEffect/>
+						<physicalParams>
+							<renderModelOffset>-0.046533</renderModelOffset>
+							<interpolationsCount>2</interpolationsCount>
+							<lengthwiseSpringLength>0.068832</lengthwiseSpringLength>
+							<widthwiseSpringLength>0.489529</widthwiseSpringLength>
+							<hingeJointStiffness>547.147217</hingeJointStiffness>
+							<torsionStiffnessStep>5</torsionStiffnessStep>
+							<wheelGroups>
+								<wheelGroup>
+									<wheelName>WD_L4</wheelName>
+									<groupRadius>0.280853</groupRadius>
+									<groupInnerOffset>0.374891</groupInnerOffset>
+									<groupOuterOffset>-0.274891</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>W_L6</wheelName>
+									<wheelName>W_L5</wheelName>
+									<wheelName>W_L4</wheelName>
+									<wheelName>W_L3</wheelName>
+									<wheelName>W_L2</wheelName>
+									<wheelName>W_L1</wheelName>
+									<wheelName>W_L0</wheelName>
+									<groupRadius>0.336882</groupRadius>
+									<groupInnerOffset>0.374891</groupInnerOffset>
+									<groupOuterOffset>-0.274891</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_L3</wheelName>
+									<wheelName>WD_L2</wheelName>
+									<wheelName>WD_L1</wheelName>
+									<groupRadius>0.123025</groupRadius>
+									<groupInnerOffset>0.374891</groupInnerOffset>
+									<groupOuterOffset>-0.274891</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_L0</wheelName>
+									<groupRadius>0.266038</groupRadius>
+									<groupInnerOffset>0.374891</groupInnerOffset>
+									<groupOuterOffset>-0.274891</groupOuterOffset>
+								</wheelGroup>
+							</wheelGroups>
+							<hullCollider>
+								<boxCollider>
+									<row0>2.042920 0.000000 0.000000</row0>
+									<row1>0.000000 1.279371 0.000000</row1>
+									<row2>0.000000 0.000000 6.603057</row2>
+									<row3>0.000000 1.101109 0.140483</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>3.275904 0.000000 0.000000</row0>
+									<row1>0.000000 0.300000 0.000000</row1>
+									<row2>0.000000 0.000000 6.346284</row2>
+									<row3>0.000000 1.393412 0.000699</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>3.275900 0.000000 -0.000001</row0>
+									<row1>0.000000 0.206738 0.217393</row1>
+									<row2>0.000000 -0.431077 0.409949</row2>
+									<row3>-0.000000 1.280244 3.270917</row3>
+								</boxCollider>
+							</hullCollider>
+						</physicalParams>
+					</trackDebris>
+					<trackDebris>
+						<isLeft>false</isLeft>
+						<destructionEffect/>
+						<physicalParams>
+							<renderModelOffset>-0.037988</renderModelOffset>
+							<interpolationsCount>2</interpolationsCount>
+							<lengthwiseSpringLength>
+								0.0689
+								<!--BW_String-->
+							</lengthwiseSpringLength>
+							<widthwiseSpringLength>0.489517</widthwiseSpringLength>
+							<hingeJointStiffness>544.198792</hingeJointStiffness>
+							<torsionStiffnessStep>5</torsionStiffnessStep>
+							<wheelGroups>
+								<wheelGroup>
+									<wheelName>WD_R4</wheelName>
+									<groupRadius>0.272377</groupRadius>
+									<groupInnerOffset>-0.374891</groupInnerOffset>
+									<groupOuterOffset>0.274891</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>W_R6</wheelName>
+									<wheelName>W_R5</wheelName>
+									<wheelName>W_R4</wheelName>
+									<wheelName>W_R3</wheelName>
+									<wheelName>W_R2</wheelName>
+									<wheelName>W_R1</wheelName>
+									<wheelName>W_R0</wheelName>
+									<groupRadius>0.336882</groupRadius>
+									<groupInnerOffset>-0.374891</groupInnerOffset>
+									<groupOuterOffset>0.274891</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_R3</wheelName>
+									<wheelName>WD_R2</wheelName>
+									<wheelName>WD_R1</wheelName>
+									<groupRadius>0.122755</groupRadius>
+									<groupInnerOffset>-0.374891</groupInnerOffset>
+									<groupOuterOffset>0.274891</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_R0</wheelName>
+									<groupRadius>0.258217</groupRadius>
+									<groupInnerOffset>-0.374891</groupInnerOffset>
+									<groupOuterOffset>0.274891</groupOuterOffset>
+								</wheelGroup>
+							</wheelGroups>
+							<hullCollider>
+								<boxCollider>
+									<row0>2.042920 0.000000 0.000000</row0>
+									<row1>0.000000 1.279371 0.000000</row1>
+									<row2>0.000000 0.000000 6.603057</row2>
+									<row3>0.000000 1.101109 0.140483</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>3.275904 0.000000 0.000000</row0>
+									<row1>0.000000 0.300000 0.000000</row1>
+									<row2>0.000000 0.000000 6.346284</row2>
+									<row3>0.000000 1.393412 0.000699</row3>
+								</boxCollider>
+								<boxCollider>
+									<row0>3.275900 0.000000 -0.000001</row0>
+									<row1>0.000000 0.206738 0.217393</row1>
+									<row2>0.000000 -0.431077 0.409949</row2>
+									<row3>-0.000000 1.280244 3.270917</row3>
+								</boxCollider>
+							</hullCollider>
+						</physicalParams>
+					</trackDebris>
+				</trackPair>
+			</tracks>
+			<wheels>
+				<lodDist>MEDIUM</lodDist>
+				<wheel>
+					<isLeft>true</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_L0</name>
+					<radius>
+						0.25113
+						<!--BW_String-->
+					</radius>
+					<syncAngle>30</syncAngle>
+				</wheel>
+				<group>
+					<isLeft>true</isLeft>
+					<template>WD_L</template>
+					<radius>0.119179</radius>
+					<startIndex>1</startIndex>
+					<count>3</count>
+				</group>
+				<wheel>
+					<isLeft>true</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_L4</name>
+					<radius>0.317544</radius>
+					<syncAngle>30</syncAngle>
+				</wheel>
+				<group>
+					<isLeft>true</isLeft>
+					<template>W_L</template>
+					<radius>0.336882</radius>
+					<startIndex>0</startIndex>
+					<count>7</count>
+				</group>
+				<wheel>
+					<isLeft>false</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_R0</name>
+					<radius>
+						0.25113
+						<!--BW_String-->
+					</radius>
+					<syncAngle>30</syncAngle>
+				</wheel>
+				<group>
+					<isLeft>false</isLeft>
+					<template>WD_R</template>
+					<radius>0.119179</radius>
+					<startIndex>1</startIndex>
+					<count>3</count>
+				</group>
+				<wheel>
+					<isLeft>false</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_R4</name>
+					<radius>0.317544</radius>
+					<syncAngle>30</syncAngle>
+				</wheel>
+				<group>
+					<isLeft>false</isLeft>
+					<template>W_R</template>
+					<radius>0.336882</radius>
+					<startIndex>0</startIndex>
+					<count>7</count>
+				</group>
+			</wheels>
+			<drivingWheels>WD_L0 WD_L4</drivingWheels>
+			<effects>
+				<lodDist>MEDIUM</lodDist>
+				<mud>largeTankMud</mud>
+			</effects>
+			<wwsoundPC>treads_type_pc</wwsoundPC>
+			<wwsoundNPC>trds_chf_npc</wwsoundNPC>
+			<hullPosition>
+				0.000000 1.00863 0.000000
+				<!--BW_String-->
+			</hullPosition>
+			<hitTester>
+				<collisionModelServer>vehicles/german/G91_Pro_Ag_A/collision/Chassis.model</collisionModelServer>
+				<collisionModelClient>vehicles/german/G91_Pro_Ag_A/collision_client/Chassis.model</collisionModelClient>
+			</hitTester>
+			<topRightCarryingPoint>
+				1.34619 2.01907
+				<!--BW_String-->
+			</topRightCarryingPoint>
+			<maxClimbAngle>25</maxClimbAngle>
+			<navmeshGirth>
+				6.0
+				<!--BW_String-->
+			</navmeshGirth>
+			<AODecals>
+				<decal>
+					<transform>
+						<row0>4.471290 0.000000 -0.000000</row0>
+						<row1>-0.000000 1.350000 0.000000</row1>
+						<row2>0.000000 0.000000 7.622860</row2>
+						<row3>-0.000000 -0.000000 0.000000</row3>
+					</transform>
+				</decal>
+			</AODecals>
+			<groundNodes>
+				<group>
+					<template>Track_L</template>
+					<startIndex>0</startIndex>
+					<count>7</count>
+					<isLeft>true</isLeft>
+					<minOffset>
+						-0.1
+						<!--BW_String-->
+					</minOffset>
+					<maxOffset>
+						0.07
+						<!--BW_String-->
+					</maxOffset>
+				</group>
+				<group>
+					<template>Track_R</template>
+					<startIndex>0</startIndex>
+					<count>7</count>
+					<isLeft>false</isLeft>
+					<minOffset>
+						-0.1
+						<!--BW_String-->
+					</minOffset>
+					<maxOffset>
+						0.07
+						<!--BW_String-->
+					</maxOffset>
+				</group>
+			</groundNodes>
+			<trackNodes>
+				<enable>true</enable>
+				<linkBones>false</linkBones>
+				<maxAmplitude>
+					0.01
+					<!--BW_String-->
+				</maxAmplitude>
+				<maxOffset>
+					0.01
+					<!--BW_String-->
+				</maxOffset>
+				<gravity>-9</gravity>
+				<elasticity>1372</elasticity>
+				<damping>2</damping>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L0</name>
+					<forwardElastK>
+						0.55
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.2
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.0541195
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L1</name>
+					<forwardElastK>
+						0.6
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.4
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.0541195
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L2</name>
+					<forwardElastK>
+						0.6
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.6
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.0411955
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L3</name>
+					<forwardElastK>
+						0.58
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.8
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.0282714
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VD_R0</name>
+					<forwardElastK>
+						0.5
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.5
+						<!--BW_String-->
+					</backwardElastK>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VD_L0</name>
+					<forwardElastK>
+						0.5
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.5
+						<!--BW_String-->
+					</backwardElastK>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VD_L1</name>
+					<forwardElastK>
+						1.7
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						0.5
+						<!--BW_String-->
+					</backwardElastK>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VD_R1</name>
+					<forwardElastK>
+						1.7
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						0.5
+						<!--BW_String-->
+					</backwardElastK>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R0</name>
+					<forwardElastK>
+						0.55
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.2
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.0541195
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R1</name>
+					<forwardElastK>
+						0.6
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.4
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.0541195
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R2</name>
+					<forwardElastK>
+						0.6
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.6
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.0411955
+						<!--BW_String-->
+					</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R3</name>
+					<forwardElastK>
+						0.58
+						<!--BW_String-->
+					</forwardElastK>
+					<backwardElastK>
+						1.8
+						<!--BW_String-->
+					</backwardElastK>
+					<offset>
+						-0.0282714
+						<!--BW_String-->
+					</offset>
+				</node>
+			</trackNodes>
+			<trackThickness>0.000000</trackThickness>
+			<splineDesc>
+				<trackPair>
+					<trackPairIdx>0</trackPairIdx>
+					<segmentModelLeft>vehicles/german/G91_Pro_Ag_A/track/Leopard_I_track1.model</segmentModelLeft>
+					<segmentModelRight>vehicles/german/G91_Pro_Ag_A/track/Leopard_I_track1.model</segmentModelRight>
+					<segment2ModelLeft>vehicles/german/G91_Pro_Ag_A/track/Leopard_I_track2.model</segment2ModelLeft>
+					<segment2ModelRight>vehicles/german/G91_Pro_Ag_A/track/Leopard_I_track2.model</segment2ModelRight>
+					<left>vehicles/german/G91_Pro_Ag_A/track/left.track</left>
+					<right>vehicles/german/G91_Pro_Ag_A/track/right.track</right>
+					<segmentLength>
+						0.14
+						<!--BW_String-->
+					</segmentLength>
+					<segmentOffset>
+						0.05
+						<!--BW_String-->
+					</segmentOffset>
+					<segment2Offset>
+						0.071
+						<!--BW_String-->
+					</segment2Offset>
+					<atlas>
+						<UTiles>1</UTiles>
+						<VTiles>1</VTiles>
+					</atlas>
+				</trackPair>
+				<lodDist>SPLINE_TRACK</lodDist>
+			</splineDesc>
+			<physicalTracks>
+				<left>
+					<segmentsCount>192</segmentsCount>
+					<segmentsOuterThickness>
+						0.07666
+						<!--BW_String-->
+					</segmentsOuterThickness>
+					<segmentsInnerThickness>-0.016407</segmentsInnerThickness>
+					<segmentsPlaneOffset>
+						-1.346
+						<!--BW_String-->
+					</segmentsPlaneOffset>
+					<springsLength>
+						<backwardMovement>
+							<back>0.071824</back>
+							<top>0.055497</top>
+							<front>
+								0.06166
+								<!--BW_String-->
+							</front>
+							<bottom>0.045185</bottom>
+						</backwardMovement>
+						<forwardMovement>
+							<back>0.064406</back>
+							<top>
+								0.0637
+								<!--BW_String-->
+							</top>
+							<front>
+								0.07169
+								<!--BW_String-->
+							</front>
+							<bottom>0.045185</bottom>
+						</forwardMovement>
+					</springsLength>
+					<mainSegment>
+						<model>vehicles/german/G91_Pro_Ag_A/track/Leopard_I_track1.model</model>
+						<length>0.070934</length>
+					</mainSegment>
+					<secSegment>
+						<model>vehicles/german/G91_Pro_Ag_A/track/Leopard_I_track2.model</model>
+						<length>0.070954</length>
+					</secSegment>
+					<collisionHull>
+						<top>
+							<part>
+								<xStart>
+									-3.01206
+									<!--BW_String-->
+								</xStart>
+								<xStep>0.035467</xStep>
+								<ySamples>
+									1.18773 1.18773 1.18773 1.18773 1.18773 1.18774 1.18774 1.18775 1.18775 1.18776 1.18776 1.18777 1.18777 1.18778 1.18779 1.18779 1.1878 1.1878 1.18781 1.18781 1.18782 1.18782 1.18783 1.18785 1.18788 1.1879 1.18793 1.18795 1.18798 1.188 1.18803 1.18804 1.18803 1.18801 1.188 1.18799 1.18798 1.18797 1.18795 1.18794 1.18793 1.18792 1.1879 1.18789 1.18788 1.18787 1.18785 1.18784 1.18783 1.18783 1.18782 1.18782 1.18782 1.18781 1.18781 1.18781 1.18781 1.18781 1.1878 1.1878 1.1878 1.18779 1.18779 1.18779 1.18779 1.18778 1.18778 1.18778 1.18778 1.18777 1.18777 1.18777 1.18777 1.18776 1.18776 1.18776 1.18776 1.18775 1.18775 1.18775 1.18775 1.18774 1.18774 1.18774 1.18774 1.18774 1.18774 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18772 1.1877 1.18768 1.18766 1.18764 1.18762 1.1876 1.18758 1.18756 1.18754 1.18752 1.1875 1.18748 1.18746 1.18744 1.18742 1.1874 1.18738 1.18736 1.18734 1.18732 1.1873 1.18728 1.18726 1.18724 1.18722 1.1872 1.18718 1.18716 1.18714 1.18712 1.1871 1.18708 1.18706 1.18704 1.18702 1.187 1.18698 1.18696 1.18694 1.18692 1.1869 1.18688 1.18686 1.18684 1.18682 1.18679 1.18677 1.18675 1.18673 1.18671 1.18669 1.18667 1.18625 1.18663 1.19201 1.19544 1.19887 1.20231 1.20371 1.20431 1.20492 1.20552 1.20612 1.20672 1.20732 1.20793 1.20853 1.20914 1.20974 1.21034 1.21095 1.21155 1.21223 1.20683 1.17565 1.14387 1.07763
+									<!--BW_String-->
+								</ySamples>
+							</part>
+						</top>
+					</collisionHull>
+					<bottomWheels>
+						<wheel>WD_L4</wheel>
+						<wheel>W_L6</wheel>
+						<wheel>W_L5</wheel>
+						<wheel>W_L4</wheel>
+						<wheel>W_L3</wheel>
+						<wheel>W_L2</wheel>
+						<wheel>W_L1</wheel>
+						<wheel>W_L0</wheel>
+						<wheel>WD_L0</wheel>
+					</bottomWheels>
+					<snapWheels>
+						<topFront>
+							<wheelName>WD_L0</wheelName>
+							<basePos>
+								2.98846 0.854855
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>0.240831 0.065695</shiftVec>
+							<jointIdx>19</jointIdx>
+						</topFront>
+						<topBack>
+							<wheelName>WD_L4</wheelName>
+							<basePos>
+								-2.67823 0.761807
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>-0.258663 0.055003</shiftVec>
+							<jointIdx>111</jointIdx>
+						</topBack>
+						<bottomBack>
+							<wheelName>W_L6</wheelName>
+							<basePos>
+								-1.96609 0.374322
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>0.010738 -0.320475</shiftVec>
+							<jointIdx>130</jointIdx>
+						</bottomBack>
+						<bottomFront>
+							<wheelName>W_L0</wheelName>
+							<basePos>
+								2.25105 0.374322
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>0.062195 -0.314382</shiftVec>
+							<jointIdx>0</jointIdx>
+						</bottomFront>
+					</snapWheels>
+					<radiusOverrides>
+						<wheel>
+							<name>WD_L4</name>
+							<radius>0.262919</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L0</name>
+							<radius>0.248013</radius>
+						</wheel>
+					</radiusOverrides>
+					<teethSyncs>
+						<syncWithMainModel>true</syncWithMainModel>
+						<segmentSyncPivotOffset>0</segmentSyncPivotOffset>
+						<sync>
+							<name>WD_L4</name>
+							<startAngle>-113.865997</startAngle>
+							<teethCount>12</teethCount>
+						</sync>
+						<sync>
+							<name>WD_L0</name>
+							<startAngle>-117.074997</startAngle>
+							<teethCount>12</teethCount>
+						</sync>
+					</teethSyncs>
+					<sourceCollisionHullPoints>
+						<top>
+							<range>
+								<point>
+									-1.50124 1.26634 -3.01206
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 -2.97659
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 -2.94113
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 -2.90566
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 -2.87019
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.49124 1.26635 -2.83473
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.48124 1.26635 -2.79926
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.47124 1.26636 -2.76379
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.45124 1.26636 -2.72833
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.44124 1.26637 -2.69286
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.43124 1.26637 -2.65739
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.41124 1.26638 -2.62193
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.40124 1.26638 -2.58646
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.39124 1.26639 -2.55099
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.37124 1.2664 -2.51552
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.36124 1.2664 -2.48006
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.34124 1.26641 -2.44459
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.33124 1.26641 -2.40912
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.32124 1.26642 -2.37366
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.30124 1.26643 -2.33819
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.29124 1.26643 -2.30272
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.28124 1.26643 -2.26726
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26644 -2.23179
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26647 -2.19632
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26649 -2.16086
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26652 -2.12539
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26654 -2.08992
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26657 -2.05445
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26659 -2.01899
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26661 -1.98352
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26664 -1.94805
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26665 -1.91259
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26664 -1.87712
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26663 -1.84165
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26662 -1.80619
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.2666 -1.77072
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26659 -1.73525
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26658 -1.69979
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26657 -1.66432
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26655 -1.62885
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26654 -1.59338
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26653 -1.55792
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26652 -1.52245
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.2665 -1.48698
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26649 -1.45152
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26648 -1.41605
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26647 -1.38058
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26645 -1.34512
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26644 -1.30965
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26644 -1.27418
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.28124 1.26643 -1.23872
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.28124 1.26643 -1.20325
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.29124 1.26643 -1.16778
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.30124 1.26643 -1.13231
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.30124 1.26643 -1.09685
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.31124 1.26642 -1.06138
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.32124 1.26642 -1.02591
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.32124 1.26642 -0.990447
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.33124 1.26641 -0.95498
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.34124 1.26641 -0.919513
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.34124 1.26641 -0.884047
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.35124 1.26641 -0.84858
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.36124 1.2664 -0.813113
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.36124 1.2664 -0.777646
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.37124 1.2664 -0.742179
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.38124 1.26639 -0.706712
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.38124 1.26639 -0.671245
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.39124 1.26639 -0.635778
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.40124 1.26639 -0.600311
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.40124 1.26639 -0.564844
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.41124 1.26638 -0.529378
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.42124 1.26638 -0.49391
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.42124 1.26638 -0.458444
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.43124 1.26637 -0.422977
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.44124 1.26637 -0.38751
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.44124 1.26637 -0.352043
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.45124 1.26637 -0.316576
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.46124 1.26636 -0.281109
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.46124 1.26636 -0.245642
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.47124 1.26636 -0.210175
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.47124 1.26636 -0.174709
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.48124 1.26635 -0.139241
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.49124 1.26635 -0.103775
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.49124 1.26635 -0.068308
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 -0.032841
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.002626
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.038093
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.07356
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.109027
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.144494
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.179961
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.215428
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.250894
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.286361
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.321828
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.357295
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.392762
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.428229
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.463696
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.499163
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26634 0.53463
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26634 0.570097
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26632 0.605564
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.2663 0.641031
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26628 0.676497
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26626 0.711965
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26624 0.747431
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26622 0.782898
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.2662 0.818365
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26617 0.853832
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26615 0.889299
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26613 0.924766
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26611 0.960233
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26609 0.995699
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26607 1.03117
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26605 1.06663
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26603 1.1021
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26601 1.13757
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26599 1.17303
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26597 1.2085
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26595 1.24397
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26593 1.27943
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26591 1.3149
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26589 1.35037
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26587 1.38584
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26585 1.4213
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26583 1.45677
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26581 1.49224
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26579 1.5277
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26577 1.56317
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26575 1.59864
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26573 1.6341
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26571 1.66957
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26569 1.70504
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26567 1.7405
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26565 1.77597
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26563 1.81144
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26561 1.84691
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26559 1.88237
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26557 1.91784
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26555 1.95331
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26553 1.98877
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26551 2.02424
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26549 2.05971
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26547 2.09517
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26545 2.13064
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26543 2.16611
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26541 2.20157
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26539 2.23704
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26537 2.27251
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26535 2.30797
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26533 2.34344
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26531 2.37891
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26529 2.41438
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.26486 2.44984
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.26525 2.48531
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.27062 2.52078
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.27405 2.55624
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.27748 2.59171
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28092 2.62718
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28232 2.66264
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28292 2.69811
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28353 2.73358
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28413 2.76904
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28473 2.80451
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28533 2.83998
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28593 2.87545
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28654 2.91091
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28714 2.94638
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28775 2.98185
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28835 3.01731
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28895 3.05278
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.28956 3.08825
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.29016 3.12371
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.29083 3.15918
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.28544 3.19465
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.25427 3.23011
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.27124 1.22249 3.26558
+									<!--BW_String-->
+								</point>
+								<point>
+									-1.50124 1.15624 3.30105
+									<!--BW_String-->
+								</point>
+							</range>
+						</top>
+					</sourceCollisionHullPoints>
+					<trackPairIdx>0</trackPairIdx>
+				</left>
+				<right>
+					<segmentsCount>192</segmentsCount>
+					<segmentsOuterThickness>0.068121</segmentsOuterThickness>
+					<segmentsInnerThickness>-0.007856</segmentsInnerThickness>
+					<segmentsPlaneOffset>
+						1.346
+						<!--BW_String-->
+					</segmentsPlaneOffset>
+					<springsLength>
+						<backwardMovement>
+							<back>0.071824</back>
+							<top>0.055497</top>
+							<front>
+								0.06166
+								<!--BW_String-->
+							</front>
+							<bottom>0.045185</bottom>
+						</backwardMovement>
+						<forwardMovement>
+							<back>0.064406</back>
+							<top>
+								0.0637
+								<!--BW_String-->
+							</top>
+							<front>
+								0.07169
+								<!--BW_String-->
+							</front>
+							<bottom>0.045185</bottom>
+						</forwardMovement>
+					</springsLength>
+					<mainSegment>
+						<model>vehicles/german/G91_Pro_Ag_A/track/Leopard_I_track1.model</model>
+						<length>0.071152</length>
+					</mainSegment>
+					<secSegment>
+						<model>vehicles/german/G91_Pro_Ag_A/track/Leopard_I_track2.model</model>
+						<length>0.071062</length>
+					</secSegment>
+					<collisionHull>
+						<top>
+							<part>
+								<xStart>
+									-3.0028
+									<!--BW_String-->
+								</xStart>
+								<xStep>0.035576</xStep>
+								<ySamples>
+									1.18773 1.18773 1.18773 1.18773 1.18773 1.18774 1.18775 1.18775 1.18775 1.18776 1.18777 1.18777 1.18778 1.18778 1.18779 1.18779 1.1878 1.1878 1.18781 1.18781 1.18782 1.18782 1.18784 1.18788 1.18792 1.18796 1.18799 1.18803 1.18807 1.18811 1.18814 1.18814 1.18812 1.1881 1.18808 1.18806 1.18804 1.18803 1.18801 1.18799 1.18797 1.18795 1.18793 1.18791 1.18789 1.18788 1.18786 1.18784 1.18783 1.18783 1.18782 1.18782 1.18782 1.18781 1.18781 1.18781 1.18781 1.1878 1.1878 1.1878 1.18779 1.18779 1.18779 1.18779 1.18779 1.18778 1.18778 1.18778 1.18778 1.18777 1.18777 1.18777 1.18776 1.18776 1.18776 1.18776 1.18776 1.18775 1.18775 1.18775 1.18774 1.18774 1.18774 1.18774 1.18774 1.18774 1.18774 1.18774 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18773 1.18771 1.18769 1.18767 1.18765 1.18763 1.18761 1.18759 1.18757 1.18755 1.18753 1.18751 1.18749 1.18747 1.18745 1.18743 1.18741 1.18739 1.18737 1.18735 1.18733 1.18731 1.18729 1.18727 1.18725 1.18723 1.18721 1.18719 1.18717 1.18714 1.18712 1.1871 1.18708 1.18706 1.18704 1.18702 1.187 1.18698 1.18696 1.18694 1.18692 1.1869 1.18688 1.18686 1.18684 1.18682 1.1868 1.18678 1.18676 1.18674 1.18672 1.1867 1.18668 1.18666 1.18664 1.19948 1.19997 1.20046 1.20008 1.19827 1.19646 1.19465 1.19284 1.19104 1.18923 1.18742 1.18561 1.18387 1.18578 1.18768 1.18958 1.19149 1.19339 1.19525 1.19364 1.16785 1.14218 1.08373
+									<!--BW_String-->
+								</ySamples>
+							</part>
+						</top>
+					</collisionHull>
+					<bottomWheels>
+						<wheel>WD_R4</wheel>
+						<wheel>W_R6</wheel>
+						<wheel>W_R5</wheel>
+						<wheel>W_R4</wheel>
+						<wheel>W_R3</wheel>
+						<wheel>W_R2</wheel>
+						<wheel>W_R1</wheel>
+						<wheel>W_R0</wheel>
+						<wheel>WD_R0</wheel>
+					</bottomWheels>
+					<snapWheels>
+						<topFront>
+							<wheelName>WD_R0</wheelName>
+							<basePos>
+								2.98846 0.854855
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>0.242728 0.061349</shiftVec>
+							<jointIdx>21</jointIdx>
+						</topFront>
+						<topBack>
+							<wheelName>WD_R4</wheelName>
+							<basePos>
+								-2.67823 0.761807
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>-0.258826 0.054592</shiftVec>
+							<jointIdx>113</jointIdx>
+						</topBack>
+						<bottomBack>
+							<wheelName>W_R6</wheelName>
+							<basePos>
+								-2.10005 0.374207
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>-0.024632 -0.328103</shiftVec>
+							<jointIdx>130</jointIdx>
+						</bottomBack>
+						<bottomFront>
+							<wheelName>W_R0</wheelName>
+							<basePos>
+								2.11711 0.374291
+								<!--BW_String-->
+							</basePos>
+							<shiftVec>0.032155 -0.327451</shiftVec>
+							<jointIdx>0</jointIdx>
+						</bottomFront>
+					</snapWheels>
+					<radiusOverrides>
+						<wheel>
+							<name>WD_R4</name>
+							<radius>0.262987</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R0</name>
+							<radius>
+								0.24874
+								<!--BW_String-->
+							</radius>
+						</wheel>
+					</radiusOverrides>
+					<teethSyncs>
+						<syncWithMainModel>true</syncWithMainModel>
+						<segmentSyncPivotOffset>0</segmentSyncPivotOffset>
+						<sync>
+							<name>WD_R4</name>
+							<startAngle>-119.644997</startAngle>
+							<teethCount>12</teethCount>
+						</sync>
+						<sync>
+							<name>WD_R0</name>
+							<startAngle>
+								-116.556
+								<!--BW_String-->
+							</startAngle>
+							<teethCount>12</teethCount>
+						</sync>
+					</teethSyncs>
+					<sourceCollisionHullPoints>
+						<top>
+							<range>
+								<point>
+									1.50124 1.26634 -3.01206
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 -2.97659
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 -2.94113
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 -2.90566
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 -2.87019
+									<!--BW_String-->
+								</point>
+								<point>
+									1.49124 1.26635 -2.83473
+									<!--BW_String-->
+								</point>
+								<point>
+									1.48124 1.26635 -2.79926
+									<!--BW_String-->
+								</point>
+								<point>
+									1.47124 1.26636 -2.76379
+									<!--BW_String-->
+								</point>
+								<point>
+									1.45124 1.26636 -2.72833
+									<!--BW_String-->
+								</point>
+								<point>
+									1.44124 1.26637 -2.69286
+									<!--BW_String-->
+								</point>
+								<point>
+									1.43124 1.26637 -2.65739
+									<!--BW_String-->
+								</point>
+								<point>
+									1.41124 1.26638 -2.62193
+									<!--BW_String-->
+								</point>
+								<point>
+									1.40124 1.26638 -2.58646
+									<!--BW_String-->
+								</point>
+								<point>
+									1.39124 1.26639 -2.55099
+									<!--BW_String-->
+								</point>
+								<point>
+									1.37124 1.2664 -2.51552
+									<!--BW_String-->
+								</point>
+								<point>
+									1.36124 1.2664 -2.48006
+									<!--BW_String-->
+								</point>
+								<point>
+									1.34124 1.26641 -2.44459
+									<!--BW_String-->
+								</point>
+								<point>
+									1.33124 1.26641 -2.40912
+									<!--BW_String-->
+								</point>
+								<point>
+									1.32124 1.26642 -2.37366
+									<!--BW_String-->
+								</point>
+								<point>
+									1.30124 1.26643 -2.33819
+									<!--BW_String-->
+								</point>
+								<point>
+									1.29124 1.26643 -2.30272
+									<!--BW_String-->
+								</point>
+								<point>
+									1.28124 1.26643 -2.26726
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26644 -2.23179
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26647 -2.19632
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26649 -2.16086
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26652 -2.12539
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26654 -2.08992
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26657 -2.05445
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26659 -2.01899
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26661 -1.98352
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26664 -1.94805
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26665 -1.91259
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26664 -1.87712
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26663 -1.84165
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26662 -1.80619
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.2666 -1.77072
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26659 -1.73525
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26658 -1.69979
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26657 -1.66432
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26655 -1.62885
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26654 -1.59338
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26653 -1.55792
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26652 -1.52245
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.2665 -1.48698
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26649 -1.45152
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26648 -1.41605
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26647 -1.38058
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26645 -1.34512
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26644 -1.30965
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26644 -1.27418
+									<!--BW_String-->
+								</point>
+								<point>
+									1.28124 1.26643 -1.23872
+									<!--BW_String-->
+								</point>
+								<point>
+									1.28124 1.26643 -1.20325
+									<!--BW_String-->
+								</point>
+								<point>
+									1.29124 1.26643 -1.16778
+									<!--BW_String-->
+								</point>
+								<point>
+									1.30124 1.26643 -1.13231
+									<!--BW_String-->
+								</point>
+								<point>
+									1.30124 1.26643 -1.09685
+									<!--BW_String-->
+								</point>
+								<point>
+									1.31124 1.26642 -1.06138
+									<!--BW_String-->
+								</point>
+								<point>
+									1.32124 1.26642 -1.02591
+									<!--BW_String-->
+								</point>
+								<point>
+									1.32124 1.26642 -0.990447
+									<!--BW_String-->
+								</point>
+								<point>
+									1.33124 1.26641 -0.95498
+									<!--BW_String-->
+								</point>
+								<point>
+									1.34124 1.26641 -0.919513
+									<!--BW_String-->
+								</point>
+								<point>
+									1.34124 1.26641 -0.884047
+									<!--BW_String-->
+								</point>
+								<point>
+									1.35124 1.26641 -0.84858
+									<!--BW_String-->
+								</point>
+								<point>
+									1.36124 1.2664 -0.813113
+									<!--BW_String-->
+								</point>
+								<point>
+									1.36124 1.2664 -0.777646
+									<!--BW_String-->
+								</point>
+								<point>
+									1.37124 1.2664 -0.742179
+									<!--BW_String-->
+								</point>
+								<point>
+									1.38124 1.26639 -0.706712
+									<!--BW_String-->
+								</point>
+								<point>
+									1.38124 1.26639 -0.671245
+									<!--BW_String-->
+								</point>
+								<point>
+									1.39124 1.26639 -0.635778
+									<!--BW_String-->
+								</point>
+								<point>
+									1.40124 1.26639 -0.600311
+									<!--BW_String-->
+								</point>
+								<point>
+									1.40124 1.26639 -0.564844
+									<!--BW_String-->
+								</point>
+								<point>
+									1.41124 1.26638 -0.529378
+									<!--BW_String-->
+								</point>
+								<point>
+									1.42124 1.26638 -0.49391
+									<!--BW_String-->
+								</point>
+								<point>
+									1.42124 1.26638 -0.458444
+									<!--BW_String-->
+								</point>
+								<point>
+									1.43124 1.26637 -0.422977
+									<!--BW_String-->
+								</point>
+								<point>
+									1.44124 1.26637 -0.38751
+									<!--BW_String-->
+								</point>
+								<point>
+									1.44124 1.26637 -0.352043
+									<!--BW_String-->
+								</point>
+								<point>
+									1.45124 1.26637 -0.316576
+									<!--BW_String-->
+								</point>
+								<point>
+									1.46124 1.26636 -0.281109
+									<!--BW_String-->
+								</point>
+								<point>
+									1.46124 1.26636 -0.245642
+									<!--BW_String-->
+								</point>
+								<point>
+									1.47124 1.26636 -0.210175
+									<!--BW_String-->
+								</point>
+								<point>
+									1.47124 1.26636 -0.174709
+									<!--BW_String-->
+								</point>
+								<point>
+									1.48124 1.26635 -0.139241
+									<!--BW_String-->
+								</point>
+								<point>
+									1.49124 1.26635 -0.103775
+									<!--BW_String-->
+								</point>
+								<point>
+									1.49124 1.26635 -0.068308
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 -0.032841
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.002626
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.038093
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.07356
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.109027
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.144494
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.179961
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.215428
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.250894
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.286361
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.321828
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.357295
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.392762
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.428229
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.463696
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.499163
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26634 0.53463
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26634 0.570097
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26632 0.605564
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.2663 0.641031
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26628 0.676497
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26626 0.711965
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26624 0.747431
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26622 0.782898
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.2662 0.818365
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26617 0.853832
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26615 0.889299
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26613 0.924766
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26611 0.960233
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26609 0.995699
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26607 1.03117
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26605 1.06663
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26603 1.1021
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26601 1.13757
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26599 1.17303
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26597 1.2085
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26595 1.24397
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26593 1.27943
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26591 1.3149
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26589 1.35037
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26587 1.38584
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26585 1.4213
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26583 1.45677
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26581 1.49224
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26579 1.5277
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26577 1.56317
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26575 1.59864
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26573 1.6341
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26571 1.66957
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26569 1.70504
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26567 1.7405
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26565 1.77597
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26563 1.81144
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26561 1.84691
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26559 1.88237
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26557 1.91784
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26555 1.95331
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26553 1.98877
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26551 2.02424
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26549 2.05971
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26547 2.09517
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26545 2.13064
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26543 2.16611
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26541 2.20157
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26539 2.23704
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26537 2.27251
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26535 2.30797
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26533 2.34344
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26531 2.37891
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26529 2.41438
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.26486 2.44984
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.26525 2.48531
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.27062 2.52078
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.27405 2.55624
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.27748 2.59171
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28092 2.62718
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28232 2.66264
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28292 2.69811
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28353 2.73358
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28413 2.76904
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28473 2.80451
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28533 2.83998
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28593 2.87545
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28654 2.91091
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28714 2.94638
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28775 2.98185
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28835 3.01731
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28895 3.05278
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.28956 3.08825
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.29016 3.12371
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.29083 3.15918
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.28544 3.19465
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.25427 3.23011
+									<!--BW_String-->
+								</point>
+								<point>
+									1.27124 1.22249 3.26558
+									<!--BW_String-->
+								</point>
+								<point>
+									1.50124 1.15624 3.30105
+									<!--BW_String-->
+								</point>
+							</range>
+						</top>
+					</sourceCollisionHullPoints>
+					<trackPairIdx>0</trackPairIdx>
+				</right>
+			</physicalTracks>
+			<customizationSlots>
+				<slot>
+					<slotType>paint</slotType>
+					<slotId>21000</slotId>
+					<anchorPosition>
+						-1.62124 0.591637 0.142405
+						<!--BW_String-->
+					</anchorPosition>
+					<anchorDirection>-0.936221 0.341654 0.082235</anchorDirection>
+				</slot>
+				<slot>
+					<slotType>style</slotType>
+					<slotId>29000</slotId>
+					<anchorPosition>
+						0.000063 2.27108 0.558193
+						<!--BW_String-->
+					</anchorPosition>
+					<anchorDirection>-0 1 0</anchorDirection>
+				</slot>
+			</customizationSlots>
+			<customization>
+				<customizableVehicleAreas>
+					<paint>CHASSIS</paint>
+					<camouflage/>
+				</customizableVehicleAreas>
+			</customization>
+			<repairTime>
+				4.57142878
+				<!--BW_String-->
+			</repairTime>
+		</Chassis_G91_Pro_Ag_A_LS_BOT_2>
+	</chassis>
+	<turrets0>
+		<Turret_2_G91_Pro_Ag_A_LS_BOT>
+			<notInShop>True</notInShop>
+			<userString>#germany_vehicles:Turret_2_G91_Pro_Ag_A</userString>
+			<tags/>
+			<level>9</level>
+			<price>51500</price>
+			<unlocks/>
+			<armor>
+				<armor_1>52</armor_1>
+				<armor_2>40</armor_2>
+				<armor_3>60</armor_3>
+				<armor_4>60</armor_4>
+				<armor_5>20</armor_5>
+				<armor_6>25</armor_6>
+				<armor_7>49</armor_7>
+				<armor_8>0</armor_8>
+				<armor_9>50</armor_9>
+				<armor_10>40</armor_10>
+				<armor_11>50</armor_11>
+				<armor_12>40</armor_12>
+				<armor_13>
+					10
+					<vehicleDamageFactor>0</vehicleDamageFactor>
+				</armor_13>
+			</armor>
+			<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
+			<weight>7218</weight>
+			<maxHealth>340</maxHealth>
+			<rotationSpeed>35</rotationSpeed>
+			<turretRotatorHealth>
+				<maxHealth>150</maxHealth>
+				<maxRegenHealth>75</maxRegenHealth>
+				<repairCost>
+					1.0
+					<!--BW_String-->
+				</repairCost>
+			</turretRotatorHealth>
+			<circularVisionRadius>400</circularVisionRadius>
+			<surveyingDeviceHealth>
+				<maxHealth>110</maxHealth>
+				<maxRegenHealth>55</maxRegenHealth>
+				<repairCost>
+					1.0
+					<!--BW_String-->
+				</repairCost>
+			</surveyingDeviceHealth>
+			<guns>
+				<_105mm_L7A1_G91_Pro_Ag_A_LS_BOT>
+					shared
+					<maxAmmo>58</maxAmmo>
+					<aimingTime>2</aimingTime>
+					<shotDispersionFactors>
+						<turretRotation>
+							0.12
+							<!--BW_String-->
+						</turretRotation>
+						<afterShot>4</afterShot>
+						<whileGunDamaged>
+							2.0
+							<!--BW_String-->
+						</whileGunDamaged>
+					</shotDispersionFactors>
+					<pitchLimits>
+						<minPitch>0 -20 1 -20</minPitch>
+						<maxPitch>
+							0 8 0.375 8 0.388889 -1 0.611111 -1 0.625 8 1 8
+							<!--BW_String-->
+						</maxPitch>
+					</pitchLimits>
+					<armor>
+						<armor_1>
+							65
+							<vehicleDamageFactor>0</vehicleDamageFactor>
+						</armor_1>
+						<armor_2>
+							65
+							<vehicleDamageFactor>0</vehicleDamageFactor>
+						</armor_2>
+						<armor_3>
+							65
+							<vehicleDamageFactor>0</vehicleDamageFactor>
+						</armor_3>
+						<armor_4>
+							0
+							<vehicleDamageFactor>0</vehicleDamageFactor>
+						</armor_4>
+						<armor_5>
+							20
+							<vehicleDamageFactor>0</vehicleDamageFactor>
+						</armor_5>
+						<armor_6>
+							38
+							<vehicleDamageFactor>0</vehicleDamageFactor>
+						</armor_6>
+						<gun>40</gun>
+					</armor>
+					<shotDispersionRadius>
+						0.31
+						<!--BW_String-->
+					</shotDispersionRadius>
+					<reloadTime>
+						10.6
+						<!--BW_String-->
+					</reloadTime>
+					<invisibilityFactorAtShot>
+						0.209
+						<!--BW_String-->
+					</invisibilityFactorAtShot>
+					<models>
+						<undamaged>vehicles/german/G91_Pro_Ag_A/normal/lod0/Gun_06.model</undamaged>
+						<destroyed>vehicles/german/G91_Pro_Ag_A/crash/lod0/Gun_06.model</destroyed>
+						<exploded>vehicles/german/G91_Pro_Ag_A/crash/lod0/Gun_06.model</exploded>
+					</models>
+					<hitTester>
+						<collisionModelServer>vehicles/german/G91_Pro_Ag_A/collision/Gun_06.model</collisionModelServer>
+						<collisionModelClient>vehicles/german/G91_Pro_Ag_A/collision_client/Gun_06.model</collisionModelClient>
+					</hitTester>
+					<effects>shot_large</effects>
+					<reloadEffect>reload85_107</reloadEffect>
+					<customizationSlots>
+						<slot>
+							<slotType>paint</slotType>
+							<slotId>41000</slotId>
+							<anchorPosition>
+								0.004439 0.067112 2.3667
+								<!--BW_String-->
+							</anchorPosition>
+							<anchorDirection>0 0 1</anchorDirection>
+							<applyTo>4096</applyTo>
+						</slot>
+						<slot>
+							<slotType>paint</slotType>
+							<slotId>41001</slotId>
+							<anchorPosition>
+								0 0.228173 0.228173
+								<!--BW_String-->
+							</anchorPosition>
+							<anchorDirection>
+								0 0.707107 0.707107
+								<!--BW_String-->
+							</anchorDirection>
+							<applyTo>16384</applyTo>
+						</slot>
+						<slot>
+							<slotType>camouflage</slotType>
+							<slotId>42000</slotId>
+							<anchorPosition>
+								0.004439 0.067112 2.3667
+								<!--BW_String-->
+							</anchorPosition>
+							<anchorDirection>0 0 1</anchorDirection>
+							<applyTo>4096</applyTo>
+						</slot>
+						<slot>
+							<slotType>insigniaOnGun</slotType>
+							<slotId>49000</slotId>
+							<rayStart>
+								0.008878 0.035979 4.24446
+								<!--BW_String-->
+							</rayStart>
+							<rayEnd>
+								0.008878 0.035979 4.70446
+								<!--BW_String-->
+							</rayEnd>
+							<rayUp>
+								0.075 0 0
+								<!--BW_String-->
+							</rayUp>
+							<size>
+								0.46
+								<!--BW_String-->
+							</size>
+						</slot>
+					</customizationSlots>
+					<customization>
+						<customizableVehicleAreas>
+							<paint>GUN GUN_2</paint>
+							<camouflage>GUN</camouflage>
+						</customizableVehicleAreas>
+					</customization>
+					<camouflage>
+						<tiling>
+							0.685 0.445 0.06 0.13
+							<!--BW_String-->
+						</tiling>
+						<density>
+							77.1556 83.7302
+							<!--BW_String-->
+						</density>
+						<aoTextureSize>512 256</aoTextureSize>
+					</camouflage>
+				</_105mm_L7A1_G91_Pro_Ag_A_LS_BOT>
+			</guns>
+			<models>
+				<undamaged>vehicles/german/G91_Pro_Ag_A/normal/lod0/Turret_02.model</undamaged>
+				<destroyed>vehicles/german/G91_Pro_Ag_A/crash/lod0/Turret_02.model</destroyed>
+				<exploded>vehicles/german/G91_Pro_Ag_A/crash/lod0/Turret_02.model</exploded>
+			</models>
+			<hitTester>
+				<collisionModelServer>vehicles/german/G91_Pro_Ag_A/collision/Turret_02.model</collisionModelServer>
+				<collisionModelClient>vehicles/german/G91_Pro_Ag_A/collision_client/Turret_02.model</collisionModelClient>
+			</hitTester>
+			<gunPosition>
+				0.0043 0.328167 1.01622
+				<!--BW_String-->
+			</gunPosition>
+			<physicsShape>
+				1.055 0 1.055 0 0.436 0.497 0.604 0.373 0.433 0.5 0.291 0.5 0.242 0.676 0.23
+				<!--BW_String-->
+			</physicsShape>
+			<wwturretRotatorSoundManual>tur_mech_trav</wwturretRotatorSoundManual>
+			<customizationSlots>
+				<slot>
+					<slotType>paint</slotType>
+					<slotId>31000</slotId>
+					<anchorPosition>
+						0 0.769817 0
+						<!--BW_String-->
+					</anchorPosition>
+					<anchorDirection>0 1 0</anchorDirection>
+				</slot>
+				<slot>
+					<slotType>camouflage</slotType>
+					<slotId>32000</slotId>
+					<anchorPosition>
+						0 0.769817 0
+						<!--BW_String-->
+					</anchorPosition>
+					<anchorDirection>0 1 0</anchorDirection>
+				</slot>
+				<slot>
+					<slotType>player</slotType>
+					<slotId>33000</slotId>
+					<rayStart>
+						-1.12129 0.396894 0.856301
+						<!--BW_String-->
+					</rayStart>
+					<rayEnd>-0.809976 0.244675 0.656514</rayEnd>
+					<rayUp>0 1 0</rayUp>
+					<size>
+						0.28
+						<!--BW_String-->
+					</size>
+				</slot>
+				<slot>
+					<slotType>player</slotType>
+					<slotId>33001</slotId>
+					<isMirrored>true</isMirrored>
+					<rayStart>
+						1.11378 0.395672 0.871421
+						<!--BW_String-->
+					</rayStart>
+					<rayEnd>0.801247 0.240993 0.675467</rayEnd>
+					<rayUp>0 1 0</rayUp>
+					<size>
+						0.28
+						<!--BW_String-->
+					</size>
+					<hideIfDamaged>true</hideIfDamaged>
+				</slot>
+				<slot>
+					<slotType>inscription</slotType>
+					<slotId>34000</slotId>
+					<rayStart>
+						-1.22387 0.504084 0.013953
+						<!--BW_String-->
+					</rayStart>
+					<rayEnd>
+						-1.08012 0.368195 -0.015558
+						<!--BW_String-->
+					</rayEnd>
+					<rayUp>0 1 0</rayUp>
+					<size>
+						0.72
+						<!--BW_String-->
+					</size>
+				</slot>
+				<slot>
+					<slotType>inscription</slotType>
+					<slotId>34001</slotId>
+					<rayStart>
+						1.23146 0.630025 0.041633
+						<!--BW_String-->
+					</rayStart>
+					<rayEnd>
+						0.92805 0.377991 -0.024831
+						<!--BW_String-->
+					</rayEnd>
+					<rayUp>0 1 0</rayUp>
+					<size>
+						0.72
+						<!--BW_String-->
+					</size>
+				</slot>
+			</customizationSlots>
+			<customization>
+				<customizableVehicleAreas>
+					<paint>TURRET</paint>
+					<camouflage>TURRET</camouflage>
+				</customizableVehicleAreas>
+			</customization>
+			<camouflage>
+				<tiling>
+					0.55 0.55 0.000000 0.000000
+					<!--BW_String-->
+				</tiling>
+				<density>
+					109.348 110.897
+					<!--BW_String-->
+				</density>
+				<aoTextureSize>512 512</aoTextureSize>
+			</camouflage>
+		</Turret_2_G91_Pro_Ag_A_LS_BOT>
+	</turrets0>
+	<engines>
+		<MTU_MB_838_CaM_500_G91_Pro_Ag_A_LS_BOT>shared</MTU_MB_838_CaM_500_G91_Pro_Ag_A_LS_BOT>
+	</engines>
+	<fuelTanks>
+		<Large_LS_BOT>shared</Large_LS_BOT>
+	</fuelTanks>
+	<radios>
+		<SEM25_G91_Pro_Ag_A_LS_BOT>shared</SEM25_G91_Pro_Ag_A_LS_BOT>
+	</radios>
+	<physics>
+		<detailed>
+			<engines>
+				<MTU_MB_838_CaM_500_G91_Pro_Ag_A_LS_BOT>
+					<smplEnginePower>800</smplEnginePower>
+					<smplFwMaxSpeed>65</smplFwMaxSpeed>
+				</MTU_MB_838_CaM_500_G91_Pro_Ag_A_LS_BOT>
+			</engines>
+			<chassis>
+				<Chassis_G91_Pro_Ag_A_LS_BOT_2>
+					<grounds>
+						<soft>
+							<rollingFriction>
+								0.1771
+								<!--BW_String-->
+							</rollingFriction>
+						</soft>
+						<medium>
+							<rollingFriction>
+								0.08855
+								<!--BW_String-->
+							</rollingFriction>
+						</medium>
+						<firm>
+							<rollingFriction>
+								0.0805
+								<!--BW_String-->
+							</rollingFriction>
+						</firm>
+					</grounds>
+					<axleCount>5</axleCount>
+				</Chassis_G91_Pro_Ag_A_LS_BOT_2>
+			</chassis>
+		</detailed>
+	</physics>
+	<clientAdjustmentFactors>
+		<armour>
+			0.985738041
+			<!--BW_String-->
+		</armour>
+	</clientAdjustmentFactors>
+	<effects>
+		<collision/>
+		<damagedStateGroup>large</damagedStateGroup>
+	</effects>
+	<emblems>
+		<default>15507</default>
+		<lodDist>MEDIUM</lodDist>
+		<alpha>0.921569</alpha>
+	</emblems>
+</root>

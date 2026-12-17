@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.impl.gen import R
 from frameworks.wulf import ViewSettings
 from gui.impl.gen.view_models.windows.simple_tooltip_content_model import SimpleTooltipContentModel

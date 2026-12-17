@@ -138,11 +138,12 @@ class ShopVehicleStylePreviewMetricsLogger(ShopPreviewMetricsLogger):
         self.log(action=ShopLogActions.CLOSED, item=ShopLogKeys.STYLE_PREVIEW, info=('style_{0}').format(self._uniqueItemCode), itemState=('{0};{1}').format(ShopLogItemStates.CLIENT_PRODUCT.value, ShopCloseItemStates.BACK_BUTTON.value))
 
 
-def getPreviewUILoggers(isBundlePack, vehicleCD, buyParams):
+def getPreviewUILoggers(isBundlePack, vehicleCD, buyParams, isStorePreview):
     if isBundlePack:
         productCode = getProductCodeForPreviewLog(buyParams)
         if not productCode:
-            _logger.warning('[SHOPUILOG] ShopBundleVehiclePreviewMetricsLogger expects uniqueItemCode but it is none.')
+            if isStorePreview:
+                _logger.warning('[SHOPUILOG] ShopBundleVehiclePreviewMetricsLogger expects uniqueItemCode but it is none.')
             productCode = ('UNKNOWN_PRODUCT_CODE_{0}').format(vehicleCD)
         return (ShopBundleVehiclePreviewMetricsLogger(productCode), ShopBundleVehiclePreviewFlowLogger())
     return (

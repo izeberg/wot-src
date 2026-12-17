@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<nodefullVisual>vehicles/czech/Cz50_STP_65/normal/lod3/Chassis</nodefullVisual>
+	<tank>true</tank>
+	<parent>vehicles/czech/Cz50_STP_65/normal/lod4/Chassis</parent>
+	<extent>192.000000</extent>
+	<visibilityBox>
+		<min>-1.570330 -0.000078 -3.322240</min>
+		<max>1.570166 1.021515 3.375618</max>
+	</visibilityBox>
+</root>

@@ -22,7 +22,7 @@ class SeasonModifierPresenter(ViewComponent[SeasonModifierModel]):
         return super(SeasonModifierPresenter, self).getViewModel()
 
     def createToolTipContent(self, event, contentID):
-        if contentID == R.views.battle_modifiers.lobby.tooltips.ModifiersDomainTooltipView():
+        if contentID == R.views.battle_modifiers.mono.lobby.tooltips.modifiers_domain_tooltip():
             return Comp7CoreModifiersTooltipView(COMP7_SEASON_MODIFIERS_DOMAIN)
         return super(SeasonModifierPresenter, self).createToolTipContent(event, contentID)
 

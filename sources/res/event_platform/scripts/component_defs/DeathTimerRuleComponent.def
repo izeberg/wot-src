@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<Properties>
+		<delay>
+			<Type>UINT8</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</delay>
+		<startTime>
+			<Type>FLOAT32</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</startTime>
+		<inverted>
+			<Type>BOOL</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</inverted>
+	</Properties>
+	<DefaultKeyName>DeathTimerRuleComponent</DefaultKeyName>
+</root>

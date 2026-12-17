@@ -8,6 +8,9 @@
 		<Rytla_Wernera_M_LS_BOT>6503</Rytla_Wernera_M_LS_BOT>
 		<W_48M_LS_BOT>6504</W_48M_LS_BOT>
 		<GTD_M1_LS_BOT_v2>6506</GTD_M1_LS_BOT_v2>
+		<MT_50_TM_Pl15_60TP_Lewandowskiego_LS_BOT>6000</MT_50_TM_Pl15_60TP_Lewandowskiego_LS_BOT>
+		<SGT_3Cz_Pl22_CS_59_LS_BOT>6001</SGT_3Cz_Pl22_CS_59_LS_BOT>
+		<W_2_64_GC_Pl36_Wz_64GC_Bzyg_LS_BOT>6002</W_2_64_GC_Pl36_Wz_64GC_Bzyg_LS_BOT>
 	</ids>
 	<shared>
 		<Rytla_Wernera_x2_LS_BOT>
@@ -150,5 +153,65 @@
 			<rpm_min>551</rpm_min>
 			<rpm_max>2539</rpm_max>
 		</GTD_M1_LS_BOT_v2>
+		<MT_50_TM_Pl15_60TP_Lewandowskiego_LS_BOT>
+			<userString>#poland_vehicles:MT_50_TM</userString>
+			<tags>diesel</tags>
+			<level>10</level>
+			<price>130000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>780</power>
+			<weight>2100</weight>
+			<maxHealth>370</maxHealth>
+			<maxRegenHealth>185</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>312</rpm_min>
+			<rpm_max>2264</rpm_max>
+		</MT_50_TM_Pl15_60TP_Lewandowskiego_LS_BOT>
+		<SGT_3Cz_Pl22_CS_59_LS_BOT>
+			<userString>#poland_vehicles:SGT_3Cz</userString>
+			<tags>gasoline</tags>
+			<level>9</level>
+			<price>129000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_Ford_GAA_pc</wwsoundPC>
+			<wwsoundNPC>eng_Ford_GAA_npc</wwsoundNPC>
+			<power>700</power>
+			<weight>2100</weight>
+			<maxHealth>370</maxHealth>
+			<maxRegenHealth>185</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<fireStartingChance>
+				0.2
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>564</rpm_min>
+			<rpm_max>2508</rpm_max>
+		</SGT_3Cz_Pl22_CS_59_LS_BOT>
+		<W_2_64_GC_Pl36_Wz_64GC_Bzyg_LS_BOT>
+			<userString>#poland_vehicles:W_2_64_GC</userString>
+			<tags>diesel</tags>
+			<level>10</level>
+			<price>120000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_v55_pc</wwsoundPC>
+			<wwsoundNPC>eng_v55_npc</wwsoundNPC>
+			<power>800</power>
+			<weight>500</weight>
+			<maxHealth>345</maxHealth>
+			<maxRegenHealth>173</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>306</rpm_min>
+			<rpm_max>2280</rpm_max>
+		</W_2_64_GC_Pl36_Wz_64GC_Bzyg_LS_BOT>
 	</shared>
 </root>

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from BWUtil import AsyncReturn
 from wg_async import wg_async
 from gui.impl.lobby.tank_setup.intro_ammunition_setup_view import showIntro

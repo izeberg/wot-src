@@ -47,7 +47,7 @@ class StoryModeResultsFormatter(BattleResultsFormatter):
             self._battleResultKeys = {SCENARIO_RESULT.LOSE: 'storyModeRegularBattleDefeatResult', SCENARIO_RESULT.PARTIAL: 'storyModeRegularBattleDefeatResult', 
                SCENARIO_RESULT.WIN: 'storyModeRegularBattleVictoryResult'}
         templateName, ctx = super(StoryModeResultsFormatter, self)._prepareFormatData(message)
-        ctx['scenarioName'] = backport.text(R.strings.sm_battle.prebattle.mission.title.num(missionId)())
+        ctx['scenarioName'] = backport.text(R.strings.sm_battle.prebattle.mission.title.num(missionId)()) if missionId != MissionId.UNDEFINED else ''
         if isOnboarding:
             return (templateName, ctx)
         ctx['missionsStr'] = ''

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from functools import partial
 from gui.shared.event_dispatcher import showDeconstructionDeviceWindow
 from wg_async import wg_async, wg_await

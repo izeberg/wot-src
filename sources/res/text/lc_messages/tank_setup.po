@@ -1304,6 +1304,9 @@ msgstr "к вместимости боекомплекта"
 msgid "kpi/bonus/positive/allShellDamage"
 msgstr "к урону от снарядов всех типов"
 
+msgid "kpi/bonus/positive/allShellsPenetration"
+msgstr "к бронепробиваемости всех снарядов"
+
 msgid "kpi/bonus/positive/allShellsVelocity"
 msgstr "к скорости полёта снарядов всех типов"
 
@@ -2434,6 +2437,19 @@ msgstr "Базовые"
 
 msgid "tooltips/shellMechanics/lowChargeShot/on"
 msgstr "Параметры для выстрелов с одним зарядом"
+
+msgid "tooltips/shellMechanics/menacingGaze/modified/description"
+msgstr ""
+"Отметьте машину противника, чтобы повысить точность и урон ваших выстрелов."
+
+msgid "tooltips/shellMechanics/menacingGaze/off"
+msgstr "Базовые значения, когда система сопровождения цели неактивна."
+
+msgid "tooltips/shellMechanics/menacingGaze/offLabel"
+msgstr "Базовые"
+
+msgid "tooltips/shellMechanics/menacingGaze/on"
+msgstr "Система сопровождения цели"
 
 msgid "tooltips/shellMechanics/shellParamsSwitcher/angled_armor/description"
 msgstr ""

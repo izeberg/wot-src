@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from adisp import adisp_async, adisp_process
 from gui import SystemMessages
 from gui.ClientUpdateManager import g_clientUpdateManager

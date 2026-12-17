@@ -3541,6 +3541,69 @@
 			<!--BW_String-->
 		</piercingPowerLossFactorByDistance>
 	</_120mm_psgr_m_71>
+	<_120mm_slpgr_b_68_u>
+		<id>117</id>
+		<userString>#sweden_vehicles:_120mm_slpgr_b_68_u</userString>
+		<icon>ap</icon>
+		<price>986</price>
+		<kind>ARMOR_PIERCING</kind>
+		<caliber>120</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeArmorPiercing</effects>
+		<damage>
+			<armor>440</armor>
+			<devices>165</devices>
+		</damage>
+		<normalizationAngle>5</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_120mm_slpgr_b_68_u>
+	<_120mm_slpprj_b_71_u>
+		<id>118</id>
+		<userString>#sweden_vehicles:_120mm_slpprj_b_71_u</userString>
+		<icon>ap_cr_premium</icon>
+		<price>5200</price>
+		<improved>true</improved>
+		<kind>ARMOR_PIERCING_CR</kind>
+		<caliber>120</caliber>
+		<isTracer>true</isTracer>
+		<effects>largeAPCR</effects>
+		<damage>
+			<armor>440</armor>
+			<devices>165</devices>
+		</damage>
+		<normalizationAngle>2</normalizationAngle>
+		<ricochetAngle>70</ricochetAngle>
+	</_120mm_slpprj_b_71_u>
+	<_120mm_sgr_b_51_u>
+		<id>119</id>
+		<userString>#sweden_vehicles:_120mm_sgr_b_51_u</userString>
+		<icon>he_modern</icon>
+		<price>586</price>
+		<kind>HIGH_EXPLOSIVE</kind>
+		<mechanics>MODERN</mechanics>
+		<caliber>120</caliber>
+		<explosionRadius>
+			2.42
+			<!--BW_String-->
+		</explosionRadius>
+		<isTracer>true</isTracer>
+		<effects>largeHighExplosive</effects>
+		<damage>
+			<armor>530</armor>
+			<devices>165</devices>
+		</damage>
+		<armorSpalls>
+			<impactRadius>
+				2.42
+				<!--BW_String-->
+			</impactRadius>
+			<coneAngle>90</coneAngle>
+			<damage>
+				<armor>265</armor>
+				<devices>85</devices>
+			</damage>
+		</armorSpalls>
+	</_120mm_sgr_b_51_u>
 	<_120mm_slpprj_m_ny>
 		<id>77</id>
 		<userString>#sweden_vehicles:_120mm_slpprj_m_ny</userString>

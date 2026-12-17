@@ -24,11 +24,13 @@ class LSHelpPlugin(PreBattleHintPlugin):
         return cls.__sessionProvider.arenaVisitor.getArenaGuiType() == ARENA_GUI_TYPE.LAST_STAND
 
     def _getHint(self):
-        keyName = getReadableKey(CommandMapping.CMD_SHOW_HELP)
-        key = getVirtualKey(CommandMapping.CMD_SHOW_HELP)
-        pressText = backport.text(R.strings.last_stand_battle.helpScreen.hint.press())
-        hintText = backport.text(R.strings.last_stand_battle.helpScreen.hint.description())
-        return HintData(key, keyName, False, pressText, hintText, 0, 0, HintPriority.HELP, False)
+        if self.getHintInQueue() is CommandMapping.CMD_SHOW_HELP:
+            keyName = getReadableKey(CommandMapping.CMD_SHOW_HELP)
+            key = getVirtualKey(CommandMapping.CMD_SHOW_HELP)
+            pressText = backport.text(R.strings.last_stand_battle.helpScreen.hint.press())
+            hintText = backport.text(R.strings.last_stand_battle.helpScreen.hint.description())
+            return HintData(key, keyName, False, pressText, hintText, 0, 0, HintPriority.HELP, False)
+        return super(LSHelpPlugin, self)._getHint()
 
     def _canDisplayCustomHelpHint(self):
         return True

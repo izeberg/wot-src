@@ -9,8 +9,10 @@ if typing.TYPE_CHECKING:
     from gui.battle_control.arena_info.interfaces import IAppearanceCacheController, IArenaVehiclesController, IBattleSpamController, IMapZonesController, IOverrideSettingsController, IPointsOfInterestController, IPrebattleSetupController, IProgressionController, IRadarController, ISpawnController, IVehicleCountController, IVSEHUDSettingsController, IW2GTBattleController
     from gui.battle_control.controllers.consumables.ammo_ctrl import AmmoController
     from gui.battle_control.controllers.consumables.equipment_ctrl import EquipmentsController
+    from gui.battle_control.controllers.hud_state.controller import HudStateController
     from gui.battle_control.controllers.msgs_ctrl import BattleMessagesController
     from gui.battle_control.controllers.spotting_indicators_ctrl import ISpottingIndicatorsController
+    from gui.battle_control.controllers.aimed_target_ctrl import IAimedTargetController
     from gui.battle_control.controllers.vehicle_passenger import IVehiclePassengerController
     from gui.battle_control.controllers.vehicle_state_ctrl import VehicleStateController
     from gui.battle_control.controllers.vehicles_tracking import IVehiclesTrackingController
@@ -65,6 +67,10 @@ class ISharedControllersLocator(object):
 
     @property
     def chatCommands(self):
+        raise NotImplementedError
+
+    @property
+    def aimedTarget(self):
         raise NotImplementedError
 
     @property
@@ -149,6 +155,10 @@ class ISharedControllersLocator(object):
 
     @property
     def spottingIndicatorsCtrl(self):
+        raise NotImplementedError
+
+    @property
+    def hudStateCtrl(self):
         raise NotImplementedError
 
 

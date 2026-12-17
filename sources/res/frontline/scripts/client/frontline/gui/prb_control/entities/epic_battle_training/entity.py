@@ -2,7 +2,7 @@ from __future__ import absolute_import
 from functools import partial
 from future.utils import lmap, viewitems
 import BigWorld
-from frontline.gui.prb_control.entities.epic_battle_training.actions_validator import TrainingActionsValidator, TrainingIntroActionsValidator
+from frontline.gui.prb_control.entities.epic_battle_training.actions_validator import TrainingActionsValidator
 from frontline.gui.prb_control.entities.epic_battle_training.ctx import EpicTrainingSettingsCtx
 from frontline.gui.prb_control.entities.epic_battle_training.limits import EpicBattleTrainingLimits
 from frontline.gui.prb_control.entities.epic_battle_training.permissions import EpicBattleTrainingPermissions, EpicBattleTrainingIntroPermissions
@@ -11,21 +11,19 @@ import account_helpers
 from CurrentVehicle import g_currentVehicle
 from constants import PREBATTLE_TYPE
 from debug_utils import LOG_ERROR
-from gui.Scaleform.daapi.settings.views import VIEW_ALIAS
 from gui.Scaleform.genConsts.PREBATTLE_ALIASES import PREBATTLE_ALIASES
 from gui.prb_control import prb_getters
 from gui.prb_control.entities.base import cooldown
+from gui.prb_control.entities.base.actions_validator import ActionsValidatorComposite
 from gui.prb_control.entities.base.legacy.ctx import SetPlayerStateCtx
 from gui.prb_control.entities.training.legacy.ctx import SetPlayerObserverStateCtx
-from gui.prb_control.entities.base.legacy.entity import LegacyEntryPoint, LegacyIntroEntryPoint, LegacyIntroEntity, LegacyEntity
+from gui.prb_control.entities.base.legacy.entity import LegacyEntryPoint, LegacyIntroEntryPoint, LegacyIntroEntity, LegacyTrainingEntity
 from gui.prb_control.events_dispatcher import g_eventDispatcher
 from gui.prb_control.items import prb_items, SelectResult, ValidationResult
 from gui.prb_control.settings import FUNCTIONAL_FLAG, PREBATTLE_ACTION_NAME, PREBATTLE_RESTRICTION
 from gui.prb_control.settings import PREBATTLE_ROSTER, REQUEST_TYPE
 from gui.prb_control.settings import PREBATTLE_SETTING_NAME
 from gui.prb_control.storages import legacy_storage_getter
-from gui.shared import g_eventBus, EVENT_BUS_SCOPE
-from gui.shared.events import ViewEventType, LoadGuiImplViewEvent
 from prebattle_shared import decodeRoster
 
 class EpicBattleTrainingEntryPoint(LegacyEntryPoint):
@@ -102,21 +100,13 @@ class EpicBattleTrainingIntroEntity(LegacyIntroEntity):
         return EpicBattleTrainingIntroPermissions()
 
     def _createActionsValidator(self):
-        return TrainingIntroActionsValidator(self)
+        return ActionsValidatorComposite(self)
 
     def _goToHangar(self):
         g_eventDispatcher.loadEpicTrainingList()
 
 
-class EpicBattleTrainingEntity(LegacyEntity):
-    __loadEvents = (
-     VIEW_ALIAS.LOBBY_HANGAR,
-     VIEW_ALIAS.LEGACY_LOBBY_HANGAR,
-     VIEW_ALIAS.LOBBY_STORE,
-     VIEW_ALIAS.LOBBY_STORAGE,
-     VIEW_ALIAS.LOBBY_TECHTREE,
-     VIEW_ALIAS.LOBBY_PROFILE,
-     VIEW_ALIAS.VEHICLE_COMPARE)
+class EpicBattleTrainingEntity(LegacyTrainingEntity):
 
     def __init__(self, settings):
         requests = {REQUEST_TYPE.ASSIGN: self.assign, 
@@ -133,15 +123,13 @@ class EpicBattleTrainingEntity(LegacyEntity):
         self.__settingRecords = []
         self.storage = legacy_storage_getter(PREBATTLE_TYPE.EPIC_TRAINING)()
 
-    def init(self, clientPrb=None, ctx=None):
+    def init(self, clientPrb=None, ctx=None, setReady=False):
         result = super(EpicBattleTrainingEntity, self).init(clientPrb=clientPrb)
-        g_eventBus.addListener(ViewEventType.LOAD_VIEW, self.__handleViewLoad, scope=EVENT_BUS_SCOPE.LOBBY)
-        g_eventBus.addListener(ViewEventType.LOAD_GUI_IMPL_VIEW, self.__handleViewLoad, scope=EVENT_BUS_SCOPE.LOBBY)
         if clientPrb is None:
             clientPrb = prb_getters.getClientPrebattle()
         if clientPrb is not None:
             clientPrb.onPlayerGroupChanged += self.__prb_onPlayerGroupChanged
-        self.__enterTrainingRoom(True)
+        self.__enterTrainingRoom(isInitial=True, setReady=setReady)
         g_eventDispatcher.addEpicTrainingToCarousel(False)
         result = FUNCTIONAL_FLAG.addIfNot(result, FUNCTIONAL_FLAG.LOAD_WINDOW)
         result = FUNCTIONAL_FLAG.addIfNot(result, FUNCTIONAL_FLAG.LOAD_PAGE)
@@ -152,8 +140,6 @@ class EpicBattleTrainingEntity(LegacyEntity):
         clientPrb = prb_getters.getClientPrebattle()
         if clientPrb is not None:
             clientPrb.onPlayerGroupChanged -= self.__prb_onPlayerGroupChanged
-        g_eventBus.removeListener(ViewEventType.LOAD_VIEW, self.__handleViewLoad, scope=EVENT_BUS_SCOPE.LOBBY)
-        g_eventBus.removeListener(ViewEventType.LOAD_GUI_IMPL_VIEW, self.__handleViewLoad, scope=EVENT_BUS_SCOPE.LOBBY)
         if not woEvents:
             aliasToLoad = [
              PREBATTLE_ALIASES.EPICBATTLE_LIST_VIEW_PY, PREBATTLE_ALIASES.EPIC_TRAINING_ROOM_VIEW_PY]
@@ -201,7 +187,10 @@ class EpicBattleTrainingEntity(LegacyEntity):
         return prb_getters.getPrebattleSettings().getTeamLimits(self.getPlayerTeam())
 
     def doAction(self, action=None):
-        self.__enterTrainingRoom()
+        extData = action.extData if action is not None else {}
+        setReady = extData.get('setReady', False)
+        isInRoom = extData.get('isInRoom', False)
+        self.__enterTrainingRoom(setReady=setReady, isInRoom=isInRoom)
         return True
 
     def doSelectAction(self, action):
@@ -392,11 +381,16 @@ class EpicBattleTrainingEntity(LegacyEntity):
                 return
         super(EpicBattleTrainingEntity, self)._setPlayerReady(ctx, callback)
 
-    def __enterTrainingRoom(self, isInitial=False):
-        if self.storage.isObserver:
-            self.changeUserObserverStatus(SetPlayerObserverStateCtx(True, True, isInitial=isInitial, waitingID='prebattle/change_user_status'), self.__onPlayerReady)
+    def __enterTrainingRoom(self, isInitial=False, setReady=True, isInRoom=False):
+        if setReady:
+            callback = None if isInRoom else self.__onPlayerReady
+            if self.storage.isObserver:
+                self.changeUserObserverStatus(SetPlayerObserverStateCtx(True, True, isInitial=isInitial, waitingID='prebattle/change_user_status'), callback)
+            else:
+                self.setPlayerState(SetPlayerStateCtx(True, isInitial=isInitial, waitingID='prebattle/player_ready'), callback)
         else:
-            self.setPlayerState(SetPlayerStateCtx(True, isInitial=isInitial, waitingID='prebattle/player_ready'), self.__onPlayerReady)
+            self.__onPlayerReady(True)
+        return
 
     def __onPlayerReady(self, result):
         if result:
@@ -415,10 +409,6 @@ class EpicBattleTrainingEntity(LegacyEntity):
         if not self.__settingRecords and callback is not None:
             callback(True)
         return
-
-    def __handleViewLoad(self, event):
-        if isinstance(event, LoadGuiImplViewEvent) or event.alias in self.__loadEvents:
-            self.setPlayerState(SetPlayerStateCtx(False, waitingID='prebattle/player_not_ready'))
 
     def __prb_onPlayerGroupChanged(self, pID, prevRoster, roster, group, actorID):
         rosters = self.getRosters(keys=[prevRoster, roster])

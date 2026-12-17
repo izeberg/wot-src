@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import logging
+from future.utils import viewitems, viewvalues
 from typing import TYPE_CHECKING
 from gui.goodies.goodie_items import DemountKit, RecertificationForm, MentoringLicense
 from gui.impl.gen.view_models.views.lobby.lootbox_system.submodels.rewards_categories_model import RewardsCategoriesModel, Type
@@ -107,7 +109,7 @@ class Statistics(object):
         return cls._getRewardModel(rewardType, rewardData)
 
     def __iterLootBoxesRewardModels(self, rewardData):
-        lootBoxData = [ (self.__lootBoxes.getBoxInfo(int(tokenName.split(':')[1]))['category'], tokenData['count']) for tokenName, tokenData in rewardData.get('tokens', {}).iteritems() if tokenName.startswith('lootBox') and tokenData['count']
+        lootBoxData = [ (self.__lootBoxes.getBoxInfo(int(tokenName.split(':')[1]))['category'], tokenData['count']) for tokenName, tokenData in viewitems(rewardData.get('tokens', {})) if tokenName.startswith('lootBox') and tokenData['count']
                       ]
         boxesPriority = self.__lootBoxes.getBoxesPriority(self.__eventName)
         lootBoxData.sort(key=lambda d: boxesPriority.get(d[0], len(boxesPriority)), reverse=True)
@@ -125,7 +127,7 @@ class Statistics(object):
 
 
 def _countVehicles(rewardData):
-    return sum(v.get('compensatedNumber', 1) for r in rewardData for v in r.itervalues())
+    return sum(v.get('compensatedNumber', 1) for r in rewardData for v in viewvalues(r))
 
 
 def _count3DStyles(rewardData):
@@ -148,7 +150,7 @@ def _countStyles(rewardData, criteria, customization=None):
 
 
 def _countCrew(rewardData):
-    return sum(cData['count'] for cID, cData in rewardData.iteritems() if cID.startswith('tman_template'))
+    return sum(cData['count'] for cID, cData in viewitems(rewardData) if cID.startswith('tman_template'))
 
 
 def _countCustomizations(rewardData):
@@ -177,12 +179,12 @@ def _countStandardEquipment(rewardData):
 
 @dependency.replace_none_kwargs(itemsCache=IItemsCache)
 def _countItems(rewardData, criteria, itemsCache=None):
-    return sum(itemsCount for itemCD, itemsCount in rewardData.iteritems() if criteria(itemsCache.items.getItemByCD(itemCD)))
+    return sum(itemsCount for itemCD, itemsCount in viewitems(rewardData) if criteria(itemsCache.items.getItemByCD(itemCD)))
 
 
 @dependency.replace_none_kwargs(goodiesCache=IGoodiesCache)
 def _countGoodies(rewardData, criteria, goodiesCache=None):
-    return sum(data.get('count', 0) for goodieID, data in rewardData.iteritems() if criteria(goodiesCache.getGoodie(goodieID)))
+    return sum(data.get('count', 0) for goodieID, data in viewitems(rewardData) if criteria(goodiesCache.getGoodie(goodieID)))
 
 
 def _countDirectives(rewardData):
@@ -210,7 +212,7 @@ def _countMentoringLicense(rewardData):
 
 
 def _countBlueprints(rewardData):
-    return sum(rewardData.itervalues())
+    return sum(viewvalues(rewardData))
 
 
 def _countBattleBonusX5(rewardData):

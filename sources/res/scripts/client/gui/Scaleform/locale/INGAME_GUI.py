@@ -34,6 +34,7 @@ class INGAME_GUI(object):
     PLAYER_ERRORS_CANT_SHOOT_GUN_LOCKED = '#ingame_gui:player_errors/cant_shoot/gun_locked'
     PLAYER_ERRORS_CANT_SHOOT_GUN_OVERHEATED = '#ingame_gui:player_errors/cant_shoot/gun_overheated'
     PLAYER_ERRORS_CANT_SHOOT_LOW_CHARGE_SHOT_BLOCKING = '#ingame_gui:player_errors/cant_shoot/low_charge_shot_blocking'
+    PLAYER_ERRORS_CANT_SHOOT_SELF_HP_RECOVERY_BLOCKING = '#ingame_gui:player_errors/cant_shoot/self_hp_recovery_blocking'
     PLAYER_ERRORS_CANT_SWITCH_ENGINE_DESTROYED = '#ingame_gui:player_errors/cant_switch/engine_destroyed'
     PLAYER_ERRORS_CANT_SWITCH_GUN_DESTROYED = '#ingame_gui:player_errors/cant_switch/gun_destroyed'
     PLAYER_ERRORS_CANT_SWITCH_ONE_SHELL_LEFT = '#ingame_gui:player_errors/cant_switch/one_shell_left'
@@ -243,6 +244,7 @@ class INGAME_GUI(object):
     SHELLS_KINDS_ARMOR_PIERCING_CR = '#ingame_gui:shells_kinds/ARMOR_PIERCING_CR'
     SHELLS_KINDS_PARAMS_HEADER_BUSTLEFEED = '#ingame_gui:shells_kinds/params/header/bustleFeed'
     SHELLS_KINDS_PARAMS_HEADER_LOWCHARGESHOT = '#ingame_gui:shells_kinds/params/header/lowChargeShot'
+    SHELLS_KINDS_PARAMS_HEADER_MENACINGGAZE = '#ingame_gui:shells_kinds/params/header/menacingGaze'
     SHELLS_KINDS_PARAMS_HEADER_SHELLCALIBRATION = '#ingame_gui:shells_kinds/params/header/shellCalibration'
     SHELLS_KINDS_PARAMS_HEADER_SHELLPARAMSSWITCHER = '#ingame_gui:shells_kinds/params/header/shellParamsSwitcher'
     SHELLS_KINDS_PARAMS_DAMAGE = '#ingame_gui:shells_kinds/params/damage'
@@ -663,6 +665,7 @@ class INGAME_GUI(object):
     EFFICIENCYRIBBONS_AIRSTRIKEDMG = '#ingame_gui:efficiencyRibbons/AirstrikeDmg'
     EFFICIENCYRIBBONS_ARTILLERYDMG = '#ingame_gui:efficiencyRibbons/ArtilleryDmg'
     EFFICIENCYRIBBONS_HEALTHADDED = '#ingame_gui:efficiencyRibbons/healthAdded'
+    EFFICIENCYRIBBONS_HEALTHSELFRECOVERED = '#ingame_gui:efficiencyRibbons/healthSelfRecovered'
     EFFICIENCYRIBBONS_DAMAGEBYBATTLESHIP = '#ingame_gui:efficiencyRibbons/damageByBattleship'
     EFFICIENCYRIBBONS_DAMAGEBYDESTROYER = '#ingame_gui:efficiencyRibbons/damageByDestroyer'
     EFFICIENCYRIBBONS_ZONEBLIZZARD = '#ingame_gui:efficiencyRibbons/zoneBlizzard'
@@ -738,6 +741,9 @@ class INGAME_GUI(object):
     PLAYER_MESSAGES_DESTRUCTIBLE_DESTROYED_SELF = '#ingame_gui:player_messages/DESTRUCTIBLE_DESTROYED_SELF'
     PLAYER_MESSAGES_DESTRUCTIBLE_DESTROYED_ALLY = '#ingame_gui:player_messages/DESTRUCTIBLE_DESTROYED_ALLY'
     PLAYER_MESSAGES_DESTRUCTIBLE_DESTROYED_ENEMY = '#ingame_gui:player_messages/DESTRUCTIBLE_DESTROYED_ENEMY'
+    HEALTHSELFRECOVERED_HINT_PRESS = '#ingame_gui:healthSelfRecovered/hint/press'
+    HEALTHSELFRECOVERED_HINT_DESCRIPTION = '#ingame_gui:healthSelfRecovered/hint/description'
+    HEALTHSELFRECOVERED_HINT_NOBINDING = '#ingame_gui:healthSelfRecovered/hint/noBinding'
     SIEGEMODE_HINT_PRESS = '#ingame_gui:siegeMode/hint/press'
     SIEGEMODE_HINT_FORMODE_0 = '#ingame_gui:siegeMode/hint/forMode/0'
     SIEGEMODE_HINT_FORMODE_1 = '#ingame_gui:siegeMode/hint/forMode/1'
@@ -754,6 +760,7 @@ class INGAME_GUI(object):
     SIEGEMODE_HINT_STAGEDJETBOOSTERS = '#ingame_gui:siegeMode/hint/stagedJetBoosters'
     SIEGEMODE_HINT_WHEELEDDASH = '#ingame_gui:siegeMode/hint/wheeledDash'
     SIEGEMODE_HINT_BUSTLEFEED = '#ingame_gui:siegeMode/hint/bustleFeed'
+    SIEGEMODE_HINT_MENACINGGAZE = '#ingame_gui:siegeMode/hint/menacingGaze'
     EFFICIENCYRIBBONS_ENEMYSECTORCAPTURED = '#ingame_gui:efficiencyRibbons/enemySectorCaptured'
     EFFICIENCYRIBBONS_DESTRUCTIBLEDAMAGED = '#ingame_gui:efficiencyRibbons/destructibleDamaged'
     EFFICIENCYRIBBONS_DESTRUCTIBLEDESTROYED = '#ingame_gui:efficiencyRibbons/destructibleDestroyed'
@@ -769,6 +776,7 @@ class INGAME_GUI(object):
     TRAJECTORYVIEW_HINT_NOBINDINGKEY = '#ingame_gui:trajectoryView/hint/noBindingKey'
     TRAJECTORYVIEW_HINT_ALTERNATEMODELEFT = '#ingame_gui:trajectoryView/hint/alternateModeLeft'
     TRAJECTORYVIEW_HINT_ALTERNATEMODERIGHT = '#ingame_gui:trajectoryView/hint/alternateModeRight'
+    MOBILITYRAMMINGMARK_INDICATOR = '#ingame_gui:mobilityRammingMark/indicator'
     STUN_INDICATOR = '#ingame_gui:stun/indicator'
     STUN_SECONDS = '#ingame_gui:stun/seconds'
     SPOTTED_INDICATOR = '#ingame_gui:spotted/indicator'
@@ -987,11 +995,6 @@ class INGAME_GUI(object):
     QUICKREPLY_HINT_TOACKNOWLEDGE = '#ingame_gui:quickReply/hint/toAcknowledge'
     QUICKREPLY_HINT_TOTHANK = '#ingame_gui:quickReply/hint/toThank'
     QUICKREPLY_HINT_TOCOMMEND = '#ingame_gui:quickReply/hint/toCommend'
-    REWARDWINDOW_PIGGYBANK_WINHEADERTEXT = '#ingame_gui:rewardWindow/piggyBank/winHeaderText'
-    REWARDWINDOW_PIGGYBANK_HEADERTEXT = '#ingame_gui:rewardWindow/piggyBank/headerText'
-    REWARDWINDOW_PIGGYBANK_SUBHEADERTEXT = '#ingame_gui:rewardWindow/piggyBank/subHeaderText'
-    REWARDWINDOW_PIGGYBANK_DESCTEXT = '#ingame_gui:rewardWindow/piggyBank/descText'
-    REWARDWINDOW_PIGGYBANK_BTNLABEL = '#ingame_gui:rewardWindow/piggyBank/btnLabel'
     REWARDWINDOW_COMMANDER_MARINA_HEADERTEXT = '#ingame_gui:rewardWindow/commander_marina/headerText'
     REWARDWINDOW_COMMANDER_MARINA_SUBHEADERTEXT = '#ingame_gui:rewardWindow/commander_marina/subHeaderText'
     REWARDWINDOW_COMMANDER_MARINA_DESCTEXT = '#ingame_gui:rewardWindow/commander_marina/descText'
@@ -1209,6 +1212,7 @@ class INGAME_GUI(object):
      EFFICIENCYRIBBONS_AIRSTRIKEDMG,
      EFFICIENCYRIBBONS_ARTILLERYDMG,
      EFFICIENCYRIBBONS_HEALTHADDED,
+     EFFICIENCYRIBBONS_HEALTHSELFRECOVERED,
      EFFICIENCYRIBBONS_DAMAGEBYBATTLESHIP,
      EFFICIENCYRIBBONS_DAMAGEBYDESTROYER,
      EFFICIENCYRIBBONS_ZONEBLIZZARD,
@@ -1276,7 +1280,6 @@ class INGAME_GUI(object):
      REWARDWINDOW_TWITCH37_HEADERTEXT,
      REWARDWINDOW_LOOTBOX_HEADERTEXT,
      REWARDWINDOW_ANNIVERSARY_GA_HEADERTEXT,
-     REWARDWINDOW_PIGGYBANK_HEADERTEXT,
      REWARDWINDOW_COMMANDER_MARINA_HEADERTEXT,
      REWARDWINDOW_COMMANDER_PATRICK_HEADERTEXT)
     REWARDWINDOW_ALL_SUBHEADERTEXT_ENUM = (
@@ -1317,7 +1320,6 @@ class INGAME_GUI(object):
      REWARDWINDOW_TWITCH31_SUBHEADERTEXT,
      REWARDWINDOW_TWITCH32_SUBHEADERTEXT,
      REWARDWINDOW_ANNIVERSARY_GA_SUBHEADERTEXT,
-     REWARDWINDOW_PIGGYBANK_SUBHEADERTEXT,
      REWARDWINDOW_COMMANDER_MARINA_SUBHEADERTEXT,
      REWARDWINDOW_COMMANDER_PATRICK_SUBHEADERTEXT)
     REWARDWINDOW_ALL_BTNLABEL_ENUM = (
@@ -1360,7 +1362,6 @@ class INGAME_GUI(object):
      REWARDWINDOW_TWITCH37_BTNLABEL,
      REWARDWINDOW_LOOTBOX_BTNLABEL,
      REWARDWINDOW_ANNIVERSARY_GA_BTNLABEL,
-     REWARDWINDOW_PIGGYBANK_BTNLABEL,
      REWARDWINDOW_COMMANDER_MARINA_BTNLABEL,
      REWARDWINDOW_COMMANDER_PATRICK_BTNLABEL)
     REWARDWINDOW_ALL_DESCTEXT_ENUM = (
@@ -1407,7 +1408,6 @@ class INGAME_GUI(object):
      REWARDWINDOW_TWITCH37_DESCTEXT,
      REWARDWINDOW_LOOTBOX_DESCTEXT,
      REWARDWINDOW_ANNIVERSARY_GA_DESCTEXT,
-     REWARDWINDOW_PIGGYBANK_DESCTEXT,
      REWARDWINDOW_COMMANDER_MARINA_DESCTEXT,
      REWARDWINDOW_COMMANDER_PATRICK_DESCTEXT)
 

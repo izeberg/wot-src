@@ -3845,15 +3845,12 @@
 				<slot>
 					<slotType>player</slotType>
 					<slotId>33000</slotId>
-					<rayStart>
-						-1.34947 0.995991 0.071838
+					<rayStart>-1.314423 0.959569 0.050413</rayStart>
+					<rayEnd>-1.275106 0.928678 0.050413</rayEnd>
+					<rayUp>
+						0.617804 0.786332 0
 						<!--BW_String-->
-					</rayStart>
-					<rayEnd>
-						-1.1922 0.872427 0.071838
-						<!--BW_String-->
-					</rayEnd>
-					<rayUp>0 1 0</rayUp>
+					</rayUp>
 					<size>
 						0.28
 						<!--BW_String-->
@@ -3864,14 +3861,17 @@
 					<slotId>33001</slotId>
 					<isMirrored>true</isMirrored>
 					<rayStart>
-						1.74403 0.897884 -0.049927
+						1.593729 0.90387 -0.043454
 						<!--BW_String-->
 					</rayStart>
 					<rayEnd>
-						1.34403 0.897884 -0.049927
+						1.543729 0.90387 -0.043454
 						<!--BW_String-->
 					</rayEnd>
-					<rayUp>0 1 0</rayUp>
+					<rayUp>
+						0 1 -0.000346
+						<!--BW_String-->
+					</rayUp>
 					<size>
 						0.28
 						<!--BW_String-->

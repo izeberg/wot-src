@@ -102,6 +102,10 @@ LOOTBOX_MAIN_VIEW = 98
 REPLAY_RECORD_MAP = 99
 USER_MISSION_PLUGIN = 100
 PREBATTLE_HIGHLIGHTS_WINDOW = 101
+HUD_STATE_CONTROLLER = 102
+PET_SYSTEM_PROMO_INFO = 103
+LOOTBOX_SYSTEM_FORMATTER = 104
+DYNAMIC_VEHICLE_HUB_PRESENTERS = 105
 
 class ProxyInjection(object):
 
@@ -952,6 +956,19 @@ def collectHitDirectionController(guiType, defaultHitDirectionType, defaultHitDi
     return __collectEM.handleEvent((HIT_DIRECTION_CONTROLLER, guiType), ctx={}).get(guiType, defaultValue)
 
 
+def registerHudStateController(guiType, controllerType):
+
+    def onCollect(ctx):
+        ctx['controllerType'] = controllerType
+
+    __collectEM.addListener((HUD_STATE_CONTROLLER, guiType), onCollect)
+
+
+def collectHudStateController(guiType, defaultControllerType):
+    return __collectEM.handleEvent((
+     HUD_STATE_CONTROLLER, guiType), ctx={}).get('controllerType', defaultControllerType)
+
+
 def registerCustomizationHangarDecorator(handler):
 
     def onCollect(ctx):
@@ -1450,6 +1467,18 @@ def collectLootBoxMainView():
     return __collectEM.handleEvent(LOOTBOX_MAIN_VIEW, {'lootBoxMainView': []})['lootBoxMainView']
 
 
+def registerLootBoxSystemFormatter(validator, formatter):
+
+    def onCollect(ctx):
+        ctx['lootBoxSystemAchievesFormatter'].append((validator, formatter))
+
+    __collectEM.addListener(LOOTBOX_SYSTEM_FORMATTER, onCollect)
+
+
+def collectLootBoxSystemFormatter():
+    return __collectEM.handleEvent(LOOTBOX_SYSTEM_FORMATTER, {'lootBoxSystemAchievesFormatter': []})['lootBoxSystemAchievesFormatter']
+
+
 def registerReplayRecordMap(recordMap):
 
     def onCollect(ctx):
@@ -1472,3 +1501,27 @@ def registerUserMissionPlugins(plugin):
 
 def collectUserMissionPlugins():
     return __collectEM.handleEvent(USER_MISSION_PLUGIN, {'userMissionPlugins': []})['userMissionPlugins']
+
+
+def registerDynamicPetPromoInfoPresenters(accessor, presenter):
+
+    def onCollect(ctx):
+        ctx['dynamicPetPromoInfoPresenters'][accessor] = presenter
+
+    __collectEM.addListener(PET_SYSTEM_PROMO_INFO, onCollect)
+
+
+def collectDynamicPetPromoInfoPresenters():
+    return __collectEM.handleEvent(PET_SYSTEM_PROMO_INFO, {'dynamicPetPromoInfoPresenters': {}})['dynamicPetPromoInfoPresenters']
+
+
+def registerDynamicVehicleHubPresenters(accessor, presenter):
+
+    def onCollect(ctx):
+        ctx['dynamicVehicleHubPresenters'][accessor] = presenter
+
+    __collectEM.addListener(DYNAMIC_VEHICLE_HUB_PRESENTERS, onCollect)
+
+
+def collectDynamicVehicleHubPresenters():
+    return __collectEM.handleEvent(DYNAMIC_VEHICLE_HUB_PRESENTERS, {'dynamicVehicleHubPresenters': {}})['dynamicVehicleHubPresenters']

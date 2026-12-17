@@ -69,6 +69,8 @@ class EffectsController(CallbackDelayer):
 
     def __removeGameObjects(self):
         for go in self.gameObjects:
+            if not go.valid:
+                continue
             _logger.info('[EffectsController] Remove - %s', go)
             go.destroy()
 

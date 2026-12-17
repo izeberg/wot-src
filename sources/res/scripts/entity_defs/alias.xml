@@ -7,6 +7,7 @@
 	<EXTRA_ID>UINT8</EXTRA_ID>
 	<VEH_TYPE_CD>UINT32</VEH_TYPE_CD>
 	<ARENA_UNIQUE_ID>UINT64</ARENA_UNIQUE_ID>
+	<CLUSTER_ID>UINT16</CLUSTER_ID>
 	<NETWORK_ID>UINT32</NETWORK_ID>
 	<PERK_EFFECTS>
 		FIXED_DICT
@@ -3575,6 +3576,27 @@
 			</endTime>
 		</Properties>
 	</PHASED_MODE_WITH_PROGRESS_STATUS>
+	<SELF_HP_RECOVERY_STATUS>
+		FIXED_DICT
+		<AllowNone>true</AllowNone>
+		<Properties>
+			<state>
+				<Type>UINT8</Type>
+			</state>
+			<baseTime>
+				<Type>FLOAT32</Type>
+			</baseTime>
+			<endTime>
+				<Type>FLOAT32</Type>
+			</endTime>
+			<usageCount>
+				<Type>UINT8</Type>
+			</usageCount>
+			<interruptReason>
+				<Type>UINT8</Type>
+			</interruptReason>
+		</Properties>
+	</SELF_HP_RECOVERY_STATUS>
 	<WHEELED_DASH_STATUS>
 		FIXED_DICT
 		<AllowNone>true</AllowNone>
@@ -3619,6 +3641,31 @@
 			</aimLevelBonus>
 		</Properties>
 	</ACCURACY_STACKS_STATE>
+	<MOBILITY_RAMMING_STATUS>
+		FIXED_DICT
+		<Properties>
+			<isActive>
+				<Type>BOOL</Type>
+			</isActive>
+		</Properties>
+	</MOBILITY_RAMMING_STATUS>
+	<MOBILITY_RAMMING_ABILITY_INFO>
+		FIXED_DICT
+		<Properties>
+			<curEnergy>
+				<Type>FLOAT32</Type>
+			</curEnergy>
+			<timeInterval>
+				<Type>TIME_INTERVAL</Type>
+			</timeInterval>
+			<isDisabled>
+				<Type>BOOL</Type>
+			</isDisabled>
+			<energySource>
+				<Type>UINT8</Type>
+			</energySource>
+		</Properties>
+	</MOBILITY_RAMMING_ABILITY_INFO>
 	<SUPPORT_WEAPON_STATUS>
 		FIXED_DICT
 		<AllowNone>true</AllowNone>
@@ -4054,4 +4101,65 @@
 			</stage>
 		</Properties>
 	</SIGHT_POINTER_ABILITY_INFO>
+	<MENACING_GAZE_ABILITY_STATUS>
+		FIXED_DICT
+		<AllowNone>true</AllowNone>
+		<Properties>
+			<status>
+				<Type>UINT8</Type>
+			</status>
+			<baseTime>
+				<Type>FLOAT32</Type>
+			</baseTime>
+			<endTime>
+				<Type>FLOAT32</Type>
+			</endTime>
+		</Properties>
+	</MENACING_GAZE_ABILITY_STATUS>
+	<MENACING_GAZE_MARK_INFO>
+		FIXED_DICT
+		<AllowNone>true</AllowNone>
+		<Properties>
+			<stateID>
+				<Type>UINT8</Type>
+			</stateID>
+			<targetID>
+				<Type>OBJECT_ID</Type>
+			</targetID>
+			<stage>
+				<Type>UINT8</Type>
+			</stage>
+			<baseTime>
+				<Type>FLOAT32</Type>
+			</baseTime>
+			<endTime>
+				<Type>FLOAT32</Type>
+			</endTime>
+			<stageProgressSnapshot>
+				<Type>FLOAT32</Type>
+			</stageProgressSnapshot>
+		</Properties>
+	</MENACING_GAZE_MARK_INFO>
+	<REPLACEABLE_STACKS_STATE>
+		FIXED_DICT
+		<Properties>
+			<damageStacks>
+				<Type>UINT8</Type>
+			</damageStacks>
+			<penetrationStacks>
+				<Type>UINT8</Type>
+			</penetrationStacks>
+		</Properties>
+	</REPLACEABLE_STACKS_STATE>
+	<BATTLE_MEDAL>
+		FIXED_DICT
+		<Properties>
+			<achievementId>
+				<Type>UINT16</Type>
+			</achievementId>
+			<medalClass>
+				<Type>UINT8</Type>
+			</medalClass>
+		</Properties>
+	</BATTLE_MEDAL>
 </root>

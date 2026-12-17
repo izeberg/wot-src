@@ -172,12 +172,6 @@ package net.wg.gui.battle.views.minimap
          }
       }
       
-      override public function as_setVisible(param1:Boolean) : void
-      {
-         this.visible = param1;
-         dispatchEvent(new MinimapEvent(MinimapEvent.VISIBILITY_CHANGED));
-      }
-      
       override public function as_updateHintPanelData(param1:Boolean, param2:Boolean) : void
       {
          this.updateIntenalHintPanelData(param1,param2);

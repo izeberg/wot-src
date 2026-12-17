@@ -83577,70 +83577,60 @@
 				<!--BW_String-->
 			</add_variation>
 			<ground>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_snp>
 			</ground>
 			<dirt>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_snp>
 			</dirt>
 			<oil>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_snp>
 			</oil>
 			<stone>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</stone>
 			<wood>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</wood>
 			<metal>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</metal>
 			<snow>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</snow>
 			<sand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</sand>
 			<water>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryPrep_groundHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</water>
 			<blacksand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/blacksandHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/blacksandHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
@@ -83963,70 +83953,60 @@
 				<!--BW_String-->
 			</add_variation>
 			<ground>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_snp.vfx</effect_explosion_snp>
 			</ground>
 			<dirt>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_dirtHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_dirtHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_dirtHit_add.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_dirtHit_snp.vfx</effect_explosion_snp>
 			</dirt>
 			<oil>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_oilHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_oilHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_oilHit_add.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_oilHit_snp.vfx</effect_explosion_snp>
 			</oil>
 			<stone>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_stoneHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_stoneHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_stoneHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_stoneHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</stone>
 			<wood>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</wood>
 			<metal>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</metal>
 			<snow>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_snowHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_snowHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_snowHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_snowHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</snow>
 			<sand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_sandHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</sand>
 			<water>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_smoke>
 			</water>
 			<blacksand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/blacksandHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/blacksandHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
@@ -84346,70 +84326,60 @@
 				<!--BW_String-->
 			</add_variation>
 			<ground>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</ground>
 			<dirt>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_dirtHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_dirtHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_dirtHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_dirtHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</dirt>
 			<oil>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_oilHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_oilHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_oilHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_oilHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</oil>
 			<stone>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_stoneHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_stoneHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_stoneHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_stoneHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</stone>
 			<wood>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</wood>
 			<metal>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</metal>
 			<snow>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_snowHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_snowHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_snowHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_snowHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</snow>
 			<sand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_sandHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</sand>
 			<water>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_waterHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_waterHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_waterHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_waterHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_waterHit.vfx</effect_smoke>
 			</water>
 			<blacksand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_snp.vfx</effect_explosion_snp>
@@ -84734,70 +84704,60 @@
 				<!--BW_String-->
 			</add_variation>
 			<ground>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_snp.vfx</effect_explosion_snp>
 			</ground>
 			<dirt>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_dirtHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_dirtHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_dirtHit_add.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_dirtHit_snp.vfx</effect_explosion_snp>
 			</dirt>
 			<oil>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_oilHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_oilHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_oilHit_add.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_oilHit_snp.vfx</effect_explosion_snp>
 			</oil>
 			<stone>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_stoneHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_stoneHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_stoneHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_stoneHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</stone>
 			<wood>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</wood>
 			<metal>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</metal>
 			<snow>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_snowHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_snowHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_snowHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_snowHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</snow>
 			<sand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_sandHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</sand>
 			<water>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_smoke>
 			</water>
 			<blacksand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/blacksandHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/blacksandHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
@@ -85114,70 +85074,60 @@
 				<!--BW_String-->
 			</add_variation>
 			<ground>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</ground>
 			<dirt>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_dirtHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_dirtHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_dirtHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_dirtHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</dirt>
 			<oil>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_oilHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_oilHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_oilHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_oilHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</oil>
 			<stone>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_stoneHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_stoneHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_stoneHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_stoneHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</stone>
 			<wood>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</wood>
 			<metal>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</metal>
 			<snow>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_snowHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_snowHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_snowHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_snowHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</snow>
 			<sand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_sandHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_sandHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</sand>
 			<water>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_waterHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_waterHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_waterHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_waterHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_waterHit.vfx</effect_smoke>
 			</water>
 			<blacksand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/airstrike_groundHit_snp.vfx</effect_explosion_snp>
@@ -97641,70 +97591,60 @@
 			<smoke_variation>0</smoke_variation>
 			<add_variation>0</add_variation>
 			<ground>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/groundHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/groundHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Shells_Eff/groundHit_HE_4.vfx</effect_explosion_snp>
 			</ground>
 			<dirt>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/dirtHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/dirtHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Shells_Eff/dirtHit_HE_4.vfx</effect_explosion_snp>
 			</dirt>
 			<oil>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/oilHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/oilHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Shells_Eff/oilHit_HE_4.vfx</effect_explosion_snp>
 			</oil>
 			<stone>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/stoneHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/stoneHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Shells_Eff/stoneHit_HE_4.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</stone>
 			<wood>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/woodHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/woodHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Shells_Eff/woodHit_HE_4.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</wood>
 			<metal>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/stoneHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/stoneHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Shells_Eff/stoneHit_HE_4.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</metal>
 			<snow>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/snowHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/snowHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Shells_Eff/snowHit_HE_4.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</snow>
 			<sand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/sandHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/sandHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Shells_Eff/sandHit_HE_4.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</sand>
 			<water>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/waterHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/waterHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Shells_Eff/waterHit_HE_4.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</water>
 			<blacksand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/blacksandHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/blacksandHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Shells_Eff/blacksandHit_HE_4.vfx</effect_explosion_snp>
@@ -98018,70 +97958,60 @@
 			<smoke_variation>0</smoke_variation>
 			<add_variation>0</add_variation>
 			<ground>
-				<effect_explosion_fwd>particles/content_forward/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_snp>
 			</ground>
 			<dirt>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_dirtHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_dirtHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_dirtHit.vfx</effect_explosion_snp>
 			</dirt>
 			<oil>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_oilHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_oilHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_oilHit.vfx</effect_explosion_snp>
 			</oil>
 			<stone>
-				<effect_explosion_fwd>particles/content_forward/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</stone>
 			<wood>
-				<effect_explosion_fwd>particles/content_forward/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</wood>
 			<metal>
-				<effect_explosion_fwd>particles/content_forward/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</metal>
 			<snow>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_snowHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_snowHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_snowHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</snow>
 			<sand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</sand>
 			<water>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
 			</water>
 			<blacksand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Environment/Storymode/ability_battleship_strike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Null.vfx</effect_smoke>
@@ -98395,70 +98325,60 @@
 			<smoke_variation>0</smoke_variation>
 			<add_variation>1</add_variation>
 			<ground>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_snp.vfx</effect_explosion_snp>
 			</ground>
 			<dirt>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_dirtHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_dirtHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_dirtHit_add.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_dirtHit_snp.vfx</effect_explosion_snp>
 			</dirt>
 			<oil>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_oilHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_oilHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_oilHit_add.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_oilHit_snp.vfx</effect_explosion_snp>
 			</oil>
 			<stone>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_stoneHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_stoneHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_stoneHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_stoneHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</stone>
 			<wood>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</wood>
 			<metal>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_groundHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</metal>
 			<snow>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_snowHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_snowHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_snowHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_snowHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</snow>
 			<sand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_sandHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_sandHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>
 			</sand>
 			<water>
-				<effect_explosion_fwd>particles/content_forward/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit_add.vfx</effect_explosion_add>
 				<effect_explosion_snp>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit_snp.vfx</effect_explosion_snp>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/artilleryStrike_waterHit.vfx</effect_smoke>
 			</water>
 			<blacksand>
-				<effect_explosion_fwd>particles/content_forward/PFX/Shells_Eff/blacksandHit_HE_4.vfx</effect_explosion_fwd>
 				<effect_explosion>particles/content_deferred/PFX/Shells_Eff/blacksandHit_HE_4.vfx</effect_explosion>
 				<effect_explosion_add>particles/content_deferred/PFX/Null.vfx</effect_explosion_add>
 				<effect_smoke>particles/content_deferred/PFX/Strike_Eff/airstrike_smoke.vfx</effect_smoke>

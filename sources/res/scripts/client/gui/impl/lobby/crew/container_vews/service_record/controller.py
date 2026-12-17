@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from Event import Event
 from gui.impl.lobby.crew.container_vews.common.base_personal_case_controller import BasePersonalCaseController

@@ -1,14 +1,17 @@
 from __future__ import absolute_import
-from typing import Tuple, List, Optional, TYPE_CHECKING
+import typing
 from enum import Enum
 from gui.shared.items_parameters import params_helper
-from items.vehicle_mechanics_types import VehicleMechanicKeys
 from items.utils import getVehicleDescriptorWithoutMechanic
-from vehicles.mechanics.mechanic_helpers import hasVehicleDescrMechanic
-if TYPE_CHECKING:
+from items.vehicle_mechanics_types import VehicleMechanicKeys
+from vehicles.mechanics.mechanic_helpers import getVehicleDescrMechanicParams, hasVehicleDescrMechanic
+if typing.TYPE_CHECKING:
+    from typing import Any, Callable, Dict, List, Optional, Tuple
+    from gui.shared.gui_items.Vehicle import Vehicle
     from gui.shared.gui_items.vehicle_modules import Shell
+    from items.components.shared_components import ReplaceableStacksParams
     from items.vehicle_mechanics_types import VehicleMechanicKey
-    from items.vehicles import VehicleDescr
+    from items.vehicles import VehicleDescriptor
 
 class ShellMechanicState(int, Enum):
     UNDEFINED = 0
@@ -77,7 +80,37 @@ def _getBustleFeedParams(shell, vehicle):
     return params
 
 
+def _getMenacingGazeParams(shell, vehicle):
+    baseParams = params_helper.getParameters(shell, vehicle.descriptor)
+    boostedParams = dict(baseParams)
+    stageDamages = baseParams.get('menacingGazeStageDamages')
+    if stageDamages:
+        minDamage, maxDamage = min(stageDamages), max(stageDamages)
+        boostedParams['avgDamage'] = [minDamage] if minDamage == maxDamage else [minDamage, maxDamage]
+    return [
+     (
+      ShellMechanicState.OFF, baseParams),
+     (
+      ShellMechanicState.ON, boostedParams)]
+
+
+def _getReplaceableStacksParams(shell, vehicle):
+    baseParams = params_helper.getParameters(shell, vehicle.descriptor)
+    boostedParams = dict(baseParams)
+    mechanicParams = getVehicleDescrMechanicParams(vehicle.descriptor, VehicleMechanicKeys.REPLACEABLE_STACKS)
+    if mechanicParams is not None:
+        boostedParams['avgDamage'] += mechanicParams.maxStacks * mechanicParams.damageBonus
+        boostedParams['avgPiercingPower'] += mechanicParams.maxStacks * mechanicParams.penetrationBonus
+    return [
+     (
+      ShellMechanicState.OFF, baseParams),
+     (
+      ShellMechanicState.ON, boostedParams)]
+
+
 _MECHANICS_PARAMS_HANDLERS = {VehicleMechanicKeys.LOW_CHARGE_SHOT: _getLowChargeParams, 
    VehicleMechanicKeys.SHELL_PARAMS_SWITCHER: _getSwitchedParams, 
    VehicleMechanicKeys.SHELL_CALIBRATION: _getShellCalibrationParams, 
-   VehicleMechanicKeys.BUSTLE_FEED: _getBustleFeedParams}
+   VehicleMechanicKeys.BUSTLE_FEED: _getBustleFeedParams, 
+   VehicleMechanicKeys.MENACING_GAZE: _getMenacingGazeParams, 
+   VehicleMechanicKeys.REPLACEABLE_STACKS: _getReplaceableStacksParams}

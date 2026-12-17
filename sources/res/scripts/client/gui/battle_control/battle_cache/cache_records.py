@@ -13,6 +13,7 @@ class _Relations(CONST_CONTAINER):
     FRIEND = 1
     IGNORED = 2
     TMP_IGNORED = 4
+    MUTED = 8
 
 
 _MODULE_LIST_SIZE_FORMAT = '<B'
@@ -161,6 +162,15 @@ class RelationsCacheRecord(AbstractCacheRecord):
 
     def isTmpIgnored(self, vehicleID):
         return self.__checkRelation(vehicleID, _Relations.TMP_IGNORED)
+
+    def addMuted(self, vehicleID):
+        return self.__addRelation(vehicleID, _Relations.MUTED)
+
+    def removeMuted(self, vehicleID):
+        return self.__removeRelation(vehicleID, _Relations.MUTED)
+
+    def isMuted(self, vehicleID):
+        return self.__checkRelation(vehicleID, _Relations.MUTED)
 
     def __addRelation(self, vehicleID, relationID):
         if not self.__relations[vehicleID] & relationID:

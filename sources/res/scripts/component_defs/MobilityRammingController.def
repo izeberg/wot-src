@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<Properties>
+		<status>
+			<Type>MOBILITY_RAMMING_STATUS</Type>
+			<Flags>ALL_CLIENTS</Flags>
+		</status>
+		<abilityInfo>
+			<Type>MOBILITY_RAMMING_ABILITY_INFO</Type>
+			<Flags>ALL_CLIENTS</Flags>
+			<DetailLevel>MY_VEHICLE</DetailLevel>
+		</abilityInfo>
+	</Properties>
+	<CellMethods>
+		<tryActivate>
+			<Exposed>OWN_CLIENT</Exposed>
+		</tryActivate>
+	</CellMethods>
+	<ClientMethods>
+		<onRammed>
+			<Args>
+				<ramPoint>VECTOR3</ramPoint>
+			</Args>
+		</onRammed>
+	</ClientMethods>
+	<ofEntity>
+		<Vehicle/>
+	</ofEntity>
+	<DefaultKeyName>mobilityRammingController</DefaultKeyName>
+</root>

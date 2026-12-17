@@ -20,3 +20,4 @@ class LS_BATTLE_EFFICIENCY_TYPES(object):
     LS_HEAL_SITUATIONAL = 'lsHealSituational'
     LS_NITRO_ACTIVATED = 'lsNitroActivated'
     LS_EXTRA_DAMAGE_SITUATIONAL = 'lsExtraDamageSituational'
+    LS_PASSIVE_REFLECT = 'lsPassiveReflect'

@@ -19,6 +19,7 @@ from gui.shared.items_cache import CACHE_SYNC_REASON
 from helpers import dependency
 from items.components.c11n_constants import ApplyArea, AttachmentType
 from skeletons.account_helpers.settings_core import ISettingsCore
+from skeletons.gui.game_control import IHangarGuiController
 from skeletons.gui.shared import IItemsCache
 from skeletons.gui.shared.gui_items import IGuiItemsFactory
 from skeletons.gui.turret_gun_angles import ITurretAndGunAngles
@@ -99,6 +100,7 @@ class HangarVehicleAppearance(PrefabLoader):
     settingsCore = dependency.descriptor(ISettingsCore)
     turretAndGunAngles = dependency.descriptor(ITurretAndGunAngles)
     customizationService = dependency.descriptor(ICustomizationService)
+    hangarGuiController = dependency.descriptor(IHangarGuiController)
     collisions = property(lambda self: self.__collisions)
 
     @property
@@ -530,6 +532,10 @@ class HangarVehicleAppearance(PrefabLoader):
                 _logger.error('Failed to get base vehicle outfit. VehicleDescriptor is None.')
                 outfit = self.itemsFactory.createOutfit()
             return outfit
+        if vDesc is not None:
+            modeOutfit = self.hangarGuiController.currentGuiProvider.getHangarVehicleOutfit(vDesc)
+            if modeOutfit is not None:
+                return modeOutfit
         vehicle = g_currentVehicle.item
         season = g_tankActiveCamouflage.get(vehicle.intCD, vehicle.getAnyOutfitSeason())
         g_tankActiveCamouflage[vehicle.intCD] = season
@@ -931,14 +937,14 @@ class HangarVehicleAppearance(PrefabLoader):
             slotsByIdMap.update(camouflages.createSlotMap(self.__vDesc, SLOT_TYPE_TO_ANCHOR_TYPE_MAP[itemType]))
 
         for prevAttachment in prevAttachments:
-            if prevAttachment not in self.__attachments:
+            if not prevAttachment.hidden and prevAttachment not in self.__attachments:
                 slotGO = hierarchy.findFirstNodeByName(self.gameObject, prevAttachment.slotName)
                 childrenGO = hierarchy.getDirectChildren(slotGO)
                 for child in childrenGO:
                     queue.removeGameObject(child)
 
         for attachment in self.__attachments:
-            if attachment not in prevAttachments:
+            if not attachment.hidden and attachment not in prevAttachments:
                 slotGO = hierarchy.findFirstNodeByName(self.gameObject, attachment.slotName)
                 loadedCallback = partial(self.__onAttachmentLoaded, attachment)
                 if attachment.isHanger:

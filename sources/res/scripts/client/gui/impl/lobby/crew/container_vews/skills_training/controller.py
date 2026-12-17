@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import viewvalues
 from BWUtil import AsyncReturn
 import BigWorld
 from gui.impl.dialogs.dialogs import showSkillsTrainingConfirmDialog
@@ -53,7 +55,7 @@ class SkillsTrainingInteractionController(InteractionController):
         highlightedSkills = []
         if any(skill.name == skillId and skill.level == MAX_SKILL_LEVEL for skill in self.context.tankman.skills):
             highlightedSkills.append(skillId)
-        for _, bonusSkills in self.context.tankman.bonusSkills.iteritems():
+        for bonusSkills in viewvalues(self.context.tankman.bonusSkills):
             if any(skill.name == skillId and skill.level == MAX_SKILL_LEVEL for skill in bonusSkills if skill):
                 highlightedSkills.append(skillId)
 

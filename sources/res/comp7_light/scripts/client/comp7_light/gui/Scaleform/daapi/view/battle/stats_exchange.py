@@ -6,6 +6,7 @@ from comp7_core.gui.battle_control.arena_info.arena_vos import Comp7CoreKeys
 from comp7_core.gui.comp7_core_constants import BATTLE_CTRL_ID
 from comp7_light.gui.battle_control.arena_info import vos_collections
 from constants import ROLE_TYPE_TO_LABEL
+from gui import GUI_SETTINGS
 from gui.Scaleform.daapi.view.battle.classic.stats_exchange import DynamicVehicleStatsComponent
 from gui.Scaleform.daapi.view.battle.shared.points_of_interest.stats_exchange import PointsOfInterestStatsController
 from gui.Scaleform.daapi.view.battle.shared.stats_exchange import broker, createExchangeBroker, vehicle
@@ -82,6 +83,7 @@ class Comp7LightStatisticsDataController(Comp7BattleStatisticDataControllerMeta)
         if voipMgr is not None:
             voipMgr.onChannelAvailable += self.__onChannelUpdated
             voipMgr.onChannelLost += self.__onChannelUpdated
+            voipMgr.onBattlePlayerSpeaking += self.__onBattlePlayerSpeaking
         return
 
     def stopControl(self):
@@ -89,6 +91,7 @@ class Comp7LightStatisticsDataController(Comp7BattleStatisticDataControllerMeta)
         if voipMgr is not None:
             voipMgr.onChannelAvailable -= self.__onChannelUpdated
             voipMgr.onChannelLost -= self.__onChannelUpdated
+            voipMgr.onBattlePlayerSpeaking -= self.__onBattlePlayerSpeaking
         if self.__poiStatsController is not None:
             self.__poiStatsController.stopControl()
             self.__poiStatsController = None
@@ -97,3 +100,7 @@ class Comp7LightStatisticsDataController(Comp7BattleStatisticDataControllerMeta)
 
     def __onChannelUpdated(self, *_, **__):
         self.invalidateVehiclesInfo(self.sessionProvider.getArenaDP())
+
+    def __onBattlePlayerSpeaking(self, vehicleID, isSpeaking):
+        if GUI_SETTINGS.voiceChat:
+            self.as_setSpeakingByVehicleIDS(vehicleID, bool(isSpeaking))

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf.view.array import fillViewModelsArray
 from gui.impl.gen.view_models.views.lobby.tank_setup.dialogs.sub_views.current_balance_model import CurrentBalanceModel
 

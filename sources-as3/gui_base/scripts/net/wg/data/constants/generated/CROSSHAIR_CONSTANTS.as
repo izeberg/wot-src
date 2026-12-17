@@ -26,6 +26,10 @@ package net.wg.data.constants.generated
       public static const NET_SEPARATOR_TYPE_SHORT:String = "short";
       
       public static const NET_SEPARATOR_TYPE_EMPTY:String = "empty";
+      
+      public static const ALT_ZOOM_POSITION_DEFAULT:int = 0;
+      
+      public static const ALT_ZOOM_POSITION_REPLACEABLE_STACKS:int = 1;
        
       
       public function CROSSHAIR_CONSTANTS()

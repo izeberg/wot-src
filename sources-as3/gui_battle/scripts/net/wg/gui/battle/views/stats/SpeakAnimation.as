@@ -1,5 +1,6 @@
 package net.wg.gui.battle.views.stats
 {
+   import flash.display.DisplayObject;
    import flash.display.MovieClip;
    import net.wg.infrastructure.interfaces.entity.IDisposable;
    
@@ -53,9 +54,13 @@ package net.wg.gui.battle.views.stats
             this.waveAnimationMC.play();
             gotoAndPlay(FRAME_SHOW);
          }
-         else
+         else if(this.isShown())
          {
             gotoAndPlay(FRAME_HIDE);
+         }
+         else
+         {
+            gotoAndStop(totalFrames);
          }
       }
       
@@ -78,6 +83,24 @@ package net.wg.gui.battle.views.stats
       public function isDisposed() : Boolean
       {
          return this._disposed;
+      }
+      
+      private function isShown() : Boolean
+      {
+         if(!stage)
+         {
+            return false;
+         }
+         var _loc1_:DisplayObject = this;
+         while(_loc1_)
+         {
+            if(!_loc1_.visible)
+            {
+               return false;
+            }
+            _loc1_ = _loc1_.parent;
+         }
+         return true;
       }
    }
 }

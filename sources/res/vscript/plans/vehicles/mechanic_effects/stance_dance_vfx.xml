@@ -1559,6 +1559,10 @@
 				</params>
 			</block>
 			<block>
+				<class>If</class>
+				<id>If_53</id>
+			</block>
+			<block>
 				<class>Macro</class>
 				<id>Macro_91</id>
 				<params>
@@ -1566,6 +1570,22 @@
 						StopSounds
 						<name>Macro Name</name>
 						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>CompareIntegers</class>
+				<id>CompareIntegers_12</id>
+			</block>
+			<block>
+				<class>GetVariable</class>
+				<id>GetVariable_123</id>
+				<buddy>Variable_23</buddy>
+				<params>
+					<param>
+						BoolT
+						<name>Variable Type</name>
+						<type>TypeT</type>
 					</param>
 				</params>
 			</block>
@@ -2395,10 +2415,10 @@
 				<output>out</output>
 			</connection>
 			<connection>
-				<from>OnVehiclePassengerInfo_1</from>
+				<from>If_53</from>
 				<input>input</input>
 				<to>SetVariable_22</to>
-				<output>onVehicleInfoUpdate</output>
+				<output>false</output>
 			</connection>
 			<connection>
 				<from>OnVehiclePassengerInfo_1</from>
@@ -2425,10 +2445,34 @@
 				<output>out</output>
 			</connection>
 			<connection>
+				<from>OnVehiclePassengerInfo_1</from>
+				<input>input</input>
+				<to>If_53</to>
+				<output>onVehicleInfoUpdate</output>
+			</connection>
+			<connection>
+				<from>CompareIntegers_12</from>
+				<input>value</input>
+				<to>If_53</to>
+				<output>equal</output>
+			</connection>
+			<connection>
 				<from>Sequence_26</from>
 				<input>in</input>
 				<to>Macro_91</to>
 				<output>o2</output>
+			</connection>
+			<connection>
+				<from>GetVariable_123</from>
+				<input>a</input>
+				<to>CompareIntegers_12</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>OnVehiclePassengerInfo_1</from>
+				<input>b</input>
+				<to>CompareIntegers_12</to>
+				<output>isCurrentVehicle</output>
 			</connection>
 			<connection>
 				<from>Macro_44</from>

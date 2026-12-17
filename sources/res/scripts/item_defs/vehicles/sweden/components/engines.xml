@@ -53,6 +53,7 @@
 		<MTU_MB_833_Huggorm>56</MTU_MB_833_Huggorm>
 		<Volvo_SFA_12_Ambassador>57</Volvo_SFA_12_Ambassador>
 		<Volvo_SFA_12B>58</Volvo_SFA_12B>
+		<Volvo_Penta_TD_120_A>59</Volvo_Penta_TD_120_A>
 		<Volvo_SFA_12A>60</Volvo_SFA_12A>
 		<Motoraggregat_3_FL>501</Motoraggregat_3_FL>
 		<_2_st_Scania_DS14>52</_2_st_Scania_DS14>
@@ -879,6 +880,26 @@
 			<rpm_min>248</rpm_min>
 			<rpm_max>2202</rpm_max>
 		</Volvo_TD_120V>
+		<Volvo_Penta_TD_120_A>
+			<userString>#sweden_vehicles:Volvo_Penta_TD_120_A</userString>
+			<tags>diesel</tags>
+			<level>9</level>
+			<price>90000</price>
+			<notInShop>true</notInShop>
+			<wwsoundPC>eng_Hetzer_pc</wwsoundPC>
+			<wwsoundNPC>eng_Hetzer_npc</wwsoundNPC>
+			<power>330</power>
+			<weight>1300</weight>
+			<maxHealth>310</maxHealth>
+			<maxRegenHealth>155</maxRegenHealth>
+			<repairCost>9</repairCost>
+			<fireStartingChance>
+				0.15
+				<!--BW_String-->
+			</fireStartingChance>
+			<rpm_min>253</rpm_min>
+			<rpm_max>2193</rpm_max>
+		</Volvo_Penta_TD_120_A>
 		<Motoraggregat_1S>
 			<userString>#sweden_vehicles:Motoraggregat_1S</userString>
 			<tags>diesel</tags>

@@ -1,5 +1,7 @@
+from __future__ import absolute_import
 from collections import OrderedDict
 from copy import copy
+from future.utils import listvalues
 from typing import TYPE_CHECKING
 from CurrentVehicle import g_currentVehicle
 from account_helpers.AccountSettings import EasyTankEquip
@@ -9,6 +11,7 @@ from gui.impl.lobby.easy_tank_equip.data_providers.base_data_provider import Bas
 from gui.shared.gui_items.gui_item_economics import ITEM_PRICE_ZERO
 from gui.shared.items_parameters import getShellsLoadSize
 from helpers import dependency
+from math_common import round_py2_style_int
 from skeletons.gui.game_control import IEasyTankEquipController
 if TYPE_CHECKING:
     from typing import List, Optional, Dict
@@ -54,7 +57,7 @@ class ShellsDataProvider(BaseDataProvider):
         return
 
     def setValuesFromCurrentPreset(self):
-        shells = self.__shellsPresets.values()[self.currentPresetIndex]
+        shells = self.__getCurrentPresetShells()
         self.vehicle.shells.setLayout(*shells)
         self.vehicle.shells.setInstalled(*shells)
 
@@ -73,22 +76,25 @@ class ShellsDataProvider(BaseDataProvider):
         self.currentPresetIndex = presetIndex
 
     def swapSlots(self, firstSlot, secondSlot):
-        presetItems = self.__shellsPresets.values()[self.currentPresetIndex]
+        presetItems = self.__getCurrentPresetShells()
         presetItems[firstSlot], presetItems[secondSlot] = presetItems[secondSlot], presetItems[firstSlot]
         self.presets = self.__getPresetsInfo()
 
     def getCurrentPresetItemsIds(self):
         if self.isProposalDisabled():
             return []
-        return [ shell.intCD for shell in self.__shellsPresets.values()[self.currentPresetIndex] ]
+        return [ shell.intCD for shell in self.__getCurrentPresetShells() ]
 
     def saveAccountSettings(self):
         setEasyTankEquipSetting(EasyTankEquip.SHELLS_CARD_SELECTED_PRESET_INDEX, self.currentPresetIndex)
 
     def _getPresetDataForApplying(self):
         data = super(ShellsDataProvider, self)._getPresetDataForApplying()
-        data.update({'shells': self.__shellsPresets.values()[self.currentPresetIndex]})
+        data.update({'shells': self.__getCurrentPresetShells()})
         return data
+
+    def __getCurrentPresetShells(self):
+        return listvalues(self.__shellsPresets)[self.currentPresetIndex]
 
     def __getPresetsInfo(self):
         return [ self.__getShellsPresetInfo(presetType, items) for presetType, items in self.__shellsPresets.items()
@@ -123,7 +129,7 @@ class ShellsDataProvider(BaseDataProvider):
     def __getAdvancedShells(self, shells, clipSize):
         if len(shells) <= 1 or shells[1].count != 0:
             return None
-        diff = int(round(shells[0].count * self.__easyTankEquipCtrl.config.ammunitionReductionFactor))
+        diff = round_py2_style_int(shells[0].count * self.__easyTankEquipCtrl.config.ammunitionReductionFactor)
         if diff == 0:
             return None
         else:

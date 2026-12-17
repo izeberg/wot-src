@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
 	<info>
-		<name>new_year/new_balls_fx_plan</name>
+		<name>holiday_ops/new_balls_fx_plan</name>
 		<isMacro>false</isMacro>
 		<version>0</version>
 		<aspect>
@@ -165,7 +165,7 @@
 				<slots>
 					<slot>
 						<name>resource</name>
-						<const>\content/Hangars/h_newyear/customization/Fir/Ball/normal/lod0/NY23_Ball_Collision_02.model\</const>
+						<const>\content/Hangars/hangar_NewYear/Hangar_Customization/Ball/NY23_Ball_Collision_02/normal/lod0/NY23_Ball_Collision_02.model\</const>
 					</slot>
 				</slots>
 			</block>
@@ -215,7 +215,7 @@
 				<slots>
 					<slot>
 						<name>resource</name>
-						<const>\content/Hangars/h_newyear/customization/Fir/Ball/normal/lod0/NY23_Ball_Collision_02.model\</const>
+						<const>\content/Hangars/hangar_NewYear/Hangar_Customization/Ball/NY23_Ball_Collision_02/normal/lod0/NY23_Ball_Collision_02.model\</const>
 					</slot>
 				</slots>
 			</block>

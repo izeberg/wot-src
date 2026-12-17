@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from functools import wraps
 from wg_async import wg_async, wg_await, delay
 from helpers import dependency

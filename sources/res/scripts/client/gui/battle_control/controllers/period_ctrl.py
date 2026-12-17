@@ -10,6 +10,7 @@ from skeletons.connection_mgr import IConnectionManager
 from skeletons.gameplay import PlayerEventID, IGameplayLogic
 _COUNTDOWN_HIDE_SPEED = 1.5
 _START_NOTIFICATION_TIME = 5.0
+_TICK_ALIGNMENT_SHIFT = 0.02
 
 class IPlayersPanelsSwitcher(object):
 
@@ -166,7 +167,7 @@ class ArenaPeriodController(IArenaPeriodController, ViewComponentsController):
 
     def _getTickInterval(self, floatLength):
         if floatLength > 1:
-            return 1
+            return floatLength - int(floatLength) + _TICK_ALIGNMENT_SHIFT
         return 0
 
     def _getHideSpeed(self):

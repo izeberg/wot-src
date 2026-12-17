@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-0.413758 -0.068360 -0.366138</min>
+		<max>0.411631 0.780141 0.608148</max>
+	</visibilityBox>
+	<parent>content/3D_Customization/Cus_270_Space_Antenna/normal/lod1/Cus_270_Space_Antenna_01_anim</parent>
+	<extent>32.000000</extent>
+	<nodefullVisual>content/3D_Customization/Cus_270_Space_Antenna/normal/lod0/Cus_270_Space_Antenna_01_anim</nodefullVisual>
+</root>

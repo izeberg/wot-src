@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, SoundGroups
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.impl.auxiliary.tankman_operations import packBaseTankman
@@ -70,8 +71,7 @@ class MentorAssignmentDialog(BaseCrewDialogTemplateView):
                 args = [skillName, roleName, None, None, True, '', None, -1, tankman, vehicle]
                 self._toolTipMgr.onCreateWulfTooltip(TOOLTIPS_CONSTANTS.CREW_PERK_GF, args, event.mouse.positionX, event.mouse.positionY, parent=self.getParentWindow())
                 return TOOLTIPS_CONSTANTS.CREW_PERK_GF
-        super(MentorAssignmentDialog, self).createToolTip(event)
-        return
+        return super(MentorAssignmentDialog, self).createToolTip(event)
 
     def createToolTipContent(self, event, contentID):
         if contentID == R.views.lobby.crew.tooltips.EmptySkillTooltip():

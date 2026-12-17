@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from gui.Scaleform.lobby_entry import getLobbyStateMachine
 from gui.lobby_state_machine.routable_view import IRoutableView
 from gui.impl.gen.view_models.views.lobby.battle_results.flag.flag_view_model import FlagViewModel

@@ -7,6 +7,11 @@
 		<AN-ARC-27_LS_BOT_v2>6000</AN-ARC-27_LS_BOT_v2>
 		<SCR_528_LS_PLAYER>6507</SCR_528_LS_PLAYER>
 		<SCR_508_1_LS_BOT>6503</SCR_508_1_LS_BOT>
+		<AN_VRC_12A_A116_XM551_LS_BOT>6001</AN_VRC_12A_A116_XM551_LS_BOT>
+		<AN-VRC-7_A120_M48A5_LS_BOT>6002</AN-VRC-7_A120_M48A5_LS_BOT>
+		<AN_GRC_8E_A152_M47_Patton_Improved_LS_BOT>6003</AN_GRC_8E_A152_M47_Patton_Improved_LS_BOT>
+		<AN_VRC_46_A182_T803_LS_BOT>6004</AN_VRC_46_A182_T803_LS_BOT>
+		<SCR_528_A63_M46_Patton_LS_PLAYER>6005</SCR_528_A63_M46_Patton_LS_PLAYER>
 	</ids>
 	<shared>
 		<AN-ARC-27_LS_BOT>
@@ -84,5 +89,68 @@
 			<maxRegenHealth>150</maxRegenHealth>
 			<repairCost>3</repairCost>
 		</SCR_508_1_LS_BOT>
+		<AN_VRC_12A_A116_XM551_LS_BOT>
+			<userString>#usa_vehicles:AN_VRC_12AT</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>26</weight>
+			<distance>700</distance>
+			<maxHealth>180</maxHealth>
+			<maxRegenHealth>108</maxRegenHealth>
+			<repairCost>
+				3.5
+				<!--BW_String-->
+			</repairCost>
+		</AN_VRC_12A_A116_XM551_LS_BOT>
+		<AN-VRC-7_A120_M48A5_LS_BOT>
+			<userString>#usa_vehicle:AN-VRC-7</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>100</weight>
+			<distance>700</distance>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>150</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</AN-VRC-7_A120_M48A5_LS_BOT>
+		<AN_GRC_8E_A152_M47_Patton_Improved_LS_BOT>
+			<userString>#usa_vehicles:AN_GRC_8E</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>105</weight>
+			<distance>700</distance>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>150</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</AN_GRC_8E_A152_M47_Patton_Improved_LS_BOT>
+		<AN_VRC_46_A182_T803_LS_BOT>
+			<userString>#usa_vehicles:AN_VRC_46</userString>
+			<tags/>
+			<level>11</level>
+			<price>80000</price>
+			<notInShop>true</notInShop>
+			<weight>100</weight>
+			<distance>700</distance>
+			<maxHealth>250</maxHealth>
+			<maxRegenHealth>125</maxRegenHealth>
+			<repairCost>4</repairCost>
+		</AN_VRC_46_A182_T803_LS_BOT>
+		<SCR_528_A63_M46_Patton_LS_PLAYER>
+			<userString>#usa_vehicles:SCR_528</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>745</distance>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>150</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</SCR_528_A63_M46_Patton_LS_PLAYER>
 	</shared>
 </root>

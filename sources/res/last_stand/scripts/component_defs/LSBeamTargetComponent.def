@@ -11,7 +11,10 @@
 			</Arg>
 		</removeEffects>
 		<showDamage>
-			<Arg>INT32</Arg>
+			<Args>
+				<entityID>INT32</entityID>
+				<isEnhanced>BOOL</isEnhanced>
+			</Args>
 		</showDamage>
 	</ClientMethods>
 	<Properties>

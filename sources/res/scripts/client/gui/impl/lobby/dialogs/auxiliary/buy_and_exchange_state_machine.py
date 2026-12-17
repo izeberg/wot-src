@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, weakref, typing
 from enum import Enum
 from frameworks_common.state_machine import State, StateFlags, StateMachine, StringEventTransition, StringEvent, StateIdsObserver
@@ -28,7 +29,7 @@ class BuyAndExchangeStateObserver(StateIdsObserver):
     __slots__ = ('__proxy', '__currentState')
 
     def __init__(self, handler, startState):
-        super(BuyAndExchangeStateObserver, self).__init__([ e for e in BuyAndExchangeStateEnum ])
+        super(BuyAndExchangeStateObserver, self).__init__(list(BuyAndExchangeStateEnum))
         self.__proxy = weakref.proxy(handler)
         self.__currentState = startState
 

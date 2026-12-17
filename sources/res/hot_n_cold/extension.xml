@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<FeatureName>hot_n_cold</FeatureName>
+	<IsEnabled>True</IsEnabled>
+	<Components>
+		<StaticComponents>
+			<HotNColdComponent/>
+			<HotNColdAccountEquipmentController/>
+		</StaticComponents>
+		<DynamicComponents>
+			<HotNColdArenaComponent/>
+			<HotNColdKafkaComponent/>
+			<HotNColdHeatLockComponent/>
+			<HotNColdBattleOutfitComponent/>
+			<HotNColdBattleStateComponent/>
+		</DynamicComponents>
+	</Components>
+	<cgf>
+		<script>
+			<module>common.hot_n_cold_common.cgf_components</module>
+			<module>cell.hot_n_cold_cell_cgf_module</module>
+			<module>client.hot_n_cold_client_cgf_module</module>
+		</script>
+		<prefabs>
+			<path>hot_n_cold/content/CGFPrefabs</path>
+		</prefabs>
+	</cgf>
+	<Personality>HotNColdPersonality</Personality>
+</root>

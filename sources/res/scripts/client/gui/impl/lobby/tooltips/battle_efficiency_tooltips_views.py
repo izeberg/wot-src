@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from frameworks.wulf import ViewSettings
 from gui.battle_results.presenters.packers.tooltips.efficiency_tooltips import CriticalDamageTooltipPacker
 from gui.battle_results.presenters.wrappers import hasPresenter

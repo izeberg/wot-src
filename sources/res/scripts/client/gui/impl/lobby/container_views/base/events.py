@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from functools import partial
 from Event import Event
 from debug_utils import LOG_DEBUG_DEV

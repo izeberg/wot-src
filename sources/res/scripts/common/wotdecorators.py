@@ -8,6 +8,7 @@ from debug_utils import LOG_CURRENT_EXCEPTION, CRITICAL_ERROR, LOG_ERROR
 from py2to3.backport import inspect
 from soft_exception import SoftException
 from time_tracking import LOG_TIME_WARNING
+from wg_async import wg_async, wg_await, wg_return, BrokenPromiseError
 CLASS = TypeVar('CLASS')
 if IS_BASEAPP or IS_CELLAPP:
     from insights.measurements import incrTickOverspends
@@ -86,6 +87,22 @@ def nofail(func):
         return
 
     return nofailWrapper
+
+
+def skipBrokenPromise(func, exceptionProcessor=None):
+
+    @wg_async
+    @wraps(func)
+    def skipBrokenPromiseWrapper(*args, **kwArgs):
+        try:
+            result = yield wg_await(func(*args, **kwArgs))
+        except BrokenPromiseError:
+            if callable(exceptionProcessor):
+                exceptionProcessor(*args, **kwArgs)
+        else:
+            wg_return(result)
+
+    return skipBrokenPromiseWrapper
 
 
 def exposedtoclient(func):

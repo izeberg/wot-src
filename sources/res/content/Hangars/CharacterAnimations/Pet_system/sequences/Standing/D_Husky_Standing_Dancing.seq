@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<duration>6.745098</duration>
+	<sequenceObject>
+		<name>Root</name>
+		<type>model</type>
+		<resource/>
+		<track>
+			<name>animation</name>
+			<type>animation</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>6.745098</duration>
+				<resourceID>content/Hangars/CharacterAnimations/Pet_system/animation/Standing/D_Husky_Standing_Dancing_01.fbx</resourceID>
+				<clipName/>
+				<speed>0.850000</speed>
+				<layer>0</layer>
+				<blendIn>constant</blendIn>
+				<blendOut>constant</blendOut>
+				<blendInTime>0.000000</blendInTime>
+				<blendOutTime>0.000000</blendOutTime>
+				<clipStartTime>0.000000</clipStartTime>
+				<clipEndTime>5.733333</clipEndTime>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Sound 0</name>
+		<type>sound</type>
+		<track>
+			<name>Sound</name>
+			<type>sound</type>
+			<frame>
+				<startTime>0.066667</startTime>
+				<duration>0.610583</duration>
+				<sequenceSound>pet_system_dog_wag_the_tail</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>1.233333</startTime>
+				<duration>0.500000</duration>
+				<sequenceSound>pet_system_dog_claws</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>1.966667</startTime>
+				<duration>0.500000</duration>
+				<sequenceSound>pet_system_dog_claws</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>2.566667</startTime>
+				<duration>1.000000</duration>
+				<sequenceSound>pet_system_dog_wag_the_tail</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>5.266667</startTime>
+				<duration>0.500000</duration>
+				<sequenceSound>pet_system_dog_claws</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+		<track>
+			<name>Sound</name>
+			<type>sound</type>
+			<frame>
+				<startTime>0.200000</startTime>
+				<duration>0.589062</duration>
+				<sequenceSound>pet_system_dog_moving_short</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>1.500000</startTime>
+				<duration>0.600000</duration>
+				<sequenceSound>pet_system_dog_wag_the_tail</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>2.533334</startTime>
+				<duration>0.800000</duration>
+				<sequenceSound>pet_system_dog_growl_soft</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>4.566667</startTime>
+				<duration>0.666667</duration>
+				<sequenceSound>pet_system_dog_gulping</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>5.766667</startTime>
+				<duration>0.766667</duration>
+				<sequenceSound>pet_system_dog_breathing</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+		<track>
+			<name>Sound</name>
+			<type>sound</type>
+			<frame>
+				<startTime>0.133333</startTime>
+				<duration>0.500000</duration>
+				<sequenceSound>pet_system_dog_claws</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>0.966667</startTime>
+				<duration>1.766667</duration>
+				<sequenceSound>pet_system_dog_moving</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>3.033334</startTime>
+				<duration>1.233333</duration>
+				<sequenceSound>pet_system_dog_breathing</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>5.500000</startTime>
+				<duration>0.600000</duration>
+				<sequenceSound>pet_system_dog_moving_short</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+		<track>
+			<name>Sound</name>
+			<type>sound</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<duration>0.300000</duration>
+				<sequenceSound>pet_system_dog_breathing</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>0.333333</startTime>
+				<duration>0.494987</duration>
+				<sequenceSound>pet_system_dog_claws</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>1.300000</startTime>
+				<duration>0.500000</duration>
+				<sequenceSound>pet_system_dog_claws</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>1.933333</startTime>
+				<duration>0.500000</duration>
+				<sequenceSound>pet_system_dog_claws</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>2.666667</startTime>
+				<duration>1.000000</duration>
+				<sequenceSound>pet_system_dog_claws</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+			<frame>
+				<startTime>5.366667</startTime>
+				<duration>0.500000</duration>
+				<sequenceSound>pet_system_dog_claws</sequenceSound>
+				<type>play_till_end</type>
+				<fade>0.000000</fade>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Dust</name>
+		<type>particle</type>
+		<resource>particles/Pets/d_husky_ground_dust.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>-0.121476 0.068613 1.292737</inTangent>
+				<outTangent>-0.121476 0.068613 1.292737</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.633333</startTime>
+				<value>-0.076935 0.043455 0.818733</value>
+				<inTangent>0.077042 0.034306 0.367876</inTangent>
+				<outTangent>0.077042 0.034306 0.367876</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.166667</startTime>
+				<value>0.070030 0.043454 0.521675</value>
+				<inTangent>0.093437 -0.000000 -0.231884</inTangent>
+				<outTangent>0.093437 -0.000000 -0.231884</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.800000</startTime>
+				<value>0.013863 0.043454 0.580711</value>
+				<inTangent>0.090554 -0.000000 0.045503</inTangent>
+				<outTangent>0.090554 -0.000000 0.045503</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.466667</startTime>
+				<value>0.193726 0.043454 0.579239</value>
+				<inTangent>0.134299 -0.000000 0.007145</inTangent>
+				<outTangent>0.134299 -0.000000 0.007145</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>4.533334</startTime>
+				<value>0.191254 0.043454 0.613335</value>
+				<inTangent>-0.068959 0.004959 -0.084655</inTangent>
+				<outTangent>-0.068959 0.004959 -0.084655</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.066667</startTime>
+				<value>-0.018387 0.058663 0.328430</value>
+				<inTangent>-0.136722 0.009919 -0.185808</inTangent>
+				<outTangent>-0.136722 0.009919 -0.185808</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.400000</startTime>
+				<value>0.000000</value>
+				<inTangent>2.142860</inTangent>
+				<outTangent>2.142860</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.633333</startTime>
+				<value>1.000000</value>
+				<inTangent>1.205361</inTangent>
+				<outTangent>1.205361</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.166667</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.937499</inTangent>
+				<outTangent>-0.937499</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.533333</startTime>
+				<value>0.000000</value>
+				<inTangent>1.874998</inTangent>
+				<outTangent>1.874998</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.800000</startTime>
+				<value>1.000000</value>
+				<inTangent>0.803570</inTangent>
+				<outTangent>0.803570</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.266667</startTime>
+				<value>0.000000</value>
+				<inTangent>1.428572</inTangent>
+				<outTangent>1.428572</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.466667</startTime>
+				<value>1.000000</value>
+				<inTangent>1.346153</inTangent>
+				<outTangent>1.346153</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.900000</startTime>
+				<value>0.000000</value>
+				<inTangent>-1.153847</inTangent>
+				<outTangent>-1.153847</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>5.866667</startTime>
+				<value>0.000000</value>
+				<inTangent>2.499996</inTangent>
+				<outTangent>2.499996</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.066667</startTime>
+				<value>1.000000</value>
+				<inTangent>1.346150</inTangent>
+				<outTangent>1.346150</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.500000</startTime>
+				<value>0.000000</value>
+				<inTangent>-1.153846</inTangent>
+				<outTangent>-1.153846</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.733334</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Dust2</name>
+		<type>particle</type>
+		<resource>particles/Pets/d_husky_ground_dust.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.633333</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>0.012951 -0.000000 0.323887</inTangent>
+				<outTangent>0.012951 -0.000000 0.323887</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.833333</startTime>
+				<value>0.005180 -0.000000 0.129555</value>
+				<inTangent>0.065462 -0.000001 0.124540</inTangent>
+				<outTangent>0.065462 -0.000001 0.124540</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.266667</startTime>
+				<value>0.050690 -0.000000 -0.043213</value>
+				<inTangent>0.069641 -0.000001 -0.274673</inTangent>
+				<outTangent>0.069641 -0.000001 -0.274673</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.766667</startTime>
+				<value>0.067820 -0.000001 -0.118539</value>
+				<inTangent>0.340766 -0.000000 0.245305</inTangent>
+				<outTangent>0.340766 -0.000000 0.245305</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.100000</startTime>
+				<value>0.283577 -0.000001 0.095215</value>
+				<inTangent>0.150434 -0.000000 0.237318</inTangent>
+				<outTangent>0.150434 -0.000000 0.237318</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.533334</startTime>
+				<value>0.133469 -0.000001 0.023010</value>
+				<inTangent>-0.216522 -0.000000 -0.036181</inTangent>
+				<outTangent>-0.216522 -0.000000 -0.036181</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.966667</startTime>
+				<value>0.095924 -0.000001 0.063858</value>
+				<inTangent>-0.056054 0.000000 0.038656</inTangent>
+				<outTangent>-0.056054 0.000000 0.038656</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.733334</startTime>
+				<value>0.000000 0.000000 0.000000</value>
+				<inTangent>-0.025467 0.000000 -0.016953</inTangent>
+				<outTangent>-0.025467 0.000000 -0.016953</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.533333</startTime>
+				<value>0.000000</value>
+				<inTangent>1.666667</inTangent>
+				<outTangent>1.666667</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.833333</startTime>
+				<value>1.000000</value>
+				<inTangent>0.303030</inTangent>
+				<outTangent>0.303030</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.200000</startTime>
+				<value>0.000000</value>
+				<inTangent>6.136357</inTangent>
+				<outTangent>6.136357</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.266667</startTime>
+				<value>1.000000</value>
+				<inTangent>6.346148</inTangent>
+				<outTangent>6.346148</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.700000</startTime>
+				<value>0.000000</value>
+				<inTangent>3.846152</inTangent>
+				<outTangent>3.846152</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.800000</startTime>
+				<value>1.000000</value>
+				<inTangent>3.125001</inTangent>
+				<outTangent>3.125001</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.066667</startTime>
+				<value>0.000000</value>
+				<inTangent>5.625090</inTangent>
+				<outTangent>5.625090</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.133333</startTime>
+				<value>1.000000</value>
+				<inTangent>5.833340</inTangent>
+				<outTangent>5.833340</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.433333</startTime>
+				<value>0.000000</value>
+				<inTangent>3.333326</inTangent>
+				<outTangent>3.333326</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.533334</startTime>
+				<value>1.000000</value>
+				<inTangent>3.333326</inTangent>
+				<outTangent>3.333326</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.833333</startTime>
+				<value>0.000000</value>
+				<inTangent>2.083330</inTangent>
+				<outTangent>2.083330</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.966667</startTime>
+				<value>1.000000</value>
+				<inTangent>2.749997</inTangent>
+				<outTangent>2.749997</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>3.466667</startTime>
+				<value>0.000000</value>
+				<inTangent>-1.000000</inTangent>
+				<outTangent>-1.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.733334</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<sequenceObject>
+		<name>Fur</name>
+		<type>particle</type>
+		<resource>particles/Pets/d_shepherd_fur.eff</resource>
+		<track>
+			<name>position</name>
+			<type>vector3</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000008 0.564635 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.266667</startTime>
+				<value>0.000008 0.564635 0.000000</value>
+				<inTangent>0.000000 0.000000 0.000000</inTangent>
+				<outTangent>0.000000 0.000000 0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.733334</startTime>
+				<value>0.000008 0.564635 0.000000</value>
+				<inTangent>-0.000000 -0.000000 -0.000000</inTangent>
+				<outTangent>-0.000000 -0.000000 -0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+		<track>
+			<name>emission</name>
+			<type>float</type>
+			<frame>
+				<startTime>0.000000</startTime>
+				<value>0.000000</value>
+				<inTangent>0.000000</inTangent>
+				<outTangent>0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>0.966667</startTime>
+				<value>0.000000</value>
+				<inTangent>3.333333</inTangent>
+				<outTangent>3.333333</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.266667</startTime>
+				<value>2.000000</value>
+				<inTangent>1.190475</inTangent>
+				<outTangent>1.190475</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.733333</startTime>
+				<value>0.000000</value>
+				<inTangent>-2.142857</inTangent>
+				<outTangent>-2.142857</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>1.933333</startTime>
+				<value>0.000000</value>
+				<inTangent>3.333334</inTangent>
+				<outTangent>3.333334</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.233333</startTime>
+				<value>2.000000</value>
+				<inTangent>1.458335</inTangent>
+				<outTangent>1.458335</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>2.766667</startTime>
+				<value>0.000000</value>
+				<inTangent>-1.874998</inTangent>
+				<outTangent>-1.874998</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+			<frame>
+				<startTime>6.733334</startTime>
+				<value>0.000000</value>
+				<inTangent>-0.000000</inTangent>
+				<outTangent>-0.000000</outTangent>
+				<tangentMode>0</tangentMode>
+			</frame>
+		</track>
+	</sequenceObject>
+	<events/>
+</root>

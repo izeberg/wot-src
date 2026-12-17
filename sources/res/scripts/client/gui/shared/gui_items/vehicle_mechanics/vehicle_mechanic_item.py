@@ -47,6 +47,14 @@ class VehicleMechanicItem(GUIItem):
     def staticParams(self):
         return self.__getMechanicProperties().get('params', ())
 
+    @property
+    def paramGroups(self):
+        return self.__getMechanicProperties().get('paramGroups', [])
+
+    @property
+    def hasParamGroups(self):
+        return len(self.paramGroups) > 1
+
     def __getMechanicProperties(self):
         mechanics = vehicles.g_cache.vehicleMechanics.get(self.__vehIntCD, {})
         return mechanics.get(self.__mechanic.uniqueName, {})

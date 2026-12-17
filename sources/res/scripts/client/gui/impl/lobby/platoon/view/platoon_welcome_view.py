@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging
 from gui.impl.lobby.platoon.platoon_helpers import getPlatoonBonusState, BonusState
 from helpers import dependency

@@ -46,8 +46,11 @@ class LSVehiclesDailyPresenter(ViewComponent[VehiclesDailyModel]):
     def _onLoading(self, *args, **kwargs):
         super(LSVehiclesDailyPresenter, self)._onLoading(*args, **kwargs)
         self.__quest = self.__getDailyQuest()
-        self.__updateCompletedVehicles()
-        self.__fillVehicles()
+        if self.__quest is None:
+            return
+        else:
+            self.__fillDailyPresenterVehiclesData()
+            return
 
     @property
     def viewModel(self):
@@ -73,28 +76,42 @@ class LSVehiclesDailyPresenter(ViewComponent[VehiclesDailyModel]):
                 dailyVehicles.set(dailyModel.getId(), dailyModel)
 
     def __onSyncQuestCompleted(self):
+        hadQuest = self.__quest is not None
+        self.__quest = self.__getDailyQuest()
         if self.__quest is None:
-            self.__quest = self.__getDailyQuest()
-        vehiclesBeforeSync = self.__vehicleDailyCompleted
-        self.__updateCompletedVehicles()
-        diff = self.__vehicleDailyCompleted ^ vehiclesBeforeSync
-        if diff:
-            self.__onUpdateVehiclesProgress(diff)
-        return
-
-    def __updateCompletedVehicles(self):
-        if self.__quest is None:
+            if hadQuest:
+                self.__clearVehicles()
+            return
+        if not hadQuest:
+            self.__fillDailyPresenterVehiclesData()
             return
         else:
-            progress = self.__quest.getProgressData()
-            bonusLimit = self.__quest.bonusCond.getBonusLimit()
-            vehicleDailyCompleted = set()
-            for vehCD, bonusCountData in viewitems(progress):
-                if bonusCountData.get('bonusCount') >= bonusLimit:
-                    vehicleDailyCompleted.add(vehCD)
-
-            self.__vehicleDailyCompleted = vehicleDailyCompleted
+            vehiclesBeforeSync = self.__vehicleDailyCompleted
+            self.__updateCompletedVehicles()
+            diff = self.__vehicleDailyCompleted ^ vehiclesBeforeSync
+            if diff:
+                self.__onUpdateVehiclesProgress(diff)
             return
+
+    def __fillDailyPresenterVehiclesData(self):
+        self.__updateCompletedVehicles()
+        self.__fillVehicles()
+
+    def __clearVehicles(self):
+        self.__vehicleDailyCompleted = set()
+        with self.viewModel.transaction() as (model):
+            dailyVehicles = model.getDailyVehicles()
+            dailyVehicles.clear()
+
+    def __updateCompletedVehicles(self):
+        progress = self.__quest.getProgressData()
+        bonusLimit = self.__quest.bonusCond.getBonusLimit()
+        vehicleDailyCompleted = set()
+        for vehCD, bonusCountData in viewitems(progress):
+            if bonusCountData.get('bonusCount') >= bonusLimit:
+                vehicleDailyCompleted.add(vehCD)
+
+        self.__vehicleDailyCompleted = vehicleDailyCompleted
 
     def __getDailyQuest(self):
         q = self.questsCache.getQuests().get(last_stand_constants.LS_VEHILCE_DAILY_QUEST)
@@ -104,12 +121,17 @@ class LSVehiclesDailyPresenter(ViewComponent[VehiclesDailyModel]):
             return
 
     def __onUpdateVehiclesProgress(self, diff):
-        with self.viewModel.transaction() as (model):
-            vehicleDaily = model.getDailyVehicles()
-            for intCD in diff:
-                if intCD in self._vehiclesComponent.vehicles:
-                    vehicle = self._vehiclesComponent.vehicles[intCD]
-                    dailyModel = self.__getDailyModel(vehicle.intCD)
-                    vehicleDaily.set(dailyModel.getId(), dailyModel)
-                else:
-                    vehicleDaily.remove(str(intCD))
+        if self.__quest is None:
+            return
+        else:
+            with self.viewModel.transaction() as (model):
+                vehicleDaily = model.getDailyVehicles()
+                for intCD in diff:
+                    if intCD in self._vehiclesComponent.vehicles:
+                        vehicle = self._vehiclesComponent.vehicles[intCD]
+                        dailyModel = self.__getDailyModel(vehicle.intCD)
+                        vehicleDaily.set(dailyModel.getId(), dailyModel)
+                    else:
+                        vehicleDaily.remove(str(intCD))
+
+            return

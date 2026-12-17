@@ -240,11 +240,11 @@
 				<team>1</team>
 				<maxVehicles>10</maxVehicles>
 				<buffName>LS_igniteVehicle</buffName>
-				<duration>
+				<groupDuration>
 					0.1
 					<!--BW_String-->
-				</duration>
-				<uniqueGroup>False</uniqueGroup>
+				</groupDuration>
+				<groupUnique>False</groupUnique>
 			</server>
 		</LSBuffRadiusAoEComponent>
 		<LSBuffSoundComponent>
@@ -262,7 +262,7 @@
 		<LSBuffIgniteVehicleComponent>
 			<server>
 				<time>10</time>
-				<damagePerSecond>30</damagePerSecond>
+				<damagePerSecond>50</damagePerSecond>
 				<maxHealthDamageFactorPerSecond>
 					0.0
 					<!--BW_String-->
@@ -290,18 +290,18 @@
 				<team>1</team>
 				<maxVehicles>10</maxVehicles>
 				<buffName>LS_drainHealth</buffName>
-				<duration>
+				<groupDuration>
 					0.1
 					<!--BW_String-->
-				</duration>
-				<uniqueGroup>False</uniqueGroup>
+				</groupDuration>
+				<groupUnique>False</groupUnique>
 			</server>
 		</LSBuffRadiusAoEComponent>
 	</LS_drainPlayerHpInRadius>
 	<LS_drainHealth>
 		<LSBuffDrainHealthComponent>
 			<server>
-				<damage>150</damage>
+				<damage>325</damage>
 				<maxHealthDamageFactor>
 					0.0
 					<!--BW_String-->
@@ -328,11 +328,11 @@
 				<team>1</team>
 				<maxVehicles>10</maxVehicles>
 				<buffName>LS_damageVehicle</buffName>
-				<duration>
+				<groupDuration>
 					0.1
 					<!--BW_String-->
-				</duration>
-				<uniqueGroup>False</uniqueGroup>
+				</groupDuration>
+				<groupUnique>False</groupUnique>
 			</server>
 		</LSBuffRadiusAoEComponent>
 		<LSBuffSequencesComponent>
@@ -351,7 +351,7 @@
 	<LS_damageVehicle>
 		<LSBuffDamageVehicleComponent>
 			<server>
-				<damage>300</damage>
+				<damage>450</damage>
 			</server>
 		</LSBuffDamageVehicleComponent>
 	</LS_damageVehicle>
@@ -440,6 +440,34 @@
 			</client>
 		</LSBuffSequencesComponent>
 	</LS_miriumOutcome>
+	<LS_miriumPassiveIncome>
+		<LSBuffAddDynGroupComponent>
+			<server>
+				<groups>
+					<item>
+						<groupName>LS_miriumIncome</groupName>
+						<duration>
+							1.0
+							<!--BW_String-->
+						</duration>
+						<removeOnDestroy>False</removeOnDestroy>
+						<replaceExisting>False</replaceExisting>
+						<uniqueGroup>False</uniqueGroup>
+					</item>
+				</groups>
+			</server>
+		</LSBuffAddDynGroupComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound2D>ev_last_stand_pass_abil_mirium_get</activationSound2D>
+						<playTo>self</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
+	</LS_miriumPassiveIncome>
 	<LS_modulesInvulnerability>
 		<LSBuffDamageResistsComponent>
 			<server>
@@ -618,7 +646,7 @@
 	<LS_selfRepair>
 		<LSBuffRepairComponent>
 			<server>
-				<healAmount>250</healAmount>
+				<healAmount>350</healAmount>
 				<healFactor>0</healFactor>
 				<stopFire>true</stopFire>
 				<removeStun>true</removeStun>
@@ -633,16 +661,22 @@
 				<timeCycle>1</timeCycle>
 			</server>
 		</LSBuffPeriodicHealComponent>
-		<LSBuffSequencesComponent>
-			<client>
-				<sequences>
+		<LSBuffAddDynGroupComponent>
+			<server>
+				<groups>
 					<item>
-						<sequence>particles/eff_sequence/last_stand/healing_tank_sparks.seq</sequence>
-						<bindNode>HP_effect</bindNode>
+						<groupName>LS_healing_FX</groupName>
+						<duration>
+							5.0
+							<!--BW_String-->
+						</duration>
+						<removeOnDestroy>False</removeOnDestroy>
+						<replaceExisting>False</replaceExisting>
+						<uniqueGroup>False</uniqueGroup>
 					</item>
-				</sequences>
-			</client>
-		</LSBuffSequencesComponent>
+				</groups>
+			</server>
+		</LSBuffAddDynGroupComponent>
 	</LS_selfRepair>
 	<LS_teamRepairFX>
 		<LSBuffInterruptibleComponent>
@@ -683,10 +717,6 @@
 						<removeOnDestroy>False</removeOnDestroy>
 						<replaceExisting>True</replaceExisting>
 					</item>
-					<item>
-						<groupName>LS_healOther</groupName>
-						<removeOnDestroy>True</removeOnDestroy>
-					</item>
 				</groups>
 			</server>
 		</LSBuffAddDynGroupComponent>
@@ -696,15 +726,52 @@
 				<team>1</team>
 				<maxVehicles>10</maxVehicles>
 				<buffName>LS_healOther</buffName>
-				<duration>
+				<groupDuration>
 					0.1
 					<!--BW_String-->
-				</duration>
-				<uniqueGroup>False</uniqueGroup>
+				</groupDuration>
+				<groupUnique>False</groupUnique>
+				<includeSelf>True</includeSelf>
+				<abilityBoosterFactors>
+					<radius>ability_radius</radius>
+				</abilityBoosterFactors>
 			</server>
 		</LSBuffRadiusAoEComponent>
 	</LS_teamRepair>
 	<LS_healOther>
+		<LSBuffAddDynGroupComponent>
+			<server>
+				<groups>
+					<item>
+						<groupName>LS_healing_FX</groupName>
+						<duration>
+							5.0
+							<!--BW_String-->
+						</duration>
+						<removeOnDestroy>False</removeOnDestroy>
+						<replaceExisting>False</replaceExisting>
+						<uniqueGroup>False</uniqueGroup>
+					</item>
+				</groups>
+			</server>
+		</LSBuffAddDynGroupComponent>
+		<LSBuffRepairComponent>
+			<server>
+				<healAmount>550</healAmount>
+				<stopFire>true</stopFire>
+				<removeStun>true</removeStun>
+				<healCrew>true</healCrew>
+				<healDevices>all</healDevices>
+				<repairReason>REPAIR_BY_AOE_TEAM_REPAIR_KIT</repairReason>
+			</server>
+		</LSBuffRepairComponent>
+	</LS_healOther>
+	<LS_healing_FX>
+		<LSBuffInterruptibleComponent>
+			<server>
+				<events>onDeath</events>
+			</server>
+		</LSBuffInterruptibleComponent>
 		<LSBuffSequencesComponent>
 			<client>
 				<sequences>
@@ -715,17 +782,7 @@
 				</sequences>
 			</client>
 		</LSBuffSequencesComponent>
-		<LSBuffRepairComponent>
-			<server>
-				<healAmount>450</healAmount>
-				<stopFire>true</stopFire>
-				<removeStun>true</removeStun>
-				<healCrew>true</healCrew>
-				<healDevices>all</healDevices>
-				<repairReason>REPAIR_BY_AOE_TEAM_REPAIR_KIT</repairReason>
-			</server>
-		</LSBuffRepairComponent>
-	</LS_healOther>
+	</LS_healing_FX>
 	<LS_damageShield>
 		<LSBuffInterruptibleComponent>
 			<server>
@@ -814,6 +871,7 @@
 					<item>
 						<sequence>particles/eff_sequence/last_stand/our_tank_demolitiy/tank_bubble_defense.seq</sequence>
 						<bindNode>hull</bindNode>
+						<sniperModeVisibleTo>others</sniperModeVisibleTo>
 					</item>
 				</sequences>
 			</client>
@@ -954,13 +1012,13 @@
 			<client>
 				<sequences>
 					<item>
-						<sequence>particles/eff_sequence/last_stand/ability_damage.seq</sequence>
+						<sequence>particles/eff_sequence/last_stand/AoE_energy_shot_r35m.seq</sequence>
 						<bindNode>hull</bindNode>
 						<loopCount>1</loopCount>
 						<visibleTo>all</visibleTo>
 					</item>
 					<item>
-						<sequence>particles/eff_sequence/last_stand/AoE_energy_shot_r30m.seq</sequence>
+						<sequence>particles/eff_sequence/last_stand/AoE_energy_shot_r42m.seq</sequence>
 						<bindNode>hull</bindNode>
 						<loopCount>1</loopCount>
 						<visibleTo>all</visibleTo>
@@ -973,7 +1031,7 @@
 	<LS_aoeDamageInstantShot_damage>
 		<LSBuffDamageVehicleComponent>
 			<server>
-				<damage>300</damage>
+				<damage>400</damage>
 				<attackReason>LS_SHOT_AOE_DAMAGE</attackReason>
 			</server>
 		</LSBuffDamageVehicleComponent>
@@ -1000,11 +1058,16 @@
 				<team>2</team>
 				<maxVehicles>10</maxVehicles>
 				<buffName>LS_aoeDamageInstantShot_damage</buffName>
-				<duration>
+				<groupDuration>
 					0.1
 					<!--BW_String-->
-				</duration>
-				<uniqueGroup>False</uniqueGroup>
+				</groupDuration>
+				<groupUnique>False</groupUnique>
+				<includeSelf>True</includeSelf>
+				<abilityBoosterFactors>
+					<radius>ability_radius</radius>
+					<damage>aoe_energy_power</damage>
+				</abilityBoosterFactors>
 			</server>
 		</LSBuffRadiusAoEComponent>
 	</LS_aoeDamageInstantShot_damageInRadius>
@@ -1028,14 +1091,7 @@
 				</damageFactor>
 				<groups>
 					<group>
-						<target>VICTIM</target>
-						<groupName>LS_aoeDamageInstantShot_damage</groupName>
-						<duration>
-							0.1
-							<!--BW_String-->
-						</duration>
-					</group>
-					<group>
+						<type>TARGET</type>
 						<target>VICTIM</target>
 						<groupName>LS_aoeDamageInstantShot_damageInRadius</groupName>
 						<duration>
@@ -1062,13 +1118,13 @@
 			<client>
 				<sequences>
 					<item>
-						<sequence>particles/eff_sequence/last_stand/AoE_Vampiric_01_Shot.seq</sequence>
+						<sequence>particles/eff_sequence/last_stand/AoE_vampiric_01_shot_r35m.seq</sequence>
 						<bindNode>hull</bindNode>
 						<loopCount>1</loopCount>
 						<visibleTo>all</visibleTo>
 					</item>
 					<item>
-						<sequence>particles/eff_sequence/last_stand/AoE_vampiric_01_shot_r30m.seq</sequence>
+						<sequence>particles/eff_sequence/last_stand/AoE_vampiric_01_shot_r42m.seq</sequence>
 						<bindNode>hull</bindNode>
 						<loopCount>1</loopCount>
 						<visibleTo>all</visibleTo>
@@ -1107,7 +1163,7 @@
 	<LS_aoeDrainEnemyHpInstantShot_drainHealth>
 		<LSBuffDrainHealthComponent>
 			<server>
-				<damage>150</damage>
+				<damage>200</damage>
 				<maxHealthDamageFactor>
 					0.0
 					<!--BW_String-->
@@ -1151,11 +1207,16 @@
 				<team>2</team>
 				<maxVehicles>10</maxVehicles>
 				<buffName>LS_aoeDrainEnemyHpInstantShot_drainHealth</buffName>
-				<duration>
+				<groupDuration>
 					0.1
 					<!--BW_String-->
-				</duration>
-				<uniqueGroup>False</uniqueGroup>
+				</groupDuration>
+				<groupUnique>False</groupUnique>
+				<includeSelf>True</includeSelf>
+				<abilityBoosterFactors>
+					<radius>ability_radius</radius>
+					<damage>aoe_vampiric_power</damage>
+				</abilityBoosterFactors>
 			</server>
 		</LSBuffRadiusAoEComponent>
 	</LS_aoeDrainEnemyHpInstantShot_drainHealthInRadius>
@@ -1179,6 +1240,7 @@
 				</damageFactor>
 				<groups>
 					<group>
+						<type>TARGET</type>
 						<target>VICTIM</target>
 						<groupName>LS_aoeDrainEnemyHpInstantShot_drainHealthInRadius</groupName>
 						<duration>
@@ -1187,14 +1249,7 @@
 						</duration>
 					</group>
 					<group>
-						<target>VICTIM</target>
-						<groupName>LS_aoeDrainEnemyHpInstantShot_drainHealth</groupName>
-						<duration>
-							0.1
-							<!--BW_String-->
-						</duration>
-					</group>
-					<group>
+						<type>TARGET</type>
 						<target>SELF</target>
 						<groupName>LS_aoeDrainEnemyHpInstantShot_selfFX</groupName>
 						<duration>
@@ -1227,13 +1282,13 @@
 			<client>
 				<sequences>
 					<item>
-						<sequence>particles/eff_sequence/last_stand/ability_stun_shot.seq</sequence>
+						<sequence>particles/eff_sequence/last_stand/AoE_stun_shot_r35m.seq</sequence>
 						<bindNode>hull</bindNode>
 						<loopCount>1</loopCount>
 						<visibleTo>all</visibleTo>
 					</item>
 					<item>
-						<sequence>particles/eff_sequence/last_stand/AoE_stun_shot_r30m.seq</sequence>
+						<sequence>particles/eff_sequence/last_stand/AoE_stun_shot_r42m.seq</sequence>
 						<bindNode>hull</bindNode>
 						<loopCount>1</loopCount>
 						<visibleTo>all</visibleTo>
@@ -1366,11 +1421,16 @@
 				<team>2</team>
 				<maxVehicles>10</maxVehicles>
 				<buffName>LS_aoeStunInstantShot_stun</buffName>
-				<duration>
+				<groupDuration>
 					0.1
 					<!--BW_String-->
-				</duration>
-				<uniqueGroup>False</uniqueGroup>
+				</groupDuration>
+				<groupUnique>False</groupUnique>
+				<includeSelf>True</includeSelf>
+				<abilityBoosterFactors>
+					<radius>ability_radius</radius>
+					<effectDuration>aoe_stun_duration</effectDuration>
+				</abilityBoosterFactors>
 			</server>
 		</LSBuffRadiusAoEComponent>
 	</LS_aoeStunInstantShot_stunInRadius>
@@ -1380,7 +1440,7 @@
 				<shotDescr>
 					<shell>usa:_LS_AOE_STUN_INSTANT_SHOT</shell>
 					<piercingPower>99999 99999</piercingPower>
-					<speed>200</speed>
+					<speed>1000</speed>
 					<gravity>
 						0.1
 						<!--BW_String-->
@@ -1394,14 +1454,7 @@
 				</damageFactor>
 				<groups>
 					<group>
-						<target>VICTIM</target>
-						<groupName>LS_aoeStunInstantShot_stun</groupName>
-						<duration>
-							0.1
-							<!--BW_String-->
-						</duration>
-					</group>
-					<group>
+						<type>TARGET</type>
 						<target>VICTIM</target>
 						<groupName>LS_aoeStunInstantShot_stunInRadius</groupName>
 						<duration>
@@ -1423,6 +1476,200 @@
 			</client>
 		</LSBuffSoundComponent>
 	</LS_aoeStunInstantShot>
+	<LS_aoeDamageHitPointShot>
+		<LSBuffShootComponent>
+			<server>
+				<shotDescr>
+					<shell>usa:_LS_AOE_DAMAGE_HITPOINT_SHOT</shell>
+					<piercingPower>99999 99999</piercingPower>
+					<speed>200</speed>
+					<gravity>
+						0.1
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>782</maxDistance>
+					<maxHeight>280</maxHeight>
+				</shotDescr>
+				<damageFactor>
+					0.0
+					<!--BW_String-->
+				</damageFactor>
+				<groups>
+					<group>
+						<type>NON_TARGET</type>
+						<groupName>LS_aoeDamageInstantShot_damage</groupName>
+						<radius>35</radius>
+						<team>2</team>
+						<maxVehicles>10</maxVehicles>
+						<duration>
+							0.1
+							<!--BW_String-->
+						</duration>
+						<uniqueGroup>False</uniqueGroup>
+						<abilityBoosterFactors>
+							<radius>ability_radius</radius>
+							<damage>aoe_energy_power</damage>
+						</abilityBoosterFactors>
+						<fx>
+							<prefab>last_stand/content/CGFPrefabs/aoe/aoe_damage.prefab</prefab>
+						</fx>
+					</group>
+				</groups>
+			</server>
+		</LSBuffShootComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound2D>ev_last_stand_ability_energy_shot</activationSound2D>
+						<playTo>self</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
+	</LS_aoeDamageHitPointShot>
+	<LS_aoeDrainEnemyHpHitPointShot_selfFX>
+		<LSBuffInterruptibleComponent>
+			<server>
+				<events>onDeath</events>
+			</server>
+		</LSBuffInterruptibleComponent>
+		<LSBuffAddDynGroupOnEventComponent>
+			<server>
+				<events>onDrainShotDamagedEnemy</events>
+				<baseChance>100</baseChance>
+				<chancePerFail>0</chancePerFail>
+				<interruptOnActivation>True</interruptOnActivation>
+				<groups>
+					<item>
+						<groupName>LS_aoeDrainEnemyHpInstantShot_selfFX</groupName>
+						<target>SELF</target>
+						<duration>
+							5.0
+							<!--BW_String-->
+						</duration>
+						<replaceExisting>True</replaceExisting>
+						<team>1</team>
+						<uniqueGroup>False</uniqueGroup>
+					</item>
+				</groups>
+			</server>
+		</LSBuffAddDynGroupOnEventComponent>
+	</LS_aoeDrainEnemyHpHitPointShot_selfFX>
+	<LS_aoeDrainEnemyHpHitPointShot>
+		<LSBuffShootComponent>
+			<server>
+				<shotDescr>
+					<shell>usa:_LS_AOE_DRAIN_ENEMY_HP_HITPOINT_SHOT</shell>
+					<piercingPower>99999 99999</piercingPower>
+					<speed>200</speed>
+					<gravity>
+						0.1
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>782</maxDistance>
+					<maxHeight>280</maxHeight>
+				</shotDescr>
+				<damageFactor>
+					0.0
+					<!--BW_String-->
+				</damageFactor>
+				<groups>
+					<group>
+						<type>TARGET</type>
+						<target>SELF</target>
+						<groupName>LS_aoeDrainEnemyHpHitPointShot_selfFX</groupName>
+						<duration>
+							5.0
+							<!--BW_String-->
+						</duration>
+						<uniqueGroup>False</uniqueGroup>
+					</group>
+					<group>
+						<type>NON_TARGET</type>
+						<groupName>LS_aoeDrainEnemyHpInstantShot_drainHealth</groupName>
+						<radius>35</radius>
+						<team>2</team>
+						<maxVehicles>10</maxVehicles>
+						<duration>
+							0.1
+							<!--BW_String-->
+						</duration>
+						<uniqueGroup>False</uniqueGroup>
+						<abilityBoosterFactors>
+							<radius>ability_radius</radius>
+							<damage>aoe_vampiric_power</damage>
+						</abilityBoosterFactors>
+						<fx>
+							<prefab>last_stand/content/CGFPrefabs/aoe/aoe_drain_hp.prefab</prefab>
+						</fx>
+					</group>
+				</groups>
+			</server>
+		</LSBuffShootComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound2D>ev_last_stand_ability_vampiric_shot</activationSound2D>
+						<playTo>self</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
+	</LS_aoeDrainEnemyHpHitPointShot>
+	<LS_aoeStunHitPointShot>
+		<LSBuffShootComponent>
+			<server>
+				<shotDescr>
+					<shell>usa:_LS_AOE_STUN_HITPOINT_SHOT</shell>
+					<piercingPower>99999 99999</piercingPower>
+					<speed>1000</speed>
+					<gravity>
+						0.1
+						<!--BW_String-->
+					</gravity>
+					<maxDistance>782</maxDistance>
+					<maxHeight>280</maxHeight>
+				</shotDescr>
+				<damageFactor>
+					0.0
+					<!--BW_String-->
+				</damageFactor>
+				<groups>
+					<group>
+						<type>NON_TARGET</type>
+						<groupName>LS_aoeStunInstantShot_stun</groupName>
+						<radius>35</radius>
+						<team>2</team>
+						<maxVehicles>10</maxVehicles>
+						<duration>
+							0.1
+							<!--BW_String-->
+						</duration>
+						<uniqueGroup>False</uniqueGroup>
+						<abilityBoosterFactors>
+							<radius>ability_radius</radius>
+							<effectDuration>aoe_stun_duration</effectDuration>
+						</abilityBoosterFactors>
+						<fx>
+							<prefab>last_stand/content/CGFPrefabs/aoe/aoe_stun.prefab</prefab>
+						</fx>
+					</group>
+				</groups>
+			</server>
+		</LSBuffShootComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound2D>ev_last_stand_ability_stun_shot</activationSound2D>
+						<playTo>self</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
+	</LS_aoeStunHitPointShot>
 	<LS_invisibility>
 		<LSBuffRepairComponent>
 			<server>
@@ -1436,7 +1683,7 @@
 		</LSBuffRepairComponent>
 		<LSBuffPeriodicHealComponent>
 			<server>
-				<healAmount>32</healAmount>
+				<healAmount>45</healAmount>
 				<healFactor>0</healFactor>
 				<timeCycle>1</timeCycle>
 				<isInterruptOnMaxHealth>False</isInterruptOnMaxHealth>
@@ -1698,16 +1945,22 @@
 				<repairReason>REPAIR_BY_SELF_SITUATIONAL</repairReason>
 			</server>
 		</LSBuffRepairComponent>
-		<LSBuffSequencesComponent>
-			<client>
-				<sequences>
+		<LSBuffAddDynGroupComponent>
+			<server>
+				<groups>
 					<item>
-						<sequence>particles/eff_sequence/last_stand/healing_tank_sparks.seq</sequence>
-						<bindNode>HP_effect</bindNode>
+						<groupName>LS_healing_FX</groupName>
+						<duration>
+							5.0
+							<!--BW_String-->
+						</duration>
+						<removeOnDestroy>False</removeOnDestroy>
+						<replaceExisting>False</replaceExisting>
+						<uniqueGroup>False</uniqueGroup>
 					</item>
-				</sequences>
-			</client>
-		</LSBuffSequencesComponent>
+				</groups>
+			</server>
+		</LSBuffAddDynGroupComponent>
 	</LS_selfRepairForHealSituational>
 	<LS_nitroSituational>
 		<LSBuffAddDynGroupOnEventComponent>
@@ -2103,7 +2356,7 @@
 			<server>
 				<healAmount>0</healAmount>
 				<healFactor>
-					0.5
+					0.4
 					<!--BW_String-->
 				</healFactor>
 				<stopFire>true</stopFire>
@@ -2113,6 +2366,32 @@
 				<repairReason>REPAIR_BY_OBELISK</repairReason>
 			</server>
 		</LSBuffRepairComponent>
+		<LSBuffAddDynGroupComponent>
+			<server>
+				<groups>
+					<item>
+						<groupName>LS_healing_FX</groupName>
+						<duration>
+							5.0
+							<!--BW_String-->
+						</duration>
+						<removeOnDestroy>False</removeOnDestroy>
+						<replaceExisting>False</replaceExisting>
+						<uniqueGroup>False</uniqueGroup>
+					</item>
+				</groups>
+			</server>
+		</LSBuffAddDynGroupComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound2D>ev_last_stand_pass_abil_heal</activationSound2D>
+						<playTo>self</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
 	</LS_obeliskRepair>
 	<LS_BOT_OBELISK_HP_REGEN>
 		<LSBuffDamageResistsComponent>
@@ -2169,6 +2448,10 @@
 						<target>TEAM</target>
 						<team>1</team>
 						<uniqueGroup>false</uniqueGroup>
+						<boosterSource>OTHER</boosterSource>
+						<abilityBoosterFactors>
+							<healFactor>obelisk_heal_factor</healFactor>
+						</abilityBoosterFactors>
 					</item>
 				</groups>
 			</server>
@@ -2262,6 +2545,7 @@
 					<item>
 						<sequence>particles/eff_sequence/last_stand/our_tank_demolitiy/tank_bubble_defense.seq</sequence>
 						<bindNode>hull</bindNode>
+						<sniperModeVisibleTo>others</sniperModeVisibleTo>
 					</item>
 				</sequences>
 			</client>
@@ -2283,15 +2567,16 @@
 			</client>
 		</LSBuffSoundComponent>
 		<LSBuffNotificationComponent>
-			<client>
+			<server>
 				<buffKey>obeliskShield</buffKey>
 				<params>
 					<item>
 						<key>shield</key>
-						<value>20</value>
+						<value>16</value>
+						<abilityBoosterParam>groupDuration</abilityBoosterParam>
 					</item>
 				</params>
-			</client>
+			</server>
 		</LSBuffNotificationComponent>
 	</LS_obeliskShield>
 	<LS_BOT_OBELISK_SHIELD>
@@ -2342,13 +2627,17 @@
 					<item>
 						<groupName>LS_obeliskShield</groupName>
 						<duration>
-							20.0
+							16.0
 							<!--BW_String-->
 						</duration>
 						<removeOnDestroy>True</removeOnDestroy>
 						<replaceExisting>True</replaceExisting>
 						<target>TEAM</target>
 						<team>1</team>
+						<boosterSource>OTHER</boosterSource>
+						<abilityBoosterFactors>
+							<groupDuration>obelisk_shield_duration</groupDuration>
+						</abilityBoosterFactors>
 					</item>
 				</groups>
 			</server>
@@ -2366,7 +2655,7 @@
 		</LSBuffAddDynGroupComponent>
 		<LSBuffStunVehicleComponent>
 			<server>
-				<stunDuration>30</stunDuration>
+				<stunDuration>24</stunDuration>
 				<guaranteedStunDuration>
 					1.0
 					<!--BW_String-->
@@ -2509,6 +2798,10 @@
 						<replaceExisting>True</replaceExisting>
 						<target>TEAM</target>
 						<team>2</team>
+						<boosterSource>OTHER</boosterSource>
+						<abilityBoosterFactors>
+							<effectDuration>obelisk_stun_duration</effectDuration>
+						</abilityBoosterFactors>
 					</item>
 				</groups>
 			</server>
@@ -2689,7 +2982,7 @@
 						<target>ALL</target>
 						<attackReason>RAM</attackReason>
 						<value>
-							0.75
+							0.35
 							<!--BW_String-->
 						</value>
 					</item>
@@ -2719,4 +3012,502 @@
 			</server>
 		</LSBuffDamageResistsComponent>
 	</LS_ChargerBuff>
+	<LS_passive_fatal_block>
+		<LSPassiveFatalBlockComponent>
+			<server/>
+		</LSPassiveFatalBlockComponent>
+	</LS_passive_fatal_block>
+	<LS_passive_fatal_block_shield>
+		<LSBuffInterruptibleComponent>
+			<server>
+				<events>onDynComponentGroupAdded:isLsObeliskShieldComponent onDeath</events>
+			</server>
+		</LSBuffInterruptibleComponent>
+		<LSBuffFactorsComponent>
+			<server>
+				<factors>
+					<item>
+						<key>stunResistanceEffect</key>
+						<max>
+							1.0
+							<!--BW_String-->
+						</max>
+					</item>
+				</factors>
+			</server>
+		</LSBuffFactorsComponent>
+		<LSBuffDamageResistsComponent>
+			<server>
+				<resistReason>LS_PASSIVE_FATAL_BLOCK</resistReason>
+				<resists>
+					<item>
+						<target>ALL</target>
+						<attackReason>ALL</attackReason>
+						<value>
+							1.0
+							<!--BW_String-->
+						</value>
+					</item>
+					<item>
+						<target>ALL</target>
+						<attackReason>RAM</attackReason>
+						<value>
+							-1.0
+							<!--BW_String-->
+						</value>
+					</item>
+					<item>
+						<target>ALL</target>
+						<attackReason>DROWNING</attackReason>
+						<value>
+							-1.0
+							<!--BW_String-->
+						</value>
+					</item>
+					<item>
+						<target>ALL</target>
+						<attackReason>WORLD_COLLISION</attackReason>
+						<value>
+							-1.0
+							<!--BW_String-->
+						</value>
+					</item>
+					<item>
+						<target>ALL</target>
+						<attackReason>LS_PHASE_TIMER</attackReason>
+						<value>
+							-1.0
+							<!--BW_String-->
+						</value>
+					</item>
+					<item>
+						<target>ALL</target>
+						<attackReason>LS_DEATH_PIT</attackReason>
+						<value>
+							-1.0
+							<!--BW_String-->
+						</value>
+					</item>
+					<item>
+						<target>ALL</target>
+						<attackReason>LS_LEAVER</attackReason>
+						<value>
+							-1.0
+							<!--BW_String-->
+						</value>
+					</item>
+				</resists>
+			</server>
+		</LSBuffDamageResistsComponent>
+		<LSBuffSequencesComponent>
+			<client>
+				<sequences>
+					<item>
+						<sequence>last_stand/content/sequences/emergency_protection.ssm</sequence>
+						<bindNode>hull</bindNode>
+						<sniperModeVisibleTo>others</sniperModeVisibleTo>
+					</item>
+				</sequences>
+			</client>
+		</LSBuffSequencesComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound2D>ev_last_stand_pass_abil_fatal_def</activationSound2D>
+						<playTo>self</playTo>
+					</item>
+					<item>
+						<activationSound3D>ev_last_stand_ability_shield_activation_pc</activationSound3D>
+						<deactivationSound3D>ev_last_stand_ability_shield_deactivation_pc</deactivationSound3D>
+						<playTo>self</playTo>
+					</item>
+					<item>
+						<activationSound3D>ev_last_stand_ability_shield_activation_npc</activationSound3D>
+						<deactivationSound3D>ev_last_stand_ability_shield_deactivation_npc</deactivationSound3D>
+						<playTo>others</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
+		<LSBuffNotificationComponent>
+			<server/>
+		</LSBuffNotificationComponent>
+	</LS_passive_fatal_block_shield>
+	<LS_passive_mirium_power>
+		<LSPassiveMiriumPowerComponent>
+			<server/>
+		</LSPassiveMiriumPowerComponent>
+	</LS_passive_mirium_power>
+	<LS_passive_mirium_reward>
+		<LSBuffBoosterFactorsComponent>
+			<server/>
+		</LSBuffBoosterFactorsComponent>
+	</LS_passive_mirium_reward>
+	<LS_passive_reload_boost>
+		<LSPassiveReloadBoostComponent>
+			<server/>
+		</LSPassiveReloadBoostComponent>
+	</LS_passive_reload_boost>
+	<LS_passive_precision_reward>
+		<LSPassivePrecisionRewardComponent>
+			<server/>
+		</LSPassivePrecisionRewardComponent>
+	</LS_passive_precision_reward>
+	<LS_passive_agility_boost>
+		<LSPassiveAgilityBoostComponent>
+			<server/>
+		</LSPassiveAgilityBoostComponent>
+		<LSBuffAddDynGroupOnEventComponent>
+			<server>
+				<events>onAgilityBoostStarted</events>
+				<baseChance>100</baseChance>
+				<chancePerFail>0</chancePerFail>
+				<interruptOnActivation>False</interruptOnActivation>
+				<groups>
+					<item>
+						<groupName>LS_agility_boost_FX_{class}</groupName>
+						<target>SELF</target>
+						<duration>
+							-1.0
+							<!--BW_String-->
+						</duration>
+						<uniqueGroup>True</uniqueGroup>
+						<replaceExisting>False</replaceExisting>
+					</item>
+				</groups>
+			</server>
+		</LSBuffAddDynGroupOnEventComponent>
+	</LS_passive_agility_boost>
+	<LS_agility_boost_FX_heavyTank>
+		<LSBuffInterruptibleComponent>
+			<server>
+				<events>onLSAgilityBoostStopped onDeath</events>
+			</server>
+		</LSBuffInterruptibleComponent>
+		<LSBuffSequencesComponent>
+			<client>
+				<sequences>
+					<item>
+						<sequence>particles/eff_sequence/last_stand/ability_agility_boost_heavy.seq</sequence>
+						<bindNode>hull</bindNode>
+						<sniperModeVisibleTo>others</sniperModeVisibleTo>
+					</item>
+				</sequences>
+			</client>
+		</LSBuffSequencesComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound2D>ev_last_stand_pass_abil_speed_boost</activationSound2D>
+						<playTo>self</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
+	</LS_agility_boost_FX_heavyTank>
+	<LS_agility_boost_FX_mediumTank>
+		<LSBuffInterruptibleComponent>
+			<server>
+				<events>onLSAgilityBoostStopped onDeath</events>
+			</server>
+		</LSBuffInterruptibleComponent>
+		<LSBuffSequencesComponent>
+			<client>
+				<sequences>
+					<item>
+						<sequence>particles/eff_sequence/last_stand/ability_agility_boost_medium.seq</sequence>
+						<bindNode>hull</bindNode>
+						<sniperModeVisibleTo>others</sniperModeVisibleTo>
+					</item>
+				</sequences>
+			</client>
+		</LSBuffSequencesComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound2D>ev_last_stand_pass_abil_speed_boost</activationSound2D>
+						<playTo>self</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
+	</LS_agility_boost_FX_mediumTank>
+	<LS_agility_boost_FX_AT-SPG>
+		<LSBuffInterruptibleComponent>
+			<server>
+				<events>onLSAgilityBoostStopped onDeath</events>
+			</server>
+		</LSBuffInterruptibleComponent>
+		<LSBuffSequencesComponent>
+			<client>
+				<sequences>
+					<item>
+						<sequence>particles/eff_sequence/last_stand/ability_agility_boost_pt.seq</sequence>
+						<bindNode>hull</bindNode>
+						<sniperModeVisibleTo>others</sniperModeVisibleTo>
+					</item>
+				</sequences>
+			</client>
+		</LSBuffSequencesComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound2D>ev_last_stand_pass_abil_speed_boost</activationSound2D>
+						<playTo>self</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
+	</LS_agility_boost_FX_AT-SPG>
+	<LS_passive_reflective_armor>
+		<LSPassiveReflectiveArmorComponent>
+			<server>
+				<beamEnabled>False</beamEnabled>
+			</server>
+			<client>
+				<anchorAtAttacker>False</anchorAtAttacker>
+				<hideInSniperMode>True</hideInSniperMode>
+				<minBeamDistance>
+					0.0
+					<!--BW_String-->
+				</minBeamDistance>
+				<beamYOffset>
+					2.0
+					<!--BW_String-->
+				</beamYOffset>
+				<loadTimeout>
+					5.0
+					<!--BW_String-->
+				</loadTimeout>
+				<maxActiveBeams>8</maxActiveBeams>
+			</client>
+		</LSPassiveReflectiveArmorComponent>
+		<LSBuffAddDynGroupOnEventComponent>
+			<server>
+				<events>onDamageReflected</events>
+				<baseChance>100</baseChance>
+				<chancePerFail>0</chancePerFail>
+				<interruptOnActivation>False</interruptOnActivation>
+				<groups>
+					<item>
+						<groupName>LS_reflect_blink_FX_player</groupName>
+						<target>SELF</target>
+						<duration>
+							3.0
+							<!--BW_String-->
+						</duration>
+						<uniqueGroup>False</uniqueGroup>
+						<replaceExisting>False</replaceExisting>
+					</item>
+					<item>
+						<groupName>LS_reflect_blink_FX_enemy</groupName>
+						<target>OTHER</target>
+						<duration>
+							3.0
+							<!--BW_String-->
+						</duration>
+						<uniqueGroup>False</uniqueGroup>
+						<replaceExisting>False</replaceExisting>
+					</item>
+				</groups>
+			</server>
+		</LSBuffAddDynGroupOnEventComponent>
+	</LS_passive_reflective_armor>
+	<LS_reflect_blink_FX_player>
+		<LSBuffInterruptibleComponent>
+			<server>
+				<events>onDeath</events>
+			</server>
+		</LSBuffInterruptibleComponent>
+		<LSBuffSequencesComponent>
+			<client>
+				<sequences>
+					<item>
+						<sequence>particles/eff_sequence/last_stand/reflective_armor_player.seq</sequence>
+						<bindNode>HP_turretJoint</bindNode>
+						<loopCount>1</loopCount>
+						<sniperModeVisibleTo>others</sniperModeVisibleTo>
+					</item>
+				</sequences>
+			</client>
+		</LSBuffSequencesComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound2D>ev_last_stand_pass_abil_reflect_def</activationSound2D>
+						<playTo>self</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
+	</LS_reflect_blink_FX_player>
+	<LS_reflect_blink_FX_enemy>
+		<LSBuffInterruptibleComponent>
+			<server>
+				<events>onDeath</events>
+			</server>
+		</LSBuffInterruptibleComponent>
+		<LSBuffSequencesComponent>
+			<client>
+				<sequences>
+					<item>
+						<sequence>particles/eff_sequence/last_stand/reflective_armor_enemies.seq</sequence>
+						<bindNode>HP_turretJoint</bindNode>
+						<loopCount>1</loopCount>
+						<visibleTo>all</visibleTo>
+					</item>
+				</sequences>
+			</client>
+		</LSBuffSequencesComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound3D>ev_last_stand_pass_abil_reflect_dmg</activationSound3D>
+						<playTo>all</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
+	</LS_reflect_blink_FX_enemy>
+	<LS_passive_obelisk_damage_transfer>
+		<LSBuffBoosterFactorsComponent>
+			<server/>
+		</LSBuffBoosterFactorsComponent>
+	</LS_passive_obelisk_damage_transfer>
+	<LS_passive_support_repair>
+		<LSPassiveSupportRepairComponent>
+			<server/>
+		</LSPassiveSupportRepairComponent>
+	</LS_passive_support_repair>
+	<LS_support_repair_teamRepair>
+		<LSBuffRadiusAoEComponent>
+			<server/>
+		</LSBuffRadiusAoEComponent>
+		<LSBuffAddDynGroupComponent>
+			<server>
+				<groups>
+					<item>
+						<groupName>LS_teamRepairFX</groupName>
+						<duration>
+							1.1
+							<!--BW_String-->
+						</duration>
+						<removeOnDestroy>False</removeOnDestroy>
+						<replaceExisting>True</replaceExisting>
+					</item>
+				</groups>
+			</server>
+		</LSBuffAddDynGroupComponent>
+	</LS_support_repair_teamRepair>
+	<LS_support_repair_healOther>
+		<LSBuffAddDynGroupComponent>
+			<server>
+				<groups>
+					<item>
+						<groupName>LS_healing_FX</groupName>
+						<duration>
+							5.0
+							<!--BW_String-->
+						</duration>
+						<removeOnDestroy>False</removeOnDestroy>
+						<replaceExisting>False</replaceExisting>
+						<uniqueGroup>False</uniqueGroup>
+					</item>
+				</groups>
+			</server>
+		</LSBuffAddDynGroupComponent>
+		<LSBuffRepairComponent>
+			<server/>
+		</LSBuffRepairComponent>
+	</LS_support_repair_healOther>
+	<LS_passive_mirium_conversion>
+		<LSPassiveMiriumConversionComponent>
+			<server/>
+		</LSPassiveMiriumConversionComponent>
+	</LS_passive_mirium_conversion>
+	<LS_passive_long_range_damage>
+		<LSPassiveLongRangeDamageComponent>
+			<server/>
+		</LSPassiveLongRangeDamageComponent>
+	</LS_passive_long_range_damage>
+	<LS_passive_mirium_regeneration>
+		<LSPassiveMiriumRegenerationComponent>
+			<server/>
+		</LSPassiveMiriumRegenerationComponent>
+	</LS_passive_mirium_regeneration>
+	<LS_passive_mirium_regeneration_heal>
+		<LSBuffAddDynGroupComponent>
+			<server>
+				<groups>
+					<item>
+						<groupName>LS_healing_FX</groupName>
+						<duration>
+							5.0
+							<!--BW_String-->
+						</duration>
+						<removeOnDestroy>False</removeOnDestroy>
+						<replaceExisting>False</replaceExisting>
+						<uniqueGroup>False</uniqueGroup>
+					</item>
+				</groups>
+			</server>
+		</LSBuffAddDynGroupComponent>
+		<LSBuffRepairComponent>
+			<server/>
+		</LSBuffRepairComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound2D>ev_last_stand_pass_abil_heal</activationSound2D>
+						<playTo>self</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
+	</LS_passive_mirium_regeneration_heal>
+	<LS_SnowBlind>
+		<LSBuffInterruptibleComponent>
+			<server>
+				<events>onDeath</events>
+			</server>
+		</LSBuffInterruptibleComponent>
+		<LSBuffFactorsComponent>
+			<server>
+				<factors>
+					<item>
+						<key>circularVisionRadius</key>
+						<add>
+							-0.5
+							<!--BW_String-->
+						</add>
+					</item>
+					<item>
+						<key>radio/distance</key>
+						<add>
+							-0.5
+							<!--BW_String-->
+						</add>
+					</item>
+				</factors>
+			</server>
+		</LSBuffFactorsComponent>
+		<LSBuffSoundComponent>
+			<client>
+				<soundEvents>
+					<item>
+						<activationSound2D>ev_last_stand_cold_zone_enter</activationSound2D>
+						<deactivationSound2D>ev_last_stand_cold_zone_exit</deactivationSound2D>
+						<playTo>self</playTo>
+					</item>
+				</soundEvents>
+			</client>
+		</LSBuffSoundComponent>
+	</LS_SnowBlind>
 </root>

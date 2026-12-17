@@ -6,7 +6,70 @@
 	<lsBeamIdle>
 		<prefab>last_stand/content/CGFPrefabs/beams/idle.prefab</prefab>
 	</lsBeamIdle>
+	<lsBeamIdleWinter>
+		<prefab>last_stand/content/CGFPrefabs/beams/winter_idle.prefab</prefab>
+	</lsBeamIdleWinter>
 	<lsBeamDamage>
 		<prefab>last_stand/content/CGFPrefabs/beams/damage.prefab</prefab>
 	</lsBeamDamage>
+	<lsBeamDamageWinter>
+		<prefab>last_stand/content/CGFPrefabs/beams/winter_damage.prefab</prefab>
+	</lsBeamDamageWinter>
+	<lsBeamDamageEnhanced>
+		<prefab>last_stand/content/CGFPrefabs/beams/damage_enhanced.prefab</prefab>
+	</lsBeamDamageEnhanced>
+	<lsBeamDamageEnhancedWinter>
+		<prefab>last_stand/content/CGFPrefabs/beams/winter_damage_enhanced.prefab</prefab>
+	</lsBeamDamageEnhancedWinter>
+	<lsBeamReflectiveArmor>
+		<prefab>last_stand/content/CGFPrefabs/beams/reflective_armor.prefab</prefab>
+	</lsBeamReflectiveArmor>
+	<lsAoeDamage>
+		<prefab>last_stand/content/CGFPrefabs/aoe/aoe_damage.prefab</prefab>
+	</lsAoeDamage>
+	<lsAoeDrainHp>
+		<prefab>last_stand/content/CGFPrefabs/aoe/aoe_drain_hp.prefab</prefab>
+	</lsAoeDrainHp>
+	<lsAoeStun>
+		<prefab>last_stand/content/CGFPrefabs/aoe/aoe_stun.prefab</prefab>
+	</lsAoeStun>
+	<lsSpawnPointsConfig>
+		<visualsPath>
+			<position0>last_stand/content/CGFPrefabs/prebattle_area/prebattle_area_01.visual</position0>
+			<position1>last_stand/content/CGFPrefabs/prebattle_area/prebattle_area_02.visual</position1>
+			<position2>last_stand/content/CGFPrefabs/prebattle_area/prebattle_area_03.visual</position2>
+			<position3>last_stand/content/CGFPrefabs/prebattle_area/prebattle_area_04.visual</position3>
+			<position4>last_stand/content/CGFPrefabs/prebattle_area/prebattle_area_05.visual</position4>
+		</visualsPath>
+		<areaSize>
+			5.5 9
+			<!--BW_String-->
+		</areaSize>
+		<colors>
+			<forward>
+				<own>
+					<notConfirmed>0xffffa44f</notConfirmed>
+					<confirmed>0xa1cfa44f</confirmed>
+				</own>
+				<ally>
+					<notConfirmed>0xffc7c7c7</notConfirmed>
+					<confirmed>0xa1c7c7c7</confirmed>
+				</ally>
+			</forward>
+			<deferred>
+				<own>
+					<notConfirmed>0xffff6400</notConfirmed>
+					<confirmed>0x20dba530</confirmed>
+				</own>
+				<ally>
+					<notConfirmed>0xffc7c7c7</notConfirmed>
+					<confirmed>0x20c7c7c7</confirmed>
+				</ally>
+			</deferred>
+		</colors>
+		<overTerrainHeight>
+			0.3
+			<!--BW_String-->
+		</overTerrainHeight>
+	</lsSpawnPointsConfig>
 </root>

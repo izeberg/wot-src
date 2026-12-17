@@ -1291,7 +1291,7 @@ msgid "contextMenu/withdrawInvitationToSquad"
 msgstr "Отозвать приглашение во взвод"
 
 msgid "copy"
-msgstr "© 2009–2026 Wargaming.net. Все права защищены."
+msgstr "© 2009–2027 Wargaming.net. Все права защищены."
 
 msgid "counter/newCounter"
 msgstr "НОВОЕ"
@@ -1311,14 +1311,14 @@ msgstr "БОНЫ ЗА СОБЫТИЯ"
 
 msgid "crystals/info/tab/earn/level/description"
 msgstr ""
-"Боны зарабатываются на исследуемой технике %(level10And11) и премиум машинах %(level9)\n"
+"Боны зарабатываются на исследуемой технике %(level10And11) и премиум машинах %(level9And10)\n"
 "с активным индикатором заработка бон в следующем режиме:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "X–XI уровней"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "IX уровня"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "IX–X уровней"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr ""
@@ -1362,12 +1362,18 @@ msgstr "Победа"
 
 msgid "crystals/info/tab/get/description"
 msgstr ""
-"Играйте в Случайных боях на машинах с активным индикатором заработка бон. "
-"Чем выше ваша позиция в послебоевой статистике по количеству заработанного "
+"Играйте в %(randomBattles)s на машинах с активным индикатором заработка бон."
+" Чем выше ваша позиция в послебоевой статистике по количеству заработанного "
 "«чистого» опыта, тем больше бон вы получите за бой."
 
-msgid "crystals/info/tab/get/random"
-msgstr "СЛУЧАЙНЫЙ БОЙ"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Случайных боях"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Премиум техника IX уровня и исследуемая техника X–XI уровней"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Премиум техника X уровня"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Условия начисления"
@@ -3192,12 +3198,6 @@ msgstr "Выбранная машина подходит только для р�
 msgid "headerButtons/fightBtn/tooltip/comp7BattleOnly/header"
 msgstr "Выход в бой недоступен"
 
-msgid "headerButtons/fightBtn/tooltip/comp7Disabled/body"
-msgstr "Бои недоступны во время прекращения огня."
-
-msgid "headerButtons/fightBtn/tooltip/comp7Disabled/header"
-msgstr "Выход в бой недоступен"
-
 msgid "headerButtons/fightBtn/tooltip/comp7LightDisabled/body"
 msgstr ""
 "На этом сервере режим прекращения огня. Попробуйте перейти на другой сервер."
@@ -3228,13 +3228,6 @@ msgstr ""
 
 msgid "headerButtons/fightBtn/tooltip/comp7NotEnoughSuitableVehicles/header"
 msgstr "Невозможно выйти в бой"
-
-msgid "headerButtons/fightBtn/tooltip/comp7NotSet/body"
-msgstr ""
-"Этот режим недоступен на выбранном сервере, но вы можете играть на другом."
-
-msgid "headerButtons/fightBtn/tooltip/comp7NotSet/header"
-msgstr "Выход в бой недоступен"
 
 msgid "headerButtons/fightBtn/tooltip/comp7Offline/body"
 msgstr "Режим недоступен. Ошибка базы данных."
@@ -6764,8 +6757,89 @@ msgstr "Прочность"
 msgid "tank_params/maxSteeringLockAngle"
 msgstr "Максимальный угол поворота колёс"
 
+msgid "tank_params/menacingGazeAbilityCooldown"
+msgstr "Подготовка системы сопровождения цели (с)"
+
+msgid "tank_params/menacingGazeAbilityDuration"
+msgstr "Пассивное снижение уровня отслеживания (с)"
+
+msgid "tank_params/menacingGazeAverageDamage"
+msgstr "Средний урон на максимальном уровне отслеживания (ед.)"
+
+msgid "tank_params/menacingGazeAverageDamagePerLevel"
+msgstr "Средний урон за уровень отслеживания (%)"
+
+msgid "tank_params/menacingGazeDispersion"
+msgstr "Разброс на 100 м на максимальном уровне отслеживания (%)"
+
+msgid "tank_params/menacingGazeDispersionPerLevel"
+msgstr "Разброс на 100 м за уровень отслеживания (%)"
+
+msgid "tank_params/menacingGazeLevelDecreaseDelay"
+msgstr "Задержка снижения уровня отслеживания (с)"
+
+msgid "tank_params/menacingGazeLevelDecreaseTime"
+msgstr "Время снижения уровня отслеживания (с)"
+
+msgid "tank_params/menacingGazeLevelObtainTime"
+msgstr "Время получения уровня отслеживания (с)"
+
+msgid "tank_params/menacingGazeLevelPerHit"
+msgstr "Уровни отслеживания за попадание"
+
+msgid "tank_params/menacingGazeMaximumLevel"
+msgstr "Максимальный уровень отслеживания"
+
 msgid "tank_params/mm"
 msgstr "(мм)"
+
+msgid "tank_params/mobilityRammingChargePerHit"
+msgstr "Заряд за попадание"
+
+msgid "tank_params/mobilityRammingChargePerPenetration"
+msgstr "Заряд за пробитие"
+
+msgid "tank_params/mobilityRammingDamageAbsorption"
+msgstr "Снижение урона, получаемого от тарана"
+
+msgid "tank_params/mobilityRammingDuration"
+msgstr "Время действия"
+
+msgid "tank_params/mobilityRammingEffectDuration"
+msgstr "Время действия таранного эффекта"
+
+msgid "tank_params/mobilityRammingEffectEnginePower"
+msgstr "Мощность двигателя под действием таранного эффекта"
+
+msgid "tank_params/mobilityRammingEffectGunReload"
+msgstr "Скорость перезарядки под действием таранного эффекта"
+
+msgid "tank_params/mobilityRammingEffectReverseSpeed"
+msgstr "Скорость движения назад под действием таранного эффекта"
+
+msgid "tank_params/mobilityRammingEffectTopSpeed"
+msgstr "Максимальная скорость под действием таранного эффекта"
+
+msgid "tank_params/mobilityRammingEffectTraverseSpeed"
+msgstr "Скорость поворота шасси под действием таранного эффекта"
+
+msgid "tank_params/mobilityRammingEnginePower"
+msgstr "Мощность двигателя"
+
+msgid "tank_params/mobilityRammingInitialCharge"
+msgstr "Начальный заряд"
+
+msgid "tank_params/mobilityRammingReverseSpeed"
+msgstr "Скорость движения назад"
+
+msgid "tank_params/mobilityRammingTimeToFullCharge"
+msgstr "Время до полного заряда"
+
+msgid "tank_params/mobilityRammingTopSpeed"
+msgstr "Максимальная скорость"
+
+msgid "tank_params/mobilityRammingTraverseSpeed"
+msgstr "Скорость поворота шасси"
 
 msgid "tank_params/movementTraverseDispersionTurbo"
 msgstr "Разброс во время движения (%) (турбо-режим)"
@@ -6954,6 +7028,24 @@ msgstr "Перезарядка вспомогательного орудия"
 
 msgid "tank_params/secondaryTotalBurstSize"
 msgstr "Снарядов во вспомогательном орудии"
+
+msgid "tank_params/selfHPRecoveryAbilityUsesPerBattle"
+msgstr "Использований за бой"
+
+msgid "tank_params/selfHPRecoveryCooldown"
+msgstr "Время подготовки"
+
+msgid "tank_params/selfHPRecoveryGunLoadingTime"
+msgstr "Заряжание орудия"
+
+msgid "tank_params/selfHPRecoveryGunTraverseSpeed"
+msgstr "Скорость гориз. перевода прицела"
+
+msgid "tank_params/selfHPRecoveryPointRestore"
+msgstr "Восстановление прочности при активации"
+
+msgid "tank_params/selfHPRecoveryUptime"
+msgstr "Время действия"
 
 msgid "tank_params/shellCalibrationAvgDamage"
 msgstr "Средний урон отрегулированного снаряда (%)"

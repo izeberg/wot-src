@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing
 from Event import Event
 from gui.impl.dialogs.dialogs import showPerksDropDialog

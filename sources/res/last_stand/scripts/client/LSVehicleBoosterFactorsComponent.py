@@ -18,7 +18,7 @@ class LSVehicleBoosterFactorsComponent(DynamicScriptComponent):
             self.lsBattleGuiCtrl.onFactorsReady(self.entity.id, diff)
 
     def applyFactors(self, value, factorName):
-        return applyBoosterFactors(value, factorName, self.factors or {})
+        return applyBoosterFactors(value, self.factors or {}, (factorName,))
 
     def _onAvatarReady(self):
         super(LSVehicleBoosterFactorsComponent, self)._onAvatarReady()

@@ -36,6 +36,7 @@ class LSBattleGUIControllerBase(IArenaVehiclesController):
         self.onVehicleInvulnerabilityChanged = Event(self._eManager)
         self.onVehicleFactorsReady = Event(self._eManager)
         self.onBuffUpdate = Event(self._eManager)
+        self.onPrebattleVehiclesExtraDataUpdated = Event(self._eManager)
         self._callbackDelayer = CallbackDelayer()
         self._currentGoal = EventBattleGoal.UNKNOWN
         self._vehicleMarkerIcons = {}
@@ -86,6 +87,17 @@ class LSBattleGUIControllerBase(IArenaVehiclesController):
         super(LSBattleGUIControllerBase, self).stopControl()
         return
 
+    @staticmethod
+    def getPrebattleVehiclesListExtraData():
+        avatar = BigWorld.player()
+        if avatar is None:
+            return []
+        else:
+            lsAvatarInBattleVehicleSwitch = avatar.dynamicComponents.get('LSAvatarInBattleVehicleSwitch')
+            if lsAvatarInBattleVehicleSwitch:
+                return lsAvatarInBattleVehicleSwitch.vehiclesExtraData
+            return []
+
     def setVehicleHidden(self, vehicleID, isHidden):
         if isHidden:
             self.guiSessionProvider.shared.feedback.onVehicleMarkerRemoved(vehicleID)
@@ -113,6 +125,9 @@ class LSBattleGUIControllerBase(IArenaVehiclesController):
     def removeVehicleMarkerIcon(self, vehicleID, iconName):
         self._vehicleMarkerIcons.get(vehicleID, set()).discard(iconName)
         self.onVehicleBuffIconRemoved(vehicleID, iconName)
+
+    def setPrebattleVehiclesExtraData(self, extraData):
+        self.onPrebattleVehiclesExtraDataUpdated(extraData)
 
     def onFactorsReady(self, vehicleID, diff):
         if self._isPlayerVehicle(vehicleID):

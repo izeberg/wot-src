@@ -67,6 +67,8 @@ package net.wg.data.constants.generated
       
       public static const TARGET_DESIGNATOR_ICON:String = "secondaryTargetDesignatorIconUI";
       
+      public static const MOBILITY_RAMMING_ICON:String = "secondaryMobilityRammingUI";
+      
       public static const BLOCKED_ICON:String = "secondaryBlockedIconUI";
       
       public static const SMOKE_ICON:String = "secondarySmokeIconUI";
