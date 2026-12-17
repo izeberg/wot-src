@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-0.915014 -0.451089 -1.724028</min>
+		<max>0.916630 0.512557 4.624026</max>
+	</visibilityBox>
+	<parent>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/normal/lod1/Gun_01</parent>
+	<extent>32.000000</extent>
+	<nodefullVisual>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/normal/lod0/Gun_01</nodefullVisual>
+</root>

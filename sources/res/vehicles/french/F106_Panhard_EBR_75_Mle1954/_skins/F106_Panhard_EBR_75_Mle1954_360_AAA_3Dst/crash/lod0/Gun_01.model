@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-0.830530 -0.550703 -1.624414</min>
+		<max>0.783049 0.456661 4.624022</max>
+	</visibilityBox>
+	<nodelessVisual>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/crash/lod0/Gun_01</nodelessVisual>
+	<parent>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/crash/lod1/Gun_01</parent>
+	<extent>32.000000</extent>
+</root>

@@ -18348,5 +18348,45 @@
 				<_8403>wdr26_5.png</_8403>
 			</icons>
 		</wdr26_5>
+		<tankmen_bp1007_1>
+			<groupID>412</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>male</sex>
+			<notInShop>true</notInShop>
+			<tags>commander passportReplacementForbidden tankmen_bp1007_1</tags>
+			<roles>commander</roles>
+			<firstNames>
+				<_8397>#italy_crew:names/tankmen_bp1007_1_n</_8397>
+			</firstNames>
+			<lastNames>
+				<_8397>#italy_crew:names/tankmen_bp1007_1</_8397>
+			</lastNames>
+			<icons>
+				<_8397>tankmen_bp1007_1.png</_8397>
+			</icons>
+		</tankmen_bp1007_1>
+		<tankmen_bp1007_2>
+			<groupID>413</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>male</sex>
+			<notInShop>true</notInShop>
+			<tags>commander passportReplacementForbidden tankmen_bp1007_2</tags>
+			<roles>commander</roles>
+			<firstNames>
+				<_8398>#italy_crew:names/tankmen_bp1007_2_n</_8398>
+			</firstNames>
+			<lastNames>
+				<_8398>#italy_crew:names/tankmen_bp1007_2</_8398>
+			</lastNames>
+			<icons>
+				<_8398>tankmen_bp1007_2.png</_8398>
+			</icons>
+		</tankmen_bp1007_2>
 	</premiumGroups>
 </root>

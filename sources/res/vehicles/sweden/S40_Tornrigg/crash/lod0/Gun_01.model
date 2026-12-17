@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<nodefullVisual>vehicles/sweden/S40_Tornrigg/crash/lod0/Gun_01</nodefullVisual>
+	<visibilityBox>
+		<min>-0.273000 -0.328000 -1.468000</min>
+		<max>0.273000 0.251996 5.609201</max>
+	</visibilityBox>
+	<parent>vehicles/sweden/S40_Tornrigg/crash/lod1/Gun_01</parent>
+	<extent>32.000000</extent>
+</root>

@@ -217,6 +217,9 @@ msgstr "Huggorm"
 msgid "Chassis_S39_Strv_m31"
 msgstr "Strv m/31"
 
+msgid "Chassis_S40_Tornrigg"
+msgstr "Tornrigg"
+
 msgid "Chassis_S41_BV_111"
 msgstr "BV-111"
 
@@ -324,6 +327,9 @@ msgstr "Ra 421"
 
 msgid "Ra_421_1_SH"
 msgstr "Ra 421/1"
+
+msgid "Ra_421_B"
+msgstr "Ra 421 B"
 
 msgid "Ra_422"
 msgstr "Ra 422"
@@ -1122,6 +1128,30 @@ msgstr "Strv m/31"
 msgid "S39_Strv_m31_short_special"
 msgstr "Accurate gun, decent mobility"
 
+msgid "S40_Tornrigg"
+msgstr "Tornrigg"
+
+msgid "S40_Tornrigg_descr"
+msgstr ""
+"A collaborative development of the Bofors and Hägglunds companies that "
+"proposed to mount the UDES 15/16 turret on the chassis of the Ikv 91 tank "
+"destroyer to test its characteristics. The vehicle was designed for fast, "
+"high-mobility anti-tank defense, but the project went no further than "
+"blueprints."
+
+msgid "S40_Tornrigg_long_special"
+msgstr ""
+"A Swedish medium tank built around an accurate 120 mm gun with some of the "
+"highest damage per shot at its tier. A long reload makes trading shots in "
+"the open costly. The tank is more effective from the second line, landing "
+"precise hits and then pulling back to cover to reload."
+
+msgid "S40_Tornrigg_short"
+msgstr "Tornrigg"
+
+msgid "S40_Tornrigg_short_special"
+msgstr "High damage per shot and good accuracy"
+
 msgid "S41_BV_111"
 msgstr "BV-111"
 
@@ -1347,6 +1377,9 @@ msgstr "Huggorm"
 msgid "Turret_1_S39_Strv_m31"
 msgstr "Strv m/31"
 
+msgid "Turret_1_S40_Tornrigg"
+msgstr "Tornrigg"
+
 msgid "Turret_1_S41_BV_111"
 msgstr "BV-111"
 
@@ -1391,6 +1424,9 @@ msgstr "Volvo DC"
 
 msgid "Volvo_FE"
 msgstr "Volvo FE"
+
+msgid "Volvo_Penta_TD_120_A"
+msgstr "Volvo Penta TD 120 A"
 
 msgid "Volvo_SFA_12A"
 msgstr "Volvo SFA 12A"
@@ -1734,6 +1770,9 @@ msgstr "tung sgr m/34"
 msgid "_120mm_Bofors"
 msgstr "Bofors 120 mm"
 
+msgid "_120mm_Bofors_B"
+msgstr "Bofors 120mm B"
+
 msgid "_120mm_Bofors_strvkan_L_40"
 msgstr "12 cm Bofors strvkan L/40"
 
@@ -1779,6 +1818,9 @@ msgstr "psgr m/ny hög laddning"
 msgid "_120mm_sgr_b_51"
 msgstr "slpprj b/51"
 
+msgid "_120mm_sgr_b_51_u"
+msgstr "sgr b/51 u"
+
 msgid "_120mm_sgr_m_51"
 msgstr "sgr m/51"
 
@@ -1797,6 +1839,9 @@ msgstr "sgr m/ny"
 msgid "_120mm_sgr_m_ny_ord"
 msgstr "sgr m/ny ord"
 
+msgid "_120mm_slpgr_b_68_u"
+msgstr "slpgr b/68 u"
+
 msgid "_120mm_slpgr_m_53"
 msgstr "slpgr m/53"
 
@@ -1805,6 +1850,9 @@ msgstr "slpprj b/68"
 
 msgid "_120mm_slpprj_b71"
 msgstr "slpprj b/71"
+
+msgid "_120mm_slpprj_b_71_u"
+msgstr "slpprj b/71 u"
 
 msgid "_120mm_slpprj_m_51"
 msgstr "slpprj m/51"

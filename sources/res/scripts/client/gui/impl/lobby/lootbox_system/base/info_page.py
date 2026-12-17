@@ -16,7 +16,7 @@ from gui.lootbox_system.base.bonuses_packers import packBonusModelAndTooltipData
 from gui.lootbox_system.base.common import ViewID, Views
 from gui.lootbox_system.base.decorators import createBackportTooltipDecorator, createTooltipContentDecorator
 from gui.lootbox_system.base.sound import playInfopageEnterSound, playInfopageExitSound
-from gui.lootbox_system.base.utils import getInfoPageSettings, isCountryForShowingExternalLootList, isShopVisible, openExternalLootList
+from gui.lootbox_system.base.utils import getInfoPageSettings, hasExternalLootList, isShopVisible, openExternalLootList
 from gui.lootbox_system.base.views_loaders import showItemPreview
 from helpers import dependency
 from helpers.time_utils import getServerUTCTime
@@ -62,7 +62,7 @@ class InfoPage(ViewComponent):
         super(InfoPage, self)._onLoading(*args, **kwargs)
         playInfopageEnterSound(self.__eventName)
         with self.viewModel.transaction() as (model):
-            model.setHasLootListLink(isCountryForShowingExternalLootList())
+            model.setHasLootListLink(hasExternalLootList(self.__eventName))
             model.setHasVideoButton(getInfoPageSettings(self.__eventName, _InfoPageSetting.VIDEO))
             model.setHasShopButton(isShopVisible(self.__eventName))
             self.__updateState(model=model)
@@ -181,7 +181,7 @@ class InfoPage(ViewComponent):
         Views.load(ViewID.INTRO, eventName=self.__eventName)
 
     def __showExternalLootList(self):
-        openExternalLootList()
+        openExternalLootList(self.__eventName)
 
     def __onClose(self):
         from gui.Scaleform.lobby_entry import getLobbyStateMachine

@@ -20,6 +20,7 @@
 		<Ra_400_P_Huggorm>17</Ra_400_P_Huggorm>
 		<Ra_122_Ambassador>18</Ra_122_Ambassador>
 		<Ra_122>19</Ra_122>
+		<Ra_421_B>20</Ra_421_B>
 		<Ra_122_m_53>21</Ra_122_m_53>
 		<Ra_421_FL>501</Ra_421_FL>
 		<Ra_421_1_7x7>502</Ra_421_1_7x7>
@@ -189,6 +190,18 @@
 				<!--BW_String-->
 			</repairCost>
 		</Ra_421>
+		<Ra_421_B>
+			<userString>#sweden_vehicles:Ra_421_B</userString>
+			<tags/>
+			<level>9</level>
+			<price>40000</price>
+			<notInShop>true</notInShop>
+			<weight>100</weight>
+			<distance>670</distance>
+			<maxHealth>210</maxHealth>
+			<maxRegenHealth>105</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</Ra_421_B>
 		<Ra_421_FL>
 			<userString>#sweden_vehicles:Ra_421</userString>
 			<tags/>

@@ -52,6 +52,7 @@
 		<ER_54A>65</ER_54A>
 		<TRVP_13_A_Fantome>66</TRVP_13_A_Fantome>
 		<AN_GRC_6_Terrifiant>67</AN_GRC_6_Terrifiant>
+		<SCR_528_Fr_CFE_W>68</SCR_528_Fr_CFE_W>
 		<TRVP_13_A_LEOX>69</TRVP_13_A_LEOX>
 		<SCR_528_F_D>70</SCR_528_F_D>
 		<TR_VP_113>71</TR_VP_113>
@@ -693,6 +694,18 @@
 			<maxRegenHealth>150</maxRegenHealth>
 			<repairCost>3</repairCost>
 		</SCR_528_Fr>
+		<SCR_528_Fr_CFE_W>
+			<userString>#france_vehicles:SCR_528_Fr_CFE_W</userString>
+			<tags/>
+			<level>10</level>
+			<price>54000</price>
+			<notInShop>true</notInShop>
+			<weight>80</weight>
+			<distance>750</distance>
+			<maxHealth>200</maxHealth>
+			<maxRegenHealth>150</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</SCR_528_Fr_CFE_W>
 		<SCR_528_Fr_7x7>
 			<userString>#france_vehicles:SCR_528_Fr</userString>
 			<tags/>

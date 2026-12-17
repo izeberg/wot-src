@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_333_SantaRocks_Candy/normal/lod3/Cus_333_SantaRocks_Candy_01</parent>
+	<extent>96.000000</extent>
+	<visibilityBox>
+		<min>-0.473742 -0.027165 -0.488018</min>
+		<max>0.067338 0.272292 0.471512</max>
+	</visibilityBox>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_333_SantaRocks_Candy/normal/lod2/Cus_333_SantaRocks_Candy_01</nodefullVisual>
+</root>

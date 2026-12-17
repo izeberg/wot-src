@@ -13,6 +13,7 @@ from gui.impl.lobby.stronghold_event.stronghold_event_helpers import isStronghol
 from gui.impl.lobby.user_missions.hangar_widget.event_banners.challenges_event_banner import ChallengesEventBanner, isChallengesBannerAvailable
 from gui.impl.lobby.user_missions.hangar_widget.event_banners.event_banners_container import EventBannersContainer
 from gui.impl.lobby.user_missions.hangar_widget.event_banners.pm4_event_banner import PM4EventBunner
+from gui.impl.lobby.user_missions.hangar_widget.event_banners.retro_ho_lb_event_banner import RetroHoLbEventBanner, isRetroHoLbBannerAvailable
 from gui.impl.lobby.user_missions.hangar_widget.event_banners.seniority_awards_event_banner import SeniorityAwardsEventBanner
 from gui.impl.lobby.user_missions.hangar_widget.services import IEventsService
 from gui.integrated_auction.auction_event_banner import IntegratedAuctionEventBanner, isAuctionEventBannerAvailable
@@ -32,11 +33,13 @@ EventBannersContainer().registerEventBanner(StrongholdEventBanner)
 EventBannersContainer().registerEventBanner(IntegratedAuctionEventBanner)
 EventBannersContainer().registerEventBanner(ChallengesEventBanner)
 EventBannersContainer().registerEventBanner(PM4EventBunner)
+EventBannersContainer().registerEventBanner(RetroHoLbEventBanner)
 EventBannersContainer().registerEventBanner(_seniorityAwardsBannerCls)
 registerBannerEntryPointValidator(StrongholdEventBanner.NAME, isStrongholdEventBannerAvailable)
 registerBannerEntryPointValidator(IntegratedAuctionEventBanner.NAME, isAuctionEventBannerAvailable)
 registerBannerEntryPointValidator(ChallengesEventBanner.NAME, isChallengesBannerAvailable)
 registerBannerEntryPointValidator(PM4EventBunner.NAME, isPM4BannerAvailable)
+registerBannerEntryPointValidator(RetroHoLbEventBanner.NAME, isRetroHoLbBannerAvailable)
 registerBannerEntryPointValidator(_seniorityAwardsBannerCls.NAME, _seniorityAwardsBannerCls.isBannerAvailable)
 _logger = logging.getLogger(__name__)
 

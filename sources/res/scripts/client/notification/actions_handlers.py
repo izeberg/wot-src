@@ -893,7 +893,7 @@ class _OpenLootBoxSystemHandler(NavigationDisabledActionHandler):
 
     @classmethod
     def getNotType(cls):
-        return NOTIFICATION_TYPE.MESSAGE
+        return NOTIFICATION_TYPE.LOOTBOX_SYSTEM_START
 
     @classmethod
     def getActions(cls):

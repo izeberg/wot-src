@@ -1,6 +1,6 @@
 from __future__ import absolute_import, division
 from decimal import ROUND_HALF_UP, Decimal
-from math import ceil, floor
+from math import ceil, floor, isinf, isnan
 from future.utils import PY3
 from typing import Union
 _CEIL_EPS = 1
@@ -16,6 +16,10 @@ def isAlmostEqual(first, second, epsilon=0.0004):
 
 def almostZero(val, epsilon=0.0004):
     return -epsilon < val < epsilon
+
+
+def isFinite(value):
+    return not isnan(value) and not isinf(value)
 
 
 def trim(v, min, max):
