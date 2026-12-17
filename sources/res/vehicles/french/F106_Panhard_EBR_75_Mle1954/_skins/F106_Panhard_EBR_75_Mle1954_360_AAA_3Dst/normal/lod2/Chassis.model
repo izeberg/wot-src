@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-1.214343 -0.014852 -2.762405</min>
+		<max>1.214343 1.246575 2.766147</max>
+	</visibilityBox>
+	<parent>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/normal/lod3/Chassis</parent>
+	<extent>96.000000</extent>
+	<nodefullVisual>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/normal/lod2/Chassis</nodefullVisual>
+</root>

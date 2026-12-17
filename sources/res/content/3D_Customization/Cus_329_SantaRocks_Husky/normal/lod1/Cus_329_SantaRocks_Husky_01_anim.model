@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_329_SantaRocks_Husky/normal/lod1/Cus_329_SantaRocks_Husky_01_anim</nodefullVisual>
+	<parent>content/3D_Customization/Cus_329_SantaRocks_Husky/normal/lod2/Cus_329_SantaRocks_Husky_01_anim</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.248454 -0.070402 -0.141394</min>
+		<max>0.156192 0.590453 0.263136</max>
+	</visibilityBox>
+</root>

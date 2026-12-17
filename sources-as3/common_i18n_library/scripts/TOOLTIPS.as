@@ -9357,6 +9357,18 @@ package
       
       public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_14_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/tankmen_bp21_14/howToGetInfo";
       
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP1007_1_LABEL:String = "#tooltips:notrecruitedtankman/tankmen_bp1007_1/label";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP1007_1_DESC:String = "#tooltips:notrecruitedtankman/tankmen_bp1007_1/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP1007_1_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/tankmen_bp1007_1/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP1007_2_LABEL:String = "#tooltips:notrecruitedtankman/tankmen_bp1007_2/label";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP1007_2_DESC:String = "#tooltips:notrecruitedtankman/tankmen_bp1007_2/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP1007_2_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/tankmen_bp1007_2/howToGetInfo";
+      
       public static const NOTRECRUITEDTANKMAN_NY27DEFAULTGIRL_EVENT:String = "#tooltips:notrecruitedtankman/ny27defaultGirl/event";
       
       public static const NOTRECRUITEDTANKMAN_NY27DEFAULTGIRL_LABEL:String = "#tooltips:notrecruitedtankman/ny27defaultGirl/label";

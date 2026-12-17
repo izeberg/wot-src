@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<parent>content/3D_Customization/Cus_332_SantaRocks_Snowman/normal/lod2/Cus_332_SantaRocks_Snowman_01</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.346009 -0.009311 -0.472055</min>
+		<max>0.108010 0.439454 0.432538</max>
+	</visibilityBox>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_332_SantaRocks_Snowman/normal/lod1/Cus_332_SantaRocks_Snowman_01</nodefullVisual>
+</root>

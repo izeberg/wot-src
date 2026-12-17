@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<nodefullVisual>content/3D_Customization/Cus_330_SantaRocks_XmasTree/normal/lod1/Cus_330_SantaRocks_XmasTree_02</nodefullVisual>
+	<parent>content/3D_Customization/Cus_330_SantaRocks_XmasTree/normal/lod2/Cus_330_SantaRocks_XmasTree_02</parent>
+	<extent>64.000000</extent>
+	<visibilityBox>
+		<min>-0.142410 0.115413 -0.141517</min>
+		<max>0.155402 0.269324 0.157474</max>
+	</visibilityBox>
+</root>

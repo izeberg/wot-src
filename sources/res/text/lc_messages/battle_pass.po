@@ -306,6 +306,9 @@ msgstr "Battle Pass"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Christmas Conspiracy"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -323,6 +326,9 @@ msgstr "Stoic"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "CHRISTMAS CONSPIRACY"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -528,8 +534,8 @@ msgstr "Purchase Improved Pass"
 
 msgid "holidayFinalScreen/buyState/description"
 msgstr ""
-"By purchasing the Improved Pass, you will immediately receive a Premium "
-"vehicle with a unique 3D style and all Improved Pass Rewards."
+"By purchasing the Improved Pass, you will immediately receive another unique"
+" crew member and all Improved Pass rewards."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Other Rewards: %(count)s"
@@ -798,7 +804,7 @@ msgid "navigation/chapterChoice"
 msgstr "BATTLE PASS SEASON %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "BATTLE PASS"
+msgstr "BATTLE PASS: CHRISTMAS CONSPIRACY"
 
 msgid "navigation/intro"
 msgstr "BATTLE PASS SEASON %(seasonNum)s"
@@ -807,7 +813,7 @@ msgid "navigation/postProgression"
 msgstr "BATTLE PASS ELITE CIRCUIT"
 
 msgid "navigation/progression"
-msgstr "BATTLE PASS CHAPTER"
+msgstr "BATTLE PASS: CHRISTMAS CONSPIRACY"
 
 msgid "navigation/tankmenScreen"
 msgstr "UNIQUE CREW MEMBERS"
@@ -1212,11 +1218,17 @@ msgstr "BATTLE PASS: %(chapter)s CHAPTER, STAGE %(level)s"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Christmas Conspiracy"
+
 msgid "season/fullName/21"
 msgstr "Grounded"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "CHRISTMAS CONSPIRACY"
 
 msgid "season/fullNameUppercased/21"
 msgstr "GROUNDED"

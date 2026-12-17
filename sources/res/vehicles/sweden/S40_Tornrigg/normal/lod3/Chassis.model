@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<parent>vehicles/sweden/S40_Tornrigg/normal/lod4/Chassis</parent>
+	<extent>192.000000</extent>
+	<visibilityBox>
+		<min>-1.420000 -0.000065 -2.907538</min>
+		<max>1.420002 0.918207 2.996524</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/sweden/S40_Tornrigg/normal/lod3/Chassis</nodefullVisual>
+</root>

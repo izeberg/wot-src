@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-1.226867 -0.836087 -2.564368</min>
+		<max>1.225891 0.342479 2.674843</max>
+	</visibilityBox>
+	<nodefullVisual>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/normal/lod1/Hull</nodefullVisual>
+	<parent>vehicles/french/F106_Panhard_EBR_75_Mle1954/_skins/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst/normal/lod2/Hull</parent>
+	<extent>64.000000</extent>
+</root>

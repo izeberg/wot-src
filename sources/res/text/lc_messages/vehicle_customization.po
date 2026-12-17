@@ -361,6 +361,30 @@ msgstr "Family Supplies"
 msgid "attachment/Mafia_Tommys_story/Cus_184_BP19_RacingKit"
 msgstr "Hard \"Fair Play\""
 
+msgid "attachment/News_Crew"
+msgstr "News Crew"
+
+msgid "attachment/News_Crew/Cus_319_TVNews_Satellite"
+msgstr "Satellite Dish"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera"
+msgstr "Broadcast Camera"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera/description"
+msgstr ""
+"From the boardroom to the living room, tune in to The Update for news you "
+"can trust: on the hour, every hour. We're first on the scene—you're first to"
+" know."
+
+msgid "attachment/News_Crew/Cus_321_TVNews_Equipment1"
+msgstr "Control Rack"
+
+msgid "attachment/News_Crew/Cus_322_TVNews_Equipment2"
+msgstr "Recording Rig"
+
+msgid "attachment/News_Crew/Cus_323_TVNews_Equipment3"
+msgstr "Producer's Setup"
+
 msgid "attachment/Nostalgia_Overload"
 msgstr "Nostalgia Overload"
 
@@ -471,6 +495,29 @@ msgstr "Festival Anchor"
 
 msgid "attachment/River_Race_Revelry/Cus_228_DB_Boat"
 msgstr "Tribute Boat"
+
+msgid "attachment/Santa_Rocks"
+msgstr "Santa Rocks"
+
+msgid "attachment/Santa_Rocks/Cus_329_SantaRocks_Husky"
+msgstr "Headbanger Husky"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree"
+msgstr "Heavy Metal Tree"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description"
+msgstr ""
+"A cold steel symbol of unbreakable festive spirit, perfect for spreading "
+"explosive cheer through Holiday Ops and beyond."
+
+msgid "attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes"
+msgstr "Cool Christmas Presents"
+
+msgid "attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman"
+msgstr "Inflatable Snowbro"
+
+msgid "attachment/Santa_Rocks/Cus_333_SantaRocks_Candy"
+msgstr "Killer Candy Canes"
 
 msgid "attachment/Search_and_Destroy"
 msgstr "Search and Destroy"
@@ -4079,6 +4126,12 @@ msgstr "Azimuth"
 msgid "camouflage/bp2025_s19_usa/label"
 msgstr "Ham Spirit"
 
+msgid "camouflage/bp2026_december_1/label"
+msgstr "Rocking Christmas"
+
+msgid "camouflage/bp2026_december_2/label"
+msgstr "The Update"
+
 msgid "camouflage/bp2026_june_1/label"
 msgstr "Erg Chebbi"
 
@@ -6046,6 +6099,9 @@ msgstr ""
 
 msgid "camouflage/gift_camouflage_winter/label"
 msgstr "Large spots winter"
+
+msgid "camouflage/gift_ny_27/label"
+msgstr "Holiday Classics"
 
 msgid "camouflage/girls_und_panzer_2024_jatkosota/description"
 msgstr "?empty?"
@@ -18160,8 +18216,17 @@ msgstr "I'm Old School"
 msgid "inscription/special/special_898"
 msgstr "Don't Have Nightmares"
 
+msgid "inscription/special/special_899"
+msgstr "Santa Rocks!"
+
 msgid "inscription/special/special_90"
 msgstr "Grand Finals 2017, Moscow"
+
+msgid "inscription/special/special_900"
+msgstr "Xmas Rules"
+
+msgid "inscription/special/special_901"
+msgstr "On Air"
 
 msgid "inscription/special/special_906"
 msgstr "Aloha"
@@ -22419,6 +22484,15 @@ msgid "projection_decals/special/projection_decal_115/description"
 msgstr ""
 "Awarded to members of the clan with the highest series of victories in the "
 "Metal Wars event on the Global Map."
+
+msgid "projection_decals/special/projection_decal_1153"
+msgstr "Shredding Santa"
+
+msgid "projection_decals/special/projection_decal_1154"
+msgstr "Top 100"
+
+msgid "projection_decals/special/projection_decal_1155"
+msgstr "Rule the Ratings"
 
 msgid "projection_decals/special/projection_decal_116"
 msgstr "Stars and Stripes"
@@ -29772,6 +29846,24 @@ msgstr ""
 "An all-season style that can be earned during the Waffenträger: Reckoning "
 "event."
 
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst"
+msgstr "Wind-And-Fire Wheels"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc"
+msgstr "This fantasy style celebrates the fiery spirit of Nezha."
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc/long"
+msgstr ""
+"\"Ah... Nezha. You've heard that name, haven't you?\n"
+"\n"
+"A child too wild for the mortal plane, he defied the heavens and angered the Dragon King of the East Sea—only to meet a bitter end... or so it seemed.\n"
+"\n"
+"You see, child, he was soon reborn as a deity in his own right.\n"
+"\n"
+"Around him danced the Armillary Sash—a fierce crimson ribbon that bound his enemies. In his hand, the Fire-Tipped Spear, blazing brighter than the sun itself. And around his wrist, the golden Qiankun Circle, an artifact of boundless power.\n"
+"\n"
+"Oh, his tale has been told a thousand ways—but heed his lesson: not all rebellion leads to ruin.\""
+
 msgid "special_style/F108_Panhard_EBR_105_MDXXIII4_3DSt"
 msgstr "Hot Rod"
 
@@ -33684,6 +33776,39 @@ msgstr ""
 "whoever's out there, they're talking to someone—and we can't go home until "
 "we find out who.\""
 
+msgid "special_style/bp2026_december_1"
+msgstr "Rocking Christmas"
+
+msgid "special_style/bp2026_december_1_desc"
+msgstr "A loud all-season style for those about to rock the holiday season."
+
+msgid "special_style/bp2026_december_1_desc/long"
+msgstr ""
+"'Twas the night before Christmas, and all through the house,\n"
+"Not a creature was stirring, not even a mouse.\n"
+"When elves came to stack amps by the fire with care;\n"
+"For the thunder of rock songs would soon fill the air.\n"
+"Out from the fireplace stepped a guest clad in red; \n"
+"Who plugged in his guitar and then started to shred.\n"
+"The Christmas tree trembled, the candy canes shook;\n"
+"The bleary-eyed family rushed downstairs to look.\n"
+"As the gift-bringer played, their eyes widened in shock;\n"
+"At his booming refrain: CHRISTMAS RULES, SANTA ROCKS!"
+
+msgid "special_style/bp2026_december_2"
+msgstr "The Update"
+
+msgid "special_style/bp2026_december_2_desc"
+msgstr ""
+"A practical all-season style built for reporting the headlines from the "
+"frontlines."
+
+msgid "special_style/bp2026_december_2_desc/long"
+msgstr ""
+"Cable news program The Update today unveiled its first \"studio on treads\": a pioneering production truck-tank hybrid that its network boss promised would let the popular show \"end the year with a bang.\"\n"
+"\n"
+"In a statement shared with the press, CEO Hartley said the one-of-a-kind vehicle would allow its reporters to operate safely from high-risk locations \"other networks wouldn't touch with a ten-foot pole,\" and called on viewers to help The Update \"rule the ratings\" by tuning in for daily dispatches over a holiday season he vowed would be \"packed with explosive exclusives.\""
+
 msgid "special_style/bp2026_june_1"
 msgstr "Erg Chebbi"
 
@@ -36365,6 +36490,26 @@ msgstr ""
 "A unique all-season style, received for completing the Magic New Year "
 "collection during the Holiday Ops 2019 event. It brings back the Festive "
 "Atmosphere to your Garage. No restrictions on nations."
+
+msgid "special_style/gift_ny_27"
+msgstr "Holiday Classics"
+
+msgid "special_style/gift_ny_27_desc"
+msgstr "Wrap up warm in this elegantly festive all-season style."
+
+msgid "special_style/gift_ny_27_desc/long"
+msgstr ""
+"Ah, there they are! What a sight to behold:\n"
+"Tall stacks of boxes, wrapped finely in paper,\n"
+"Covered in holly, with elves and filled stockings.\n"
+"Waiting inside, I imagine, are delights galore:\n"
+"Spinning tops, chocolates, quaint sets of pajamas...\n"
+"That's all well and good, but it leaves me still wanting.\n"
+"For the very best present, as you and I know,\n"
+"Is the kind with a cannon, and a cupola too!\n"
+"Perhaps treaded wheels, and a scope for good measure,\n"
+"All stuffed with credits, if that's not a tall order...\n"
+"Now that's what we'd call a gift to remember!"
 
 msgid "special_style/girls_und_panzer"
 msgstr "Oarai Girls' High School"

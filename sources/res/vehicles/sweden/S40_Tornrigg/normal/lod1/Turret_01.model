@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<tank>true</tank>
+	<visibilityBox>
+		<min>-1.456627 -0.388666 -2.770953</min>
+		<max>1.355823 1.854419 1.470603</max>
+	</visibilityBox>
+	<parent>vehicles/sweden/S40_Tornrigg/normal/lod2/Turret_01</parent>
+	<extent>64.000000</extent>
+	<nodefullVisual>vehicles/sweden/S40_Tornrigg/normal/lod1/Turret_01</nodefullVisual>
+</root>

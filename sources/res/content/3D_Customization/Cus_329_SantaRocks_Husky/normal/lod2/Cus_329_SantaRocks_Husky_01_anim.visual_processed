@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<node>
+		<identifier>Scene Root</identifier>
+		<transform>
+			<row0>1.000000 0.000000 0.000000</row0>
+			<row1>0.000000 1.000000 0.000000</row1>
+			<row2>0.000000 0.000000 1.000000</row2>
+			<row3>0.000000 0.000000 0.000000</row3>
+		</transform>
+		<node>
+			<identifier>Root_J</identifier>
+			<transform>
+				<row0>1.000000 0.000000 0.000000</row0>
+				<row1>0.000000 1.000000 0.000000</row1>
+				<row2>0.000000 0.000000 1.000000</row2>
+				<row3>0.000000 0.000000 0.000000</row3>
+			</transform>
+			<node>
+				<identifier>Head_J</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 1.000000</row2>
+					<row3>0.000000 0.376000 0.038000</row3>
+				</transform>
+				<node>
+					<identifier>Hat1_J</identifier>
+					<transform>
+						<row0>-0.760000 0.101548 -0.641941</row0>
+						<row1>0.111760 0.993425 0.024835</row1>
+						<row2>0.640242 -0.052869 -0.766352</row2>
+						<row3>-0.118500 0.064000 -0.099000</row3>
+					</transform>
+					<node>
+						<identifier>Hat2_J</identifier>
+						<transform>
+							<row0>0.985887 -0.166340 -0.018889</row0>
+							<row1>0.167351 0.982219 0.085082</row1>
+							<row2>0.004401 -0.087042 0.996195</row2>
+							<row3>0.000000 -0.040265 0.000000</row3>
+						</transform>
+						<node>
+							<identifier>Hat3_J</identifier>
+							<transform>
+								<row0>0.999365 -0.000000 -0.035626</row0>
+								<row1>0.000000 1.000000 -0.000000</row1>
+								<row2>0.035626 0.000000 0.999365</row2>
+								<row3>0.000000 -0.040475 0.000000</row3>
+							</transform>
+							<node>
+								<identifier>Pom_J</identifier>
+								<transform>
+									<row0>0.994541 0.099544 -0.031289</row0>
+									<row1>-0.095178 0.988322 0.118998</row1>
+									<row2>0.042770 -0.115370 0.992401</row2>
+									<row3>0.000000 -0.040475 -0.000000</row3>
+								</transform>
+								<node>
+									<identifier>Pom_J_BlendBone</identifier>
+									<transform>
+										<row0>-0.812320 0.183920 0.553453</row0>
+										<row1>0.043955 0.965581 -0.256362</row1>
+										<row2>0.581553 0.183921 0.792445</row2>
+										<row3>-0.145496 -0.295008 0.112149</row3>
+									</transform>
+								</node>
+							</node>
+							<node>
+								<identifier>Hat3_J_BlendBone</identifier>
+								<transform>
+									<row0>-0.801720 0.037059 0.596550</row0>
+									<row1>-0.059151 0.988257 -0.140887</row1>
+									<row2>0.594766 0.148239 0.790113</row2>
+									<row3>-0.111827 -0.359460 0.080744</row3>
+								</transform>
+							</node>
+						</node>
+						<node>
+							<identifier>Hat2_J_BlendBone</identifier>
+							<transform>
+								<row0>-0.779958 0.037059 0.624734</row0>
+								<row1>-0.064133 0.988257 -0.138691</row1>
+								<row2>0.622537 0.148239 0.768422</row2>
+								<row3>-0.108879 -0.399935 0.084676</row3>
+							</transform>
+						</node>
+					</node>
+					<node>
+						<identifier>Hat1_J_BlendBone</identifier>
+						<transform>
+							<row0>-0.760000 0.111760 0.640242</row0>
+							<row1>0.101548 0.993425 -0.052869</row1>
+							<row2>0.641941 -0.024835 0.766352</row2>
+							<row3>-0.173899 -0.422348 0.052384</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>Head_J_BlendBone</identifier>
+					<transform>
+						<row0>1.000000 0.000000 0.000000</row0>
+						<row1>0.000000 1.000000 0.000000</row1>
+						<row2>0.000000 0.000000 -1.000000</row2>
+						<row3>0.000000 -0.376000 -0.038000</row3>
+					</transform>
+				</node>
+			</node>
+			<node>
+				<identifier>Root_J_BlendBone</identifier>
+				<transform>
+					<row0>1.000000 0.000000 0.000000</row0>
+					<row1>0.000000 1.000000 0.000000</row1>
+					<row2>0.000000 0.000000 -1.000000</row2>
+					<row3>0.000000 0.000000 0.000000</row3>
+				</transform>
+			</node>
+		</node>
+	</node>
+	<renderSet>
+		<treatAsWorldSpaceObject>true</treatAsWorldSpaceObject>
+		<node>Root_J_BlendBone</node>
+		<node>Head_J_BlendBone</node>
+		<node>Pom_J_BlendBone</node>
+		<node>Hat3_J_BlendBone</node>
+		<node>Hat2_J_BlendBone</node>
+		<node>Hat1_J_BlendBone</node>
+		<geometry>
+			<vertices>s0Shape.vertices</vertices>
+			<primitive>s0Shape.indices</primitive>
+			<primitiveGroup>
+				0
+				<material>
+					<identifier>s_nd0_skinned</identifier>
+					<fx>shaders/std_effects/PBS_tank_skinned.fx</fx>
+					<collisionFlags>255</collisionFlags>
+					<materialKind>112</materialKind>
+					<property>
+						diffuseMap
+						<Texture>content/3D_Customization/Cus_329_SantaRocks_Husky/Cus_329_SantaRocks_Husky_AM.dds</Texture>
+					</property>
+					<property>
+						excludeMaskAndAOMap
+						<Texture>content/3D_Customization/Cus_329_SantaRocks_Husky/Cus_329_SantaRocks_Husky_AO.dds</Texture>
+					</property>
+					<property>
+						g_detailUVTiling
+						<Vector4>3.500000 3.500000 0.000000 0.000000</Vector4>
+					</property>
+					<property>
+						g_metallicDetailInfluence
+						<Float>0.200000</Float>
+					</property>
+					<property>
+						g_useDetailMetallic
+						<Bool>true</Bool>
+					</property>
+					<property>
+						metallicDetailMap
+						<Texture>vehicles/russian/Tank_detail/Details_map.dds</Texture>
+					</property>
+					<property>
+						metallicGlossMap
+						<Texture>content/3D_Customization/Cus_329_SantaRocks_Husky/Cus_329_SantaRocks_Husky_GMM.dds</Texture>
+					</property>
+					<property>
+						normalMap
+						<Texture>content/3D_Customization/Cus_329_SantaRocks_Husky/Cus_329_SantaRocks_Husky_ANM.dds</Texture>
+					</property>
+				</material>
+				<groupOrigin>-0.007798 0.246254 -0.059743</groupOrigin>
+			</primitiveGroup>
+		</geometry>
+	</renderSet>
+	<constraints/>
+	<boundingBox>
+		<min>-0.250946 -0.070402 -0.156180</min>
+		<max>0.156180 0.593661 0.263341</max>
+	</boundingBox>
+	<geometrySize>20112</geometrySize>
+</root>

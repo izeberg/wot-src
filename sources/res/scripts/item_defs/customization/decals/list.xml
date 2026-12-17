@@ -18359,6 +18359,24 @@
 			<userString>#vehicle_customization:inscription/special/special_890</userString>
 			<mirror>false</mirror>
 		</decal>
+		<decal>
+			<id>1384</id>
+			<texture>gui/maps/vehicles/decals/inscriptions/special/inscription_899.dds</texture>
+			<userString>#vehicle_customization:inscription/special/special_899</userString>
+			<mirror>false</mirror>
+		</decal>
+		<decal>
+			<id>1385</id>
+			<texture>gui/maps/vehicles/decals/inscriptions/special/inscription_900.dds</texture>
+			<userString>#vehicle_customization:inscription/special/special_900</userString>
+			<mirror>false</mirror>
+		</decal>
+		<decal>
+			<id>1386</id>
+			<texture>gui/maps/vehicles/decals/inscriptions/special/inscription_901.dds</texture>
+			<userString>#vehicle_customization:inscription/special/special_901</userString>
+			<mirror>false</mirror>
+		</decal>
 		<name>BattlePass 2026</name>
 		<type>INSCRIPTION</type>
 	</itemGroup>
