@@ -1,8 +1,13 @@
 import typing
+from gui import makeHtmlString
 from gui.impl import backport
 from gui.impl.gen import R
+from gui.Scaleform.daapi.view.lobby.server_events.awards_formatters import OldStyleAwardsPacker, SimpleBonusFormatter
 from gui.Scaleform.daapi.view.lobby.server_events.events_helpers import QuestPostBattleInfo
+from gui.selectable_reward.constants import SELECTABLE_BONUS_NAME
 from gui.server_events import conditions, formatters
+from helpers import dependency, int2roman
+from skeletons.gui.game_control import ITankAcademyController
 from tank_academy_common.tank_academy_constants import AB_TEST_DEFAULT_GROUP_NAME, TANK_ACADEMY_OFFER_TOKEN_PREFIX
 from tank_academy.gui.server_events.events_constants import TANK_ACADEMY_QUEST_PREFIX, TANK_ACADEMY_QUEST_GROUP_PREFIX
 
@@ -58,6 +63,44 @@ def _parseTankAcademyID(taID, taIDPrefix):
      order, abTestGroup)
 
 
+class _TankAcademyBonusFormatter(SimpleBonusFormatter):
+    __tankAcademyController = dependency.descriptor(ITankAcademyController)
+
+    def __init__(self):
+        super(_TankAcademyBonusFormatter, self).__init__()
+        self.__lastLabelIsOffer = False
+        self.offerEndingBlock = None
+        return
+
+    def accumulateBonuses(self, bonus, event=None):
+        if bonus.getName() == SELECTABLE_BONUS_NAME:
+            tokens = [ token for token in bonus.getValue() if isTankAcademyOfferToken(token) ]
+            if tokens:
+                tokenText = R.strings.tank_academy.battleResults.token
+                for token in tokens:
+                    properties = self.__tankAcademyController.getOfferProperties(token)
+                    level = properties.get('giftVehiclesLevel') if properties else None
+                    if level:
+                        resource = tokenText.premium() if 'giftPremiumVehicles' in properties else tokenText()
+                        label = backport.text(resource, level=int2roman(int(level)))
+                        if label:
+                            self._result.append(makeHtmlString('html_templates:lobby/quests/bonuses', 'tankAcademyVehicleOffer', {'value': label}))
+                            self.__lastLabelIsOffer = True
+
+                return
+        previousCount = len(self._result)
+        super(_TankAcademyBonusFormatter, self).accumulateBonuses(bonus, event)
+        if len(self._result) > previousCount:
+            self.__lastLabelIsOffer = False
+        return
+
+    def extractFormattedBonuses(self, addLineSeparator=False):
+        blocks = super(_TankAcademyBonusFormatter, self).extractFormattedBonuses(addLineSeparator)
+        self.offerEndingBlock = blocks[0] if len(blocks) == 1 and self.__lastLabelIsOffer else None
+        self.__lastLabelIsOffer = False
+        return blocks
+
+
 class TankAcademyQuestPostBattleInfo(QuestPostBattleInfo):
 
     def getInfo(self, svrEvents, pCur=None, pPrev=None, noProgressInfo=False):
@@ -66,6 +109,13 @@ class TankAcademyQuestPostBattleInfo(QuestPostBattleInfo):
         result['description'] = backport.text(battleResults.descr()).format(questIdx=self.event.getOrder())
         result['linkTooltip'] = backport.text(battleResults.linkBtn.tooltip())
         return result
+
+    def _formatBonuses(self, bonuses):
+        formatter = _TankAcademyBonusFormatter()
+        awards = OldStyleAwardsPacker(self.event, simpleFormatter=formatter).format(bonuses)
+        if awards and awards[(-1)] is formatter.offerEndingBlock:
+            awards[-1] = formatters.UiElement(dict(awards[(-1)].getDict(), endline='.'))
+        return awards
 
     def _getProgresses(self, pCur, pPrev):
         index = 0

@@ -2843,10 +2843,6 @@ package
       
       public static const CUSTOMIZATIONRESOURCE_PURCHASE_RECEIPT_BODY:String = "#system_messages:customizationResource/purchase/receipt/body";
       
-      public static const CUSTOMIZATIONRESOURCE_COMPENSATION_TITLE:String = "#system_messages:customizationResource/compensation/title";
-      
-      public static const CUSTOMIZATIONRESOURCE_COMPENSATION_BODY:String = "#system_messages:customizationResource/compensation/body";
-      
       public static const CUSTOMIZATIONRESOURCE_SWITCH_EVENT_ENABLED_BODY:String = "#system_messages:customizationResource/switch/event/enabled/body";
       
       public static const CUSTOMIZATIONRESOURCE_SWITCH_EVENT_DISABLED_BODY:String = "#system_messages:customizationResource/switch/event/disabled/body";

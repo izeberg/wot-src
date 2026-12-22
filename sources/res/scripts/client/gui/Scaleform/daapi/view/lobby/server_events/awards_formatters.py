@@ -346,11 +346,12 @@ def _getFormattersMap(event):
 
 class OldStyleAwardsPacker(AwardsPacker):
 
-    def __init__(self, event):
+    def __init__(self, event, simpleFormatter=None):
         super(OldStyleAwardsPacker, self).__init__(_getFormattersMap(event))
-        self.__defaultFormatter = SimpleBonusFormatter()
+        self.__defaultFormatter = simpleFormatter if simpleFormatter is not None else SimpleBonusFormatter()
         self.__newStyleFormatter = NewStyleBonusFormatter()
         self.__lootBoxFormatter = LootBoxTokenFormatter()
+        return
 
     def format(self, bonuses, event=None):
         formattedBonuses = []

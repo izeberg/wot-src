@@ -1421,8 +1421,6 @@ class SYSTEM_MESSAGES(object):
     CUSTOMIZATIONRESOURCE_EXCHANGE_ERROR_BODY = '#system_messages:customizationResource/exchange/error/body'
     CUSTOMIZATIONRESOURCE_PURCHASE_RECEIPT_TITLE = '#system_messages:customizationResource/purchase/receipt/title'
     CUSTOMIZATIONRESOURCE_PURCHASE_RECEIPT_BODY = '#system_messages:customizationResource/purchase/receipt/body'
-    CUSTOMIZATIONRESOURCE_COMPENSATION_TITLE = '#system_messages:customizationResource/compensation/title'
-    CUSTOMIZATIONRESOURCE_COMPENSATION_BODY = '#system_messages:customizationResource/compensation/body'
     CUSTOMIZATIONRESOURCE_SWITCH_EVENT_ENABLED_BODY = '#system_messages:customizationResource/switch/event/enabled/body'
     CUSTOMIZATIONRESOURCE_SWITCH_EVENT_DISABLED_BODY = '#system_messages:customizationResource/switch/event/disabled/body'
     CUSTOMIZATIONRESOURCE_SWITCH_EXCHANGE_ENABLED_BODY = '#system_messages:customizationResource/switch/exchange/enabled/body'
@@ -2984,8 +2982,6 @@ class SYSTEM_MESSAGES(object):
      CUSTOMIZATIONRESOURCE_EXCHANGE_ERROR_BODY,
      CUSTOMIZATIONRESOURCE_PURCHASE_RECEIPT_TITLE,
      CUSTOMIZATIONRESOURCE_PURCHASE_RECEIPT_BODY,
-     CUSTOMIZATIONRESOURCE_COMPENSATION_TITLE,
-     CUSTOMIZATIONRESOURCE_COMPENSATION_BODY,
      CUSTOMIZATIONRESOURCE_SWITCH_EVENT_ENABLED_BODY,
      CUSTOMIZATIONRESOURCE_SWITCH_EVENT_DISABLED_BODY,
      CUSTOMIZATIONRESOURCE_SWITCH_EXCHANGE_ENABLED_BODY,

@@ -329,11 +329,14 @@ class QuestPostBattleInfo(EventPostBattleInfo, QuestInfoModel):
     def _getBonuses(self, svrEvents, pCur=None, bonuses=None):
         bonusData = self._getBonusDataFromOneOfBonuses(pCur)
         bonuses = bonuses or self.event.getBonuses(bonusData=bonusData)
-        result = OldStyleBonusesFormatter(self.event).getFormattedBonuses(bonuses)
+        result = self._formatBonuses(bonuses)
         if result:
             return [ award.getDict() for award in result ]
         return [
          formatters.packTextBlock(text_styles.alert(backport.text(R.strings.quests.bonuses.notAvailable()))).getDict()]
+
+    def _formatBonuses(self, bonuses):
+        return OldStyleBonusesFormatter(self.event).getFormattedBonuses(bonuses)
 
     def _getBonusCount(self, pCur=None):
         if not self.event.isCompleted(progress=pCur):
