@@ -44,6 +44,8 @@ package net.wg.gui.battle.views.widgetsPanel
       private static const HOT_KEY_START_POS_X:int = 0;
       
       private static const HOT_KEY_START_POS_Y:int = -14;
+      
+      private static const HOTKEYS_DIM_ALPHA:Number = 0.2;
        
       
       public var energyProgress:MobilityRammingProgress = null;
@@ -57,6 +59,8 @@ package net.wg.gui.battle.views.widgetsPanel
       private var _targetState:String = "";
       
       private var _targetLabelInternal:String = "";
+      
+      private var _isAvailable:Boolean = true;
       
       public function MobilityRammingWidget()
       {
@@ -88,6 +92,12 @@ package net.wg.gui.battle.views.widgetsPanel
          }
       }
       
+      public function as_setAvailable(param1:Boolean) : void
+      {
+         this._isAvailable = param1;
+         invalidateData();
+      }
+      
       override protected function configUI() : void
       {
          super.configUI();
@@ -113,6 +123,10 @@ package net.wg.gui.battle.views.widgetsPanel
          var _loc2_:Number = NaN;
          var _loc3_:String = null;
          super.draw();
+         if(isInvalid(InvalidationType.DATA))
+         {
+            this.hotKeysContainer.alpha = !!this._isAvailable ? Number(1) : Number(HOTKEYS_DIM_ALPHA);
+         }
          if(isInvalid(InvalidationType.SIZE))
          {
             _loc1_ = crosshairType == CROSSHAIR_VIEW_ID.ARCADE;

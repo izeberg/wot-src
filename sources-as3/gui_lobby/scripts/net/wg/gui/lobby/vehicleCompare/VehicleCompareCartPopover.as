@@ -104,8 +104,11 @@ package net.wg.gui.lobby.vehicleCompare
          this.clearBtn.dispose();
          this.clearBtn = null;
          this.titleTF = null;
-         this._dataProvider.cleanUp();
-         this._dataProvider = null;
+         if(this._dataProvider)
+         {
+            this._dataProvider.cleanUp();
+            this._dataProvider = null;
+         }
          this._initData = null;
          this._toCmpBtnProps = null;
          this._clearBtnProps = null;

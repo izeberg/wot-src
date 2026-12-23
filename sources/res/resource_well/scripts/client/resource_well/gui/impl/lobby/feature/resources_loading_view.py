@@ -80,7 +80,6 @@ class ResourcesLoadingView(ViewImpl):
         self.__rewardConfig = None
         self.__resources = None
         self.__tooltips = None
-        g_eventBus.handleEvent(events.ResourceWellLoadingViewEvent(events.ResourceWellLoadingViewEvent.DESTROY), EVENT_BUS_SCOPE.LOBBY)
         super(ResourcesLoadingView, self)._finalize()
         return
 
@@ -216,7 +215,7 @@ class ResourcesLoadingView(ViewImpl):
             _logger.info('View is already destroyed.')
             return
         if not result.success and processor.responseCtx.get('isUserCancelAction', False):
-            self.destroyWindow()
+            self.__close()
             return
         self.__onLoadResources(result, processor.responseCtx, nextRewardID=rewardID)
 
@@ -248,6 +247,7 @@ class ResourcesLoadingView(ViewImpl):
         showHangar()
 
     def __close(self):
+        g_eventBus.handleEvent(events.ResourceWellLoadingViewEvent(events.ResourceWellLoadingViewEvent.DESTROY), EVENT_BUS_SCOPE.LOBBY)
         self.destroyWindow()
 
     def __onNumberRequesterUpdated(self):

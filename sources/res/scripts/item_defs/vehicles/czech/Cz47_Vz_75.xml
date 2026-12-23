@@ -4090,7 +4090,10 @@
 					</shotDispersionRadius>
 					<shotDispersionFactors>
 						<turretRotation>0.088889</turretRotation>
-						<afterShot>3</afterShot>
+						<afterShot>
+							2.5
+							<!--BW_String-->
+						</afterShot>
 						<whileGunDamaged>
 							2.0
 							<!--BW_String-->

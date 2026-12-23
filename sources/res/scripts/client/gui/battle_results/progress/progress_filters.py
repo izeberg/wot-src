@@ -77,21 +77,22 @@ def prestigeProgressFilter(reusable):
 
 def _getPersonalMissionProgress(pmQuest, commonQuestsProgress):
     mainProgress = commonQuestsProgress.get(pmQuest.getMainQuestID())
-    if mainProgress is None:
+    addProgress = commonQuestsProgress.get(pmQuest.getAddQuestID())
+    progress = mainProgress if mainProgress is not None else addProgress
+    if progress is None:
         return
     else:
-        _, mainPrevious, mainCurrent = mainProgress
-        if not mainPrevious and (not mainCurrent or max(itervalues(mainCurrent)) == 0):
+        groupBy, pPrev, pCur = progress
+        if not pPrev and (not pCur or max(itervalues(pCur)) == 0):
             return
         updatedPMQuest = copy.deepcopy(pmQuest)
-        updatedPMQuest.getConditionsProgress().update({'battlesUniqueVehicles': mainCurrent.get('battlesUniqueVehicles', {})})
+        updatedPMQuest.getConditionsProgress().update({'battlesUniqueVehicles': pCur.get('battlesUniqueVehicles', {})})
         previousBonusCounts = [
-         mainPrevious.get('bonusCount', 0)]
-        addProgress = commonQuestsProgress.get(pmQuest.getAddQuestID())
+         pPrev.get('bonusCount', 0)]
         if addProgress is not None:
             previousBonusCounts.append(addProgress[1].get('bonusCount', 0))
-        previous = dict(mainPrevious, bonusCount=min(previousBonusCounts))
-        return (updatedPMQuest, isQuestCompleted(mainProgress[0], previous, mainCurrent))
+        previous = dict(pPrev, bonusCount=min(previousBonusCounts))
+        return (updatedPMQuest, isQuestCompleted(groupBy, previous, pCur))
 
 
 @dependency.replace_none_kwargs(eventsCache=IEventsCache)

@@ -8,6 +8,7 @@ from gui.impl.gen.view_models.views.lobby.lootbox_system.main_view_model import 
 from gui.lootbox_system.base.awards_manager import AwardsManager
 from gui.shared.event_dispatcher import showHangar
 from gui.lootbox_system.base.common import REROLLABLE_BOX_OPEN_COUNT, getTextResource
+from gui.lootbox_system.base.sound import enterLootBoxesSoundState, exitLootBoxesSoundState
 from gui.Scaleform.framework.entities.View import ViewKey
 from gui.lobby_state_machine.states import StateFlags, LobbyStateFlags, SubScopeSubLayerState, LobbyState, LobbyStateDescription, SFViewLobbyState
 from gui.shared.system_factory import collectLootBoxInfoPage, collectLootBoxMainView
@@ -108,6 +109,8 @@ class LootBoxState(LobbyState):
     def __init__(self):
         super(LootBoxState, self).__init__()
         self.__previouslyVisibleLayers = []
+        self.__eventName = None
+        return
 
     def registerStates(self):
         lsm = self.getMachine()
@@ -126,15 +129,19 @@ class LootBoxState(LobbyState):
         self.__previouslyVisibleLayers = containerManager.getVisibleLayers()
         containerManager.setVisibleLayers(self._getVisibleLayers())
         BigWorld.worldDrawEnabled(False)
+        self.__eventName = (event.params.get('ctx') or {}).get('eventName')
+        enterLootBoxesSoundState(self.__eventName)
 
     def _onExited(self):
         super(LootBoxState, self)._onExited()
         self.__appLoader.getApp().containerManager.setVisibleLayers(self.__previouslyVisibleLayers)
         BigWorld.worldDrawEnabled(True)
+        exitLootBoxesSoundState(self.__eventName)
+        self.__eventName = None
+        return
 
     def _getVisibleLayers(self):
-        return [
-         WindowLayer.TOP_WINDOW, WindowLayer.FULLSCREEN_WINDOW, WindowLayer.TOOLTIP, WindowLayer.OVERLAY]
+        return [WindowLayer.TOP_WINDOW, WindowLayer.FULLSCREEN_WINDOW, WindowLayer.TOOLTIP, WindowLayer.OVERLAY]
 
 
 @LootBoxState.parentOf

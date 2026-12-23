@@ -10,8 +10,8 @@
 	<postProgressionTree>role_ATSPG_sniper</postProgressionTree>
 	<customRoleSlotOptions>3 5</customRoleSlotOptions>
 	<speedLimits>
-		<forward>50</forward>
-		<backward>16</backward>
+		<forward>55</forward>
+		<backward>18</backward>
 	</speedLimits>
 	<invisibility>
 		<moving>
@@ -529,7 +529,7 @@
 			</terrainResistance>
 			<brakeForce>22000</brakeForce>
 			<rotationIsAroundCenter>true</rotationIsAroundCenter>
-			<rotationSpeed>24</rotationSpeed>
+			<rotationSpeed>28</rotationSpeed>
 			<shotDispersionFactors>
 				<vehicleMovement>
 					0.2
@@ -1952,7 +1952,7 @@
 			</terrainResistance>
 			<brakeForce>22000</brakeForce>
 			<rotationIsAroundCenter>true</rotationIsAroundCenter>
-			<rotationSpeed>26</rotationSpeed>
+			<rotationSpeed>30</rotationSpeed>
 			<shotDispersionFactors>
 				<vehicleMovement>
 					0.19
@@ -3401,7 +3401,7 @@
 			<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
 			<weight>4200</weight>
 			<maxHealth>260</maxHealth>
-			<rotationSpeed>18</rotationSpeed>
+			<rotationSpeed>30</rotationSpeed>
 			<turretRotatorHealth>
 				<maxHealth>155</maxHealth>
 				<maxRegenHealth>78</maxRegenHealth>
@@ -3495,7 +3495,10 @@
 							0.14
 							<!--BW_String-->
 						</turretRotation>
-						<afterShot>3</afterShot>
+						<afterShot>
+							2.5
+							<!--BW_String-->
+						</afterShot>
 						<whileGunDamaged>
 							2.0
 							<!--BW_String-->
@@ -3660,7 +3663,10 @@
 							0.14
 							<!--BW_String-->
 						</turretRotation>
-						<afterShot>3</afterShot>
+						<afterShot>
+							2.5
+							<!--BW_String-->
+						</afterShot>
 						<whileGunDamaged>
 							2.0
 							<!--BW_String-->
@@ -4339,12 +4345,12 @@
 		<detailed>
 			<engines>
 				<CKD_V12_vznetovy_vz_49>
-					<smplEnginePower>360</smplEnginePower>
-					<smplFwMaxSpeed>50</smplFwMaxSpeed>
+					<smplEnginePower>380</smplEnginePower>
+					<smplFwMaxSpeed>55</smplFwMaxSpeed>
 				</CKD_V12_vznetovy_vz_49>
 				<CKD_V12_vznetovy_vz_50>
 					<smplEnginePower>400</smplEnginePower>
-					<smplFwMaxSpeed>50</smplFwMaxSpeed>
+					<smplFwMaxSpeed>55</smplFwMaxSpeed>
 				</CKD_V12_vznetovy_vz_50>
 			</engines>
 			<chassis>

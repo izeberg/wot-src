@@ -9,7 +9,6 @@ from gui.impl.gen.view_models.views.lobby.lootbox_system.main_view_model import 
 from gui.impl.lobby.lootbox_system.base.common import MainViewImpl, PresentersMap
 from gui.impl.pub import WindowImpl
 from gui.lootbox_system.base.common import ViewID, Views
-from gui.lootbox_system.base.sound import enterLootBoxesSoundState, exitLootBoxesSoundState
 from helpers import dependency
 from skeletons.gui.game_control import ILootBoxSystemController
 if TYPE_CHECKING:
@@ -75,12 +74,10 @@ class MainView(MainViewImpl):
 
     def _onLoaded(self, *args, **kwargs):
         self.__showIntroIfNeeded()
-        enterLootBoxesSoundState(self.__eventName)
 
     def _finalize(self):
         if Waiting.isOpened('loading'):
             Waiting.hide('loading')
-        exitLootBoxesSoundState(self.__eventName)
         self.__pendingSubviews = deque()
         self.__subviews.clear()
         super(MainView, self)._finalize()

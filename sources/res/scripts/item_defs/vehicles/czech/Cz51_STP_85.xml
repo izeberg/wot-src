@@ -10,8 +10,8 @@
 	<postProgressionTree>role_ATSPG_sniper</postProgressionTree>
 	<customRoleSlotOptions>3 5</customRoleSlotOptions>
 	<speedLimits>
-		<forward>50</forward>
-		<backward>18</backward>
+		<forward>55</forward>
+		<backward>20</backward>
 	</speedLimits>
 	<invisibility>
 		<moving>
@@ -591,7 +591,7 @@
 			</terrainResistance>
 			<brakeForce>26500</brakeForce>
 			<rotationIsAroundCenter>true</rotationIsAroundCenter>
-			<rotationSpeed>30</rotationSpeed>
+			<rotationSpeed>33</rotationSpeed>
 			<shotDispersionFactors>
 				<vehicleMovement>
 					0.16
@@ -2261,7 +2261,7 @@
 			<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
 			<weight>5700</weight>
 			<maxHealth>370</maxHealth>
-			<rotationSpeed>20</rotationSpeed>
+			<rotationSpeed>35</rotationSpeed>
 			<turretRotatorHealth>
 				<maxHealth>185</maxHealth>
 				<maxRegenHealth>93</maxRegenHealth>
@@ -2314,7 +2314,10 @@
 							0.1
 							<!--BW_String-->
 						</turretRotation>
-						<afterShot>3</afterShot>
+						<afterShot>
+							2.5
+							<!--BW_String-->
+						</afterShot>
 						<whileGunDamaged>
 							2.0
 							<!--BW_String-->
@@ -3099,7 +3102,7 @@
 			<engines>
 				<Tatra_T_930_preplnovany_s_mezichladicem>
 					<smplEnginePower>610</smplEnginePower>
-					<smplFwMaxSpeed>50</smplFwMaxSpeed>
+					<smplFwMaxSpeed>55</smplFwMaxSpeed>
 				</Tatra_T_930_preplnovany_s_mezichladicem>
 			</engines>
 			<chassis>

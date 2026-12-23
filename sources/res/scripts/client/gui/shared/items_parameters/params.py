@@ -1034,26 +1034,19 @@ class VehicleParams(ParameterBase):
         return (lowerVal, upperVal)
 
     def __calcRealChassisRepairTime(self, chassisRepairTime, isSituational=False):
-        skillName = 'repair'
-        argName = 'vehicleRepairSpeed'
-        realSkillLevel = crewMemberRealSkillLevel(self.__vehicle, skillName)
-        kpiSkillFactor = 1
-        if realSkillLevel > 0:
-            kpiSkillFactor = self.__getKpiValueFromSkillConfig(skillName, argName)
         repairFactor = self.__factors.get('repairSpeed', 1.0)
-        vehicleRepairSpeed = self.__kpi.getCoeff('vehicleRepairSpeed')
-        repairKpi = 1 + (vehicleRepairSpeed - kpiSkillFactor)
-        repairChassisKpi = self.__kpi.getCoeff('vehicleChassisRepairSpeed')
+        repairMiscFactor = self._itemDescr.miscAttrs['repairSpeedFactor']
+        repairChassisFactor = self._itemDescr.miscAttrs['chassisRepairSpeedFactor']
         driverSuspensionRepairFactor = 1
         if isSituational:
             skillName = 'driver_suspensionRepair'
             argName = 'chassisRepairTime'
             driverSuspensionRepairFactor = self.__getFactorValueFromSkill(skillName, argName)
         if _DO_TTC_LOG:
-            LOG_DEBUG('TTC of ChassisRepairTime: repairKpi:%f = 1 + (vehicleRepairSpeed:%f - kpiSkillFactor:%f)time = chassisRepairTime:%f / repairFactor:%f / repairKpi:%f / repairChassisKpi:%f' % (
-             repairKpi, vehicleRepairSpeed, kpiSkillFactor, chassisRepairTime, repairFactor, repairKpi,
-             repairChassisKpi))
-        return chassisRepairTime / repairFactor / repairKpi / repairChassisKpi / driverSuspensionRepairFactor
+            LOG_DEBUG('TTC of ChassisRepairTime: time = chassisRepairTime:%f / repairFactor:%f / repairMiscFactor:%f / repairChassisFactor:%f / driverSuspensionRepairFactor:%f' % (
+             chassisRepairTime, repairFactor, repairMiscFactor, repairChassisFactor,
+             driverSuspensionRepairFactor))
+        return chassisRepairTime / repairFactor / repairMiscFactor / repairChassisFactor / driverSuspensionRepairFactor
 
     def __calculateCircularVisionRadius(self, isSituational=False):
         baseCircularVisionRadius = items_utils.getCircularVisionRadius(self._itemDescr, self.__factors)

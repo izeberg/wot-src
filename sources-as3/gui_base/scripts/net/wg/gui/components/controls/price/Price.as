@@ -174,11 +174,7 @@ package net.wg.gui.components.controls.price
                this.actionCmp.visible = false;
             }
             _loc1_ = this._data.name;
-            _loc2_ = _loc1_ + this._sizePostfix;
-            if(!this._isEnough)
-            {
-               _loc2_ += ERROR_POSTFIX;
-            }
+            _loc2_ = _loc1_ + (!!this._isEnough ? Values.EMPTY_STR : ERROR_POSTFIX) + this._sizePostfix;
             gotoAndStop(_loc2_);
             if(_baseDisposed)
             {

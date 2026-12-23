@@ -12,7 +12,7 @@ from gui.battle_control.battle_constants import HIT_FLAGS, HIT_INDICATOR_MAX_ON_
 from gui.battle_control.battle_constants import PREDICTION_INDICATOR_MAX_ON_SCREEN
 from gui.battle_control.controllers.hit_direction_ctrl.base import HitDirection
 from helpers import dependency
-from math_utils import almostZero
+from math_utils import almostZero, reduceToPI
 from skeletons.account_helpers.settings_core import ISettingsCore
 from skeletons.gui.battle_session import IBattleSessionProvider
 _AGGREGATED_HIT_BITS = HIT_FLAGS.IS_BLOCKED | HIT_FLAGS.HP_DAMAGE | HIT_FLAGS.IS_CRITICAL
@@ -261,7 +261,7 @@ class ArtyHitPredictionPull(BaseHitPull):
         return
 
     def __hasHitNear(self, hitData):
-        return any(abs(hitData.getYaw() - hit.getHitData().getYaw()) <= self.__angleDelta for hit in self._pull if hit.getHitData() is not None and hit.isShown())
+        return any(abs(reduceToPI(hitData.getYaw() - hit.getHitData().getYaw())) <= self.__angleDelta for hit in self._pull if hit.getHitData() is not None and hit.isShown())
 
     def __pollIsFull(self):
         return all(hit.isShown() for hit in self._pull)

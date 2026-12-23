@@ -821,22 +821,22 @@ msgid "modes/hot_n_cold/mode_selector/progression/resettable"
 msgstr "До новой задачи подрежима «Холодно-горячо»"
 
 msgid "modes/hot_n_cold/notification/finishSubModes/withProgression"
-msgstr "Подрежим «%(subModeName)s» завершён: прогрессия сброшена."
+msgstr "Подрежим %(subModeName)s завершён: прогрессия сброшена."
 
 msgid "modes/hot_n_cold/notification/finishSubModes/withoutProgression"
-msgstr "Подрежим «%(subModeName)s» завершён."
+msgstr "Подрежим %(subModeName)s завершён."
 
 msgid "modes/hot_n_cold/notification/newSubModes/withProgression"
-msgstr "Доступны новые награды и подрежим «%(subModeName)s»."
+msgstr "Доступны новые награды и подрежим %(subModeName)s."
 
 msgid "modes/hot_n_cold/notification/newSubModes/withoutProgression"
-msgstr "Доступен новый подрежим — «%(subModeName)s»."
+msgstr "Доступен новый подрежим — %(subModeName)s."
 
 msgid "modes/hot_n_cold/notification/switchOffSubModes"
-msgstr "Подрежим «%(subModeName)s» недоступен: ведутся технические работы."
+msgstr "Подрежим %(subModeName)s недоступен: ведутся технические работы."
 
 msgid "modes/hot_n_cold/notification/switchOnSubModes"
-msgstr "Подрежим «%(subModeName)s» снова доступен."
+msgstr "Подрежим %(subModeName)s снова доступен."
 
 msgid "modes/hot_n_cold/progression/cardsFan/listOfRandomRewards"
 msgstr "Список наград"

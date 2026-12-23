@@ -736,6 +736,10 @@ class Repairkit(Equipment):
     def _readConfig(self, xmlCtx, scriptSection):
         self.bonusValue = _xml.readFraction(xmlCtx, scriptSection, 'bonusValue')
 
+    def updateVehicleAttrFactorsForAspect(self, vehicleDescr, factors, aspect, *args, **kwargs):
+        if 'repairkit' in self.tags and 'repairSpeed' in factors:
+            factors['repairSpeed'] *= 1.0 + self.bonusValue
+
 
 class CountableConsumableConfigReader(object):
     _CONSUMABLE_SLOTS = ('consumeAmmo', )

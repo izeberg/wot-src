@@ -20,9 +20,10 @@ class InsigniaStickersReceiverComponent(object):
 class InsigniaStickersReceiverSystem(CGF.System):
     InsigniaAcitvated = CGF.ActivateReaction(CGF.GameObject, CGF.ReactRw(InsigniaStickersReceiverComponent), CGF.ReactRw(GpuDecals.GpuDecalsReceiverComponent), CGF.Ro(GenericComponents.DynamicModelComponent), CGF.Ro(CGF.TransformComponent))
     InsigniaIterate = CGF.IterateReaction(CGF.ActiveOnly, CGF.GameObject, CGF.Rw(InsigniaStickersReceiverComponent), CGF.Rw(GpuDecals.GpuDecalsReceiverComponent), CGF.Ro(GenericComponents.DynamicModelComponent), CGF.Ro(CGF.TransformComponent))
+    InsigniaDeactivated = CGF.DeactivateReaction(CGF.GameObject, CGF.ReactRw(InsigniaStickersReceiverComponent))
     TransformAccess = CGF.AccessReaction(CGF.TransformComponent)
     hangarSpace = dependency.descriptor(IHangarSpace)
-    Reactions = CGF.Reactions(InsigniaAcitvated, InsigniaIterate, TransformAccess)
+    Reactions = CGF.Reactions(InsigniaAcitvated, InsigniaIterate, InsigniaDeactivated, TransformAccess)
 
     def onMappingLoaded(self):
         if not IS_EDITOR and isPlayerAccount() and self.hangarSpace:
@@ -38,6 +39,9 @@ class InsigniaStickersReceiverSystem(CGF.System):
 
     def update(self):
         transformAccess = self.reaction(self.TransformAccess)
+        for go, insignia in self.reaction(self.InsigniaDeactivated):
+            self.detach(go, insignia)
+
         for go, insignia, receiver, model, tr in self.reaction(self.InsigniaAcitvated):
             self.attach(go, insignia, receiver, model, tr, transformAccess)
 
@@ -59,7 +63,14 @@ class InsigniaStickersReceiverSystem(CGF.System):
             offsetToRootMatrix.preMultiply(gunWorldTransform)
             offsetToRootMatrix = Math.createSRTMatrix(offsetToRootMatrix.scale, Math.Vector3(), offsetToRootMatrix.translation)
             modelLink = CGF.ComponentLink(gameobject, GenericComponents.DynamicModelComponent)
-            appearance.vehicleStickers.attachInsigniaReceiverStickers(vehicleStickersReceiver.vehiclePart, modelLink, offsetToRootMatrix, gpuDecalsReceiver.blockIdx)
+            appearance.vehicleStickers.attachInsigniaReceiverStickers(vehicleStickersReceiver.vehiclePart, modelLink, offsetToRootMatrix, gpuDecalsReceiver.blockIdx, gameobject.id)
+        return
+
+    def detach(self, gameobject, vehicleStickersReceiver):
+        appearance = findParentVehicleAppearance(gameobject)
+        if appearance is None or appearance.vehicleStickers is None or appearance.compoundModel is None:
+            return
+        appearance.vehicleStickers.detachInsigniaReceiverStickers(vehicleStickersReceiver.vehiclePart, gameobject.id, appearance.compoundModel)
         return
 
     def vehicleChanged(self):

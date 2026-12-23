@@ -165,6 +165,10 @@ class _AmmoSettings(object):
         return self.__gunSettings.hasAutoReload()
 
     @property
+    def hasAutoBoost(self):
+        return self.__gunSettings.hasAutoBoost()
+
+    @property
     def hasAutoShoot(self):
         return self.__gunSettings.hasAutoShoot()
 
@@ -735,16 +739,18 @@ class AmmoPlugin(CrosshairPlugin):
                 self.__reloadAnimator.showAutoLoadingBoost(timeLeft, stateTotalTime)
 
     def __onReplayPaused(self, isPaused):
-        if isPaused:
+        isNormalSpeed = BattleReplay.g_replayCtrl.isNormalSpeed
+        if isPaused or isNormalSpeed == self.__isShowingAutoloadingBoost:
             return
-        if not BattleReplay.g_replayCtrl.isNormalSpeed and self.__isShowingAutoloadingBoost:
-            self.__isShowingAutoloadingBoost = False
-            self.__reloadAnimator.showAutoLoadingBoost(AUTOLOADERBOOSTVIEWSTATES.WAITING_TO_START, 0.0)
-            self.__reloadAnimator.hideAutoLoadingBoost(showAnimation=False)
-        if BattleReplay.g_replayCtrl.isNormalSpeed and not self.__isShowingAutoloadingBoost:
-            self.__isShowingAutoloadingBoost = True
+        self.__isShowingAutoloadingBoost = isNormalSpeed
+        if not self.__guiSettings.hasAutoBoost:
+            return
+        if isNormalSpeed:
             self.__reloadAnimator.hideAutoLoadingBoost(showAnimation=True)
             self.__reloadAnimator.showAutoLoadingBoost(AUTOLOADERBOOSTVIEWSTATES.WAITING_TO_START, 0.0)
+        else:
+            self.__reloadAnimator.showAutoLoadingBoost(AUTOLOADERBOOSTVIEWSTATES.WAITING_TO_START, 0.0)
+            self.__reloadAnimator.hideAutoLoadingBoost(showAnimation=False)
 
     def __isGunAutoReloadTimerOn(self, stationaryState, timeState):
         return self.__guiSettings.hasAutoReload or stationaryState == STATIONARY_RELOAD_STATE.RELOADING and timeState.getActualValue() > 0.0

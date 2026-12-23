@@ -378,10 +378,18 @@ class _PythonTimerMixin(_BaseTimersCollection):
     def __init__(self, panel):
         super(_PythonTimerMixin, self).__init__(panel, _PythonTimer)
         g_replayEvents.onPause += self.__onReplayPaused
+        g_replayEvents.onTimeWarpFinish += self.__onReplayTimeWarpFinish
 
     def clear(self):
         g_replayEvents.onPause -= self.__onReplayPaused
+        g_replayEvents.onTimeWarpFinish -= self.__onReplayTimeWarpFinish
         super(_PythonTimerMixin, self).clear()
+
+    def __onReplayTimeWarpFinish(self):
+        panel = self._panel
+        if panel is not None:
+            panel.as_setSpeedS(BattleReplay.g_replayCtrl.playbackSpeed)
+        return
 
     def __onReplayPaused(self, isPaused):
         panel = self._panel

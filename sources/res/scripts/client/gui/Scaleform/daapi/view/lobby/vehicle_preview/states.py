@@ -1,4 +1,5 @@
 from __future__ import absolute_import
+import BigWorld
 from frameworks_common.state_machine import StateFlags
 from gui.Scaleform.daapi.settings.views import VIEW_ALIAS
 from gui.Scaleform.framework.entities.View import ViewKey
@@ -114,7 +115,10 @@ class HeroTankPreviewState(_VehiclePreviewStateProto):
 
     def _prepareCamera(self):
         from ClientSelectableCameraObject import ClientSelectableCameraObject
-        ClientSelectableCameraObject.switchCamera(cameraName='HeroTank')
+        from HeroTank import HeroTank
+        heroTank = next((e for e in BigWorld.entities.values() if isinstance(e, HeroTank)), None)
+        ClientSelectableCameraObject.switchCamera(heroTank, cameraName='HeroTank')
+        return
 
     def _getViewLoadCtx(self, event):
         params = super(HeroTankPreviewState, self)._getViewLoadCtx(event)

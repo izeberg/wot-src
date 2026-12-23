@@ -1455,16 +1455,17 @@ def showSellDialog(itemIntCD, guiLoader=None, itemsCache=None, parent=None):
             if view is None:
                 window = DeconstructDialogWindow(itemIntCD, parent or getParentWindow())
                 window.load()
-                yield lambda callback: callback(True)
-                return
+            yield lambda callback: callback(True)
+            return
         view = guiLoader.windowsManager.getViewByLayoutID(R.views.lobby.tanksetup.dialogs.Sell())
         if view is None:
             window = OptDeviceSellDialogWindow(itemIntCD, parent or getParentWindow())
             window.load()
-            yield lambda callback: callback(True)
-            return
-    yield DialogsInterface.showDialog(SellModuleMeta(int(itemIntCD)))
-    return
+        yield lambda callback: callback(True)
+        return
+    else:
+        yield DialogsInterface.showDialog(SellModuleMeta(int(itemIntCD)))
+        return
 
 
 @dependency.replace_none_kwargs(guiLoader=IGuiLoader)
