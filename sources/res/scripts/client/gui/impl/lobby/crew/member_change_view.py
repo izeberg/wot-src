@@ -19,6 +19,7 @@ from gui.impl.lobby.crew.filter.state import FilterState, Persistor
 from gui.impl.lobby.crew.utils import discountPercent
 from gui.impl.lobby.hangar.sub_views.vehicle_params_view import VehicleSkillPreviewParamsPresenter
 from gui.server_events.events_dispatcher import showRecruitWindow
+from gui.shared.event_dispatcher import showChangeCrewMember
 from gui.shared.gui_items.Tankman import NO_SLOT
 from gui.shared.gui_items.Vehicle import NO_VEHICLE_ID
 from gui.shared.gui_items.items_actions import factory
@@ -242,7 +243,10 @@ class MemberChangeView(BaseCrewView, BaseTankmanListView):
         self.__filterPanelWidget.resetState()
 
     def _onCrewChanged(self, *_, **__):
+        hadCrew = self.__currentVehicle.hasCrew
         self._onChangeSlotIdx(self.__slotIdx)
+        if not hadCrew and self.__currentVehicle.hasCrew:
+            showChangeCrewMember(self.__slotIdx, self.__currentVehicle.invID, self._previousViewID)
 
     def _onChangeSlotIdx(self, slotIdx):
         self.__updateTankmanData(slotIdx)

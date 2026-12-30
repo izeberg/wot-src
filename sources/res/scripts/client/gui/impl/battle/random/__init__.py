@@ -13,7 +13,7 @@ def getContextMenuHandlers():
 
 def getViewSettings():
     return (
-     ViewSettings(VIEW_ALIAS.RANDOM_BATTLE_HUD, RandomHUDWindow, '', WindowLayer.MARKER, None, ScopeTemplates.DEFAULT_SCOPE),)
+     ViewSettings(VIEW_ALIAS.RANDOM_BATTLE_HUD, RandomHUDWindow, '', WindowLayer.HUD, None, ScopeTemplates.DEFAULT_SCOPE),)
 
 
 def getBusinessHandlers():

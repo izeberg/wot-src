@@ -38,6 +38,12 @@ def wg_await(future, timeout=None):
     return future
 
 
+def wg_await_wallclock(future, timeout):
+    if timeout is not None:
+        future.set_wallclock_timeout(timeout)
+    return future
+
+
 def prepare(func):
 
     @wraps(func)
@@ -283,7 +289,8 @@ class _AlwaysReadyFuture(object):
 
 class _Future(object):
     __slots__ = ('__promise', '__callback', '__callback_set', '__result', '__result_set',
-                 '__timerID')
+                 '__timerID', '__timeout', '__wallClockDeadline')
+    _WALL_CLOCK_EPSILON = 0.001
 
     def __init__(self, promise):
         self.__promise = weakref.proxy(promise)
@@ -292,6 +299,8 @@ class _Future(object):
         self.__result = None
         self.__result_set = False
         self.__timerID = None
+        self.__timeout = None
+        self.__wallClockDeadline = None
         return
 
     def __del__(self):
@@ -345,10 +354,35 @@ class _Future(object):
 
     def set_timeout(self, timeout):
         if not self.__result_set:
-            if IS_CLIENT or IS_BOT:
-                self.__timerID = BigWorld.callback(timeout, self.__expire)
-            else:
-                self.__timerID = BigWorld.addTimer(self.__expire, timeout)
+            self.__timeout = timeout
+            self.__wallClockDeadline = None
+            self.__arm_timer(timeout)
+        return
+
+    def set_wallclock_timeout(self, timeout):
+        if not self.__result_set:
+            self.__timeout = timeout
+            self.__wallClockDeadline = time.time() + timeout
+            self.__arm_timer(timeout)
+
+    def __arm_timer(self, timeout):
+        if IS_CLIENT or IS_BOT:
+            self.__timerID = BigWorld.callback(timeout, self.__expire)
+        else:
+            self.__timerID = BigWorld.addTimer(self.__expire, timeout)
+
+    def __rearm_if_early(self):
+        if self.__wallClockDeadline is None or self.__result_set:
+            return False
+        now = time.time()
+        self.__wallClockDeadline = min(self.__wallClockDeadline, now + self.__timeout)
+        remaining = self.__wallClockDeadline - now
+        if remaining <= self._WALL_CLOCK_EPSILON:
+            return False
+        else:
+            LOG_DEBUG_DEV('wg_async: timer fired before the wall-clock timeout, re-arming (timeout, remaining)', self.__timeout, remaining)
+            self.__arm_timer(remaining)
+            return True
 
     def __cancel_timeout(self):
         if self.__timerID is not None:
@@ -361,6 +395,8 @@ class _Future(object):
         return
 
     def __expire(self, *args):
+        if self.__rearm_if_early():
+            return
         try:
             self.set_result(_ExpiredPromiseResult())
         finally:

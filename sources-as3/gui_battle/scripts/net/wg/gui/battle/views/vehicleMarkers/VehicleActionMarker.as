@@ -110,8 +110,11 @@ package net.wg.gui.battle.views.vehicleMarkers
             this._isVisible = true;
             this._currentRenderer = this.createActionRenderer(_loc3_);
          }
-         this._actionIconStateMarker = ActionIconStateMarker(this._currentRenderer.getChildByName(ACTION_ICON_STATE));
-         this._actionJustChanged = true;
+         if(this._currentRenderer)
+         {
+            this._actionIconStateMarker = ActionIconStateMarker(this._currentRenderer.getChildByName(ACTION_ICON_STATE));
+            this._actionJustChanged = true;
+         }
          if(param2 && this._lastState != -1)
          {
             this.updateActionRenderer(this._lastState);

@@ -589,7 +589,6 @@
 				1 1.2 2
 				<!--BW_String-->
 			</terrainResistance>
-			<brakeForce>26500</brakeForce>
 			<rotationIsAroundCenter>true</rotationIsAroundCenter>
 			<rotationSpeed>33</rotationSpeed>
 			<shotDispersionFactors>
@@ -2279,7 +2278,7 @@
 			<guns>
 				<_85_mm_kanon_vz_77_se_zlepsenou_balistikou_a_vysuvnym_radiolokacnim_zamerovacem>
 					shared
-					<maxAmmo>75</maxAmmo>
+					<maxAmmo>90</maxAmmo>
 					<unlocks>
 						<vehicle>
 							Cz47_Vz_75

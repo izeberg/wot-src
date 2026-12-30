@@ -113,6 +113,10 @@ class BasePerksController(object):
         return self._owner.id
 
     @property
+    def isDestroyed(self):
+        return self._owner is None
+
+    @property
     def isAllPlansLoaded(self):
         return self._planHolder.checkIsAllPlansLoaded()
 
@@ -312,7 +316,7 @@ class BasePerksController(object):
         return changedPerks
 
     def _assignContextsToScopes(self, scopedPerks):
-        controllerWeakRef = weakref.proxy(self)
+        controllerWeakRef = weakref.ref(self)
         return {scopeId:(scopeData, self._scopeContextMap[scopeId](controllerWeakRef)) for scopeId, scopeData in viewitems(scopedPerks)}
 
     def _destroyPlanHolder(self):

@@ -7,6 +7,8 @@ package net.wg.data.constants.generated
       
       public static const ROOT:String = "root";
       
+      public static const HUD:String = "hud";
+      
       public static const MARKER:String = "marker";
       
       public static const VIEWS:String = "view";
@@ -37,9 +39,9 @@ package net.wg.data.constants.generated
       
       public static const CURSOR:String = "cursor";
       
-      public static const LAYER_ORDER:Array = [UNDEFINED,ROOT,HIDDEN_SERVICE_LAYOUT,MARKER,VIEWS,SUBVIEW,TOP_SUB_VIEW,WINDOWS,FULLSCREEN_WINDOWS,SYSTEM_MESSAGES,DIALOGS,OVERLAY,IME,SERVICE_LAYOUT,TOOL_TIPS,CURSOR,WAITING];
+      public static const LAYER_ORDER:Array = [UNDEFINED,ROOT,HIDDEN_SERVICE_LAYOUT,HUD,MARKER,VIEWS,SUBVIEW,TOP_SUB_VIEW,WINDOWS,FULLSCREEN_WINDOWS,SYSTEM_MESSAGES,DIALOGS,OVERLAY,IME,SERVICE_LAYOUT,TOOL_TIPS,CURSOR,WAITING];
       
-      public static const FOCUS_ORDER:Array = [WAITING,OVERLAY,DIALOGS,FULLSCREEN_WINDOWS,WINDOWS,TOP_SUB_VIEW,SUBVIEW,VIEWS,MARKER];
+      public static const FOCUS_ORDER:Array = [WAITING,OVERLAY,DIALOGS,FULLSCREEN_WINDOWS,WINDOWS,TOP_SUB_VIEW,SUBVIEW,VIEWS,HUD];
        
       
       public function LAYER_NAMES()

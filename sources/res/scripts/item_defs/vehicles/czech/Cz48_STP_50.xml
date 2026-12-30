@@ -527,7 +527,6 @@
 				1 1.2 2
 				<!--BW_String-->
 			</terrainResistance>
-			<brakeForce>22000</brakeForce>
 			<rotationIsAroundCenter>true</rotationIsAroundCenter>
 			<rotationSpeed>28</rotationSpeed>
 			<shotDispersionFactors>
@@ -1950,7 +1949,6 @@
 				1 1.2 2
 				<!--BW_String-->
 			</terrainResistance>
-			<brakeForce>22000</brakeForce>
 			<rotationIsAroundCenter>true</rotationIsAroundCenter>
 			<rotationSpeed>30</rotationSpeed>
 			<shotDispersionFactors>
@@ -3416,7 +3414,7 @@
 			<guns>
 				<_85_mm_kanon_vz_49_s_ustovou_brzdou>
 					shared
-					<maxAmmo>66</maxAmmo>
+					<maxAmmo>75</maxAmmo>
 					<unlocks>
 						<gun>
 							_85_mm_kanon_vz_50_s_prodlouzenou_hlavni
@@ -3584,7 +3582,7 @@
 				</_85_mm_kanon_vz_49_s_ustovou_brzdou>
 				<_85_mm_kanon_vz_50_s_prodlouzenou_hlavni>
 					shared
-					<maxAmmo>66</maxAmmo>
+					<maxAmmo>75</maxAmmo>
 					<unlocks>
 						<vehicle>
 							Cz50_STP_65

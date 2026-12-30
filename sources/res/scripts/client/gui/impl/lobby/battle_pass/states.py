@@ -137,7 +137,7 @@ class ChapterChoiceBattlePassState(_BattlePassPresenterState):
     @classmethod
     def goTo(cls, **params):
         visibleRoute = getLobbyStateMachine().visibleRouteInfo
-        if visibleRoute is not None and visibleRoute.state is not None and visibleRoute.visualBackNavigationTarget.getStateID() == cls.STATE_ID:
+        if visibleRoute is not None and visibleRoute.state is not None and visibleRoute.state.isEntered() and visibleRoute.visualBackNavigationTarget.getStateID() == cls.STATE_ID:
             visibleRoute.state.goBack()
         super(ChapterChoiceBattlePassState, cls).goTo(**params)
         return

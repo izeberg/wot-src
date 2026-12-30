@@ -188,19 +188,20 @@ class GunStatePresenter(ViewComponent):
         if self.viewModel is None or snapshot is None:
             return
         actualValue = snapshot.getActualValue()
-        if actualValue == -1:
+        duration = snapshot.getBaseValue()
+        if actualValue < 0:
             status = ReloadStatus.EMPTY
         elif snapshot.isReloadingFinished():
             status = ReloadStatus.READY
         else:
             status = ReloadStatus.RELOADING
-        duration = snapshot.getBaseValue()
         elapsed = duration - actualValue if actualValue > 0 else 0.0
+        startTimestamp = int(secondsToMS(BigWorld.time() - elapsed)) if status == ReloadStatus.RELOADING else 0
         with self.viewModel as (model):
             model.setReloadStatus(status)
             model.reloadTimer.setDuration(secondsToMS(duration))
             model.reloadTimer.setElapsed(secondsToMS(elapsed))
-            model.reloadTimer.setStartTimestamp(int(secondsToMS(BigWorld.time() - elapsed)))
+            model.reloadTimer.setStartTimestamp(startTimestamp)
         return
 
     @staticmethod

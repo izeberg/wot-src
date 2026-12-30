@@ -223,6 +223,7 @@ class FEEDBACK_EVENT_ID(object):
 class ENTITY_IN_FOCUS_TYPE(object):
     VEHICLE = 0
     DESTRUCTIBLE_ENTITY = 1
+    OTHER = 2
 
 
 MARKER_HIT_EVENTS = {

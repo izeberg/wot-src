@@ -140,7 +140,7 @@ package net.wg.gui.battle.views
       
       private var _layoutPart:LayoutPartAbsolute;
       
-      private var _markerLayer:int = -1;
+      private var _hudLayer:int = -1;
       
       private var _containerMgr:IContainerManager;
       
@@ -161,7 +161,7 @@ package net.wg.gui.battle.views
          this.hitTestFix.name = HIT_TEST_FIX_NAME;
          this.hitTestFix.alpha = 0;
          addChildAt(this.hitTestFix,0);
-         this._markerLayer = App.containerMgr.getLayerIndex(LAYER_NAMES.MARKER);
+         this._hudLayer = App.containerMgr.getLayerIndex(LAYER_NAMES.HUD);
          this._containerMgr = App.containerMgr;
       }
       
@@ -302,7 +302,7 @@ package net.wg.gui.battle.views
          this.minimap.addEventListener(MinimapEvent.VISIBILITY_CHANGED,this.onMinimapSizeChangedHandler);
          this._containerMgr.addEventListener(ContainerManagerEvent.VIEW_ADDED,this.onContainerMgrViewLoadingHandler);
          this._containerMgr.addEventListener(ContainerManagerEvent.VIEW_REMOVED,this.onContainerMgrViewLoadingHandler);
-         this.hitTestFix.visible = this._containerMgr.getContainer(this._markerLayer).empty;
+         this.hitTestFix.visible = this._containerMgr.getContainer(this._hudLayer).empty;
          super.configUI();
       }
       
@@ -886,9 +886,9 @@ package net.wg.gui.battle.views
       
       private function onContainerMgrViewLoadingHandler(param1:ContainerManagerEvent) : void
       {
-         if(param1.layer == this._markerLayer)
+         if(param1.layer == this._hudLayer)
          {
-            this.hitTestFix.visible = this._containerMgr.getContainer(this._markerLayer).empty;
+            this.hitTestFix.visible = this._containerMgr.getContainer(this._hudLayer).empty;
          }
       }
       

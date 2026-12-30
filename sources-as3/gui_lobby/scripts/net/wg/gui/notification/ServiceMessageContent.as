@@ -88,6 +88,9 @@ package net.wg.gui.notification
          super.configUI();
          this.icon.addEventListener(Event.CHANGE,this.onImageChangeHandler);
          this.bgIcon.addEventListener(Event.CHANGE,this.onImageChangeHandler);
+         this.bgIcon.mouseEnabled = false;
+         this.bgIcon.mouseChildren = false;
+         App.utils.commons.addEmptyHitArea(this.bgIcon);
          this._bgDefHeight = this.background.height;
          App.utils.styleSheetManager.setLinkStyle(this.textField);
          this.setTextFieldAutoSize();

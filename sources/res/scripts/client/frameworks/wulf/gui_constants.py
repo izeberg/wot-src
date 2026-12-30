@@ -84,20 +84,21 @@ class WindowLayer(CONST_CONTAINER):
     UNDEFINED = 0
     ROOT = 1
     HIDDEN_SERVICE_LAYOUT = 2
-    MARKER = 3
-    VIEW = 4
-    SUB_VIEW = 5
-    TOP_SUB_VIEW = 6
-    WINDOW = 7
-    FULLSCREEN_WINDOW = 8
-    SYSTEM_MESSAGE = 9
-    TOP_WINDOW = 10
-    OVERLAY = 11
-    IME = 12
-    SERVICE_LAYOUT = 13
-    TOOLTIP = 14
-    CURSOR = 15
-    WAITING = 16
+    HUD = 3
+    MARKER = 4
+    VIEW = 5
+    SUB_VIEW = 6
+    TOP_SUB_VIEW = 7
+    WINDOW = 8
+    FULLSCREEN_WINDOW = 9
+    SYSTEM_MESSAGE = 10
+    TOP_WINDOW = 11
+    OVERLAY = 12
+    IME = 13
+    SERVICE_LAYOUT = 14
+    TOOLTIP = 15
+    CURSOR = 16
+    WAITING = 17
 
 
 class PositionAnchor(CONST_CONTAINER):

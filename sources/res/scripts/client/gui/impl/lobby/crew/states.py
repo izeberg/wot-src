@@ -67,6 +67,7 @@ class BarracksState(GuiImplViewLobbyState):
 @SubScopeTopLayerState.parentOf
 class PersonalCaseState(GuiImplViewLobbyState, _RemovableFromHistoryMixin):
     __crewController = dependency.descriptor(ICrewController)
+    __itemsCache = dependency.descriptor(IItemsCache)
     STATE_ID = 'personalCase'
     VIEW_KEY = ViewKey(R.views.lobby.crew.TankmanContainerView())
 
@@ -82,6 +83,12 @@ class PersonalCaseState(GuiImplViewLobbyState, _RemovableFromHistoryMixin):
     def getNavigationDescription(self):
         return LobbyStateDescription(title=backport.text(R.strings.pages.titles.crewPersonalCase()), infos=(
          LobbyStateDescription.Info(type=LobbyStateDescription.Info.Type.INFO, onMoreInfoRequested=showCrewAboutView),))
+
+    def getBackNavigationDescription(self, params):
+        if self.__isVehicleCrewEmpty():
+            return None
+        else:
+            return super(PersonalCaseState, self).getBackNavigationDescription(params)
 
     def serializeParams(self):
         return self.__cachedParams
@@ -121,6 +128,15 @@ class PersonalCaseState(GuiImplViewLobbyState, _RemovableFromHistoryMixin):
         tabId = event.params.get('currentViewID')
         if tabId:
             view.updateTabId(tabId)
+
+    def __isVehicleCrewEmpty(self):
+        uiLoader = dependency.instance(IGuiLoader)
+        view = uiLoader.windowsManager.getViewByLayoutID(self.VIEW_KEY.alias)
+        if view is None:
+            return False
+        else:
+            vehicle = self.__itemsCache.items.getVehicle(view.vehicleID)
+            return vehicle is not None and not vehicle.hasCrew
 
 
 @SubScopeTopLayerState.parentOf

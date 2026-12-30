@@ -220,6 +220,7 @@ package net.wg.infrastructure.base.meta.impl
    import net.wg.gui.components.containers.LobbyPageSubContainer;
    import net.wg.gui.components.containers.MainViewContainer;
    import net.wg.gui.components.containers.ManagedContainer;
+   import net.wg.gui.components.containers.MarkersManagedContainer;
    import net.wg.gui.components.containers.SimpleManagedContainer;
    import net.wg.gui.components.containers.SoundButtonContainer;
    import net.wg.gui.components.containers.TooltipContainer;
@@ -1377,6 +1378,8 @@ package net.wg.infrastructure.base.meta.impl
       public static const NET_WG_GUI_COMPONENTS_CONTAINERS_MAINVIEWCONTAINER:Class = MainViewContainer;
       
       public static const NET_WG_GUI_COMPONENTS_CONTAINERS_MANAGEDCONTAINER:Class = ManagedContainer;
+      
+      public static const NET_WG_GUI_COMPONENTS_CONTAINERS_MARKERSMANAGEDCONTAINER:Class = MarkersManagedContainer;
       
       public static const NET_WG_GUI_COMPONENTS_CONTAINERS_SIMPLEMANAGEDCONTAINER:Class = SimpleManagedContainer;
       

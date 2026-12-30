@@ -109,6 +109,7 @@ def _getDefaultFactories():
      DAAPIModuleFactory((WindowLayer.UNDEFINED,)),
      ViewFactory((
       WindowLayer.HIDDEN_SERVICE_LAYOUT,
+      WindowLayer.HUD,
       WindowLayer.MARKER,
       WindowLayer.VIEW,
       WindowLayer.SUB_VIEW,

@@ -827,7 +827,6 @@
 				1 1.2 2
 				<!--BW_String-->
 			</terrainResistance>
-			<brakeForce>24000</brakeForce>
 			<rotationIsAroundCenter>true</rotationIsAroundCenter>
 			<rotationSpeed>33</rotationSpeed>
 			<shotDispersionFactors>
@@ -2904,7 +2903,7 @@
 			<guns>
 				<_90_mm_kanon_vz_68_se_zlepsenou_balistikou_a_radiolokacnim_zamerovacem>
 					shared
-					<maxAmmo>70</maxAmmo>
+					<maxAmmo>80</maxAmmo>
 					<armor>
 						<armor_1>
 							60

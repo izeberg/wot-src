@@ -1,14 +1,23 @@
 from __future__ import absolute_import
-from visual_script.misc import ASPECT
 
 class PerkContextImplBase(object):
 
     def __init__(self, perksControllerWeakRef, perkID, perkLevel, scopeID):
-        self._perksController = perksControllerWeakRef
+        self._perksControllerRef = perksControllerWeakRef
         self._perkLevel = perkLevel
         self.perkID = perkID
         self.scopeID = scopeID
-        self.vehicleID = perksControllerWeakRef.vehicleID
+        perksController = self._perksController
+        self.vehicleID = perksController.vehicleID if perksController is not None else None
+        return
+
+    @property
+    def _perksController(self):
+        perksController = self._perksControllerRef()
+        if perksController is not None and not perksController.isDestroyed:
+            return perksController
+        else:
+            return
 
     @property
     def vehicle(self):
@@ -36,12 +45,3 @@ class PerkContextImplBase(object):
 
     def notifyOnClientRibbon(self, *_):
         raise NotImplementedError
-
-
-class CrewContextImplBase(PerkContextImplBase):
-    ASPECT = ASPECT.ALL
-
-    def __init__(self, perksControllerWeakRef, perkID, perkLevel, scopeID, tmanIdxs):
-        super(CrewContextImplBase).__init__(perksControllerWeakRef, perkID, perkLevel, scopeID)
-        self._levelOverride = False
-        self._tmanIdxs = tmanIdxs

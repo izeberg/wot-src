@@ -156,6 +156,15 @@ class VehicleDeinitFailureException(SoftException):
         super(VehicleDeinitFailureException, self).__init__('Exception during vehicle deinit has been detected, thus leading to unstable state of it. Please, check the first exception happened in this function call instead of analyzing c++ crash.')
 
 
+def getEntityInFocusType(entity):
+    className = entity.__class__.__name__
+    if className == 'Vehicle':
+        return ENTITY_IN_FOCUS_TYPE.VEHICLE
+    if className == 'DestructibleEntity':
+        return ENTITY_IN_FOCUS_TYPE.DESTRUCTIBLE_ENTITY
+    return ENTITY_IN_FOCUS_TYPE.OTHER
+
+
 class PlayerAvatar(BigWorld.Entity, ClientChat, CombatEquipmentManager, AvatarObserver, TeamHealthbarMechanic, AvatarEpicData, AvatarRecoveryMechanic, VehiclesSpawnListStorage, VehicleRemovalController, VehicleHealthBroadcastListenerComponent, AvatarChatKeyHandling, TriggersController, VisualScriptController, AvatarPostmortemComponent):
     __onStreamCompletePredef = {STREAM_ID_AVATAR_BATTLE_RESULTS: 'receiveBattleResults', 
        STREAM_ID_AVATAR_EMPTY_BATTLE_RESULTS: 'receiveEmptyBattleResults'}
@@ -857,14 +866,13 @@ class PlayerAvatar(BigWorld.Entity, ClientChat, CombatEquipmentManager, AvatarOb
         if not prevEntity:
             return
         else:
-            isVehicle = prevEntity.__class__.__name__ == 'Vehicle'
-            entityInFocusType = ENTITY_IN_FOCUS_TYPE.VEHICLE if isVehicle else ENTITY_IN_FOCUS_TYPE.DESTRUCTIBLE_ENTITY
+            entityInFocusType = getEntityInFocusType(prevEntity)
             self.guiSessionProvider.shared.feedback.setTargetInFocus(0, False, entityInFocusType)
             prevEntity.removeEdge()
             self.__guiSetTargetInFocus(self.__target, False)
             self.__target = None
             TriggersManager.g_manager.deactivateTrigger(TRIGGER_TYPE.AIM_AT_VEHICLE)
-            if isVehicle and self.__maySeeOtherVehicleDamagedDevices:
+            if entityInFocusType == ENTITY_IN_FOCUS_TYPE.VEHICLE and self.__maySeeOtherVehicleDamagedDevices:
                 self.cell.monitorVehicleDamagedDevices(0)
                 self.guiSessionProvider.shared.feedback.hideVehicleDamagedDevices()
             return
@@ -932,8 +940,7 @@ class PlayerAvatar(BigWorld.Entity, ClientChat, CombatEquipmentManager, AvatarOb
         if entity is None:
             return
         else:
-            isVehicle = entity.__class__.__name__ == 'Vehicle'
-            entityInFocusType = ENTITY_IN_FOCUS_TYPE.VEHICLE if isVehicle else ENTITY_IN_FOCUS_TYPE.DESTRUCTIBLE_ENTITY
+            entityInFocusType = getEntityInFocusType(entity)
             self.guiSessionProvider.shared.feedback.setTargetInFocus(entity.id, isFocused, entityInFocusType)
             return
 

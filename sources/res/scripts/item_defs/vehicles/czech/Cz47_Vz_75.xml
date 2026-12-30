@@ -1278,7 +1278,6 @@
 				1 1.2 2
 				<!--BW_String-->
 			</terrainResistance>
-			<brakeForce>24000</brakeForce>
 			<rotationIsAroundCenter>true</rotationIsAroundCenter>
 			<rotationSpeed>10</rotationSpeed>
 			<shotDispersionFactors>
@@ -4042,7 +4041,7 @@
 			<guns>
 				<_100_mm_kanon_vz_75_se_zlepsenou_balistikou_podperou_hlavne_a_radiolokacnim_sledovanim_cile>
 					shared
-					<maxAmmo>65</maxAmmo>
+					<maxAmmo>80</maxAmmo>
 					<armor>
 						<armor_1>
 							10

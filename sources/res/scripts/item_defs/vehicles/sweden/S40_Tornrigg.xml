@@ -832,29 +832,31 @@
 			<slot>
 				<slotType>attachment</slotType>
 				<slotId>18001</slotId>
-				<position>-1.444591 0.056131 -1.097274</position>
+				<position>-1.548705 0.215187 -1.097274</position>
 				<rotation>
-					-0 0 1.569051
+					0 0 1.569051
 					<!--BW_String-->
 				</rotation>
 				<scale>1 1 1</scale>
 				<applyType>universal</applyType>
 				<size>medium</size>
+				<hangerId>9</hangerId>
 			</slot>
 			<slot>
 				<slotType>attachment</slotType>
 				<slotId>18002</slotId>
 				<position>
-					1.445 0.056 -1.097
+					1.549 0.215 -1.097
 					<!--BW_String-->
 				</position>
 				<rotation>
-					-0 3.141593 1.569051
+					0 -3.141593 1.569051
 					<!--BW_String-->
 				</rotation>
 				<scale>1 1 1</scale>
 				<applyType>universal</applyType>
 				<size>medium</size>
+				<hangerId>9</hangerId>
 			</slot>
 		</customizationSlots>
 		<customization>

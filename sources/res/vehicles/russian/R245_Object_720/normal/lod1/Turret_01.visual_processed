@@ -109,10 +109,7 @@
 					</property>
 					<property>
 						g_detailUVTiling
-						<Vector4>
-							8.416 4.207 0.000000 0.000000
-							<!--BW_String-->
-						</Vector4>
+						<Vector4>14.028000 7.014000 0.000000 0.000000</Vector4>
 					</property>
 					<property>
 						g_useDetailMetallic
@@ -129,6 +126,10 @@
 					<property>
 						normalMap
 						<Texture>vehicles/russian/R245_Object_720/Object_720_turret_01_ANM.dds</Texture>
+					</property>
+					<property>
+						alphaReference
+						<Int>128</Int>
 					</property>
 				</material>
 				<groupOrigin>0.027592 0.909722 0.125108</groupOrigin>
@@ -203,10 +204,7 @@
 					</property>
 					<property>
 						g_detailUVTiling
-						<Vector4>
-							8.416 4.207 0.000000 0.000000
-							<!--BW_String-->
-						</Vector4>
+						<Vector4>14.028000 7.014000 0.000000 0.000000</Vector4>
 					</property>
 					<property>
 						alphaTestEnable

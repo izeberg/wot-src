@@ -11,6 +11,7 @@ package net.wg.app.impl
    import net.wg.gui.components.containers.HiddenServiceManagedContainer;
    import net.wg.gui.components.containers.MainViewContainer;
    import net.wg.gui.components.containers.ManagedContainer;
+   import net.wg.gui.components.containers.MarkersManagedContainer;
    import net.wg.gui.components.containers.SimpleManagedContainer;
    import net.wg.gui.components.containers.TooltipContainer;
    import net.wg.gui.components.containers.WaitingManagedContainer;
@@ -107,6 +108,8 @@ package net.wg.app.impl
       
       private var _hiddenServiceLayout:HiddenServiceManagedContainer;
       
+      private var _hud:ManagedContainer;
+      
       private var _markers:ManagedContainer;
       
       private var _views:MainViewContainer;
@@ -175,7 +178,8 @@ package net.wg.app.impl
          this._cursorCtnr = new CursorManagedContainer(LAYER_NAMES.CURSOR);
          this._waiting = new WaitingManagedContainer(LAYER_NAMES.WAITING);
          this._overlay = new ManagedContainer(LAYER_NAMES.OVERLAY);
-         this._markers = new ManagedContainer(LAYER_NAMES.MARKER);
+         this._hud = new ManagedContainer(LAYER_NAMES.HUD);
+         this._markers = new MarkersManagedContainer(LAYER_NAMES.MARKER);
          super.createContainers();
       }
       
@@ -191,6 +195,8 @@ package net.wg.app.impl
          this._views = null;
          this._markers.dispose();
          this._markers = null;
+         this._hud.dispose();
+         this._hud = null;
          this._fullscreenWindows.dispose();
          this._fullscreenWindows = null;
          this._windows.dispose();
@@ -215,7 +221,7 @@ package net.wg.app.impl
          if(!containers)
          {
             _loc1_ = DisplayObject(utils.IME.getContainer());
-            containers = new <DisplayObject>[this._hiddenServiceLayout,this._markers,this._views,this._windows,this._fullscreenWindows,this._systemMessages,this._dialogs,this._overlay,_loc1_,this._serviceLayout,this._toolTips,this._cursorCtnr,this._waiting];
+            containers = new <DisplayObject>[this._hiddenServiceLayout,this._hud,this._markers,this._views,this._windows,this._fullscreenWindows,this._systemMessages,this._dialogs,this._overlay,_loc1_,this._serviceLayout,this._toolTips,this._cursorCtnr,this._waiting];
          }
          return containers;
       }

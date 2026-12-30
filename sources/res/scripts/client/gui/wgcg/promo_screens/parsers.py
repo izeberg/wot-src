@@ -48,7 +48,9 @@ class PromoDataParser(object):
         if key in cls._INT_FIELDS:
             return data.readInt(key)
         if key in cls._INT64_FIELDS:
-            return data.readInt64(key)
+            if data.readString(key).strip():
+                return data.readInt64(key)
+            return 0
         if key in cls._BOOL_FIELDS:
             return data.readBool(key)
         return data.readString(key)
