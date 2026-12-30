@@ -4,6 +4,7 @@ from gui.Scaleform.daapi import LobbySubView
 from gui.Scaleform.daapi.settings.views import VIEW_ALIAS
 from gui.Scaleform.daapi.view.lobby.shared.web_view import WebView
 from gui.Scaleform.daapi.view.lobby.store.browser.shop_helpers import getShopURL
+from gui.Scaleform.daapi.view.lobby.store.browser.shop_net_error_reporter import reportShopNetError
 from gui.Scaleform.framework.managers.loaders import SFViewLoadParams
 from gui.shared import EVENT_BUS_SCOPE, events
 from helpers import dependency
@@ -17,6 +18,10 @@ _logger.addHandler(logging.NullHandler())
 
 class _ShopOverlayBase(WebView):
 
+    def _onBrowserCreated(self, browser):
+        super(_ShopOverlayBase, self)._onBrowserCreated(browser)
+        browser.onResourceLoadError += self.__onResourceLoadError
+
     def _onError(self):
         super(_ShopOverlayBase, self)._onError()
         self.fireEvent(events.ShopEvent(events.ShopEvent.SHOP_DATA_UNAVAILABLE), scope=EVENT_BUS_SCOPE.DEFAULT)
@@ -26,12 +31,18 @@ class _ShopOverlayBase(WebView):
         self.fireEvent(events.ShopEvent(events.ShopEvent.SHOP_ACTIVATED), scope=EVENT_BUS_SCOPE.DEFAULT)
 
     def _dispose(self):
+        browser = self.getBrowser()
+        if browser:
+            browser.onResourceLoadError -= self.__onResourceLoadError
         super(_ShopOverlayBase, self)._dispose()
         self.fireEvent(events.ShopEvent(events.ShopEvent.SHOP_DEACTIVATED), scope=EVENT_BUS_SCOPE.DEFAULT)
 
     def webHandlers(self):
         from gui.Scaleform.daapi.view.lobby.store.browser.web_handlers import createShopWebHandlers
         return createShopWebHandlers()
+
+    def __onResourceLoadError(self, method, url, errorCode):
+        reportShopNetError(self._getUrl(), method, url, errorCode)
 
 
 class ShopBase(_ShopOverlayBase):

@@ -218,14 +218,16 @@ class _PingRequester(object):
         except AttributeError:
             LOG_CURRENT_EXCEPTION()
 
-    def request(self, peripheries, forced=False):
+    def request(self, peripheries, forced=False, ignoreCooldown=False):
         if _isReplay('Ping'):
             self.__updatePing([], PING_STATUSES.UNDEFINED)
-            return
+            return False
         peripheries = [ host.url for host in peripheries ]
-        if not self.__isRequestPingInProgress and peripheries:
+        if not peripheries:
+            return False
+        if not self.__isRequestPingInProgress:
             cooldownTime = _PING_FORCE_COOLDOWN_TIME if forced else _PING_COOLDOWN_TIME
-            if time.time() - self.__lastUpdateTime >= cooldownTime:
+            if ignoreCooldown or time.time() - self.__lastUpdateTime >= cooldownTime:
                 pData = [ (periphery, UNDEFINED_PING_VAL) for periphery in peripheries ]
                 try:
                     LOG_DEBUG('Ping starting', peripheries)
@@ -234,10 +236,13 @@ class _PingRequester(object):
                     BigWorld.Pinger.ping(peripheries)
                 except (AttributeError, TypeError):
                     LOG_CURRENT_EXCEPTION()
+                    self.__isRequestPingInProgress = False
                     self.__updatePing(pData, PING_STATUSES.UNDEFINED)
+                    return False
 
             else:
                 self.__pingPerformedCallback(self.__pingResult)
+        return True
 
     def result(self):
         return self.__pingResult
@@ -336,8 +341,8 @@ class _PreDefinedHostList(object):
         self.__csisAction = CSIS_ACTION.removeIfHas(self.__csisAction, CSIS_ACTION.UPDATE_ON_TIME)
         self.__cleanCsisTimerCallback()
 
-    def requestPing(self, forced=False):
-        self.__pingRequester.request(self._hosts, forced)
+    def requestPing(self, forced=False, ignoreCooldown=False):
+        return self.__pingRequester.request(self._hosts, forced, ignoreCooldown)
 
     def getPingResult(self):
         return self.__pingRequester.result()

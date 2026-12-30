@@ -161,6 +161,7 @@ class MTWebBrowser(object):
         self.__eventMgr = EventManager()
         self.onLoadStart = Event(self.__eventMgr)
         self.onLoadEnd = Event(self.__eventMgr)
+        self.onResourceLoadError = Event(self.__eventMgr)
         self.onLoadingStateChange = Event(self.__eventMgr)
         self.onReadyToShowContent = Event(self.__eventMgr)
         self.onNavigate = Event(self.__eventMgr)
@@ -685,8 +686,9 @@ class EventListener(object):
     def onResourceLoadComplete(self, method, url):
         _logger.debug('completed %s %s', method, url)
 
-    def onResourceLoadError(self, method, url):
-        _logger.warn('failed %s %s', method, url)
+    def onResourceLoadError(self, method, url, errorCode=None):
+        _logger.warning('failed %s %s, error: %r', method, url, errorCode)
+        self.__browserProxy.onResourceLoadError(method, url, errorCode)
 
     def onWhitelistMiss(self, isMainFrame, failedURL, httpStatusCode=None):
         if isMainFrame:

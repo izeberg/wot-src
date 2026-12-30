@@ -408,6 +408,7 @@
 		<reportTimeoutDisconnections>false</reportTimeoutDisconnections>
 		<reportCriticalMessages>false</reportCriticalMessages>
 		<reportScriptExceptions>false</reportScriptExceptions>
+		<reportShopNetErrors>true</reportShopNetErrors>
 	</cat_config>
 	<debug>
 		<framesCount>0</framesCount>

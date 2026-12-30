@@ -89,6 +89,9 @@ class WebView(BrowserScreenMeta):
     def _onError(self):
         self.__updateSkipEscape(True)
 
+    def _onBrowserCreated(self, browser):
+        pass
+
     @adisp_process
     def __loadBrowser(self, width, height):
         url = self._getUrl()
@@ -102,6 +105,7 @@ class WebView(BrowserScreenMeta):
                 self.__browser.ignoreAltKey = self.__ctx.get('ignoreAltKey', True)
                 self.__browser.ignoreCtrlClick = self.__ctx.get('ignoreCtrlClick', True)
                 self.__browser.ignoreShiftClick = self.__ctx.get('ignoreShiftClick', True)
+                self._onBrowserCreated(self.__browser)
             self.__updateSkipEscape(not self.__hasFocus)
         else:
             _logger.error('ERROR: Browser could not be opened. Invalid URL!')

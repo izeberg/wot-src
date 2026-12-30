@@ -12,7 +12,7 @@
 	<customRoleSlotOptions>3 5</customRoleSlotOptions>
 	<speedLimits>
 		<forward>43</forward>
-		<backward>14</backward>
+		<backward>16</backward>
 	</speedLimits>
 	<invisibility>
 		<moving>
@@ -1222,7 +1222,7 @@
 			</terrainResistance>
 			<brakeForce>22000</brakeForce>
 			<rotationIsAroundCenter>true</rotationIsAroundCenter>
-			<rotationSpeed>18</rotationSpeed>
+			<rotationSpeed>30</rotationSpeed>
 			<shotDispersionFactors>
 				<vehicleMovement>
 					0.24
@@ -2602,7 +2602,7 @@
 			<primaryArmor>armor_12 armor_11 armor_4</primaryArmor>
 			<weight>6500</weight>
 			<maxHealth>500</maxHealth>
-			<rotationSpeed>18</rotationSpeed>
+			<rotationSpeed>20</rotationSpeed>
 			<turretRotatorHealth>
 				<maxHealth>140</maxHealth>
 				<maxRegenHealth>70</maxRegenHealth>

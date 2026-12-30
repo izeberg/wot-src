@@ -1,6 +1,6 @@
 import copy, functools, logging, types, urlparse
 from collections import namedtuple
-import typing, post_progression_common
+import typing, ResMgr, post_progression_common
 from BonusCaps import BonusCapsConst
 from Event import Event
 from UnitBase import PREBATTLE_TYPE_TO_UNIT_ASSEMBLER, UNIT_ASSEMBLER_IMPL_TO_CONFIG
@@ -9,7 +9,7 @@ from battle_pass_common import BATTLE_PASS_CONFIG_NAME, BattlePassConfig
 from collections_common import CollectionsConfig
 from collector_vehicle import CollectorVehicleConsts
 from comp7_ranks_common import Comp7Division
-from constants import BATTLE_NOTIFIER_CONFIG, ClansConfig, Configs, DAILY_QUESTS_CONFIG, DOG_TAGS_CONFIG, MAGNETIC_AUTO_AIM_CONFIG, MISC_GUI_SETTINGS, PremiumConfigs, RENEWABLE_SUBSCRIPTION_CONFIG, PLAYER_SUBSCRIPTIONS_CONFIG, TOURNAMENT_CONFIG, ARENA_BONUS_TYPE, ACTIVE_TEST_CONFIRMATION_CONFIG, OFFERS_ENABLED_KEY, SwitchState
+from constants import BATTLE_NOTIFIER_CONFIG, ClansConfig, Configs, DAILY_QUESTS_CONFIG, DOG_TAGS_CONFIG, MAGNETIC_AUTO_AIM_CONFIG, META_GAME_SETTINGS, MISC_GUI_SETTINGS, PremiumConfigs, RENEWABLE_SUBSCRIPTION_CONFIG, PLAYER_SUBSCRIPTIONS_CONFIG, TOURNAMENT_CONFIG, ARENA_BONUS_TYPE, ACTIVE_TEST_CONFIRMATION_CONFIG, OFFERS_ENABLED_KEY, SwitchState
 from customization_resource_common import CUSTOMIZATION_RESOURCE_CURRENCY_CODE
 from debug_utils import LOG_DEBUG, LOG_NOTE
 from gifts.gifts_common import ClientReqStrategy, GiftEventID, GiftEventState
@@ -3006,6 +3006,13 @@ class ServerSettings(object):
 
     def getMiscGUISettings(self):
         return self.__getGlobalSetting(MISC_GUI_SETTINGS, {})
+
+    def isShopNetErrorReportEnabled(self):
+        if not self.__getGlobalSetting(META_GAME_SETTINGS, {}).get('isShopNetErrorReportEnabled', False):
+            return False
+        else:
+            engineConfig = ResMgr.openSection('engine_config.xml')
+            return engineConfig is not None and engineConfig.readBool('cat_config/reportShopNetErrors', False)
 
     def getMagneticAutoAimConfig(self):
         return self.__getGlobalSetting(MAGNETIC_AUTO_AIM_CONFIG, {})
